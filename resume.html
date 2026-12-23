@@ -1,0 +1,214 @@
+<title>Jacob Maddux Resume</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* A paper document: one deliberate light look, colors set explicitly. */
+  :root {
+    color-scheme: light;
+    --ground: #e9edf0;      /* the desk the sheet sits on (web only) */
+    --paper: #ffffff;
+    --ink: #1b2129;
+    --ink-2: #3c4653;
+    --muted: #66717e;
+    --rule: #d6dde3;
+    --accent: #1e5a6e;      /* deep survey-transit teal */
+    --accent-soft: #e6f0f3;
+    --warm: #9a5a23;        /* field-book tan, used sparingly */
+    --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+    --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 400 10pt/1.45 var(--sans); padding-inline: 16px; padding-block: 28px; -webkit-font-smoothing: antialiased; }
+  .sheet { max-width: 8.5in; margin: 0 auto; background: var(--paper); box-shadow: 0 1px 3px rgba(27,33,41,.08), 0 12px 32px rgba(27,33,41,.10); padding: .55in .6in; }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: end; padding-bottom: 14px; border-bottom: 2px solid var(--accent); }
+  h1 { font: 600 30pt/1 var(--serif); letter-spacing: -.01em; margin: 0; }
+  .role { font: 500 10.5pt/1.3 var(--sans); color: var(--accent); margin-top: 6px; letter-spacing: .01em; }
+  .contact { list-style: none; margin: 0; padding: 0; text-align: right; font: 400 8.8pt/1.55 var(--mono); color: var(--ink-2); }
+
+  .summary { margin: 14px 0 4px; font-size: 10.2pt; color: var(--ink-2); max-width: 70ch; }
+
+  .cols { display: grid; grid-template-columns: minmax(0, 1fr) 2.15in; gap: 26px; margin-top: 14px; }
+  main, aside { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+
+  h2 { font: 600 8.2pt/1 var(--sans); text-transform: uppercase; letter-spacing: .14em; color: var(--accent); margin: 0 0 8px; padding-bottom: 5px; border-bottom: 1px solid var(--rule); }
+  section { break-inside: auto; }
+
+  .job { display: flex; flex-direction: column; gap: 3px; break-inside: avoid; }
+  .job + .job { margin-top: 11px; }
+  .jobhead { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  .jobhead h3 { font: 600 10.6pt/1.25 var(--sans); margin: 0; }
+  .when { font: 400 8.6pt/1 var(--mono); color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .org { font-size: 9.4pt; color: var(--ink-2); }
+  .org em { font-style: normal; color: var(--muted); }
+  ul.pts { margin: 3px 0 0; padding-left: 15px; display: flex; flex-direction: column; gap: 2.5px; }
+  ul.pts li { color: var(--ink-2); padding-left: 1px; }
+  ul.pts li::marker { color: var(--accent); }
+  .stack { font: 400 8.2pt/1.4 var(--mono); color: var(--accent); margin-top: 3px; }
+  b { font-weight: 600; color: var(--ink); }
+
+  .proj { break-inside: avoid; }
+  .proj + .proj { margin-top: 9px; }
+  .proj h3 { font: 600 10.2pt/1.25 var(--sans); margin: 0; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .proj h3 a { font: 400 8.2pt/1 var(--mono); color: var(--muted); }
+  .proj p { margin: 2px 0 0; color: var(--ink-2); }
+
+  aside .blk { display: flex; flex-direction: column; gap: 6px; }
+  .skillgrp { display: flex; flex-direction: column; gap: 2px; }
+  .skillgrp .k { font: 600 8.4pt/1.3 var(--sans); color: var(--ink); }
+  .skillgrp .v { font-size: 9pt; color: var(--ink-2); line-height: 1.4; }
+  .cf { font: 400 8pt/1.5 var(--mono); color: var(--warm); background: #f7f1ea; border-radius: 3px; padding: 4px 6px; margin-top: 2px; }
+  .edu { display: flex; flex-direction: column; gap: 1px; break-inside: avoid; }
+  .edu + .edu { margin-top: 7px; }
+  .edu .school { font: 600 9.3pt/1.3 var(--sans); }
+  .edu .what { font-size: 9pt; color: var(--ink-2); }
+  .edu .yr { font: 400 8.2pt/1.3 var(--mono); color: var(--muted); }
+  .exam { background: var(--accent-soft); border-radius: 4px; padding: 7px 9px; font-size: 9pt; color: var(--ink-2); }
+  .exam b { color: var(--accent); }
+  ul.plain { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; font-size: 9pt; color: var(--ink-2); }
+
+  @media (max-width: 720px) {
+    body { padding-block: 16px; font-size: 10.5pt; }
+    .sheet { padding: 22px 18px; }
+    header { grid-template-columns: 1fr; }
+    .contact { text-align: left; }
+    h1 { font-size: 26pt; }
+    .cols { grid-template-columns: 1fr; }
+  }
+  @page { size: letter; margin: .45in .5in; }
+  @media print {
+    body { background: #fff; padding: 0; font-size: 9.6pt; }
+    .sheet { box-shadow: none; padding: 0; max-width: none; }
+    a:hover { text-decoration: none; }
+  }
+  .back-to-site { position: fixed; top: 16px; left: 16px; z-index: 10; font: 600 13px/1 "IBM Plex Sans", system-ui, sans-serif; color: var(--accent); background: var(--paper); border: 1px solid var(--rule); border-radius: 20px; padding: 8px 14px; text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+  .back-to-site:hover { border-color: var(--accent); }
+  @media print { .back-to-site { display: none !important; } }
+</style>
+
+<a href="index.html" class="back-to-site">← Portfolio</a>
+<div class="sheet">
+  <header>
+    <div>
+      <h1>Jacob Maddux</h1>
+      <div class="role">Full-Stack Software Developer &middot; ColdFusion, TypeScript &amp; SQL</div>
+    </div>
+    <ul class="contact">
+      <li>Belton, Texas</li>
+      <li>(254) 315-1123</li>
+      <li>jacobmaddux96@gmail.com</li>
+      <li><a href="https://github.com/juggernautjake">github.com/juggernautjake</a></li>
+      <li><a href="https://www.linkedin.com/in/jacob-maddux-4bb64bab">linkedin.com/in/jacob-maddux-4bb64bab</a></li>
+    </ul>
+  </header>
+
+  <p class="summary">I design, build and ship complete business software on my own, from the database and API to the screens people use every day. In 2026 I built my company's entire operations platform and released two open-source desktop apps. I am now focused on ColdFusion (CFML): maintaining and extending legacy applications, writing safe parameterized SQL, and using AI tools to move a small team faster without losing care or quality. I also lead a field survey crew, so I am used to accuracy, deadlines and explaining technical work to clients.</p>
+
+  <div class="cols">
+    <main>
+      <section>
+        <h2>Experience</h2>
+
+        <div class="job">
+          <div class="jobhead"><h3>Lead Software Developer &amp; Party Chief</h3><span class="when">2024&ndash;Now</span></div>
+          <div class="org">Starr Surveying <em>&middot; Belton, TX &middot; land surveying firm</em></div>
+          <ul class="pts">
+            <li>Designed and built the company's full business platform on my own: public website, staff portal, jobs, leads, scheduling, hours, payroll and invoicing, with a training system for survey staff. <b>287 pages, 750+ API routes, about 7,800 commits</b> from January to September 2026.</li>
+            <li>Built <b>Starr Recon</b>, an AI research tool that gathers property and deed records across 40+ Texas counties using the Claude API, and <b>Starr Forge</b>, an in-browser drafting tool for survey plats.</li>
+            <li>Shipped an offline-first field app for crews (React Native, local SQLite with sync) and a desktop build; set up the company domain, Google Workspace and production hosting.</li>
+            <li>Used AI-assisted development (Claude Code) throughout, with typed code, reviews and automated tests to keep quality high.</li>
+            <li>As Party Chief, lead field crews on boundary, topographic and ALTA surveys; wrote the company's point-code standard and plat review checklists.</li>
+          </ul>
+          <div class="stack">Next.js &middot; TypeScript &middot; React &middot; PostgreSQL/Supabase &middot; Vercel &middot; Expo &middot; Tauri &middot; Docker</div>
+        </div>
+
+        <div class="job">
+          <div class="jobhead"><h3>Survey Field Crew</h3><span class="when">2018&ndash;2020</span></div>
+          <div class="org">Starr Surveying <em>&middot; Belton, TX &middot; part-time, off and on</em></div>
+        </div>
+
+        <div class="job">
+          <div class="jobhead"><h3>Independent Developer &amp; Designer</h3><span class="when">2022&ndash;Now</span></div>
+          <div class="org">Freelance <em>&middot; small businesses and clients</em></div>
+          <ul class="pts">
+            <li>Built client websites and portals, and the storefront for my own 3D-printed product business (Next.js 15 with a Strapi CMS).</li>
+            <li>Evaluated and corrected AI model responses on coding tasks in Python, C++ and React (DataAnnotation, 2024).</li>
+            <li>Created branding and marketing for local service businesses; wrote AI voice-agent and automation proposals for an agency (2025).</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="jobhead"><h3>IT &amp; Software Intern</h3><span class="when">May&ndash;Jun 2022</span></div>
+          <div class="org">Global Integrity Security</div>
+          <ul class="pts">
+            <li>Configured VPNs and security certificates, wrote small utility programs and produced graphics, meeting daily with the lead engineer.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="jobhead"><h3>Earlier work</h3><span class="when">2013&ndash;2021</span></div>
+          <div class="org">Supplies transporter, Jackson Hewitt Tax Service (Waco region) &middot; groundskeeper, Camp Mitchell &middot; grounds manager and event coordinator, La Rio Mansion &middot; equipment operator, Ash Acres Dairy</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+        <div class="proj">
+          <h3>Lantern <a href="https://github.com/juggernautjake/lantern">github.com/juggernautjake/lantern</a></h3>
+          <p>Open-source, offline-first learning platform: a zero-dependency Node 22 server with built-in SQLite, and a Supabase hub with row-level security for accounts, friends and course sharing. Includes <b>CFML Studio</b>, a ColdFusion interpreter, SQL engine and auto-grader that run in the browser, and a 54-lesson ColdFusion course covering queries, components, Application.cfc, cfscript and legacy-code maintenance, backed by 700+ automated tests.</p>
+        </div>
+        <div class="proj">
+          <h3>Dayspring <a href="https://github.com/juggernautjake/dayspring">github.com/juggernautjake/dayspring</a></h3>
+          <p>Open-source voice assistant and day planner for a TV or second screen. Works with Claude, ChatGPT, Grok or a local model; ElevenLabs voices; Google and Microsoft calendar sync; self-updating releases with backups and rollback.</p>
+        </div>
+        <div class="proj">
+          <h3>Hardware and making</h3>
+          <p>Arduino motorized game table with a Python control app, RC vehicles and a drone build, and 3D-printed products designed in Fusion 360.</p>
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <section class="blk">
+        <h2>Skills</h2>
+        <div class="skillgrp"><span class="k">Languages</span><span class="v">ColdFusion (CFML), TypeScript, JavaScript, SQL (PostgreSQL), Python, C/C++, C#, HTML/CSS</span></div>
+        <div class="cf">&lt;cfquery&gt; &middot; &lt;cfqueryparam&gt; &middot; CFCs &middot; Application.cfc &middot; cfscript</div>
+        <div class="skillgrp"><span class="k">Web &amp; platforms</span><span class="v">Node.js, Next.js, React, React Native (Expo), Supabase, Strapi, Tauri, Docker, Vercel, Git/GitHub</span></div>
+        <div class="skillgrp"><span class="k">AI</span><span class="v">Claude and OpenAI APIs, tool-using agents, AI-assisted development, text-to-speech</span></div>
+        <div class="skillgrp"><span class="k">Surveying</span><span class="v">Trimble S5, Traverse PC, HP 35S; boundary, topographic and ALTA surveys</span></div>
+        <div class="skillgrp"><span class="k">Design</span><span class="v">Fusion 360, Blender, GIMP, 3D printing</span></div>
+      </section>
+
+      <section class="blk">
+        <h2>Education</h2>
+        <div class="edu"><span class="school">Austin Community College</span><span class="what">AAS, Geospatial Engineering (in progress)</span><span class="yr">2025&ndash;Now</span></div>
+        <div class="edu"><span class="school">New Mexico State University</span><span class="what">SUR 292, Legal Principles of Surveying (A-)</span><span class="yr">2026</span></div>
+        <div class="edu"><span class="school">Temple College</span><span class="what">Associate of General Studies</span><span class="yr">2024</span></div>
+        <div class="edu"><span class="school">Texas A&amp;M University</span><span class="what">Electrical Engineering coursework: circuits, digital systems, electronics, signals, C++</span><span class="yr">2019&ndash;2022</span></div>      </section>
+
+      <section class="blk">
+        <h2>Leadership &amp; Honors</h2>
+        <ul class="plain">
+          <li>Eagle Scout; Senior Patrol Leader; Order of the Arrow</li>
+          <li>First Chair Tenor, TMEA All-State Choir (2015)</li>
+          <li>Bell County Incredible Kid Award (2015)</li>
+          <li>Volunteer Bible class teacher; volunteer singer at a local nursing home (2023&ndash;Now)</li>
+        </ul>
+      </section>
+
+      <section class="blk">
+        <h2>Interests</h2>
+        <ul class="plain">
+          <li>Volleyball</li>
+          <li>Hymns, singing and songwriting</li>
+          <li>Electronics and 3D printing</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+</div>

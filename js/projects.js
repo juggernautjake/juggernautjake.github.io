@@ -1,0 +1,206 @@
+/* Project data for the portfolio. tryIt items may contain HTML; everything else is escaped on render. */
+const GH = "https://github.com/juggernautjake";
+const PROJECTS = [
+  {
+    id: "starr", title: "Starr Surveying Platform", category: "Business platform", tier: "Flagship", featured: true,
+    blurb: "The complete operations platform I built for my firm: a public website, a role-based staff portal (jobs, scheduling, hours, payroll, an LMS), and an AI property-research & plat-drawing system that works across 40+ Texas counties. Production-grade — strict TypeScript, NextAuth v5, Supabase, Stripe, plus a React Native field app and a desktop build.",
+    stack: ["Next.js 14", "TypeScript", "React 18", "Supabase", "NextAuth v5", "Claude", "Stripe", "Vercel"],
+    metrics: [{ n: "200+", l: "pages" }, { n: "600+", l: "API routes" }, { n: "~1,300", l: "tests" }, { n: "40+", l: "TX counties (AI research)" }],
+    links: { repo: GH + "/STARR-SURVEYING", privateNote: "Live client platform — walkthrough on request" },
+    tryIt: [
+      "It's a real, running business platform for a client, so it isn't something a visitor can spin up (it needs Supabase, Google OAuth, and Claude/Mailgun/Maps keys with seeded data).",
+      "Developer path, for reference: <span class='cmd'>npm install</span><span class='cmd'>npm run dev</span> then open <code>localhost:3000</code>.",
+      "Best seen as a screenshot tour or a short walkthrough video — ask me and I'll share one.",
+    ],
+    note: "A land-surveying business run end to end from one app: leads → quotes → jobs → field capture → deliverables → invoicing → payroll, with AI research and an AI phone receptionist.",
+  },
+  {
+    id: "tntmkr", title: "TNT MKR", category: "Business platform", tier: "Flagship", featured: true,
+    blurb: "A live e-commerce storefront and back-office for custom, made-to-order 3D-printed products: carts, orders, color/part/engraving options, discount codes, Stripe checkout, and EasyPost shipping — plus a 3D product configurator and a pipeline that drives physical Bambu printers from orders.",
+    stack: ["Next.js 15", "React 18", "Strapi 4", "PostgreSQL", "Stripe", "EasyPost", "three.js", "OpenSCAD"],
+    metrics: [{ n: "Storefront", l: "+ full back-office" }, { n: "3D", l: "configurator" }, { n: "Printer", l: "bridge (Bambu)" }],
+    links: { privateNote: "Private — demo on request" },
+    tryIt: [
+      "A private, multi-tier app a visitor can't stand up (Strapi + Postgres + Stripe/Cloudinary keys).",
+      "Developer path: backend <span class='cmd'>npm run develop</span> (Strapi) and frontend <span class='cmd'>npm run dev</span> (Next.js).",
+      "Happy to give a live walkthrough or a demo video of the storefront, configurator, and printer bridge.",
+    ],
+  },
+  {
+    id: "dayspring", title: "Dayspring", category: "AI & cloud", tier: "Flagship", featured: true,
+    blurb: "A free, local-first voice assistant and day planner for a TV or second screen — schedule, reminders, a weather-reactive \"living sky,\" music, and documents read aloud, all as one local process with no cloud account required. It integrates Google Calendar/Gmail/Drive (Google Cloud) and Microsoft 365 (Graph) with real OAuth, and works with Claude, GPT, Grok, or a local model.",
+    stack: ["Node.js 22", "Google APIs", "Microsoft Graph", "OAuth2", "Anthropic SDK", "Web Speech"],
+    metrics: [{ n: "Google + MS", l: "calendar/mail sync" }, { n: "4", l: "AI brains supported" }, { n: "0", l: "cloud accounts needed" }],
+    links: { repo: GH + "/dayspring", download: GH + "/dayspring/releases/latest" },
+    tryIt: [
+      "Downloadable Windows app:",
+      "Download <b>Dayspring.zip</b> from <code>github.com/juggernautjake/dayspring/releases/latest</code>.",
+      "Extract to <code>C:\\Dayspring</code>.",
+      "Double-click <b>Install Dayspring.cmd</b> (it installs Node.js if needed).",
+      "Launch <b>Dayspring</b> from the desktop — the browser opens a guided setup.",
+    ],
+    note: "Windows 10/11. This is the honest proof of cloud integration: live Google Calendar v3, Gmail v1, Drive, and Microsoft Graph (calendar/mail/To-Do), each with real OAuth.",
+  },
+  {
+    id: "lantern", title: "Lantern", category: "Learning", tier: "Flagship", featured: true,
+    blurb: "An offline-first learning platform that runs on your own computer: self-checking lessons, exercises, flashcards, a glossary, and a weighted final that all work with no connection, synced to a free hosted hub so progress follows you between machines. Zero dependencies beyond Node.js (uses the built-in node:sqlite).",
+    stack: ["Node.js 22", "node:sqlite", "Supabase (hub)", "HTML/CSS", "14 exercise types"],
+    metrics: [{ n: "Offline", l: "first" }, { n: "14", l: "exercise types" }, { n: "0", l: "runtime dependencies" }],
+    links: { repo: GH + "/lantern", download: GH + "/lantern/releases/latest" },
+    tryIt: [
+      "A live in-browser demo course is coming soon — no install needed.",
+      "For the full app (Windows): download <b>Lantern.zip</b> from <code>github.com/juggernautjake/lantern/releases/latest</code>, extract, run <b>Install Lantern.cmd</b>, then open Lantern.",
+      "From source: <span class='cmd'>npm run demo</span> seeds and launches a demo instance.",
+    ],
+  },
+  {
+    id: "mpgame", title: "Multiplayer Game", category: "Game", tier: "Flagship", featured: true,
+    blurb: "A 3D online multiplayer action game in Godot 4.7 with genuinely serious netcode: a server-authoritative 60 Hz simulation with client-side prediction, reconciliation, interpolation, and lag-compensated combat (measured zero prediction corrections at 250 ms ping). Melee/ranged/magic, a telegraphed storm-bull boss, and self-updating releases.",
+    stack: ["Godot 4.7", "GDScript", "ENet/UDP", "Deterministic sim", "Auto-update"],
+    metrics: [{ n: "60 Hz", l: "server-authoritative" }, { n: "250 ms", l: "lag-compensated" }, { n: "Invite", l: "code co-op" }],
+    links: { repo: GH + "/multiplayer-game", download: GH + "/multiplayer-game/releases/latest", video: GH + "/multiplayer-game" },
+    tryIt: [
+      "Downloadable Windows app:",
+      "Download <b>MultiplayerGame-windows.zip</b> from <code>github.com/juggernautjake/multiplayer-game/releases/latest</code>.",
+      "Unzip and run <b>MultiplayerGame.exe</b> (SmartScreen → More info → Run anyway).",
+      "Click <b>Play / Host</b>; friends paste the invite code and <b>Join</b>. Easiest cross-internet play: both install free Tailscale.",
+    ],
+    note: "A short demo video of the boss fight and netcode is the best way to show this off — on the list to record.",
+  },
+  {
+    id: "4x", title: "4X Space Strategy", category: "Game", tier: "Flagship", featured: true,
+    blurb: "A real-time 4X space-strategy game in Unity (inspired by Star Ruler 2 and Stellaris): procedural systems, tile-based planet surfaces, a tech tree, diplomacy, and rival AI — ~230 scripts and 241 ship/station meshes. The whole game is built at runtime by one bootstrap class, so nothing is Inspector-wired and the scene starts empty.",
+    stack: ["Unity 6000.2", "C#", "glTFast", "Input System", "AI Navigation", "Git LFS"],
+    metrics: [{ n: "~230", l: "C# scripts" }, { n: "241", l: "ship/station meshes" }, { n: "Runtime", l: "built (no Inspector)" }],
+    links: { repo: GH + "/4XSpaceStrategy", video: GH + "/4XSpaceStrategy" },
+    tryIt: [
+      "Run from source (needs Unity):",
+      "<span class='cmd'>git lfs install</span> <b>before</b> cloning (LFS holds ~170 MB of meshes), then <span class='cmd'>git clone " + GH + "/4XSpaceStrategy</span>",
+      "Open in Unity <b>6000.2.7f2</b> and let packages restore.",
+      "Open <code>Assets/Scenes/SampleScene.unity</code> and press <b>Play</b>.",
+      "Heavy setup for a visitor — a gameplay video is the realistic way to see it (on the list to record).",
+    ],
+  },
+  {
+    id: "prism", title: "prism", category: "AI & cloud", tier: "Flagship", featured: true,
+    blurb: "A zero-dependency TypeScript library that puts Claude, Google Gemini, and Azure OpenAI behind one unified API, so you can swap models or query all three at once without touching calling code. A clean, readable worked example of the adapter pattern against three real cloud AI platforms.",
+    stack: ["TypeScript", "Node 18+", "Claude", "Gemini", "Azure OpenAI", "Vitest", "0 deps"],
+    metrics: [{ n: "3", l: "AI providers, 1 API" }, { n: "12", l: "tests, all green" }, { n: "0", l: "runtime deps" }],
+    links: { privateNote: "Repo opening soon" },
+    tryIt: [
+      "<span class='cmd'>npm install</span>",
+      "<span class='cmd'>npm test</span> — the full unit suite is fully mocked and needs no API keys.",
+      "<span class='cmd'>npm run example:compare -- \"In one sentence, what is a land survey?\"</span> fans one prompt out to all three providers (needs keys in <code>.env</code>).",
+    ],
+    note: "Built specifically to demonstrate fluency with Claude, Gemini, and Azure OpenAI at the API level.",
+  },
+
+  /* ---- grid (non-featured) ---- */
+  {
+    id: "margins", title: "Margins", category: "App", tier: "Daily-use",
+    blurb: "A personal reading-tracker PWA: books, paged reading sessions, typed/spoken/photographed notes, ratings, and AI conversations about specific passages — offline-capable, with EPUB/PDF text mapped to printed page numbers. The AI runs the owner's signed-in Claude CLI locally, so there's no API key.",
+    stack: ["Node.js (no deps)", "PWA", "Service Worker", "IndexedDB", "Claude CLI"],
+    links: { privateNote: "Private (self-hosted) — demo on request" },
+    tryIt: [
+      "Self-hosted on a private Tailscale network, so it isn't publicly reachable.",
+      "From source: <span class='cmd'>node server.mjs</span>, then open it as a PWA.",
+      "In daily use — happy to show it live or share a short video.",
+    ],
+  },
+  {
+    id: "bible", title: "Bible Study Suite", category: "App", tier: "Strong",
+    blurb: "A local Bible study suite: a reader with 18 public-domain translations (incl. Hebrew WLC, Greek TR/SBLGNT, Latin Vulgate), verse-by-verse comparison, Strong's word study across all 31,102 KJV verses, commentary, catechism cross-refs, and a lesson/slide builder that exports handouts (PDF/Word) and decks (.pptx).",
+    stack: ["JavaScript", "Node.js", "Anthropic Claude", "PWA", "PPTX/PDF export"],
+    links: { privateNote: "Private (local app) — demo on request" },
+    tryIt: [
+      "A local Windows app (localhost server on port 8745; iPad access over Wi-Fi via a PIN).",
+      "Not publicly reachable — available for a live walkthrough or demo video on request.",
+    ],
+  },
+  {
+    id: "rgb", title: "RGB Lighting Engine", category: "Utility", tier: "Craft sample",
+    blurb: "A Python RGB-lighting engine for 408 addressable LEDs (RAM, motherboard, fans, headset, mouse) that makes \"off\" the default and treats effects as hot-reloadable plugin files, with per-device SMBus rate-limiting and a no-build vanilla-JS web UI. Thoughtful hardware detail throughout.",
+    stack: ["Python", "OpenRGB SDK", "REST + WebSocket", "Vanilla JS", "SMBus"],
+    links: { privateNote: "Hardware-bound — demo on request" },
+    tryIt: [
+      "Bound to this specific PC's lighting hardware, so it isn't portable to a visitor's machine.",
+      "Run path: start the OpenRGB server, then <span class='cmd'>python server.py</span> → <code>http://127.0.0.1:8787</code>.",
+      "Best shown by a short demo video of the effects.",
+    ],
+  },
+  {
+    id: "shire", title: "Shire Wallpaper", category: "App", tier: "Pet project",
+    blurb: "An Electron desktop app that renders an animated pixel-art Shire as the Windows wallpaper behind your icons, with a real-time sky (actual sun/moon position and phase for Belton, TX) and live Open-Meteo weather driving snow, rain, frost, and lying snow on the rooftops. System-tray, with scheduled vignettes (fireworks, the wizard's cart).",
+    stack: ["Electron", "Node.js", "Canvas/JS", "Open-Meteo API", "PowerShell"],
+    links: { video: GH },
+    tryIt: [
+      "Runs from source on Windows: <span class='cmd'>npm install</span><span class='cmd'>npm start</span>.",
+      "Preview a single moment in any browser (no Electron): serve <code>renderer/</code> and open <code>index.html?t=2026-12-18T21:30&events=fireworks,smoke</code>.",
+      "A short screen recording shows the day/night + weather best.",
+    ],
+  },
+  {
+    id: "neon", title: "Neon Odyssey Character Sheet", category: "App", tier: "Complete",
+    blurb: "An interactive D&D 2024 character sheet (React + Vite + TypeScript) where every stat, save, and attack is clickable and auto-applies the 5e math — rage, reckless advantage, adv/dis stacking — with an animated \"Dice Core\" roller and fully synthesized Web Audio SFX (no audio files). Inline-editable, localStorage-persisted, JSON import/export.",
+    stack: ["React 18", "TypeScript", "Vite", "Web Audio API", "localStorage"],
+    links: { privateNote: "Private — trivially runnable from source" },
+    tryIt: [
+      "<span class='cmd'>npm install</span>",
+      "<span class='cmd'>npm run dev</span> → opens <code>http://localhost:5178/</code>.",
+      "A great candidate to deploy as a live static demo (Vite build).",
+    ],
+  },
+  {
+    id: "pip", title: "Pip's Homestead", category: "Game", tier: "Strong",
+    blurb: "A browser-based pixel-art homestead/village game (a single self-contained HTML + canvas) with Jacob's \"Pip\" character, in-game speech bubbles, and companion authoring tools — a content creator and a map editor. Pure front-end, no build step.",
+    stack: ["HTML5 Canvas", "JavaScript", "CSS", "No build step"],
+    links: { privateNote: "Private — playable from one HTML file" },
+    tryIt: [
+      "It's a single-page browser game: open <code>village/index.html</code> locally (or host the folder) to play.",
+      "A strong candidate to publish as a playable live demo.",
+    ],
+  },
+  {
+    id: "ttrpg", title: "Motorized TTRPG Table", category: "Hardware", tier: "Best hardware",
+    blurb: "A motorized tabletop for role-playing games: a grid of individually motor-driven \"pins\" that rise and fall to form physical terrain from map data. This is the engineering home — Arduino/stepper firmware, OpenSCAD parametric CAD, BOMs, a cost/go-to-market analysis, and a browser bench-UI — building toward a 1→5→10→100 column controller ladder.",
+    stack: ["Arduino/C++", "Python (Tkinter)", "OpenSCAD", "Web Serial", "RP2350B (planned)"],
+    links: { video: GH },
+    tryIt: [
+      "A physical hardware project — nothing for a visitor to run directly.",
+      "The control bench-UI (<code>bench-ui/index.html</code>) opens in Chrome with a <b>Simulate</b> mode.",
+      "Best shown with photos/video of the working single-column prototype and the CAD.",
+    ],
+  },
+  {
+    id: "dndvoice", title: "Tabletop & Voice Studio", category: "Business platform", tier: "Large",
+    blurb: "Two substantial platforms extracted from the Starr codebase: a D&D tabletop suite (multi-system character builder, bestiary, SRD rules, 2D/3D map studio, streamer tools — 35 pages, 145 API routes) and a voice-over actor's portfolio + business studio (clients, quotes, contracts/signing, invoices, Stripe, coaching). ~48 SQL migrations, 600+ tests.",
+    stack: ["Next.js", "TypeScript", "Supabase", "Stripe", "three.js", "Claude"],
+    links: { privateNote: "Private — demo on request" },
+    tryIt: [
+      "A private code extraction that needs a Next.js host, Supabase, and ~40 env vars to reassemble.",
+      "Best shown as a walkthrough of the live /dnd and voice-studio sections.",
+    ],
+  },
+  {
+    id: "social", title: "social-server", category: "AI & cloud", tier: "Skeleton",
+    blurb: "A security-first server skeleton for a future private photo/memory-sharing network: Ed25519-signed requests with replay protection, a consent engine for per-user visibility, tombstones, and an audit log, implementing a shared protocol with end-to-end-encrypted content. Deliberately localhost-only and feature-gated off.",
+    stack: ["Node.js 22", "Ed25519", "node:test", "E2E encryption"],
+    links: { repo: GH + "/social-server" },
+    tryIt: [
+      "A private skeleton, not a deployed service (binds <code>127.0.0.1</code> only).",
+      "Run the end-to-end suite: <span class='cmd'>node --test test/*.test.mjs</span> (3 simulated users).",
+      "The interesting part is the protocol design and the test suite.",
+    ],
+  },
+  {
+    id: "spotify", title: "Spotify Playlist Rebuilder", category: "Utility", tier: "Complete",
+    blurb: "A dependency-free Node CLI that rebuilds Apple Music / iTunes playlists on Spotify — it spins up a local callback server for Spotify's PKCE OAuth (no client secret), then matches and recreates each playlist, with --dry-run, --only, and 429/5xx retry handling.",
+    stack: ["Node.js (ESM, no deps)", "Spotify Web API", "OAuth PKCE", "PowerShell"],
+    links: { privateNote: "Utility script — available on request" },
+    tryIt: [
+      "Export with <code>export-itunes.ps1</code> → <code>playlists.json</code>.",
+      "<span class='cmd'>node rebuild.mjs --client-id &lt;SPOTIFY_CLIENT_ID&gt;</span> (add <code>--dry-run</code> to preview).",
+      "Needs a free Spotify developer app with redirect URI <code>http://127.0.0.1:8888/callback</code>.",
+    ],
+  },
+];
