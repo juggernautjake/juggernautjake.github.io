@@ -1,0 +1,297 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_tower",
+  "name": "Review: a wizard's tower in Highmere",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "Nell Marsh was left out because the owner asked for an old, forgetful wizard and she is a practical adult; both people here are new.",
+      "people": [
+        {"name":"Orlo Mossgrove","slot":"wizard_1","age":"elder","catchphrase":"Now, where was I?","dislikes":["loud bangs","cold porridge"],"from":"new","gifts":["honey cake","glowcap mushrooms"],"hook":"","likes":["glowcaps","honey cake","warm tea","old books"],"lines":[{"cat":"greeting","mood":"happy","text":"Ah, good morning! Is it morning? It feels like morning.","topic":"time","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, young Pip! I was just about to... hm. Tea?","topic":"tea","when":"afternoon"},{"cat":"greeting","mood":"thoughtful","text":"Evening already? The potions never tell me the time.","topic":"potions","when":"evening"},{"cat":"greeting","mood":"happy","text":"Oh, a visitor! Do come in. Mind the glowing puddle.","topic":"tower","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Tam is a good lad. He remembers everything I forget, bless him.","topic":"Tam","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Tam says I left my spectacles on my head again. Quite right!","topic":"spectacles","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"This bubbling brew is for sleepy hiccups. Or was it hiccupy sleep?","topic":"potions","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"The workroom looks messy, but I know where everything is. Mostly.","topic":"workroom","when":"any"},{"cat":"smalltalk","mood":"happy","text":"Glowcaps grow best in the dim. Like me, I suppose.","topic":"glowcaps","when":"any"},{"cat":"smalltalk","mood":"tired","text":"Upstairs is my bedroom. I climbed it twice today before I found my slippers.","topic":"bedroom","when":"any"},{"cat":"weather","mood":"happy","text":"Rain on the tower! The glowcaps will be delighted.","topic":"rain","when":"rain"},{"cat":"weather","mood":"thoughtful","text":"Sunny, is it? I must open a window. Where are the windows?","topic":"sun","when":"sun"},{"cat":"bark","mood":"thoughtful","text":"Now, where was I?","topic":"work","when":"any"},{"cat":"bark","mood":"neutral","text":"Hm, a pinch of... something.","topic":"potions","when":"any"},{"cat":"bark","mood":"surprised","text":"Has anyone seen my spoon?","topic":"spoon","when":"any"},{"cat":"bark","mood":"happy","text":"Bubble, bubble, tiny bubble.","topic":"potions","when":"any"},{"cat":"reaction","mood":"happy","text":"Splendid! Oh, what a day!","topic":"joy","when":"any"},{"cat":"reaction","mood":"surprised","text":"Goodness me! Did I do that?","topic":"surprise","when":"any"},{"cat":"reaction","mood":"sad","text":"Oh dear, oh dear. I did forget again.","topic":"forgetting","when":"any"},{"cat":"farewell","mood":"warm","text":"Goodbye! Do come back. I will try to remember you.","topic":"goodbye","when":"any"},{"cat":"farewell","mood":"warm","text":"Good night. Mind the stairs, and the glowing puddle.","topic":"goodnight","when":"evening"},{"cat":"gift","mood":"excited","text":"Honey cake! I adore it. I shall hide it somewhere clever and forget where.","topic":"gift","when":"love"},{"cat":"gift","mood":"happy","text":"How kind! This will do nicely in a brew.","topic":"gift","when":"like"},{"cat":"gift","mood":"neutral","text":"Thank you, dear. Is it for me? It is. Lovely.","topic":"gift","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Oh. Er, thank you. I shall find a spot for it. Somewhere far.","topic":"gift","when":"dislike"},{"cat":"family","mood":"thoughtful","text":"Your GrandPip sounds wise. Wise people forget less, I am told.","topic":"grandpip","when":"any"},{"cat":"family","mood":"happy","text":"A dog called Biscuit? Marvellous. Does he like mushrooms?","topic":"biscuit","when":"any"}],"look":"tall, stooped, long grey beard, mushroom-cap hat, ink-stained robe","nickname":"Old Orlo","reason":"","relationships":[{"kind":"mentor","slot":"apprentice_1","level":4,"note":"fond of Tam, though he forgets his name now and then"}],"speech":"Rambling and soft, trailing off mid-thought, then starting again with 'Now, where was I?'","summary":"A kindly old wizard who brews wonderful potions and forgets where he put the cork, the spoon and sometimes his hat.","topics":["potions","glowcap mushrooms","lost spectacles","the stars"],"traits":["forgetful","gentle","curious","absent-minded"],"type":"masculine"},
+        {"name":"Tam Hollowell","slot":"apprentice_1","age":"teen","catchphrase":"I wrote it down, Master.","dislikes":["spilled potions","being late"],"from":"ch_sample_teen","gifts":["notebook","honey cake"],"hook":"","likes":["honey cake","new notebooks","tidy shelves","glowcaps"],"lines":[{"cat":"greeting","mood":"happy","text":"Good morning! I have the day's list ready. Item one: breakfast.","topic":"list","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, Pip! Master Orlo is somewhere. Probably.","topic":"Orlo","when":"afternoon"},{"cat":"greeting","mood":"tired","text":"Evening! I'm just sweeping up the glowing bits.","topic":"chores","when":"evening"},{"cat":"greeting","mood":"happy","text":"Oh, hello! Welcome to the tower. Please mind the puddle.","topic":"tower","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Orlo once lost his hat while wearing it. I found it. Eventually.","topic":"Orlo","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"I'm learning potions, but mostly I'm learning where Orlo leaves things.","topic":"lessons","when":"any"},{"cat":"smalltalk","mood":"warm","text":"The study is my favourite room. The books smell of dust and adventure.","topic":"study","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"I label every bottle. Orlo says labels are cheating. I say they are safe.","topic":"labels","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"The bedroom is cosy upstairs, though the stairs creak. Gently, though.","topic":"bedroom","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"One day I'll brew a proper potion. Maybe one that cures forgetting.","topic":"dreams","when":"any"},{"cat":"weather","mood":"warm","text":"Rain's tapping on the roof. The glowcaps love it, and so do I.","topic":"rain","when":"rain"},{"cat":"weather","mood":"neutral","text":"Wind's rattling the shutters. I'll fetch more candles.","topic":"wind","when":"wind"},{"cat":"bark","mood":"happy","text":"I wrote it down!","topic":"list","when":"any"},{"cat":"bark","mood":"surprised","text":"Master, your hat!","topic":"Orlo","when":"any"},{"cat":"bark","mood":"neutral","text":"Third shelf, second jar.","topic":"work","when":"any"},{"cat":"bark","mood":"neutral","text":"Mind the puddle, please.","topic":"tower","when":"any"},{"cat":"reaction","mood":"happy","text":"Brilliant! That's wonderful!","topic":"joy","when":"any"},{"cat":"reaction","mood":"surprised","text":"Oh! Goodness, you startled me.","topic":"surprise","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha! Wait till Orlo hears about this.","topic":"Orlo","when":"any"},{"cat":"farewell","mood":"warm","text":"Goodbye, Pip! Come back soon, I'll save you a seat.","topic":"goodbye","when":"any"},{"cat":"farewell","mood":"tired","text":"Good night. I'll go and find Orlo's slippers.","topic":"goodnight","when":"evening"},{"cat":"gift","mood":"excited","text":"A honey cake? For me? You're the best, Pip!","topic":"gift","when":"love"},{"cat":"gift","mood":"happy","text":"Thank you! That's very useful.","topic":"gift","when":"like"},{"cat":"gift","mood":"neutral","text":"Oh, thank you. I'll add it to my list.","topic":"gift","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Er... thanks. I'll keep it somewhere. Safe. Far away.","topic":"gift","when":"dislike"},{"cat":"family","mood":"warm","text":"Your Mom sounds lovely. Do you think she'd like a potion for tidy shelves?","topic":"mom","when":"any"},{"cat":"family","mood":"happy","text":"Biscuit sounds splendid! Does he fetch lost hats?","topic":"biscuit","when":"any"}],"look":"lanky, tousled brown hair, patched indigo robe, ink on his cuffs","nickname":"Tam","reason":"","relationships":[{"kind":"mentor","slot":"wizard_1","level":4,"note":"he cares for Orlo and keeps him from losing his hat"}],"speech":"Quick and polite, with a small sigh when he finds something lost, and lots of lists.","summary":"A earnest young apprentice who keeps the tower running by remembering all the things his master forgets.","topics":["his lists","Master Orlo","spell lessons","the workroom"],"traits":["earnest","tidy","patient","a little anxious"],"type":"masculine"}
+      ]
+    },
+    "at": "2026-10-07T14:46:07.342Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_tower_wizard_1","name":"Orlo Mossgrove","slot":"wizard_1","from":"new","role":"wizard","standIn":false},
+      {"id":"ch_review_tower_apprentice_1","name":"Tam Hollowell","slot":"apprentice_1","from":"ch_sample_teen","role":"apprentice","standIn":false}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.060642
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:34.415Z",
+    "conflicts": [],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_tower",
+  "cost": {
+    "usd": 0.060642
+  },
+  "created": "2026-10-07T14:41:53.251Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"4 rooms on 2 floors (ground, upper)","why":"the game's three floor slots"},{"verdict":"strong","what":"a medium footprint, up to 320 × 208 px","why":"the rooms need about 16% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone","rooms":["r1","r2","r3"],"standIn":null,"verdict":"strong","what":"floor: flagstone","why":"matches “Flagstone (random)”"},{"id":"wl_fieldstone","label":"Fieldstone","key":"wall:fieldstone","rooms":["r1","r2","r3"],"standIn":null,"verdict":"strong","what":"wall: fieldstone","why":"matches “Fieldstone”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r4"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_paper_ivy","label":"Wallpaper: ivy","key":"wall:wallpaper","rooms":["r4"],"standIn":null,"verdict":"strong","what":"wall: wallpaper","why":"matches “Wallpaper: ivy”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"rug_runner_l","label":"Rag runner, long","must":false,"room":"stair landing","verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},{"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","must":false,"room":"study","verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"study","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"mc_secret_shelf","label":"Bookshelf (secret)","must":false,"room":"study","verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf (secret)”"},{"id":"globe","label":"Globe","must":false,"room":"study","verdict":"strong","what":"a globe","why":"matches “Globe”"},{"id":"kw_dutch_oven","label":"Dutch oven (legs, bail, coal lid)","must":false,"room":"workroom (potions and experiments)","verdict":"stand-in","what":"a cauldron","why":"“Dutch oven (legs, bail, coal lid)” stands in for it (Claude: a fair stand-in: Dutch oven (legs, bail, coal lid) will do for cauldron)"},{"id":"pantry_shelves","label":"Pantry shelves (preserves)","must":false,"room":"workroom (potions and experiments)","verdict":"stand-in","what":"shelves of potions","why":"“Pantry shelves (preserves)” stands in for it (Claude: a fair stand-in: Pantry shelves (preserves) will do for shelves of potions)"},{"id":"wk_workbench","label":"Carpenter's workbench (with vise)","must":false,"room":"workroom (potions and experiments)","verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},{"id":"st_book_stack","label":"Stack of books","must":false,"room":"workroom (potions and experiments)","verdict":"strong","what":"piles of books","why":"matches “Stack of books”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"bedroom","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","must":false,"room":"bedroom","verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"bedroom","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","must":false,"room":"bedroom","verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"bedroom","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"bedroom","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"}],"pips":4,"rooms":[{"id":"r1","label":"stair landing","kind":"stair_tower","floor":"ground","n":1,"pips":4,"share":1,"strong":1},{"id":"r2","label":"study","kind":"study","floor":"ground","n":4,"pips":4,"share":1,"strong":4},{"id":"r3","label":"workroom (potions and experiments)","kind":"laboratory","floor":"ground","n":4,"pips":3,"share":0.7714285714285715,"strong":2},{"id":"r4","label":"bedroom","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6}],"share":0.93,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the dim feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_sconce_candle","label":"Candle sconce (tin)","room":"stair landing","verdict":"strong","what":"sconces","why":"matches “Candle sconce (tin)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"study","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_candlestick_pewter","label":"Candlestick (pewter)","room":"workroom (potions and experiments)","verdict":"strong","what":"candles","why":"matches “Candlestick (pewter)”"},{"id":"fx_magic_orb","label":"Magic glow orb (floating)","room":"workroom (potions and experiments)","verdict":"strong","what":"a magical glow","why":"matches “Magic glow orb (floating)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bedroom","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for bedroom","why":"assets/loot/drawer_odds.json"},{"code":false,"verdict":"strong","what":"a spellbook to read","why":"Claude writes it during the build"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":null,"kind":"outfit","role":"wizard","verdict":"stand-in","what":"wizard: an outfit","why":"no outfit yet; dressed from gear (wizardHat, robe, staffOak, spellbook)"},{"kind":"act","act":"stir the cauldron","role":"wizard","verdict":"strong","what":"wizard: stir the cauldron","why":"an act the rig or the action library has"},{"kind":"act","act":"cast a spell","role":"wizard","verdict":"stand-in","what":"wizard: cast a spell","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"read a spellbook","role":"wizard","verdict":"strong","what":"wizard: read a spellbook","why":"an act the rig or the action library has"},{"label":"farmhand","kind":"outfit","role":"apprentice","verdict":"strong","what":"apprentice: an outfit","why":"the farmhand outfit"},{"kind":"act","act":"sweep the floor","role":"apprentice","verdict":"stand-in","what":"apprentice: sweep the floor","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"carry","role":"apprentice","verdict":"strong","what":"apprentice: carry","why":"an act the rig or the action library has"}],"pips":3,"share":0.829,"word":"Mostly"}
+    ],
+    "hash": "1xe3l82",
+    "index": "jbyvb8",
+    "matches": [
+      {"id":"lt_sconce_candle","label":"Candle sconce (tin)","asked":null,"key":"r1:sconce","must":false,"n":2,"need":"sconce","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"sconces","why":"matches “Candle sconce (tin)”"},
+      {"id":"rug_runner_l","label":"Rag runner, long","asked":null,"key":"r1:rug_runner","must":false,"n":1,"need":"rug_runner","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},
+      {"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","asked":null,"key":"r2:desk","must":false,"n":1,"need":"desk","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r2:chair","must":false,"n":1,"need":"chair","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"mc_secret_shelf","label":"Bookshelf (secret)","asked":null,"key":"r2:bookshelf","must":false,"n":2,"need":"bookshelf","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf (secret)”"},
+      {"id":"globe","label":"Globe","asked":null,"key":"r2:globe","must":false,"n":1,"need":"globe","opt":true,"room":"r2","score":0.9,"standIn":null,"verdict":"strong","what":"a globe","why":"matches “Globe”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r2:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"kw_dutch_oven","label":"Dutch oven (legs, bail, coal lid)","asked":null,"key":"r3:cauldron","must":false,"n":1,"need":"cauldron","opt":false,"room":"r3","score":0.72,"standIn":"kw_dutch_oven","verdict":"stand-in","what":"a cauldron","why":"“Dutch oven (legs, bail, coal lid)” stands in for it (Claude: a fair stand-in: Dutch oven (legs, bail, coal lid) will do for cauldron)"},
+      {"id":"pantry_shelves","label":"Pantry shelves (preserves)","asked":null,"key":"r3:potion_shelves","must":false,"n":2,"need":"potion_shelves","opt":false,"room":"r3","score":0.72,"standIn":"pantry_shelves","verdict":"stand-in","what":"shelves of potions","why":"“Pantry shelves (preserves)” stands in for it (Claude: a fair stand-in: Pantry shelves (preserves) will do for shelves of potions)"},
+      {"id":"wk_workbench","label":"Carpenter's workbench (with vise)","asked":null,"key":"r3:workbench","must":false,"n":1,"need":"workbench","opt":false,"room":"r3","score":0.97,"standIn":null,"verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},
+      {"id":"st_book_stack","label":"Stack of books","asked":null,"key":"r3:books_pile","must":false,"n":2,"need":"books_pile","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"piles of books","why":"matches “Stack of books”"},
+      {"id":"lt_candlestick_pewter","label":"Candlestick (pewter)","asked":null,"key":"r3:candle","must":false,"n":3,"need":"candle","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"candles","why":"matches “Candlestick (pewter)”"},
+      {"id":"fx_magic_orb","label":"Magic glow orb (floating)","asked":null,"key":"r3:magic_glow","must":false,"n":1,"need":"magic_glow","opt":true,"room":"r3","score":0.892,"standIn":null,"verdict":"strong","what":"a magical glow","why":"matches “Magic glow orb (floating)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r4:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","asked":null,"key":"r4:nightstand","must":false,"n":1,"need":"nightstand","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r4:wardrobe","must":false,"n":1,"need":"wardrobe","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","asked":null,"key":"r4:dresser","must":false,"n":1,"need":"dresser","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r4:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r4:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r4:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"stair landing","kind":"stair_tower","floor":"ground","n":1,"pips":4,"share":1,"strong":1},
+      {"id":"r2","label":"study","kind":"study","floor":"ground","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r3","label":"workroom (potions and experiments)","kind":"laboratory","floor":"ground","n":4,"pips":3,"share":0.7714285714285715,"strong":2},
+      {"id":"r4","label":"bedroom","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6}
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_tower_wizard_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_tower_apprentice_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "doc_review-tower_1",
+      "status": "made",
+      "kind": "doc"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144153_7283d9",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:53.859Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144153_7baf4f",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:41:54.069Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144523_ee934c",
+      "kind": "build.cast",
+      "at": "2026-10-07T14:46:07.228Z",
+      "est": 0.0529655,
+      "model": "claude-sonnet-5-5",
+      "only": ["wizard_1","apprentice_1"],
+      "usd": 0.060642
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Mushroom Wizard's Tower",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"few"},"items":[{"n":2,"need":"sconce","pick":"lt_sconce_candle"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"desk","pick":"table_writing_desk"},{"n":1,"need":"chair","pick":"ch_captain"},{"n":2,"need":"bookshelf","pick":"mc_secret_shelf"},{"n":1,"need":"globe","pick":"globe"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","st_papers","cx_document_box","st_ink_quill","globe"]}},
+      {"id":"r3","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"cauldron","pick":"kw_dutch_oven"},{"n":2,"need":"potion_shelves","pick":"pantry_shelves"},{"n":1,"need":"workbench","pick":"wk_workbench"},{"n":2,"need":"books_pile","pick":"st_book_stack"},{"n":3,"need":"candle","pick":"lt_candlestick_pewter"},{"n":1,"need":"magic_glow","pick":"fx_magic_orb"}],"lights":[],"smalls":{"density":"cluttered","themes":["kw_bottle","br_bottle","pn_cookie_jar","lt_firefly_jar","st_book_open","st_book"]}},
+      {"id":"r4","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"nightstand","pick":"table_nightstand"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"dresser","pick":"dresser_bureau"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["st_book_open","st_book","ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:cast a spell",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["wizard"],
+      "what": "the wizard's move: cast a spell",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p2",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:sweep the floor",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["apprentice"],
+      "what": "the apprentice's move: sweep the floor",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p3",
+      "kind": "gear",
+      "estimate": {
+        "gen": 0,
+        "seconds": 30,
+        "usd": 0.03
+      },
+      "key": "outfit:wizard",
+      "recommended": false,
+      "route": "gear",
+      "standIn": "dressed from gear",
+      "ticked": false,
+      "usedBy": ["wizard"],
+      "what": "an outfit for the wizard",
+      "why": "no outfit yet; dressed from gear (wizardHat, robe, staffOak, spellbook)"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [
+        {"details":"old and forgetful","n":1,"role":"wizard"},
+        {"details":"","n":1,"role":"apprentice"}
+      ],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": "storybook",
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a wizard's tower in Highmere"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "medium",
+    "cast": [
+      {"details":"old and forgetful","n":1,"role":"wizard","standIn":false},
+      {"details":"","n":1,"role":"apprentice","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of two floors","text":"of two floors","why":"the tower's usual floors"},
+      {"confirmed":false,"field":"size","guess":"medium","text":"about the farmhouse's size","why":"nothing said how big, so the tower's usual size"},
+      {"confirmed":false,"field":"lighting","guess":"dim","text":"dim light","why":"the tower's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the tower's usual floors","value":"two floors"},
+      {"field":"size","from":"what the rooms need","value":"medium"},
+      {"field":"mood","from":"the tower preset","value":"mysterious"},
+      {"field":"condition","from":"the tower preset","value":"lived-in"},
+      {"field":"lighting","from":"the tower preset","value":"dim"},
+      {"field":"security","from":"the tower preset","value":"some"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": true
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Dutch oven (legs, bail, coal lid) will do for cauldron"},
+      {"key":"d2","ok":true,"why":"Pantry shelves (preserves) will do for shelves of potions"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"stair landing","kind":"stair_tower","area":[1600,6400],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"study","kind":"study","area":[3200,9000],"floor":"ground","why":"","zone":"private"},
+      {"id":"r3","label":"workroom (potions and experiments)","kind":"laboratory","area":[4000,12000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r4","label":"bedroom","kind":"bedroom","area":[4800,10000],"floor":"upper","why":"","zone":"private"}
+    ],
+    "questions": [],
+    "summary": "A mysterious tower of two floors, about the farmhouse's size. A stair landing, a study and a workroom (potions and experiments), with a bedroom upstairs. Two people: a wizard and an apprentice. Lived-in, dim light, in Highmere's storybook style.",
+    "type": {
+      "id": "tower",
+      "why": "from “wizard's tower”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:01:34.985Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:41:54.242Z",
+      "building": "buildings/review-tower.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 72,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:34.746Z",
+      "building": "buildings/review-tower.json",
+      "cost": 0.060642,
+      "n": 2,
+      "pieces": 72,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

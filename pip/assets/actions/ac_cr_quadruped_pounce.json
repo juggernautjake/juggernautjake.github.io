@@ -1,0 +1,218 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_quadruped_pounce",
+  "name": "Pounce",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-08T00:00:00.000Z",
+      "text": "Keyed by hand for C48.5 (the first creature actions); the in-betweens are the studio's own."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 140,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 200,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[10,0,0],"neck":[-10,0,0],"tail1":[-24,0,0]},
+        "root": {"y":-2.6,"pitch":4,"sx":1.03,"sy":0.94}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[10,0,0],"neck":[-10,0,0],"tail1":[-24,14,0]},
+        "root": {"y":-2.8,"pitch":4,"roll":3,"sx":1.04,"sy":0.93}
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[10,0,0],"neck":[-10,0,0],"tail1":[-24,-14,0]},
+        "root": {"y":-2.8,"pitch":4,"roll":-3,"sx":1.04,"sy":0.93}
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [
+        {"name":"whoosh","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"neck":[-14,0,0],"tail1":[-30,0,0]},
+        "root": {"y":3,"z":3,"pitch":-14,"sx":0.95,"sy":1.08}
+      }
+    },
+    {
+      "v": [],
+      "id": "f6",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[6,0,0],"neck":[6,0,0],"tail1":[-12,0,0]},
+        "root": {"y":8,"z":7,"pitch":-4,"sx":0.96,"sy":1.06}
+      }
+    },
+    {
+      "v": [],
+      "id": "f7",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[10,0,0],"neck":[20,0,0],"snout":[10,0,0]},
+        "root": {"y":3,"z":9,"pitch":14}
+      }
+    },
+    {
+      "v": [],
+      "id": "f8",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [
+        {"kind":"step"},
+        {"kind":"hit"},
+        {"name":"dust","kind":"fx"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[8,0,0],"neck":[24,0,0]},
+        "root": {"y":-1.4,"z":9.5,"pitch":6,"sx":1.08,"sy":0.88}
+      }
+    },
+    {
+      "v": [
+        {"d":110,"at":"2026-10-08T06:59:08.849Z","by":"you","ev":[],"key":false,"p":{"cr":1},"why":"in-between re-made"}
+      ],
+      "id": "f9",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[4,0,0],"neck":[12,0,0],"tail1":[-5,10,0]},
+        "root": {"y":-0.7,"z":9.5,"pitch":3,"sx":1.04,"sy":0.94}
+      }
+    },
+    {
+      "v": [],
+      "id": "f10",
+      "notes": [],
+      "d": 200,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"tail1":[-10,20,0]},
+        "root": {"z":9.5}
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_quadruped_pounce",
+    "name": "Pounce",
+    "frames": [
+      {"d":140,"p":{"cr":1}},
+      {"d":200,"p":{"cr":1,"j":{"head":[10,0,0],"neck":[-10,0,0],"tail1":[-24,0,0]},"root":{"y":-2.6,"pitch":4,"sx":1.03,"sy":0.94}}},
+      {"d":90,"p":{"cr":1,"j":{"head":[10,0,0],"neck":[-10,0,0],"tail1":[-24,14,0]},"root":{"y":-2.8,"pitch":4,"roll":3,"sx":1.04,"sy":0.93}}},
+      {"d":90,"p":{"cr":1,"j":{"head":[10,0,0],"neck":[-10,0,0],"tail1":[-24,-14,0]},"root":{"y":-2.8,"pitch":4,"roll":-3,"sx":1.04,"sy":0.93}}},
+      {"d":80,"ev":"sfx:whoosh","p":{"cr":1,"j":{"neck":[-14,0,0],"tail1":[-30,0,0]},"root":{"y":3,"z":3,"pitch":-14,"sx":0.95,"sy":1.08}}},
+      {"d":110,"p":{"cr":1,"j":{"head":[6,0,0],"neck":[6,0,0],"tail1":[-12,0,0]},"root":{"y":8,"z":7,"pitch":-4,"sx":0.96,"sy":1.06}}},
+      {"d":90,"p":{"cr":1,"j":{"head":[10,0,0],"neck":[20,0,0],"snout":[10,0,0]},"root":{"y":3,"z":9,"pitch":14}}},
+      {"d":110,"ev":"step","evs":["step","hit","fx:dust"],"p":{"cr":1,"j":{"head":[8,0,0],"neck":[24,0,0]},"root":{"y":-1.4,"z":9.5,"pitch":6,"sx":1.08,"sy":0.88}}},
+      {"d":110,"p":{"cr":1,"j":{"head":[4,0,0],"neck":[12,0,0],"tail1":[-5,10,0]},"root":{"y":-0.7,"z":9.5,"pitch":3,"sx":1.04,"sy":0.94}}},
+      {"d":200,"p":{"cr":1,"j":{"tail1":[-10,20,0]},"root":{"z":9.5}}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 1220,
+    "who": "cr:cp_quadruped"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "excited",
+  "prompt": "crouches low, wiggles, then pounces forward and lands",
+  "track2d": "families",
+  "who": "cr:cp_quadruped"
+}

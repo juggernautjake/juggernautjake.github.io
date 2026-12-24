@@ -1,0 +1,231 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "knuckles",
+  "name": "Brass knuckles",
+  "notes": "A brass bar over the fingers: his own punches, harder.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "punch",
+  "band": "B1",
+  "classAffinity": ["warrior","rogue"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["jab","cross","kick"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 0.5
+  },
+  "held2d": {
+    "at": "t < -1.2 || t > 1.89 ? null : t >= -1.2 && t <= 1.2 && ak <= 1.4 ? (ak > 0.8 ? pal.e : pal.F) : null",
+    "len": 2,
+    "fore": true,
+    "pal": {
+      "m": "#ffe08a",
+      "M": "#e0aa4a",
+      "D": "#a8762c",
+      "e": "#fff1ca"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "knuckles"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal"],
+  "material": "brass",
+  "materials": ["brass"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#fff1ca","#ebc889","#c6a676","#9e896b"],
+      "alt": ["#ffe6a1","#e6bb6e","#b99156","#886e49"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "crit": 0.05,
+    "damage": 3,
+    "luck": 0,
+    "magic": 0,
+    "reach": 0.6,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 20,
+    "warmth": 0
+  },
+  "tiers": {
+    "brass": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 15,
+      "stats": {
+        "armor": 0,
+        "crit": 0.05,
+        "damage": 3,
+        "luck": 0,
+        "magic": 0,
+        "reach": 0.6,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 20,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 15,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "knuckles",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "let": [
+          ["kc","add(sR.wr,add(mulS(fwd,1.1),mv(T.M,[0,0.2,0.5])))"]
+        ]
+      },
+      {
+        "if": "!back",
+        "then": [
+          {
+            "capsule": {
+              "a": "add(kc, mv(T.M, [-1.0, 0.5, 0]))",
+              "b": "add(kc, mv(T.M, [1.0, 0.5, 0]))",
+              "ra": 0.55,
+              "rb": 0.55,
+              "mat": "=tone(TX[\"metal\"], ang * 2, t * 3, \"metal\")",
+              "g": "gear",
+              "front": [0,0,1],
+              "o": {
+                "hi": 0.6,
+                "dbias": 1.4
+              }
+            }
+          },
+          {
+            "for": {
+              "v": "j",
+              "from": 0,
+              "to": 4,
+              "lt": true,
+              "do": [
+                {
+                  "blob": {
+                    "c": "add(kc, mv(T.M, [-0.75 + j * 0.5, 0.7, 0.35]))",
+                    "r": [0.32,0.32,0.32],
+                    "M": "I3",
+                    "mat": "edge",
+                    "g": "gear",
+                    "o": {
+                      "hi": 0.7,
+                      "dbias": 1.5
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "else": [
+          {
+            "blob": {
+              "c": "add(grip, mulS(axis, 0))",
+              "r": [1.1,0.6,0.6],
+              "M": "M",
+              "mat": "metal",
+              "g": "=g",
+              "o": {
+                "hi": 0.55
+              }
+            }
+          }
+        ]
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 0.9))"
+        }
+      }
+    ]
+  }
+}

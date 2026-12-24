@@ -1,0 +1,47 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_review-inn_1",
+  "kind": "note",
+  "title": "House rules",
+  "author": "Review: a roadside inn",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**House rules**"
+        },
+        {
+          "t": "p",
+          "text": "Boots off the beds."
+        },
+        {
+          "t": "p",
+          "text": "Breakfast at seven sharp."
+        },
+        {
+          "t": "p",
+          "text": "Lost keys cost a shilling."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:review-inn"
+  ],
+  "gen": {
+    "building": "review-inn"
+  }
+}

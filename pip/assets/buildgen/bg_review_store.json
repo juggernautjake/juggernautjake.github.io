@@ -1,0 +1,316 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_store",
+  "name": "Review: a general store",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "Both are new; the owner's phrases were followed. Tilly is built on the Wren starter look.",
+      "people": [
+        {"name":"Marigold Pennywhistle","slot":"shopkeeper_1","age":"adult","catchphrase":"Everything has its place, and so do you.","dislikes":["muddy boots","dusty shelves"],"from":"new","gifts":["peppermint sticks","pressed flowers"],"hook":"","likes":["peppermint sticks","ribbon","fresh bread","pressed flowers"],"lines":[{"cat":"greeting","mood":"happy","text":"Good morning, Pip! Mind the broom, Tilly's been busy.","topic":"shop","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, Pip. Come in, the light's lovely on the shelves.","topic":"shop","when":"afternoon"},{"cat":"greeting","mood":"tired","text":"Evening already? Come in before I turn the sign.","topic":"shop","when":"evening"},{"cat":"greeting","mood":"happy","text":"Well, hello there! What can I find for you?","topic":"shop","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Forty jars of jam, and I count them every morning. Twice.","topic":"shop","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Tilly sweeps better than I do. Don't tell her, she'll want a raise in peppermints.","topic":"Tilly","when":"any"},{"cat":"smalltalk","mood":"warm","text":"The stockroom smells of cinnamon and string. My favourite smell.","topic":"stockroom","when":"any"},{"cat":"smalltalk","mood":"sly","text":"The ledger in the office never lies. Sometimes I wish it would.","topic":"office","when":"any"},{"cat":"smalltalk","mood":"sad","text":"My husband built this counter. It still hums when I knock on it.","topic":"family history","when":"any"},{"cat":"smalltalk","mood":"excited","text":"Ribbons come in on Thursday. Blue ones, I hear.","topic":"new stock","when":"any"},{"cat":"smalltalk","mood":"warm","text":"A good shop is mostly sweeping and smiling.","topic":"work","when":"any"},{"cat":"weather","mood":"warm","text":"Rain on the roof, and not one customer. Tea time, then.","topic":"weather","when":"rain"},{"cat":"weather","mood":"happy","text":"Sunny! Let's prop the door and air the place out.","topic":"weather","when":"sun"},{"cat":"bark","mood":"neutral","text":"Mind the step, please!","topic":"shop","when":"any"},{"cat":"bark","mood":"neutral","text":"One, two, three jars...","topic":"counting","when":"any"},{"cat":"bark","mood":"surprised","text":"Now where's my pencil?","topic":"pencil","when":"any"},{"cat":"bark","mood":"happy","text":"Fresh stock, come and see!","topic":"shop","when":"any"},{"cat":"reaction","mood":"happy","text":"Oh, how lovely!","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Goodness me, whatever was that?","topic":"","when":"any"},{"cat":"reaction","mood":"sad","text":"Oh dear, that's a shame.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Take care, Pip. Come again soon!","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Off home with you. Mind the dark road.","topic":"","when":"evening"},{"cat":"gift","mood":"excited","text":"Peppermints! You've made my whole week.","topic":"gift","when":"love"},{"cat":"gift","mood":"happy","text":"That's thoughtful, thank you, Pip.","topic":"gift","when":"like"},{"cat":"gift","mood":"neutral","text":"Well, I'll find a place for it. Everything has one.","topic":"gift","when":"neutral"},{"cat":"gift","mood":"cross","text":"Oh. Is it muddy? It's a bit muddy.","topic":"gift","when":"dislike"},{"cat":"family","mood":"warm","text":"How's your Mom? Tell her the flour's in.","topic":"mom","when":"any"},{"cat":"family","mood":"laughing","text":"Biscuit is welcome here, if he keeps his tail off the jars.","topic":"biscuit","when":"any"}],"look":"slim, apron with deep pockets, spectacles on a string, brown braid pinned up","nickname":"Goldie","reason":"","relationships":[{"kind":"family","slot":"child_1","level":5,"note":"her own kid, her pride and helper"}],"speech":"Brisk and friendly, counting things aloud as she talks.","summary":"A widowed shopkeeper who keeps every shelf tidy and every customer cheerful, with a pencil always behind her ear.","topics":["the shop","new stock","her kid","the weather"],"traits":["tidy","kind","quick-witted","a little weary"],"type":"feminine"},
+        {"name":"Tilly Pennywhistle","slot":"child_1","age":"child","catchphrase":"I'm nearly finished, honest!","dislikes":["cobwebs","being told to hurry"],"from":"ch_sample_child","gifts":["marbles","buttons"],"hook":"","likes":["peppermint sticks","buttons","wildflowers","marbles"],"lines":[{"cat":"greeting","mood":"excited","text":"Hi, Pip! I've swept twice already today!","topic":"sweeping","when":"any"},{"cat":"greeting","mood":"happy","text":"Morning, Pip! Careful, the floor's still shiny.","topic":"sweeping","when":"morning"},{"cat":"smalltalk","mood":"thoughtful","text":"Mama says a clean floor is a kind floor. I think it's just tidy.","topic":"Mama","when":"any"},{"cat":"smalltalk","mood":"excited","text":"I found a button under the barrel. A blue one!","topic":"buttons","when":"any"},{"cat":"smalltalk","mood":"sly","text":"Sometimes I'm in charge of the penny sweets. Very serious work.","topic":"sweets","when":"any"},{"cat":"bark","mood":"happy","text":"Sweep, sweep, sweep!","topic":"sweeping","when":"any"},{"cat":"reaction","mood":"laughing","text":"Hee hee!","topic":"","when":"any"},{"cat":"farewell","mood":"happy","text":"Bye, Pip! Come back soon!","topic":"","when":"any"},{"cat":"gift","mood":"excited","text":"For me? I'll keep it forever!","topic":"gift","when":"love"},{"cat":"gift","mood":"happy","text":"Thank you, Pip!","topic":"gift","when":"like"},{"cat":"gift","mood":"thoughtful","text":"Hmm, what is it?","topic":"gift","when":"neutral"},{"cat":"gift","mood":"cross","text":"Ew, it's got cobwebs!","topic":"gift","when":"dislike"}],"look":"small, freckled, two short plaits, oversized apron, broom taller than her","nickname":"Tilly","reason":"","relationships":[{"kind":"family","slot":"shopkeeper_1","level":5,"note":"her Mama, she copies everything she does"}],"speech":"Quick and eager, with big important words she's not sure of.","summary":"The shopkeeper's nine-year-old who sweeps the shop floor with great seriousness.","topics":["sweeping","Mama's shop","penny sweets"],"traits":["earnest","chatty","helpful"],"type":"feminine"}
+      ]
+    },
+    "at": "2026-10-07T14:44:40.195Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_store_shopkeeper_1","name":"Marigold Pennywhistle","slot":"shopkeeper_1","from":"new","role":"shopkeeper","standIn":false},
+      {"id":"ch_review_store_child_1","name":"Tilly Pennywhistle","slot":"child_1","from":"ch_sample_child","role":"child","standIn":true}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.042807
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:54.678Z",
+    "conflicts": [],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_store",
+  "cost": {
+    "usd": 0.042807
+  },
+  "created": "2026-10-07T14:41:47.403Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"3 rooms on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a small footprint, up to 192 × 144 px","why":"the rooms need about 52% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r1","r2","r3"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r1","r2","r3"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","must":false,"room":"shop floor","verdict":"strong","what":"a shop counter","why":"built as a counter run from the counter kit's modules"},{"id":"mc_secret_shelf","label":"Bookshelf (secret)","must":false,"room":"shop floor","verdict":"strong","what":"shelving bays","why":"matches “Bookshelf (secret)”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"shop floor","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"cx_lockbox","label":"Lockbox (steel cash box, lever lock)","must":false,"room":"shop floor","verdict":"strong","what":"a till","why":"matches “Lockbox (steel cash box, lever lock)”"},{"id":null,"label":null,"must":false,"room":"shop floor","verdict":"missing","what":"scales","why":"the nearest is “Scale coat”, not close enough"},{"id":"preserve_shelf","label":"Shelves of preserves","must":false,"room":"stockroom","verdict":"strong","what":"storage shelves","why":"matches “Shelves of preserves”"},{"id":"crates","label":"Old crates","must":false,"room":"stockroom","verdict":"strong","what":"crates","why":"matches “Old crates”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"stockroom","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"pn_flour_sack","label":"Flour sack","must":false,"room":"stockroom","verdict":"strong","what":"sacks","why":"matches “Flour sack”"},{"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","must":false,"room":"office","verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"office","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"cx_strongbox","label":"Strongbox (iron, padlocked)","must":false,"room":"office","verdict":"strong","what":"a strongbox","why":"matches “Strongbox (iron, padlocked)”"},{"id":"mc_secret_shelf","label":"Bookshelf (secret)","must":false,"room":"office","verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf (secret)”"}],"pips":4,"rooms":[{"id":"r1","label":"shop floor","kind":"shop_floor","floor":"ground","n":5,"pips":3,"share":0.875,"strong":4},{"id":"r2","label":"stockroom","kind":"stockroom","floor":"ground","n":4,"pips":4,"share":1,"strong":4},{"id":"r3","label":"office","kind":"office","floor":"ground","n":4,"pips":4,"share":1,"strong":4}],"share":0.952,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the bright feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"shop floor","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"office","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for office","why":"assets/loot/strongbox.json"},{"id":"doc:doc_c29-tower_4","label":"Spore Ledger","mech":false,"need":"ledger","room":"office","verdict":"strong","what":"a ledger","why":"matches “Spore Ledger”"},{"code":true,"verdict":"missing","what":"buying and selling","why":"needs a helper (O50): the game has no shop yet"},{"code":false,"verdict":"strong","what":"price labels and a sign","why":"Claude writes it during the build"}],"pips":4,"share":0.95,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"innkeeper","kind":"outfit","role":"shopkeeper","verdict":"strong","what":"shopkeeper: an outfit","why":"the innkeeper outfit"},{"kind":"act","act":"stack the shelves","role":"shopkeeper","verdict":"stand-in","what":"shopkeeper: stack the shelves","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"count the till","role":"shopkeeper","verdict":"stand-in","what":"shopkeeper: count the till","why":"no such move yet; an idle or a nearby act stands in"},{"role":"child","verdict":"strong","what":"child","why":"stand-in people (C18's base humanoid) unless you ask for real ones (O46)"}],"pips":3,"share":0.8,"word":"Mostly"}
+    ],
+    "hash": "ksyu4c",
+    "index": "jbyvb8",
+    "matches": [
+      {"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","asked":null,"key":"r1:shop_counter","must":false,"n":1,"need":"shop_counter","opt":false,"room":"r1","score":0.9,"standIn":null,"verdict":"strong","what":"a shop counter","why":"built as a counter run from the counter kit's modules"},
+      {"id":"mc_secret_shelf","label":"Bookshelf (secret)","asked":null,"key":"r1:shelving","must":false,"n":3,"need":"shelving","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"shelving bays","why":"matches “Bookshelf (secret)”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r1:barrel","must":false,"n":2,"need":"barrel","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"cx_lockbox","label":"Lockbox (steel cash box, lever lock)","asked":null,"key":"r1:till","must":false,"n":1,"need":"till","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a till","why":"matches “Lockbox (steel cash box, lever lock)”"},
+      {"id":null,"label":null,"asked":null,"key":"r1:scales","must":false,"n":1,"need":"scales","opt":true,"room":"r1","score":0.481,"standIn":null,"verdict":"missing","what":"scales","why":"the nearest is “Scale coat”, not close enough"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r1:lamp","must":false,"n":2,"need":"lamp","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"preserve_shelf","label":"Shelves of preserves","asked":null,"key":"r2:shelf_store","must":false,"n":2,"need":"shelf_store","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"storage shelves","why":"matches “Shelves of preserves”"},
+      {"id":"crates","label":"Old crates","asked":null,"key":"r2:crate","must":false,"n":3,"need":"crate","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"crates","why":"matches “Old crates”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r2:barrel","must":false,"n":2,"need":"barrel","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"pn_flour_sack","label":"Flour sack","asked":null,"key":"r2:sacks","must":false,"n":2,"need":"sacks","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"sacks","why":"matches “Flour sack”"},
+      {"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","asked":null,"key":"r3:desk","must":false,"n":1,"need":"desk","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r3:chair","must":false,"n":2,"need":"chair","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"cx_strongbox","label":"Strongbox (iron, padlocked)","asked":null,"key":"r3:strongbox","must":false,"n":1,"need":"strongbox","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a strongbox","why":"matches “Strongbox (iron, padlocked)”"},
+      {"id":"mc_secret_shelf","label":"Bookshelf (secret)","asked":null,"key":"r3:bookshelf","must":false,"n":1,"need":"bookshelf","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf (secret)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r3:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"doc:doc_c29-tower_4","label":"Spore Ledger","asked":null,"key":"r3:ledger","must":false,"n":1,"need":"ledger","opt":true,"room":"r3","score":0.97,"standIn":null,"verdict":"strong","what":"a ledger","why":"matches “Spore Ledger”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"shop floor","kind":"shop_floor","floor":"ground","n":5,"pips":3,"share":0.875,"strong":4},
+      {"id":"r2","label":"stockroom","kind":"stockroom","floor":"ground","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r3","label":"office","kind":"office","floor":"ground","n":4,"pips":4,"share":1,"strong":4}
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_store_shopkeeper_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_store_child_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "doc_review-store_1",
+      "status": "made",
+      "kind": "doc"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144147_6aeeba",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:48.030Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144148_5d9879",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:41:48.227Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144412_60eef4",
+      "kind": "build.cast",
+      "at": "2026-10-07T14:44:40.160Z",
+      "est": 0.038108,
+      "model": "claude-sonnet-5-5",
+      "only": ["shopkeeper_1","child_1"],
+      "usd": 0.042807
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "Pennywhistle's General Store",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"shop_counter","pick":"ck_base"},{"n":3,"need":"shelving","pick":"mc_secret_shelf"},{"n":2,"need":"barrel","pick":"water_barrel"},{"n":1,"need":"till","pick":"cx_lockbox"},{"n":2,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["pn_cookie_jar","lt_firefly_jar","kw_bottle","br_bottle"]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":2,"need":"shelf_store","pick":"preserve_shelf"},{"n":3,"need":"crate","pick":"crates"},{"n":2,"need":"barrel","pick":"water_barrel"},{"n":2,"need":"sacks","pick":"pn_flour_sack"}],"lights":[],"smalls":{"density":"busy","themes":[]}},
+      {"id":"r3","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"desk","pick":"table_writing_desk"},{"n":2,"need":"chair","pick":"ch_captain"},{"n":1,"need":"strongbox","pick":"cx_strongbox"},{"n":1,"need":"bookshelf","pick":"mc_secret_shelf"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"},{"doc":"doc_c29-tower_4","n":1,"need":"ledger","pick":null}],"lights":[],"smalls":{"density":"some","themes":["st_ledger","st_papers","cx_document_box","st_ink_quill","st_book_open","st_book"]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:scales",
+      "need": "scales",
+      "recommended": false,
+      "route": "model",
+      "standIn": null,
+      "standInLabel": null,
+      "ticked": false,
+      "usedBy": ["shop floor: scales"],
+      "what": "scales",
+      "why": "nothing like it in the library"
+    },
+    {
+      "id": "p2",
+      "kind": "mechanic",
+      "estimate": {
+        "gen": 0,
+        "seconds": 0,
+        "usd": 0
+      },
+      "key": "mech:buying and selling",
+      "recommended": false,
+      "route": "code",
+      "standIn": null,
+      "ticked": false,
+      "usedBy": ["Shop"],
+      "what": "buying and selling",
+      "why": "the game has no shop yet"
+    },
+    {
+      "id": "p3",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:stack the shelves",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["shopkeeper"],
+      "what": "the shopkeeper's move: stack the shelves",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p4",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:count the till",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["shopkeeper"],
+      "what": "the shopkeeper's move: count the till",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [
+        {"details":"a widowed shopkeeper","n":1,"role":"shopkeeper"},
+        {"details":"the shopkeeper's own kid, about nine, helps sweep","n":1,"role":"child"}
+      ],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a general store"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {"details":"a widowed shopkeeper","n":1,"role":"shopkeeper","standIn":false},
+      {"details":"the shopkeeper's own kid, about nine, helps sweep","n":1,"role":"child","standIn":true}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the shop's usual floors"},
+      {"confirmed":false,"field":"size","guess":"small","text":"about the farmhouse's size","why":"nothing said how big, so the shop's usual size"},
+      {"confirmed":false,"field":"lighting","guess":"bright","text":"bright light","why":"the shop's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the shop's usual floors","value":"one floor"},
+      {"field":"size","from":"the shop's usual size","value":"small"},
+      {"field":"mood","from":"the shop preset","value":"busy"},
+      {"field":"condition","from":"the shop preset","value":"tidy"},
+      {"field":"lighting","from":"the shop preset","value":"bright"},
+      {"field":"security","from":"the shop preset","value":"some"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"shop floor","kind":"shop_floor","area":[6400,16000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"stockroom","kind":"stockroom","area":[2400,9000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r3","label":"office","kind":"office","area":[3200,8000],"floor":"ground","why":"","zone":"private"}
+    ],
+    "questions": [],
+    "summary": "A busy shop of one floor, about the farmhouse's size. A shop floor, a stockroom and an office. Two people: a shopkeeper and a child (stand-ins who come and go). Kept tidy, bright light.",
+    "type": {
+      "id": "shop",
+      "why": "from “general store”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:01:55.245Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:41:48.299Z",
+      "building": "buildings/review-store.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 24,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:31.352Z",
+      "building": "buildings/review-store.json",
+      "cost": 0.042807,
+      "n": 2,
+      "pieces": 24,
+      "seed": 11,
+      "what": "reroll"
+    },
+    {
+      "at": "2026-10-07T15:01:54.837Z",
+      "building": "buildings/review-store.json",
+      "cost": 0.042807,
+      "n": 3,
+      "pieces": 24,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

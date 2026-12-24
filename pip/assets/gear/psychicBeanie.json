@@ -1,0 +1,177 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "psychicBeanie",
+  "name": "Psychic Beanie",
+  "notes": "A pink-violet beanie of shifting swirls with little eye-shaped sparkles: treasure X's show on the map from anywhere, and he hears what the animals are thinking.",
+  "slot": "head",
+  "layer": "head",
+  "abilities": ["treasureSense","animalThoughts"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B3",
+  "classAffinity": [],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "tucked",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "t": "trim.1",
+      "L": "main.2",
+      "l": "main.1"
+    },
+    "views": {
+      "back": {
+        "x": 0,
+        "y": -2,
+        "rows": [
+          "..llllll..",
+          ".llllllll.",
+          "lllllllllL",
+          "llllllllll",
+          "LllllllllL",
+          "LllllllllL"
+        ]
+      },
+      "front": {
+        "x": 0,
+        "y": -2,
+        "rows": [
+          "..llllll..",
+          ".llllllll.",
+          "lllllllllL",
+          "tttttttttt",
+          "L........L",
+          "L........L"
+        ]
+      },
+      "side": {
+        "x": 0,
+        "y": -2,
+        "rows": [
+          "..lllll....",
+          ".lllllllll.",
+          "lllllllllL.",
+          "ttttttttt..",
+          "LL.........",
+          "LL........."
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "shell",
+      "at": [0,0.4,-0.3],
+      "bands": [
+        {
+          "from": -0.05,
+          "region": "trim",
+          "to": 0.08
+        }
+      ],
+      "cut": -0.05,
+      "nape": -0.42,
+      "pad": [0.55,0.45,0.55],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "bone": "head",
+      "at": [0,"r[1] + 1.6",-0.5],
+      "r": [1.9,1.7,1.9],
+      "region": "pom",
+      "hi": 0.45
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {
+          "v": "j",
+          "from": 0,
+          "to": 6,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["aa","j / 6 * PI * 2 + 0.3"]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(Hd.c, mv(Hd.M, [sin(aa) * (r[0] + 0.7), r[1] * 0.55, cos(aa) * (r[2] + 0.7) - 0.4]))",
+                "r": [0.45,0.3,0.3],
+                "M": "Hd.M",
+                "mat": "trim",
+                "g": "gear",
+                "o": {
+                  "hi": -2,
+                  "dbias": 0.8
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "rarity": "epic",
+  "recipe": {
+    "knit": {
+      "psychicYarn": 1,
+      "amethystYarn": 1,
+      "quartzYarn": 1,
+      "pages": 2,
+      "needles": 3
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Psychic yarn",
+      "ramp": ["#f8b0f0","#e070d8","#b048b8","#783088"],
+      "alt": ["#cb90c5","#b85cb1","#903b97","#622770"],
+      "tex": "fab_paisley"
+    },
+    "trim": {
+      "label": "Rib",
+      "ramp": ["#f8e0ff","#d8a0f0","#a868d0","#6e3a98"],
+      "alt": ["#cbb8d1","#b183c5","#8a55ab","#5a307d"],
+      "tex": null
+    },
+    "pom": {
+      "label": "Pom",
+      "ramp": ["#fff0ff","#ffd8f8","#e8a8e0","#b070a8"],
+      "alt": ["#d1c5d1","#d1b1cb","#be8ab8","#905c8a"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 3,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 240,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

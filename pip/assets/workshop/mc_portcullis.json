@@ -1,0 +1,311 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_portcullis",
+ "name": "Portcullis",
+ "label": "Portcullis",
+ "era": "1890s",
+ "cat": "Mechanisms/Gates",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "floor",
+ "foot": {
+  "w": 28,
+  "d": 6
+ },
+ "meta": {
+  "h": 36
+ },
+ "regions": {
+  "stone": {
+   "label": "Posts",
+   "mat": "stone"
+  },
+  "bars": {
+   "label": "Bars",
+   "mat": "iron"
+  }
+ },
+ "parts": [
+  {
+   "id": "postL",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -12.5,
+    -3,
+    18
+   ],
+   "size": [
+    3,
+    6,
+    36
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "mirror": "x",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "lintel",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -3,
+    34
+   ],
+   "size": [
+    28,
+    6,
+    4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "v0",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    -8,
+    -3,
+    16
+   ],
+   "size": [
+    1.4,
+    1.4,
+    32
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bars"
+  },
+  {
+   "id": "v1",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    -4,
+    -3,
+    16
+   ],
+   "size": [
+    1.4,
+    1.4,
+    32
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bars"
+  },
+  {
+   "id": "v2",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -3,
+    16
+   ],
+   "size": [
+    1.4,
+    1.4,
+    32
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bars"
+  },
+  {
+   "id": "v3",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    4,
+    -3,
+    16
+   ],
+   "size": [
+    1.4,
+    1.4,
+    32
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bars"
+  },
+  {
+   "id": "v4",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    8,
+    -3,
+    16
+   ],
+   "size": [
+    1.4,
+    1.4,
+    32
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bars"
+  },
+  {
+   "id": "h1",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -3,
+    8
+   ],
+   "size": [
+    22,
+    1.2,
+    1.2
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bars"
+  },
+  {
+   "id": "h2",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -3,
+    20
+   ],
+   "size": [
+    22,
+    1.2,
+    1.2
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bars"
+  }
+ ],
+ "states": [
+  "down",
+  "up"
+ ],
+ "stateDefs": {
+  "up": {
+   "parts": {
+    "v0": {
+     "pos": [
+      -8,
+      -3,
+      34
+     ],
+     "size": [
+      1.4,
+      1.4,
+      4
+     ]
+    },
+    "v1": {
+     "pos": [
+      -4,
+      -3,
+      34
+     ],
+     "size": [
+      1.4,
+      1.4,
+      4
+     ]
+    },
+    "v2": {
+     "pos": [
+      0,
+      -3,
+      34
+     ],
+     "size": [
+      1.4,
+      1.4,
+      4
+     ]
+    },
+    "v3": {
+     "pos": [
+      4,
+      -3,
+      34
+     ],
+     "size": [
+      1.4,
+      1.4,
+      4
+     ]
+    },
+    "v4": {
+     "pos": [
+      8,
+      -3,
+      34
+     ],
+     "size": [
+      1.4,
+      1.4,
+      4
+     ]
+    },
+    "h1": {
+     "hidden": true
+    },
+    "h2": {
+     "pos": [
+      0,
+      -3,
+      31.4
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

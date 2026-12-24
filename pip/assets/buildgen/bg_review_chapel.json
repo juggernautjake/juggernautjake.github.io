@@ -1,0 +1,279 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_chapel",
+  "name": "Review: a small chapel",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "No saved character fit a preacher, so Reverend Amos is new; he has no keys, so no key lines.",
+      "people": [
+        {"name":"Reverend Amos Fenwick","slot":"preacher_1","age":"adult","catchphrase":"Peace on your porch, friend.","dislikes":["muddy boots on the nave floor","slamming doors"],"from":"new","gifts":["a jar of wildflowers","a beeswax candle"],"hook":"","likes":["wildflowers","fresh candles","apple pie","hymn sheets"],"lines":[{"cat":"greeting","mood":"happy","text":"Good morning, Pip! The light is lovely in the nave today.","topic":"chapel","when":"morning"},{"cat":"greeting","mood":"warm","text":"Good afternoon, Pip. Come in and rest your feet a while.","topic":"chapel","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Evening, Pip. The candles are just lit.","topic":"candles","when":"evening"},{"cat":"greeting","mood":"happy","text":"Why, hello there, Pip. Peace on your porch.","topic":"blessing","when":"any"},{"cat":"smalltalk","mood":"happy","text":"I polish each pew myself. They shine back at me, bless them.","topic":"pews","when":"any"},{"cat":"smalltalk","mood":"warm","text":"The vestry smells of beeswax and old hymn books. My favourite smell.","topic":"vestry","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"The bell has a crack in its voice, but I think it sings all the sweeter.","topic":"bell","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"I hum while I sweep. The dust seems to leave more politely.","topic":"work","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Wildflowers by the altar make a sermon half-written already.","topic":"garden","when":"any"},{"cat":"smalltalk","mood":"happy","text":"I walk the road in each morning. The meadowlarks keep me company.","topic":"road","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"A good hymn is like a good stew: best when shared.","topic":"hymns","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Folks come in just to sit. That is a fine thing to do here.","topic":"chapel","when":"any"},{"cat":"weather","mood":"warm","text":"Rain on the chapel roof is the gentlest music there is.","topic":"rain","when":"rain"},{"cat":"weather","mood":"happy","text":"Sun through the windows paints the floor gold. Lovely.","topic":"sun","when":"sun"},{"cat":"bark","mood":"thoughtful","text":"Hmm hmm, now where's that hymnal?","topic":"work","when":"any"},{"cat":"bark","mood":"neutral","text":"Just a little polish more.","topic":"work","when":"any"},{"cat":"bark","mood":"surprised","text":"Bless my buttons!","topic":"work","when":"any"},{"cat":"bark","mood":"happy","text":"La la, la la, amen.","topic":"humming","when":"any"},{"cat":"reaction","mood":"happy","text":"Oh, what a joy!","topic":"joy","when":"any"},{"cat":"reaction","mood":"surprised","text":"Goodness me! You startled my spectacles.","topic":"surprise","when":"any"},{"cat":"reaction","mood":"sad","text":"Oh dear. That does weigh on the heart.","topic":"sorrow","when":"any"},{"cat":"farewell","mood":"warm","text":"Go gently, Pip. The door is always open.","topic":"parting","when":"any"},{"cat":"farewell","mood":"warm","text":"Good night, Pip. Mind the dark road home.","topic":"parting","when":"evening"},{"cat":"gift","mood":"excited","text":"Wildflowers! They'll sit beside the altar all week. Thank you!","topic":"gift","when":"love"},{"cat":"gift","mood":"happy","text":"How thoughtful. That will find a good use.","topic":"gift","when":"like"},{"cat":"gift","mood":"neutral","text":"Well, thank you, Pip. Kind of you to think of me.","topic":"gift","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Oh. Bless you for the thought, though I'll pass it on.","topic":"gift","when":"dislike"},{"cat":"family","mood":"warm","text":"Your Mom's pie at the supper was a sermon all its own.","topic":"mom","when":"any"},{"cat":"family","mood":"laughing","text":"Give Biscuit a pat from me. He sings along at the bell.","topic":"biscuit","when":"any"}],"look":"tall, gentle-eyed, round spectacles, patched black coat","nickname":"Parson Amos","reason":"","relationships":[],"speech":"Slow and warm, with small blessings and the odd gentle joke.","summary":"A soft-spoken preacher who keeps the little white chapel bright, tidy and full of kind words and humming.","topics":["the chapel","hymns","the garden","the bell"],"traits":["gentle","tidy","quietly funny","patient"],"type":"masculine"}
+      ]
+    },
+    "at": "2026-10-07T14:43:46.871Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_chapel_preacher_1","name":"Reverend Amos Fenwick","slot":"preacher_1","from":"new","role":"preacher","standIn":false}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.03323
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:43.828Z",
+    "conflicts": [],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_chapel",
+  "cost": {
+    "usd": 0.03323
+  },
+  "created": "2026-10-07T14:41:51.697Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"3 rooms on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a small footprint, up to 192 × 144 px","why":"the rooms need about 73% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r1","r2","r3"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_whitewash","label":"Whitewash (brushed)","key":"wall:whitewash","rooms":["r1"],"standIn":null,"verdict":"strong","what":"wall: whitewash","why":"matches “Whitewash (brushed)”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r2","r3"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"seat_pew","label":"Bench with a back (pew-style)","must":false,"room":"nave","verdict":"strong","what":"pews","why":"matches “Bench with a back (pew-style)”"},{"id":"wd_calendar","label":"Calendar (feed store)","must":false,"room":"nave","verdict":"stand-in","what":"a hymn board","why":"“Calendar (feed store)” stands in for it (Claude: a fair stand-in: Calendar (feed store) will do for hymn board)"},{"id":"rug_runner_l","label":"Rag runner, long","must":false,"room":"nave","verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},{"id":"st_book_stand","label":"Book on a reading stand","must":false,"room":"chancel","verdict":"stand-in","what":"a pulpit","why":"“Book on a reading stand” stands in for it (Claude: a fair stand-in: Book on a reading stand will do for pulpit)"},{"id":"table_side_round","label":"Round side table (walnut tripod)","must":false,"room":"chancel","verdict":"stand-in","what":"an altar","why":"“Round side table (walnut tripod)” stands in for it (Claude: a fair stand-in: Round side table (walnut tripod) will do for altar)"},{"id":"mu_organ_parlour","label":"Parlour organ (high top, mirrors)","must":false,"room":"chancel","verdict":"strong","what":"a pump organ","why":"matches “Parlour organ (high top, mirrors)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"vestry","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"vestry","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"}],"pips":3,"rooms":[{"id":"r1","label":"nave","kind":"nave","floor":"ground","n":3,"pips":4,"share":0.9,"strong":2},{"id":"r2","label":"chancel","kind":"chancel","floor":"ground","n":3,"pips":2,"share":0.6799999999999999,"strong":1},{"id":"r3","label":"vestry","kind":"vestry","floor":"ground","n":2,"pips":4,"share":1,"strong":2}],"share":0.833,"word":"Mostly"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the bright feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_candelabra","label":"Candelabra (three arms)","room":"nave","verdict":"strong","what":"candle stands","why":"matches “Candelabra (three arms)”"},{"id":"lt_candelabra","label":"Candelabra (three arms)","room":"chancel","verdict":"strong","what":"candle stands","why":"matches “Candelabra (three arms)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"vestry","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"id":"doc:doc_hymnal","label":"Hymnal","mech":false,"need":"hymnal","room":"vestry","verdict":"strong","what":"hymnals","why":"matches “Hymnal”"},{"code":false,"verdict":"strong","what":"ringing the bell","why":"an interaction recipe (data)"},{"code":false,"verdict":"strong","what":"hymnals","why":"Claude writes it during the build"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"sundayBest","kind":"outfit","role":"preacher","verdict":"strong","what":"preacher: an outfit","why":"the sundayBest outfit"},{"kind":"act","act":"preach","role":"preacher","verdict":"strong","what":"preacher: preach","why":"an act the rig or the action library has"},{"kind":"act","act":"light the candles","role":"preacher","verdict":"stand-in","what":"preacher: light the candles","why":"no such move yet; an idle or a nearby act stands in"}],"pips":3,"share":0.867,"word":"Mostly"}
+    ],
+    "hash": "tws8jm",
+    "index": "jbyvb8",
+    "matches": [
+      {"id":"seat_pew","label":"Bench with a back (pew-style)","asked":null,"key":"r1:pew","must":false,"n":6,"need":"pew","opt":false,"room":"r1","score":0.97,"standIn":null,"verdict":"strong","what":"pews","why":"matches “Bench with a back (pew-style)”"},
+      {"id":"lt_candelabra","label":"Candelabra (three arms)","asked":null,"key":"r1:candle_stand","must":false,"n":2,"need":"candle_stand","opt":false,"room":"r1","score":0.9,"standIn":null,"verdict":"strong","what":"candle stands","why":"matches “Candelabra (three arms)”"},
+      {"id":"wd_calendar","label":"Calendar (feed store)","asked":null,"key":"r1:hymn_board","must":false,"n":1,"need":"hymn_board","opt":true,"room":"r1","score":0.72,"standIn":"wd_calendar","verdict":"stand-in","what":"a hymn board","why":"“Calendar (feed store)” stands in for it (Claude: a fair stand-in: Calendar (feed store) will do for hymn board)"},
+      {"id":"rug_runner_l","label":"Rag runner, long","asked":null,"key":"r1:rug_runner","must":false,"n":1,"need":"rug_runner","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},
+      {"id":"st_book_stand","label":"Book on a reading stand","asked":null,"key":"r2:pulpit","must":false,"n":1,"need":"pulpit","opt":false,"room":"r2","score":0.673,"standIn":"st_book_stand","verdict":"stand-in","what":"a pulpit","why":"“Book on a reading stand” stands in for it (Claude: a fair stand-in: Book on a reading stand will do for pulpit)"},
+      {"id":"table_side_round","label":"Round side table (walnut tripod)","asked":null,"key":"r2:altar","must":false,"n":1,"need":"altar","opt":false,"room":"r2","score":0.716,"standIn":"table_side_round","verdict":"stand-in","what":"an altar","why":"“Round side table (walnut tripod)” stands in for it (Claude: a fair stand-in: Round side table (walnut tripod) will do for altar)"},
+      {"id":"mu_organ_parlour","label":"Parlour organ (high top, mirrors)","asked":null,"key":"r2:pump_organ","must":false,"n":1,"need":"pump_organ","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a pump organ","why":"matches “Parlour organ (high top, mirrors)”"},
+      {"id":"lt_candelabra","label":"Candelabra (three arms)","asked":null,"key":"r2:candle_stand","must":false,"n":2,"need":"candle_stand","opt":false,"room":"r2","score":0.9,"standIn":null,"verdict":"strong","what":"candle stands","why":"matches “Candelabra (three arms)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r3:wardrobe","must":false,"n":1,"need":"wardrobe","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r3:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"doc:doc_hymnal","label":"Hymnal","asked":null,"key":"r3:hymnal","must":false,"n":2,"need":"hymnal","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"hymnals","why":"matches “Hymnal”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r3:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"nave","kind":"nave","floor":"ground","n":3,"pips":4,"share":0.9,"strong":2},
+      {"id":"r2","label":"chancel","kind":"chancel","floor":"ground","n":3,"pips":2,"share":0.6799999999999999,"strong":1},
+      {"id":"r3","label":"vestry","kind":"vestry","floor":"ground","n":2,"pips":4,"share":1,"strong":2}
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_chapel_preacher_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "doc_review-chapel_1",
+      "status": "made",
+      "kind": "doc"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144151_0daff7",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:52.308Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144152_b1dbb5",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:41:52.459Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144326_85d3eb",
+      "kind": "build.cast",
+      "at": "2026-10-07T14:43:46.847Z",
+      "est": 0.0314215,
+      "model": "claude-sonnet-5-5",
+      "only": ["preacher_1"],
+      "usd": 0.03323
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Little White Chapel",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"few"},"items":[{"n":6,"need":"pew","pick":"seat_pew"},{"n":2,"need":"candle_stand","pick":"lt_candelabra"},{"n":1,"need":"rug_runner","pick":"rug_runner_l"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"pulpit","pick":"st_book_stand"},{"n":1,"need":"altar","pick":"table_side_round"},{"n":1,"need":"pump_organ","pick":"mu_organ_parlour"},{"n":2,"need":"candle_stand","pick":"lt_candelabra"}],"lights":[],"smalls":{"density":"some","themes":[]}},
+      {"id":"r3","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"doc":"doc_hymnal","n":2,"need":"hymnal","pick":null},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":[]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:hymn_board",
+      "need": "hymn_board",
+      "recommended": false,
+      "route": "model",
+      "standIn": "wd_calendar",
+      "standInLabel": "Calendar (feed store)",
+      "ticked": false,
+      "usedBy": ["nave: a hymn board"],
+      "what": "a hymn board (wall-mounted)",
+      "why": "Calendar (feed store) stands in for it now"
+    },
+    {
+      "id": "p2",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:pulpit",
+      "need": "pulpit",
+      "recommended": false,
+      "route": "model",
+      "standIn": "st_book_stand",
+      "standInLabel": "Book on a reading stand",
+      "ticked": false,
+      "usedBy": ["chancel: a pulpit"],
+      "what": "a pulpit",
+      "why": "Book on a reading stand stands in for it now"
+    },
+    {
+      "id": "p3",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:light the candles",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["preacher"],
+      "what": "the preacher's move: light the candles",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "a preacher",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a small chapel"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {"details":"","n":1,"role":"preacher","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the chapel's usual floors"},
+      {"confirmed":false,"field":"lighting","guess":"bright","text":"bright light","why":"the chapel's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the chapel's usual floors","value":"one floor"},
+      {"field":"mood","from":"the chapel preset","value":"peaceful"},
+      {"field":"condition","from":"the chapel preset","value":"tidy"},
+      {"field":"lighting","from":"the chapel preset","value":"bright"},
+      {"field":"security","from":"the chapel preset","value":"some"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Book on a reading stand will do for pulpit"},
+      {"key":"d2","ok":true,"why":"Calendar (feed store) will do for hymn board"},
+      {"key":"d3","ok":true,"why":"Round side table (walnut tripod) will do for altar"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"nave","kind":"nave","area":[12000,36000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"chancel","kind":"chancel","area":[3200,9600],"floor":"ground","why":"","zone":"public"},
+      {"id":"r3","label":"vestry","kind":"vestry","area":[1600,4800],"floor":"ground","why":"","zone":"private"}
+    ],
+    "questions": [],
+    "summary": "A peaceful chapel of one floor, about the farmhouse's size. A nave, a chancel and a vestry. One person: a preacher. Kept tidy, bright light.",
+    "type": {
+      "id": "chapel",
+      "why": "from “chapel”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:01:44.502Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:41:52.541Z",
+      "building": "buildings/review-chapel.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 19,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:44.002Z",
+      "building": "buildings/review-chapel.json",
+      "cost": 0.03323,
+      "n": 2,
+      "pieces": 19,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

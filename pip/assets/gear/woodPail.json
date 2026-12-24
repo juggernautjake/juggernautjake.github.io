@@ -1,0 +1,260 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "woodPail",
+  "name": "Wooden bucket",
+  "notes": "A wooden pail with iron hoops and a rope bail: water for the garden, milk from the barn.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "overhead",
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["overhead","side","overhead"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 4.8
+  },
+  "held2d": {
+    "at": "t < -1.51 || t > 5.24 ? null : t >= -0.31 && t <= 1.09 && ak <= 0.5 ? (kk < 0 ? pal.m : pal.M) : abs(t - 1.72) < 0.55 && ak <= 1.72 ? (pal.M) : abs(t - 3.43) < 0.55 && ak <= 1.64 ? (pal.M) : t >= 1.4 && t <= 3.74 && ak <= 1.52 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 6,
+    "fore": true,
+    "pal": {
+      "m": "#b7b8c2",
+      "M": "#8a8c98",
+      "D": "#5f5868",
+      "w": "#d8a46c",
+      "W": "#b07a46",
+      "V": "#82542e",
+      "e": "#dfdfe4"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "woodPail"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "iron",
+  "materials": ["iron"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "painted": {
+      "label": "red-painted handle",
+      "regions": {
+        "wood": {
+          "ramp": ["#e07060","#c04838","#8a3030","#5a2028"],
+          "alt": ["#b85c4f","#9d3b2e","#712727","#4a1a21"],
+          "tex": null
+        }
+      }
+    },
+    "dark": {
+      "label": "dark handle",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "met_iron"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+      "alt": ["#ad8356","#8d6238","#684325","#422813"],
+      "tex": "wd_oak"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#dfdfe4","#b3b4bc","#97929d","#857f8b"],
+      "alt": ["#c5c6ce","#a1a3ad","#7f7986","#696170"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 1,
+    "luck": 0,
+    "magic": 0,
+    "reach": 0.8,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 6,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B0",
+      "rarity": "uncommon",
+      "value": 3,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 1,
+        "luck": 0,
+        "magic": 0,
+        "reach": 0.8,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 6,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 3,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "woodPail",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -0.4))",
+          "b": "add(grip, mulS(axis, 1.4))",
+          "ra": 0.3,
+          "rb": 0.3,
+          "mat": "=tone(TX[\"metal\"], ang * 2, t * 4.32, \"metal\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 2.2))",
+          "r": [1.95,0.45,1.95],
+          "M": "M",
+          "mat": "metal",
+          "g": "=g",
+          "o": {
+            "hi": 0.5,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 4.4))",
+          "r": [1.85,0.45,1.85],
+          "M": "M",
+          "mat": "metal",
+          "g": "=g",
+          "o": {
+            "hi": 0.5,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 1.8))",
+          "b": "add(grip, mulS(axis, 4.8))",
+          "ra": 1.9,
+          "rb": 1.65,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 7.2, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 5.2))"
+        }
+      }
+    ]
+  },
+  "work": {
+    "act": "wk_carry",
+    "label": "Carry and pour"
+  }
+}

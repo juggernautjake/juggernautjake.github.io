@@ -1,0 +1,100 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_fists",
+  "name": "Fists: Pip's own",
+  "notes": ["Creator C39: the controller's own moves as a document. Since C42 the game plays them from here (Village.Combat's resolver)."],
+  "defence": {
+    "dodge": "roll",
+    "parry": "cb_pip_parry"
+  },
+  "draw": null,
+  "for": {
+    "types": ["fists"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": [],
+    "idle": "idle",
+    "run": "run",
+    "walk": "walk"
+  },
+  "tree": {
+    "A1": {
+      "act": "airPunch",
+      "next": {
+        "light": "A2"
+      }
+    },
+    "A2": {
+      "act": "airKick",
+      "next": {
+        "light": "A3"
+      }
+    },
+    "A3": {
+      "act": "dive",
+      "finisher": true
+    },
+    "L1": {
+      "act": "jab",
+      "charged": {
+        "act": "kick",
+        "levels": [0.6,1.2]
+      },
+      "next": {
+        "light": "L2"
+      }
+    },
+    "L2": {
+      "act": "cross",
+      "next": {
+        "light": "L3"
+      }
+    },
+    "L3": {
+      "act": "kick",
+      "finisher": true
+    },
+    "R1": {
+      "act": "runAtk",
+      "finisher": true
+    },
+    "S1": {
+      "act": "dashRam",
+      "cost": {
+        "stamina": 10
+      }
+    },
+    "W1": {
+      "act": "wjab",
+      "next": {
+        "light": "W2"
+      }
+    },
+    "W2": {
+      "act": "wcross",
+      "next": {
+        "light": "W3"
+      }
+    },
+    "W3": {
+      "act": "kick",
+      "finisher": true
+    },
+    "root": {
+      "air:light": "A1",
+      "light": "L1",
+      "run:light": "R1",
+      "special": "S1",
+      "walk:light": "W1"
+    }
+  }
+}

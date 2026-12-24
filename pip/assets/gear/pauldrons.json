@@ -1,0 +1,166 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "pauldrons",
+  "name": "Pauldrons",
+  "notes": "A pair of shoulder plates on a strap across the back, the big cap over a smaller lame. They ride the shoulders, so they go over any body armour (and the metal ones weigh on a long day: stamina -1).",
+  "slot": "neck",
+  "layer": "neck",
+  "regions": {
+    "main": {
+      "label": "Plates",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "leather": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":"fab_leather_tooled"},
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"met_hammered"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "met_iron"
+    },
+    "strap": {
+      "label": "Strap",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    },
+    "trim": {
+      "label": "Lames",
+      "materials": {
+        "leather": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"]},
+        "steel": {"ramp":["#b4bccc","#7e869c","#545a72","#363a4e"]}
+      },
+      "ramp": ["#8e8e9c","#66687a","#4a4456","#33293c"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "held": null,
+  "kinds": ["metal"],
+  "material": "iron",
+  "materials": ["leather","iron","steel"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {"let":[["x0","tx0 + lean"],["x1","tx0 + lean + tW - 1"]]},
+        {"else":[{"for":{"v":"i","do":[{"set":["x0 + i","top - 1","pc(rg.main, x0 + i, top, 0)"]},{"set":["x0 + i","top","pc(rg.main, x0 + i, top, 1)"]}],"from":1,"lt":true,"to":5}}],"if":"!side","then":[{"each":{"v":"sx","do":[{"for":{"v":"i","do":[{"set":["sx + i","top - 1","pc(rg.main, sx + i, top, i === 0 || i === 3 ? 2 : 0)"]},{"set":["sx + i","top","pc(rg.main, sx + i, top, 1)"]}],"from":0,"lt":true,"to":4}}],"in":"[x0 - 2, x1 - 1]"}}]}
+      ]
+    },
+    {
+      "layer": "hands",
+      "do": [
+        {"let":[["x0","tx0 + lean"],["x1","tx0 + lean + tW - 1"]]},
+        {"else":[{"for":{"v":"i","do":[{"set":["x0 + i","top - 1","pc(rg.main, x0 + i, top, 0)"]},{"set":["x0 + i","top","pc(rg.main, x0 + i, top, 1)"]},{"set":["x0 + i","top + 1","pc(rg.main, x0 + i, top, 1)"]},{"set":["x0 + i","top + 2","pc(rg.trim, x0 + i, top, 2)"]}],"from":1,"lt":true,"to":5}}],"if":"!side","then":[{"each":{"v":"sx","do":[{"for":{"v":"i","do":[{"set":["sx + i","top - 1","pc(rg.main, sx + i, top, i === 0 || i === 3 ? 2 : 0)"]},{"set":["sx + i","top","pc(rg.main, sx + i, top, 1)"]},{"set":["sx + i","top + 1","pc(rg.main, sx + i, top, 1)"]},{"set":["sx + i","top + 2","pc(rg.trim, sx + i, top, 2)"]}],"from":0,"lt":true,"to":4}}],"in":"[x0 - 2, x1 - 1]"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "brass": {
+      "label": "brass-edged",
+      "regions": {
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "hi": 0.7,
+      "pad": 1.75,
+      "region": "main",
+      "seg": "upper",
+      "to": 0.4
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.34,
+      "hi": 0.7,
+      "pad": 1.3,
+      "region": "trim",
+      "seg": "upper",
+      "to": 0.56
+    },
+    {
+      "kind": "capsule",
+      "a": [4.6,9.8,-2.6],
+      "b": [-4.6,9.8,-2.6],
+      "bone": "torso",
+      "r": [0.45,0.45],
+      "region": "strap"
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": -1,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": -1,
+        "warmth": 0
+      },
+      "value": 40
+    },
+    "leather": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 12
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": -1,
+        "warmth": 0
+      },
+      "value": 120
+    }
+  },
+  "value": 40,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

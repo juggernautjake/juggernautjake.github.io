@@ -1,0 +1,76 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_rabbit_wriggle",
+  "name": "Wriggle (held)",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its wriggle; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [10,6],
+        "root": {"roll":9}
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [-10,6],
+        "root": {"roll":-9}
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_rabbit_wriggle",
+    "name": "Wriggle (held)",
+    "frames": [
+      {"d":160,"p":{"cr":1,"look":[10,6],"root":{"roll":9}}},
+      {"d":160,"p":{"cr":1,"look":[-10,6],"root":{"roll":-9}}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": true,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 320,
+    "who": "cr:cr_rabbit"
+  },
+  "iters": [],
+  "loop": true,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "happy",
+  "prompt": "wriggle (held)",
+  "track2d": "families",
+  "who": "cr:cr_rabbit"
+}

@@ -1,0 +1,187 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_plate_pound",
+ "name": "Stone plate (stomp)",
+ "label": "Stone plate (stomp)",
+ "era": "1890s",
+ "cat": "Mechanisms/Buttons and plates",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "flat",
+ "foot": {
+  "w": 16,
+  "d": 12
+ },
+ "meta": {
+  "h": 3
+ },
+ "regions": {
+  "stone": {
+   "label": "Stone",
+   "mat": "stone"
+  },
+  "mark": {
+   "label": "Carving",
+   "mat": "gilt"
+  }
+ },
+ "parts": [
+  {
+   "id": "base",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -6,
+    1
+   ],
+   "size": [
+    16,
+    12,
+    2
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.6,
+   "pattern": "speckle"
+  },
+  {
+   "id": "top",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -6,
+    2.6
+   ],
+   "size": [
+    12,
+    8.5,
+    1.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5
+  },
+  {
+   "id": "markA",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -6,
+    3.35
+   ],
+   "size": [
+    5,
+    1,
+    0.3
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "mark",
+   "flat": true
+  },
+  {
+   "id": "markB",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -6,
+    3.35
+   ],
+   "size": [
+    1,
+    5,
+    0.3
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "mark",
+   "flat": true
+  },
+  {
+   "id": "markC",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -2.2,
+    -3.8,
+    3.35
+   ],
+   "size": [
+    1.2,
+    1.2,
+    0.3
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "mark",
+   "mirror": "x",
+   "flat": true
+  }
+ ],
+ "states": [
+  "up",
+  "down"
+ ],
+ "stateDefs": {
+  "down": {
+   "parts": {
+    "top": {
+     "pos": [
+      0,
+      -6,
+      1.6
+     ]
+    },
+    "markA": {
+     "pos": [
+      0,
+      -6,
+      2.35
+     ]
+    },
+    "markB": {
+     "pos": [
+      0,
+      -6,
+      2.35
+     ]
+    },
+    "markC": {
+     "pos": [
+      -2.2,
+      -3.8,
+      2.35
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

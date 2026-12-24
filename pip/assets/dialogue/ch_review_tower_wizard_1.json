@@ -1,0 +1,285 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_tower_wizard_1",
+  "who": "ch_review_tower_wizard_1",
+  "name": "Orlo Mossgrove",
+  "made": "2026-10-07T14:46:07.220Z",
+  "by": "claude",
+  "job": "j_20261007144523_ee934c",
+  "style": "Rambling and soft, trailing off mid-thought, then starting again with 'Now, where was I?'",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "time",
+      "when": "morning",
+      "with": "",
+      "text": "Ah, good morning! Is it morning? It feels like morning.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "tea",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, young Pip! I was just about to... hm. Tea?",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "potions",
+      "when": "evening",
+      "with": "",
+      "text": "Evening already? The potions never tell me the time.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "tower",
+      "when": "any",
+      "with": "",
+      "text": "Oh, a visitor! Do come in. Mind the glowing puddle.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Tam",
+      "when": "any",
+      "with": "",
+      "text": "Tam is a good lad. He remembers everything I forget, bless him.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "spectacles",
+      "when": "any",
+      "with": "",
+      "text": "Tam says I left my spectacles on my head again. Quite right!",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "potions",
+      "when": "any",
+      "with": "",
+      "text": "This bubbling brew is for sleepy hiccups. Or was it hiccupy sleep?",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "workroom",
+      "when": "any",
+      "with": "",
+      "text": "The workroom looks messy, but I know where everything is. Mostly.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "glowcaps",
+      "when": "any",
+      "with": "",
+      "text": "Glowcaps grow best in the dim. Like me, I suppose.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "bedroom",
+      "when": "any",
+      "with": "",
+      "text": "Upstairs is my bedroom. I climbed it twice today before I found my slippers.",
+      "mood": "tired",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "rain",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the tower! The glowcaps will be delighted.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "sun",
+      "when": "sun",
+      "with": "",
+      "text": "Sunny, is it? I must open a window. Where are the windows?",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Now, where was I?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "potions",
+      "when": "any",
+      "with": "",
+      "text": "Hm, a pinch of... something.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "spoon",
+      "when": "any",
+      "with": "",
+      "text": "Has anyone seen my spoon?",
+      "mood": "surprised",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "potions",
+      "when": "any",
+      "with": "",
+      "text": "Bubble, bubble, tiny bubble.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "joy",
+      "when": "any",
+      "with": "",
+      "text": "Splendid! Oh, what a day!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "surprise",
+      "when": "any",
+      "with": "",
+      "text": "Goodness me! Did I do that?",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "forgetting",
+      "when": "any",
+      "with": "",
+      "text": "Oh dear, oh dear. I did forget again.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "goodbye",
+      "when": "any",
+      "with": "",
+      "text": "Goodbye! Do come back. I will try to remember you.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "goodnight",
+      "when": "evening",
+      "with": "",
+      "text": "Good night. Mind the stairs, and the glowing puddle.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "Honey cake! I adore it. I shall hide it somewhere clever and forget where.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "How kind! This will do nicely in a brew.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Thank you, dear. Is it for me? It is. Lovely.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh. Er, thank you. I shall find a spot for it. Somewhere far.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "any",
+      "with": "grandpip",
+      "text": "Your GrandPip sounds wise. Wise people forget less, I am told.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "A dog called Biscuit? Marvellous. Does he like mushrooms?",
+      "mood": "happy",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

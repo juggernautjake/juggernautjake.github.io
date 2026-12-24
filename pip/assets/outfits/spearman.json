@@ -1,0 +1,18 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "spearman",
+  "name": "Spearman",
+  "roles": [
+    "guard",
+    "soldier",
+    "hunter"
+  ],
+  "notes": "An iron spear (the longest reach on the farm), a padded gambeson and a kettle hat.",
+  "wear": {
+    "weapon": "spear@iron",
+    "armor": "gambeson",
+    "head": "kettleHat"
+  },
+  "wave": "G3"
+}

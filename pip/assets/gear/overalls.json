@@ -1,0 +1,234 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "overalls",
+  "name": "Overalls",
+  "notes": "Bib-and-brace overalls: denim trousers with a bib, braces over the shoulders and brass buttons. Over a shirt.",
+  "slot": "legs",
+  "layer": "armor",
+  "regions": {
+    "button": {
+      "label": "Buttons",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Denim",
+      "alt": ["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],
+      "ramp": ["#7483a4","#4f6494","#484c74","#373454"],
+      "tex": "fab_twill"
+    },
+    "trim": {
+      "label": "Braces",
+      "ramp": ["#7483a4","#4f6494","#484c74","#373454"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["farmer"],
+  "covers": ["legs"],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "b": "button.1",
+    "s": "trim.2"
+  },
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (abs(i - mx) < max(1.5, tW / 4 - 0.5)) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":2,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"let":[["mx","tx0 + lean + floor(tW / 2)"],["bw","max(2, floor(tW / 4))"]]},
+        {"else":[{"else":[{"for":{"v":"j","do":[{"set":["tx0 + lean + tW - 3 - floor(j / 3)","top + j","pal.s"]}],"from":0,"lt":true,"to":"tH - 3"}}],"if":"back","then":[{"for":{"v":"j","do":[{"set":["mx - 2 + floor(j / 2)","top + j","pal.s"]},{"set":["mx + 1 - floor(j / 2)","top + j","pal.s"]}],"from":1,"lt":true,"to":"tH - 3"}}]}],"if":"front","then":[{"set":["mx - bw","top + 2","pal.b"]},{"set":["mx + bw - 1","top + 2","pal.b"]},{"set":["mx - bw","top + 1","pal.s"]},{"set":["mx + bw - 1","top + 1","pal.s"]},{"set":["mx - bw - 1","top","pal.s"]},{"set":["mx + bw","top","pal.s"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "duck": {
+      "label": "brown duck",
+      "regions": {
+        "main": {"alt":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":"fab_twill"},
+        "trim": {"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":null}
+      }
+    },
+    "faded": {
+      "label": "faded denim",
+      "regions": {
+        "main": {"alt":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"ramp":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"tex":"fab_twill"},
+        "trim": {"ramp":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"tex":null}
+      }
+    },
+    "hickory": {
+      "label": "hickory stripe",
+      "regions": {
+        "main": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_ticking"},
+        "trim": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "barn red",
+      "regions": {
+        "main": {"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":null},
+        "trim": {"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.16,
+      "region": "main",
+      "seg": "thigh",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.16,
+      "region": "main",
+      "seg": "shin",
+      "to": 0.86
+    },
+    {
+      "kind": "sweep",
+      "from": -2.2,
+      "neck": false,
+      "pad": 0.42,
+      "region": "main",
+      "to": 1.2
+    },
+    {
+      "kind": "sweep",
+      "from": 1.2,
+      "neck": false,
+      "pad": 0.46,
+      "panel": [0.4,"both"],
+      "region": "main",
+      "to": 7.6
+    },
+    {
+      "kind": "capsule",
+      "a": [1.7,7.4,3.7],
+      "b": [1.9,10.3,0.4],
+      "bone": "torso",
+      "r": [0.38,0.38],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": [-1.7,7.4,3.7],
+      "b": [-1.9,10.3,0.4],
+      "bone": "torso",
+      "r": [0.38,0.38],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": [1.9,10.3,0.4],
+      "b": [1.4,7.4,-3.4],
+      "bone": "torso",
+      "r": [0.38,0.38],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": [-1.9,10.3,0.4],
+      "b": [-1.4,7.4,-3.4],
+      "bone": "torso",
+      "r": [0.38,0.38],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "at": [1.7,7.3,4],
+      "bone": "torso",
+      "r": [0.5,0.5,0.35],
+      "region": "button"
+    },
+    {
+      "kind": "blob",
+      "at": [-1.7,7.3,4],
+      "bone": "torso",
+      "r": [0.5,0.5,0.35],
+      "region": "button"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "mom": {},
+    "skirt": {
+      "Q": "main.1",
+      "q": "main.2"
+    }
+  },
+  "repaint2d": {
+    "any": {
+      "K": "main.2",
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "cuff": "=main",
+      "patch": "=main",
+      "trousers": "=main"
+    }
+  },
+  "set": "farmhand",
+  "src": "shop",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "oldTrousers": "=main"
+    },
+    "humanoid": {
+      "huBottom": "=main",
+      "huBottomDk": "=main",
+      "huStock": "=main"
+    }
+  },
+  "value": 9,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

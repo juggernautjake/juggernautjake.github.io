@@ -1,0 +1,185 @@
+{
+  "format": "pip-sprite",
+  "v": 1,
+  "id": "sp_watering_can_2d",
+  "name": "Watering can",
+  "purpose": "Mom waters the garden with it; a garden tool for the shed",
+  "notes": "Painted green tin, a brass band and rose, a loop handle; water drips from the rose",
+  "tags": ["garden","tools","water"],
+  "style": "2d",
+  "kind": "item",
+  "size": {
+    "w": 14,
+    "h": 14
+  },
+  "anchor": {
+    "x": 7,
+    "y": 12
+  },
+  "palette": {
+    "letters": {
+      "b": "brass.1",
+      "c": "brass.2",
+      "f": "can_green.1",
+      "g": "can_green.2",
+      "o": "outline"
+    },
+    "ramps": {
+      "brass": "mat.brass",
+      "can_green": "rig.canGreen",
+      "water": "rig.water"
+    }
+  },
+  "regions": {
+    "detail": {
+      "label": "Detail",
+      "letters": "",
+      "key": "b"
+    },
+    "metal": {
+      "label": "Metal",
+      "letters": "bc",
+      "key": "c"
+    },
+    "metal2": {
+      "label": "Second metal",
+      "letters": "",
+      "key": "a"
+    },
+    "paint": {
+      "label": "Paint",
+      "letters": "fg",
+      "key": "d"
+    }
+  },
+  "layers": [
+    {
+      "id": "L2",
+      "name": "Handle",
+      "hidden": false,
+      "locked": false,
+      "opacity": 1
+    },
+    {
+      "id": "L4",
+      "name": "Selective outline",
+      "hidden": false,
+      "locked": false,
+      "opacity": 1
+    },
+    {
+      "id": "L1",
+      "name": "Body",
+      "hidden": false,
+      "locked": false,
+      "opacity": 1
+    },
+    {
+      "id": "L3",
+      "name": "Water",
+      "hidden": false,
+      "locked": false,
+      "opacity": 1
+    }
+  ],
+  "frames": [
+    {
+      "d": 120,
+      "cels": {
+        "L1": {
+          "x": 0,
+          "y": 0,
+          "rows": [
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "oo...fffff....",
+            "oco.offfff....",
+            ".ff.bfbbfc....",
+            "..ffffffgg....",
+            "..offffggg....",
+            "...offfggg....",
+            "....oooooo....",
+            ".............."
+          ]
+        },
+        "L2": {
+          "x": 0,
+          "y": 0,
+          "rows": [
+            "..............",
+            "..............",
+            "......oggfo...",
+            "......f...fo..",
+            ".....oo...o...",
+            ".....og...fo..",
+            "..........fo..",
+            "..........go..",
+            "..........o...",
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            ".............."
+          ]
+        },
+        "L3": {
+          "x": 0,
+          "y": 0,
+          "rows": [
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "..............",
+            "o.............",
+            "oo............",
+            "..............",
+            "..............",
+            "..............",
+            ".............."
+          ]
+        },
+        "L4": {
+          "x": 0,
+          "y": 0,
+          "rows": [
+            "..............",
+            ".......ooo....",
+            "..............",
+            ".....o.ooo....",
+            "...........o..",
+            "oo.....ooo....",
+            "....o.........",
+            "..............",
+            "...o..........",
+            "..........o...",
+            "..........o...",
+            "..........o...",
+            "..............",
+            ".............."
+          ]
+        }
+      }
+    }
+  ],
+  "loops": [],
+  "views": {
+    "S": 0
+  },
+  "states": {},
+  "twin": {
+    "style": "3d",
+    "of": "sp_watering_can",
+    "path": "assets/sprites/sp_watering_can.json",
+    "role": "twin"
+  },
+  "ai": [],
+  "asset": null
+}

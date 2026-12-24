@@ -1,0 +1,179 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "cb_ko_dazed",
+  "name": "Dazed (the cosy knock-out)",
+  "status": "approved",
+  "notes": ["Creator C39: a starter for the combat runtime (shared/village-combat.js); hand-written frame data."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 160,
+      "box": {
+        "iframes": true
+      },
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -4.2,
+        "face": "oof",
+        "armL": {"elbow":0,"fist":0,"hand":[3.2,-2.2,-1.2]},
+        "armR": {"elbow":0,"fist":0,"hand":[3.4,-2,-1.4]},
+        "lean": -0.34,
+        "legL": {"foot":[0.4,1.4,3.2]},
+        "legR": {"foot":[0.2,0.8,2.6]},
+        "side": 0.08
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 450,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -9.2,
+        "face": "dizzy",
+        "armL": {"elbow":0,"fist":0,"hand":[-0.4,-6.4,4]},
+        "armR": {"elbow":0,"fist":0,"hand":[-0.4,-6.4,4]},
+        "head": [0.05,0,0.14],
+        "lean": -0.12,
+        "legL": {"foot":[1.2,0,4.6]},
+        "legR": {"foot":[1,0,4]},
+        "side": 0.08
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 450,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -9.2,
+        "face": "dizzy",
+        "armL": {"elbow":0,"fist":0,"hand":[-0.4,-6.4,4]},
+        "armR": {"elbow":0,"fist":0,"hand":[-0.4,-6.4,4]},
+        "head": [0.05,0,-0.14],
+        "lean": -0.1,
+        "legL": {"foot":[1.2,0,4.6]},
+        "legR": {"foot":[1,0,4]},
+        "side": -0.08
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 450,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -9.2,
+        "face": "dizzy",
+        "armL": {"elbow":0,"fist":0,"hand":[-0.4,-6.4,4]},
+        "armR": {"elbow":0,"fist":0,"hand":[-0.4,-6.4,4]},
+        "head": [0.05,0,0.14],
+        "lean": -0.12,
+        "legL": {"foot":[1.2,0,4.6]},
+        "legR": {"foot":[1,0,4]},
+        "side": 0.08
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 300,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -4.4,
+        "face": "tired",
+        "armL": {"elbow":0.3,"fist":0,"hand":[0.4,-7.6,2.4]},
+        "armR": {"elbow":0.3,"fist":0,"hand":[0.6,-7.2,2.6]},
+        "lean": 0.24,
+        "legL": {"foot":[0.6,0,2.4]},
+        "legR": {"foot":[0.4,0,0.4]}
+      }
+    },
+    {
+      "v": [],
+      "id": "f6",
+      "notes": [],
+      "d": 200,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["ko"],
+    "role": "reaction"
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "cb_ko_dazed",
+    "name": "Dazed (the cosy knock-out)",
+    "frames": [
+      {"d":160,"box":{"iframes":true},"p":{"y":-4.2,"face":"oof","armL":{"hand":[3.2,-2.2,-1.2]},"armR":{"hand":[3.4,-2,-1.4]},"lean":-0.34,"legL":{"foot":[0.4,1.4,3.2]},"legR":{"foot":[0.2,0.8,2.6]},"side":0.08}},
+      {"d":450,"p":{"y":-9.2,"face":"dizzy","armL":{"hand":[-0.4,-6.4,4]},"armR":{"hand":[-0.4,-6.4,4]},"head":[0.05,0,0.14],"lean":-0.12,"legL":{"foot":[1.2,0,4.6]},"legR":{"foot":[1,0,4]},"side":0.08}},
+      {"d":450,"p":{"y":-9.2,"face":"dizzy","armL":{"hand":[-0.4,-6.4,4]},"armR":{"hand":[-0.4,-6.4,4]},"head":[0.05,0,-0.14],"lean":-0.1,"legL":{"foot":[1.2,0,4.6]},"legR":{"foot":[1,0,4]},"side":-0.08}},
+      {"d":450,"p":{"y":-9.2,"face":"dizzy","armL":{"hand":[-0.4,-6.4,4]},"armR":{"hand":[-0.4,-6.4,4]},"head":[0.05,0,0.14],"lean":-0.12,"legL":{"foot":[1.2,0,4.6]},"legR":{"foot":[1,0,4]},"side":0.08}},
+      {"d":300,"p":{"y":-4.4,"face":"tired","armL":{"elbow":0.3,"hand":[0.4,-7.6,2.4]},"armR":{"elbow":0.3,"hand":[0.6,-7.2,2.6]},"lean":0.24,"legL":{"foot":[0.6,0,2.4]},"legR":{"foot":[0.4,0,0.4]}}},
+      {"d":200,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["ko"],
+      "role": "reaction"
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "sit",
+      "pip": "sitGround"
+    },
+    "ms": 2010,
+    "who": "any"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "sit",
+    "pip": "sitGround"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "who": "any"
+}

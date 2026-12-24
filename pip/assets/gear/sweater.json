@@ -1,0 +1,122 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sweater",
+  "name": "Knitted sweater",
+  "notes": "A recolour of the body's own top (Pip's tunic; a villager's top; Mom's dress; GrandPip's shirt and vest), in both styles.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "sweater",
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "from": "Mom",
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "pal2d": {
+    "t": "#4a8a48",
+    "R": "#f2f0e6",
+    "T": "#6ab060"
+  },
+  "palFromLook": {
+    "t": "mainR.2",
+    "R": "trimR.1",
+    "T": "mainR.1"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "sweater": {
+      "slot": "body",
+      "pal": {
+        "t": "#4a8a48",
+        "K": "#d8d4c8",
+        "P": "#6ab060",
+        "R": "#f2f0e6",
+        "T": "#6ab060",
+        "p": "#4a8a48",
+        "u": "#3a7040"
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "t",
+      "T": "T"
+    },
+    "grandpip": {
+      "v": "t",
+      "t": "t",
+      "P": "t",
+      "T": "T",
+      "V": "T"
+    },
+    "mom": {
+      "d": "t",
+      "D": "T"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "knitGreen",
+      "burlapDk": "knitGreenDk",
+      "roll": "knitWhite"
+    }
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 1,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 4
+  },
+  "swap3d": {
+    "elder": {
+      "shirt": "burlap",
+      "vest": "burlapDk",
+      "vestPatch": "burlapDk"
+    },
+    "humanoid": {
+      "huTop": "burlap",
+      "huTopDk": "burlapDk"
+    },
+    "prairie": {
+      "dress": "burlap",
+      "dressDot": "burlapDk"
+    }
+  },
+  "value": 10,
+  "variants": ["knit colours (shared/knit-colors.js)"],
+  "wardrobe": {
+    "name": "Knitted sweater",
+    "slot": "body",
+    "art2d": "sweater",
+    "from": "Mom",
+    "rig": {
+      "swap": {
+        "burlap": "knitGreen",
+        "burlapDk": "knitGreenDk",
+        "roll": "knitWhite"
+      }
+    }
+  }
+}

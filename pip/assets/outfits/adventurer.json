@@ -1,0 +1,27 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "adventurer",
+  "name": "Adventurer",
+  "roles": [
+    "adventurer",
+    "sellsword",
+    "treasure hunter"
+  ],
+  "notes": "A nasal helm, a mail shirt over a work shirt, bracers, a belt pouch, riding boots, a hooded cloak and a kite shield.",
+  "wear": {
+    "head": "helmNasal",
+    "body": "shirt~oatmeal",
+    "armor": "mailShirt",
+    "hands": "bracers",
+    "waist": "pouch",
+    "legs": "trousers",
+    "feet": "ridingBoots",
+    "back": "cloak~brown",
+    "offhand": "kiteShield~green"
+  },
+  "skirtAlt": {
+    "legs": "skirt~russet"
+  },
+  "wave": "G2"
+}

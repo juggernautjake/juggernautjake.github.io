@@ -1,0 +1,143 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "leatherCap",
+  "name": "Leather cap",
+  "notes": "A close-fitting leather cap with ear flaps: the woodsman's and the carter's.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "tex": "fab_leather_worn"
+    },
+    "trim": {
+      "label": "Stitching",
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"]
+    }
+  },
+  "hair": "short",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["ranger","warrior"],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "t": "trim.1",
+      "L": "main.2",
+      "l": "main.1"
+    },
+    "views": {
+      "back": {
+        "x": 0,
+        "y": -2,
+        "rows": [
+          "..llllll..",
+          ".llllllll.",
+          "lllllllllL",
+          "llllllllll",
+          "LllllllllL",
+          "LllllllllL"
+        ]
+      },
+      "front": {
+        "x": 0,
+        "y": -2,
+        "rows": [
+          "..llllll..",
+          ".llllllll.",
+          "lllllllllL",
+          "tttttttttt",
+          "L........L",
+          "L........L"
+        ]
+      },
+      "side": {
+        "x": 0,
+        "y": -2,
+        "rows": [
+          "..lllll....",
+          ".lllllllll.",
+          "lllllllllL.",
+          "ttttttttt..",
+          "LL.........",
+          "LL........."
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "dark",
+      "regions": {
+        "main": {"alt":["#986d51","#7e4a2c","#673b2f","#492a2c"],"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":"fab_leather_worn"}
+      }
+    },
+    "fur": {
+      "label": "fur-trimmed",
+      "regions": {
+        "trim": {"alt":["#f7f1e3","#f4efe4","#b5a8a9","#766872"],"ramp":["#d7c6ad","#c8b49a","#988178","#655256"],"tex":"fab_sheepskin"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "shell",
+      "at": [0,0.4,-0.3],
+      "bands": [
+        {"from":-0.05,"region":"trim","to":0.08}
+      ],
+      "cut": -0.05,
+      "nape": -0.42,
+      "pad": [0.55,0.45,0.55],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": ["r[0] + 0.1",-2.6,-0.6],
+      "bone": "head",
+      "r": [0.8,2.4,2.2],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": ["-(r[0] + 0.1)",-2.6,-0.6],
+      "bone": "head",
+      "r": [0.8,2.4,2.2],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": "smithy",
+  "src": "craft",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "value": 12,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

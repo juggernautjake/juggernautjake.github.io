@@ -1,0 +1,227 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_inn_guest_3",
+  "name": "Otis Greer",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_inn",
+    "role:guest",
+    "stand-in"
+  ],
+  "body": {
+    "age": "elder",
+    "height": 1.03,
+    "build": "average",
+    "type": "masculine",
+    "skin": "skinUmber",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "round",
+    "eyes": "kind",
+    "eyeColour": "#5a7a3a",
+    "brows": "arched",
+    "nose": "long",
+    "mouth": "frown",
+    "ears": "small",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": [
+      "specs"
+    ]
+  },
+  "hair": {
+    "style": "balding",
+    "colour": "#e8e4dc",
+    "mode": null
+  },
+  "palette": {
+    "top": "sage",
+    "bottom": "walnut",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "jolly",
+        "sleepy",
+        "generous"
+      ],
+      "sliders": {
+        "kind": 0.46,
+        "bold": 0.37,
+        "funny": 0.41,
+        "busy": 0.74,
+        "tidy": 0.59,
+        "cheerful": 0.6,
+        "brave": 0.51,
+        "curious": 0.71
+      },
+      "summary": "A jolly cheese seller who naps in the chair by the fire between sales."
+    },
+    "location": "The Golden Goose Inn",
+    "home": "The Golden Goose Inn",
+    "role": "guest",
+    "purpose": "the guest at The Golden Goose Inn",
+    "interests": [
+      "birdsong",
+      "fishing"
+    ],
+    "topics": [
+      "cheese",
+      "naps",
+      "dairy farms"
+    ],
+    "speech": {
+      "style": "Rumbly and slow, chuckling between words.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Ah, that's the good rind."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Dorothea Wimble",
+        "kind": "customer",
+        "level": 2,
+        "note": "trades cheese for stew"
+      },
+      {
+        "who": "Alvin Quill",
+        "kind": "rival",
+        "level": -1,
+        "note": "his tales keep Otis from napping"
+      },
+      {
+        "who": "Lavinia Booth",
+        "kind": "stranger",
+        "level": 1,
+        "note": "likes her humming"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "08:00",
+          "to": "10:00",
+          "where": "seat_r1_chair8",
+          "doing": "a slow breakfast",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair8"
+        },
+        {
+          "from": "10:00",
+          "to": "17:00",
+          "where": "the town",
+          "doing": "seeing the sights",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "17:00",
+          "to": "21:00",
+          "where": "seat_r1_chair8",
+          "doing": "supper and stories",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair8"
+        },
+        {
+          "from": "21:00",
+          "to": "08:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "cheese",
+      "naps",
+      "warm fires",
+      "cider"
+    ],
+    "dislikes": [
+      "hurry",
+      "hard bread"
+    ],
+    "gifts": [
+      "cheese",
+      "cider"
+    ],
+    "backstory": "Came to the barn years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "he / him",
+    "years": "71",
+    "look": "a guest with silver hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "name": "Brian",
+    "labels": {
+      "description": "deep and calm",
+      "gender": "male"
+    },
+    "age": "old",
+    "accent": "plain prairie",
+    "rate": 0.92,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 0.8,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "body": "vest"
+  },
+  "gen": {
+    "building": "review-inn",
+    "slot": "guest_3",
+    "role": "guest",
+    "from": "new",
+    "made": "claude"
+  }
+}

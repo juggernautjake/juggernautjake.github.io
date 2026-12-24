@@ -1,0 +1,47 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_review-store_1",
+  "kind": "note",
+  "title": "Prices",
+  "author": "Review: a general store",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Today's prices**"
+        },
+        {
+          "t": "p",
+          "text": "Flour, a sack: 30¢"
+        },
+        {
+          "t": "p",
+          "text": "Nails, a pound: 5¢"
+        },
+        {
+          "t": "p",
+          "text": "Peppermints: two for a penny"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:review-store"
+  ],
+  "gen": {
+    "building": "review-store"
+  }
+}

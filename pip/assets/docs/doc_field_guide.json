@@ -1,0 +1,96 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_field_guide",
+  "kind": "book",
+  "title": "A Field Guide to the Birds",
+  "author": "",
+  "hand": "print",
+  "look": {
+    "binding": "cloth",
+    "color": "#437444",
+    "emblem": "leaf",
+    "size": "pocket",
+    "paper": "cream",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**BIRDS**"
+        },
+        {
+          "t": "center",
+          "text": "of the Prairies and Woodlands"
+        },
+        {
+          "t": "center",
+          "text": "with coloured plates"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "The Robin"
+        },
+        {
+          "t": "p",
+          "text": "A rusty breast and a cheerful song. Builds its nest of grass and mud; lays eggs of the famous robin's-egg blue."
+        },
+        {
+          "t": "h1",
+          "text": "The Blue Jay"
+        },
+        {
+          "t": "p",
+          "text": "Loud, bold, and handsome in blue and white. Will steal your acorns."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "The Barn Owl"
+        },
+        {
+          "t": "p",
+          "text": "A white heart of a face. Hunts at night, silent as a feather falling."
+        },
+        {
+          "t": "h1",
+          "text": "The Red-tailed Hawk"
+        },
+        {
+          "t": "p",
+          "text": "Circles high over the fields on a summer afternoon. Watch for its brick-red tail."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "The Canada Goose"
+        },
+        {
+          "t": "p",
+          "text": "Flies south in a great V, honking all the way, so nobody misses it."
+        },
+        {
+          "t": "p",
+          "text": "*Pip's note in the margin:* the goose in the storybook is braver."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

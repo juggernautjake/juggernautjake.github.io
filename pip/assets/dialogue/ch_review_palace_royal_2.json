@@ -1,0 +1,305 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_palace_royal_2",
+  "who": "ch_review_palace_royal_2",
+  "name": "Queen Rosalind Goldenbrook",
+  "made": "2026-10-07T15:05:36.185Z",
+  "by": "claude",
+  "job": "j_20261007150508_d1ab4f",
+  "style": "Crisp and amused, with a raised eyebrow in every sentence.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Up with the lark, Pip? Then you have beaten the king.",
+      "mood": "sly",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Good afternoon. Your boots tell me you have been in the garden.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening already. Come, sit, and tell me something I don't know.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ah, a visitor with bright eyes. That means a question is coming.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Bertram",
+      "when": "any",
+      "with": "",
+      "text": "Bertram thinks a decree is a very long invitation. I let him believe it.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Posy",
+      "when": "any",
+      "with": "",
+      "text": "Posy asked me why the moon follows us. I said it was shy. She did not believe me.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Cedric",
+      "when": "any",
+      "with": "",
+      "text": "Cedric counts the spoons twice. Once for the palace, once for his peace of mind.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Dilly",
+      "when": "any",
+      "with": "",
+      "text": "Dilly hears every whisper in these halls. I only ask her to tell me the true ones.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the palace",
+      "when": "any",
+      "with": "",
+      "text": "A palace is only a farmhouse with more stairs and louder echoes.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the throne room",
+      "when": "any",
+      "with": "",
+      "text": "The throne room has a draught, so I sit where the king's chair blocks it.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "ruling",
+      "when": "any",
+      "with": "",
+      "text": "Ruling is mostly listening, Pip. The talking is for after.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "riddles",
+      "when": "any",
+      "with": "",
+      "text": "Here is a riddle: what grows bigger the more you share it? Take your time.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_8"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the terrace means a day for ledgers and a pot of tea.",
+      "mood": "neutral",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Sunshine. Bertram will want a picnic, and for once I shall agree.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hmm. That sum is crooked.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Now, where did I leave my quill?",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Clever. Very clever indeed.",
+      "mood": "sly",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Someone has moved my spectacles.",
+      "mood": "cross",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well! You have outwitted me, and I am delighted.",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Is that so? Say it again, slowly.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Dear me, that stings a little. But thank you for telling me.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Go on, then. Mind the third stair, it squeaks.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Sleep well, Pip. The riddles will keep till morning.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Honey cake, and still warm. You have found my one weakness.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "That will do nicely. A thoughtful choice.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hm. Not what I would have picked, but the thought counts.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "I shall be polite, and you shall be forgiven. Barely.",
+      "mood": "sly",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "pip",
+      "when": "any",
+      "with": "pip",
+      "text": "Bertram says you are a splendid lad. He also says that about pudding.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Your Mom sent a loaf last spring. Best bread in the kingdom, and I have told no one.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

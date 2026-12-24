@@ -1,0 +1,279 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_sheriff_deputy_2",
+  "name": "Ned Kettleby",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_sheriff",
+    "role:deputy"
+  ],
+  "body": {
+    "age": "teen",
+    "height": 0.97,
+    "build": "slim",
+    "type": "masculine",
+    "skin": "skinOlive",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "sleepy",
+    "eyeColour": "#5a7a3a",
+    "brows": "soft",
+    "nose": "round",
+    "mouth": "grin",
+    "ears": "pointy",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "long",
+    "colour": "#d8a858",
+    "mode": null
+  },
+  "palette": {
+    "top": "russet",
+    "bottom": "moss",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "earnest",
+        "eager",
+        "clumsy",
+        "kind-hearted"
+      ],
+      "sliders": {
+        "kind": 0.72,
+        "bold": 0.54,
+        "funny": 0.6,
+        "busy": 0.5,
+        "tidy": 0.42,
+        "cheerful": 0.6,
+        "brave": 0.7,
+        "curious": 0.61
+      },
+      "summary": "A keen young deputy who lives with his family in town and takes every small duty very seriously, even the mop."
+    },
+    "location": "The Sheriff's Office",
+    "home": "a cottage down the road",
+    "role": "deputy",
+    "purpose": "the deputy at The Sheriff's Office",
+    "interests": [
+      "quilting",
+      "pie"
+    ],
+    "topics": [
+      "his rounds",
+      "polishing the cell bars",
+      "his mother's baking",
+      "one day being sheriff"
+    ],
+    "speech": {
+      "style": "Quick and a little breathless, with lots of 'sir' and 'ma'am', and a habit of explaining his duties aloud.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Duty first, then biscuits."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Sheriff Hollis Barlow",
+        "kind": "mentor",
+        "level": 4,
+        "note": "he hangs on every slow word the Sheriff says"
+      },
+      {
+        "who": "Deputy Maud Tilbury",
+        "kind": "mentor",
+        "level": 3,
+        "note": "she corrects his ledger sums, kindly but firmly"
+      },
+      {
+        "who": "Clem Dobbs",
+        "kind": "friend",
+        "level": 3,
+        "note": "he sneaks Clem a second look at the pie recipes"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "09:00",
+          "to": "11:00",
+          "where": "the town",
+          "doing": "up late after the night watch",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "11:00",
+          "to": "12:00",
+          "where": "lobby",
+          "doing": "breakfast",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "12:00",
+          "to": "14:00",
+          "where": "guard_r4",
+          "doing": "standing watch by the cells",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "14:00",
+          "to": "15:00",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "15:00",
+          "to": "18:00",
+          "where": "guard_r4",
+          "doing": "standing watch",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "18:00",
+          "to": "19:00",
+          "where": "lobby",
+          "doing": "supper",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "19:00",
+          "to": "21:00",
+          "where": "guard_r2",
+          "doing": "the evening round",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "21:00",
+          "to": "23:30",
+          "where": "guard_r4",
+          "doing": "the night watch",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "23:30",
+          "to": "09:00",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "ginger biscuits",
+      "shiny tin stars",
+      "peppermint sticks",
+      "tall tales"
+    ],
+    "dislikes": [
+      "muddy boots on the floor",
+      "being called 'young Ned'"
+    ],
+    "gifts": [
+      "ginger biscuits",
+      "tin star polish"
+    ],
+    "backstory": "Came to the mill years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Ned",
+    "pronouns": "he / him",
+    "years": "15",
+    "look": "a deputy with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "name": "Will",
+    "labels": {
+      "description": "friendly and relaxed",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "kettleHat",
+    "body": "shirt",
+    "armor": "gambeson~blue",
+    "waist": "tabard",
+    "legs": "breeches",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "review-sheriff",
+    "slot": "deputy_2",
+    "role": "deputy",
+    "from": "new",
+    "made": "claude"
+  }
+}

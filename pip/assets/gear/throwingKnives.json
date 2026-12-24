@@ -1,0 +1,211 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "throwingKnives",
+  "name": "Throwing knives",
+  "notes": "Balanced little knives, thrown point first. They stick where they land.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "ammo": "self",
+  "band": "B2",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["throw"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 4.8
+  },
+  "held2d": {
+    "at": "t < -2.29 || t > 5.24 ? null : t >= 0.62 && t <= 3.74 && ak <= (t < 1.94 ? 0.7 : max(0, (3.74 - t) / 2)) + 0.05 ? (ak > 0.48 ? pal.e : kk < 0 ? pal.m : pal.M) : t >= -1.09 && t <= 0.62 && ak <= 0.5 ? (round(t) % 2 ? pal.G : pal.g) : null",
+    "len": 6,
+    "fore": true,
+    "pal": {
+      "m": "#e4e8f0",
+      "M": "#aab2c4",
+      "D": "#6e768e",
+      "g": "#8a5a3c",
+      "G": "#6a4028",
+      "e": "#f2f4f8"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "throwingKnives"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","leather"],
+  "material": "steel",
+  "materials": ["steel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "ranged": {
+    "kind": "thrown",
+    "draw": 0.45,
+    "range": 120,
+    "speed": 240,
+    "spread": 12,
+    "stack": 8
+  },
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#e4e8f0","#aab2c4","#6e768e","#454a60"],
+      "alt": ["#c4ccdc","#8a94aa","#5a6078","#3a3e52"],
+      "tex": "met_hammered"
+    },
+    "grip": {
+      "label": "Grip",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.08,
+    "damage": 3,
+    "luck": 0,
+    "magic": 0,
+    "reach": 4,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 14,
+    "warmth": 0
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 40,
+  "variants": ["worn","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "throwingKnives",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "for": {
+          "v": "i",
+          "from": 0,
+          "to": 4,
+          "do": [
+            {
+              "let": [
+                ["kb","i / 4"],
+                ["dd","0.8 + 4 * kb"],
+                ["wdt","0.55 * (kb < 0.8 ? 1 - 0.12 * kb : (1 - kb) * 4.4) + 0.12"]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(grip, mulS(axis, dd))",
+                "r": "[wdt, 0.8, 0.42]",
+                "M": "M",
+                "mat": "=abs(u[0]) > 0.72 ? \"edge\" : tone(TX[\"metal\"], i * 2, u[0] * 4, \"metal\")",
+                "g": "=g",
+                "o": {
+                  "hi": 0.58
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 0.8))",
+          "b": "add(grip, mulS(axis, 4.2))",
+          "ra": 0.4,
+          "rb": 0.22,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -1.4))",
+          "b": "add(grip, mulS(axis, 0.8))",
+          "ra": 0.4,
+          "rb": 0.4,
+          "mat": "=tone(TX[\"grip\"], ang * 2, t * 5.28, \"grip\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 5.2))"
+        }
+      }
+    ]
+  }
+}

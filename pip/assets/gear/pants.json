@@ -1,0 +1,111 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "pants",
+  "name": "Knitted pants",
+  "notes": "A recolour of the body's own legs (trousers; on a skirt, the stockings).",
+  "slot": "legs",
+  "layer": "legs",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "knitPants",
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "from": "Mom",
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "pal2d": {
+    "L": "#9a6ac8",
+    "l": "#73489e"
+  },
+  "palFromLook": {
+    "L": "mainR.1",
+    "l": "mainR.2"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "knitPants": {
+      "slot": "legs",
+      "pal": {
+        "L": "#9a6ac8",
+        "l": "#73489e"
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "L",
+      "l": "l"
+    },
+    "grandpip": {
+      "L": "L",
+      "l": "l"
+    },
+    "mom": {},
+    "skirt": {
+      "Q": "L",
+      "q": "l"
+    }
+  },
+  "rig": {
+    "swap": {
+      "cuff": "knitWhite",
+      "patch": "knitPurple",
+      "trousers": "knitPurple"
+    }
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "swap3d": {
+    "elder": {
+      "oldTrousers": "trousers"
+    },
+    "humanoid": {
+      "huBottom": "trousers",
+      "huBottomDk": "cuff",
+      "huStock": "trousers"
+    },
+    "prairie": {
+      "stocking": "trousers"
+    }
+  },
+  "value": 8,
+  "variants": ["knit colours (shared/knit-colors.js)"],
+  "wardrobe": {
+    "name": "Knitted pants",
+    "slot": "legs",
+    "art2d": "knitPants",
+    "from": "Mom",
+    "rig": {
+      "swap": {
+        "cuff": "knitWhite",
+        "patch": "knitPurple",
+        "trousers": "knitPurple"
+      }
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_store_child_1",
+  "name": "Tilly Pennywhistle",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_store",
+    "role:child",
+    "stand-in"
+  ],
+  "body": {
+    "age": "child",
+    "height": 0.9,
+    "build": "average",
+    "type": "feminine",
+    "skin": "skinFair"
+  },
+  "face": {
+    "head": "round",
+    "eyes": "big",
+    "eyeColour": "#4a7aa8",
+    "brows": "soft",
+    "nose": "button",
+    "mouth": "grin",
+    "freckles": 0.75,
+    "blush": true
+  },
+  "hair": {
+    "style": "pigtails",
+    "colour": "#c8742c"
+  },
+  "palette": {
+    "top": "oatmeal",
+    "under": "tunic",
+    "bottom": "moss",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "earnest",
+        "chatty",
+        "helpful"
+      ],
+      "sliders": {
+        "kind": 0.65,
+        "bold": 0.6,
+        "funny": 0.43,
+        "busy": 0.41,
+        "tidy": 0.66,
+        "cheerful": 0.6,
+        "brave": 0.57,
+        "curious": 0.8
+      },
+      "summary": "The shopkeeper's nine-year-old who sweeps the shop floor with great seriousness."
+    },
+    "location": "Pennywhistle's General Store",
+    "home": "a cottage down the road",
+    "role": "child",
+    "purpose": "the child at Pennywhistle's General Store",
+    "interests": [
+      "fishing",
+      "birdsong"
+    ],
+    "topics": [
+      "sweeping",
+      "Mama's shop",
+      "penny sweets"
+    ],
+    "speech": {
+      "style": "Quick and eager, with big important words she's not sure of.",
+      "dialect": "light country",
+      "catchphrases": [
+        "I'm nearly finished, honest!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Marigold Pennywhistle",
+        "kind": "family",
+        "level": 5,
+        "note": "her Mama, she copies everything she does"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "act": "sit",
+          "doing": "lessons",
+          "seat": "seat_r1_school_desk3",
+          "where": "seat_r1_school_desk3",
+          "with": "",
+          "bld": "review-school",
+          "bldName": "Prairie Schoolhouse"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "act": "sit",
+          "doing": "dinner from a lunch pail",
+          "seat": "seat_r1_school_desk3",
+          "where": "seat_r1_school_desk3",
+          "with": "",
+          "bld": "review-school",
+          "bldName": "Prairie Schoolhouse"
+        },
+        {
+          "from": "13:00",
+          "to": "15:30",
+          "act": "sit",
+          "doing": "lessons",
+          "seat": "seat_r1_school_desk3",
+          "where": "seat_r1_school_desk3",
+          "with": "",
+          "bld": "review-school",
+          "bldName": "Prairie Schoolhouse"
+        },
+        {
+          "from": "15:30",
+          "to": "08:00",
+          "act": "",
+          "doing": "home for chores and supper",
+          "where": "the town",
+          "with": "",
+          "bld": null
+        }
+      ]
+    },
+    "likes": [
+      "peppermint sticks",
+      "buttons",
+      "wildflowers",
+      "marbles"
+    ],
+    "dislikes": [
+      "cobwebs",
+      "being told to hurry"
+    ],
+    "gifts": [
+      "marbles",
+      "buttons"
+    ],
+    "backstory": "Came to the inn years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Tilly",
+    "pronouns": "she / her",
+    "years": "11",
+    "look": "a child with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "XB0fDUnXU5powFXDhCwa",
+    "name": "Charlotte",
+    "labels": {
+      "description": "soft and a little smoky",
+      "gender": "female"
+    },
+    "age": "child",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1.4,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-store",
+    "slot": "child_1",
+    "role": "child",
+    "from": "ch_sample_child",
+    "made": "claude",
+    "places": [
+      "review-store",
+      "review-school",
+      "review-cottage"
+    ]
+  }
+}

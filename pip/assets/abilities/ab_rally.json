@@ -1,0 +1,55 @@
+{
+  "format": "pip-ability",
+  "v": 1,
+  "id": "ab_rally",
+  "name": "Rally",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "skill",
+  "slot": "special",
+  "cast": {
+    "act": "wk_play_lute",
+    "channel": 2600,
+    "interruptible": true,
+    "move": "none",
+    "time": 0
+  },
+  "cooldown": 20,
+  "cost": {
+    "stamina": 10
+  },
+  "desc": "A lively tune: everyone near feels a spring in their step.",
+  "effects": [
+    {
+      "kind": "buff",
+      "mult": 1.1,
+      "s": 20,
+      "stat": "speed",
+      "who": "allies"
+    },
+    {
+      "kind": "buff",
+      "mult": 1.25,
+      "s": 20,
+      "stat": "staminaRegen",
+      "who": "allies"
+    }
+  ],
+  "group": "song",
+  "icon": "lute",
+  "legacy": null,
+  "projectile": null,
+  "range": 0,
+  "requires": {
+    "item": "instrument"
+  },
+  "sfx": {},
+  "shape": {
+    "kind": "circle",
+    "r": 70
+  },
+  "targeting": "area",
+  "vfx": {
+    "cast": "notes"
+  },
+  "words": ["Here's a tune for you!","Step lively, now!"]
+}

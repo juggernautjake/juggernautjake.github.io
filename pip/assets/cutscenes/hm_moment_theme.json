@@ -1,0 +1,55 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_theme",
+  "name": "The theme (music box) (hand-made)",
+  "about": "The theme hummed on the music box. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"now and then, when nothing else is playing","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"theme\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":20,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:theme","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "now and then, when nothing else is playing"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:theme",
+    "tune": {}
+  }
+}

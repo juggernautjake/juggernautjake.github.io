@@ -1,0 +1,155 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "backScabbard",
+  "name": "Back scabbard",
+  "notes": "A long leather scabbard worn across the back, the hilt over his shoulder: where a big sword rides.",
+  "slot": "back",
+  "layer": "back",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["leather"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {
+          "for": {
+            "v": "i",
+            "from": 0,
+            "to": "tH + 2",
+            "lt": true,
+            "do": [
+              {
+                "set": [
+                  "tx0 + lean + tW - 1 - floor(i * (tW - 1) / (tH + 2))",
+                  "top - 1 + i",
+                  "i === 0 || i === tH + 1 ? pc(rg.trim, 0, 0, 1) : pc(rg.main, 0, i, 1)"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {
+          "for": {
+            "v": "i",
+            "from": 0,
+            "to": "tH - 2",
+            "lt": true,
+            "do": [
+              {
+                "set": [
+                  "tx0 + lean + tW - 2 - floor(i * (tW - 3) / (tH - 2))",
+                  "top + i",
+                  "pc(rg.main, 0, i, 2)"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "set": ["tx0 + lean + tW - 1","top - 2","pc(rg.trim,0,0,0)"]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black leather",
+      "regions": {
+        "main": {
+          "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+          "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+          "tex": "lth_wrap"
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [3.6,11.2,-3.9],
+      "b": [-3.8,-1.4,-3.9],
+      "r": [0.95,0.75],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [3.6,11.2,-3.9],
+      "r": [1.15,0.7,1.15],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [-3.8,-1.4,-3.9],
+      "r": [0.85,0.6,0.85],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [3.6,9.4,2.4],
+      "b": [-3.6,2.4,3],
+      "r": [0.4,0.4],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "trim": {
+      "label": "Chape and throat",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 8,
+  "variants": ["colour presets","worn"],
+  "wave": "G4"
+}

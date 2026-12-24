@@ -1,0 +1,259 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "strawHat",
+  "name": "Straw hat",
+  "notes": "A wide-brimmed woven straw hat with a ribbon band, like GrandPip's. Shade for the fields.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "band": {
+      "label": "Band",
+      "ramp": ["#a45f55","#8e3a32","#713033","#4f242e"]
+    },
+    "main": {
+      "label": "Straw",
+      "alt": ["#e3cc9e","#d8bc84","#a28669","#6b554d"],
+      "ramp": ["#eacf90","#e2c070","#a9895c","#6f5746"],
+      "tex": "fab_straw"
+    }
+  },
+  "hair": "tucked",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["farmer"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "M": "main.2",
+      "b": "band.1",
+      "m": "main.1",
+      "u": "main.3"
+    },
+    "views": {
+      "back": {
+        "x": -3,
+        "y": -4,
+        "rows": [
+          "......mmmm......",
+          ".....mmmmmm.....",
+          "....mmmmmmmm....",
+          "....bbbbbbbb....",
+          ".mmmmmmmmmmmmmm.",
+          "mMmmmmmmmmmmmmMm",
+          ".u.uuuuuuuuuu.u."
+        ]
+      },
+      "front": {
+        "x": -3,
+        "y": -4,
+        "rows": [
+          "......mmmm......",
+          ".....mmmmmm.....",
+          "....mmmmmmmm....",
+          "....bbbbbbbb....",
+          ".mmmmmmmmmmmmmm.",
+          "mMmmmmmmmmmmmmMm",
+          ".u.uuuuuuuuuu.u."
+        ]
+      },
+      "side": {
+        "x": -2,
+        "y": -4,
+        "rows": [
+          "......mmmm.....",
+          ".....mmmmmm....",
+          "....mmmmmmmm...",
+          "....bbbbbbbb...",
+          ".mmmmmmmmmmmmm.",
+          "mMmmmmmmmmmmmMm",
+          ".u.uuuuuuuuu.u."
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "blue ribbon",
+      "regions": {
+        "band": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null}
+      }
+    },
+    "dark": {
+      "label": "dark straw",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#d7b176","#c99a52","#987048","#65483a"],"tex":"fab_straw"}
+      }
+    },
+    "sun": {
+      "label": "Sunday white",
+      "regions": {
+        "band": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null},
+        "main": {"alt":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"ramp":["#f7f1e3","#f4efe4","#b5a8a9","#766872"],"tex":"fab_straw"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",0],
+          ["R0","r[0] + 4.0"],
+          ["Y0","r[1] * 0.44"],
+          ["R1","r[0] + 4.2"],
+          ["Y1","r[1] * 0.44 + 0.6"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (-(ca > 0 ? ca * ca : 0) * 0.9 + (ca < 0 ? -ca * 0.3 : 0))"],["z2","0"]]},{"splat":{"g":"neck","mat":"=tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.45},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",1],
+          ["R0","r[0] + 4.2"],
+          ["Y0","r[1] * 0.44 + 0.6"],
+          ["R1","r[0] * 0.9 + 0.6"],
+          ["Y1","r[1] * 0.52"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + ((-(ca > 0 ? ca * ca : 0) * 0.9 + (ca < 0 ? -ca * 0.3 : 0)) * (1 - tt))"],["z2","0"]]},{"splat":{"g":"neck","mat":"=tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.45},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",2],
+          ["R0","r[0] * 0.9 + 0.6"],
+          ["Y0","r[1] * 0.52"],
+          ["R1","r[0] * 0.86 + 0.6"],
+          ["Y1","r[1] + 2.0"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=tt < 0.35 ? 'band' : tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.45},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",3],
+          ["R0","r[0] * 0.86 + 0.6"],
+          ["Y0","r[1] + 2.0"],
+          ["R1","r[0] * 0.6"],
+          ["Y1","r[1] + 2.4"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.45},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",4],
+          ["R0","r[0] * 0.6"],
+          ["Y0","r[1] + 2.4"],
+          ["R1","0"],
+          ["Y1","r[1] + 2.5"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.45},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": "farmhand",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 1,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 4,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

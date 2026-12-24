@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-tower_2",
+  "kind": "note",
+  "title": "Please Do Not Lick",
+  "author": "A mushroom wizard's tower",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "The purple mushrooms."
+        },
+        {
+          "t": "p",
+          "text": "Or the green ones."
+        },
+        {
+          "t": "p",
+          "text": "Ask first about the spotty ones."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-tower"
+  ],
+  "gen": {
+    "building": "c29-tower"
+  }
+}

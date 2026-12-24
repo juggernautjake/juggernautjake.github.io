@@ -1,0 +1,112 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_target_gate",
+ "name": "Target-hit gate",
+ "about": "Two archery targets, hit within five seconds of each other (each stays 'hit' for 5 s: AND), lift the portcullis for good.",
+ "difficulty": 3,
+ "size": {
+  "w": 130,
+  "d": 80
+ },
+ "tags": [
+  "target",
+  "arrow",
+  "and",
+  "gate"
+ ],
+ "resets": "by itself: a target pops back after 5 s",
+ "hint": {
+  "text": "Two targets, one gate. Hit both before the first one stops wobbling (about five seconds).",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "t1",
+   "a": "mc_target_archery",
+   "dx": -44,
+   "dy": -8
+  },
+  {
+   "key": "t2",
+   "a": "mc_target_archery",
+   "dx": 44,
+   "dy": -8
+  },
+  {
+   "key": "and",
+   "a": "editor:logic",
+   "dx": 0,
+   "dy": 20,
+   "logic": {
+    "op": "and"
+   }
+  },
+  {
+   "key": "gate",
+   "a": "mc_portcullis",
+   "dx": 0,
+   "dy": -34,
+   "label": "the portcullis"
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -70,
+   "dy": -34,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "t1",
+   "to": "and"
+  },
+  {
+   "from": "t2",
+   "to": "and"
+  },
+  {
+   "from": "and",
+   "when": "on",
+   "to": "gate",
+   "do": "open"
+  }
+ ],
+ "solve": [
+  {
+   "shot": "t1"
+  },
+  {
+   "wait": 2
+  },
+  {
+   "shot": "t2"
+  },
+  {
+   "expect": {
+    "gate": "open"
+   }
+  }
+ ],
+ "fails": [
+  [
+   {
+    "shot": "t1"
+   },
+   {
+    "wait": 6
+   },
+   {
+    "shot": "t2"
+   },
+   {
+    "expect": {
+     "gate": "open"
+    }
+   }
+  ]
+ ]
+}

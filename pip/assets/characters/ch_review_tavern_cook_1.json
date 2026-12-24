@@ -1,0 +1,247 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_tavern_cook_1",
+  "name": "Hester Plum",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_tavern",
+    "role:cook"
+  ],
+  "body": {
+    "age": "elder",
+    "height": 0.9,
+    "build": "round",
+    "type": "feminine",
+    "skin": "skinDeep"
+  },
+  "face": {
+    "head": "round",
+    "eyes": "tired",
+    "eyeColour": "#3a2a1a",
+    "brows": "soft",
+    "nose": "round",
+    "mouth": "smile",
+    "mole": true
+  },
+  "hair": {
+    "style": "braid",
+    "colour": "#e8e4dc"
+  },
+  "palette": {
+    "top": "sage",
+    "sleeves": "long",
+    "under": "shift",
+    "bottom": "slate",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "bossy",
+        "generous",
+        "proud",
+        "sharp-eyed"
+      ],
+      "sliders": {
+        "kind": 0.52,
+        "bold": 0.58,
+        "funny": 0.65,
+        "busy": 0.61,
+        "tidy": 0.68,
+        "cheerful": 0.6,
+        "brave": 0.52,
+        "curious": 0.68
+      },
+      "summary": "A stern-but-fond cook who rules the kitchen with a wooden spoon and a pinch of salt."
+    },
+    "location": "The Rusty Tankard",
+    "home": "a cottage down the road",
+    "role": "cook",
+    "purpose": "the cook at The Rusty Tankard",
+    "interests": [
+      "pie",
+      "birdsong"
+    ],
+    "topics": [
+      "her stew",
+      "the pie crust",
+      "Lena's running",
+      "the larder"
+    ],
+    "speech": {
+      "style": "Brisk and bossy, with sudden soft spots.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Not in my kitchen, you don't."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Gideon Marlow",
+        "kind": "friend",
+        "level": 3,
+        "note": "she bosses him and he likes it"
+      },
+      {
+        "who": "Lena Birch",
+        "kind": "mentor",
+        "level": 3,
+        "note": "she is stern but proud of her"
+      },
+      {
+        "who": "Cyrus Pell",
+        "kind": "customer",
+        "level": 2,
+        "note": "he praises her pie, so she saves him a slice"
+      },
+      {
+        "who": "Nora Fitch",
+        "kind": "customer",
+        "level": 3,
+        "note": "she sends over extra crust"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "up early",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "08:00",
+          "to": "13:30",
+          "where": "work",
+          "doing": "stirring the stew",
+          "with": "",
+          "act": "",
+          "acts": [
+            "stir",
+            "taste",
+            "stir",
+            "wash"
+          ],
+          "at": "r3_st_cookstove5"
+        },
+        {
+          "from": "13:30",
+          "to": "14:30",
+          "where": "kitchen",
+          "doing": "dinner, feet up",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "14:30",
+          "to": "21:00",
+          "where": "work",
+          "doing": "baking pies for the evening",
+          "with": "",
+          "act": "",
+          "acts": [
+            "stir",
+            "taste",
+            "stir",
+            "wash"
+          ],
+          "at": "r3_st_cookstove5"
+        },
+        {
+          "from": "21:00",
+          "to": "06:00",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "fresh herbs",
+      "butter",
+      "brown eggs",
+      "tidy shelves"
+    ],
+    "dislikes": [
+      "muddy boots",
+      "stirring too fast",
+      "peeking pots"
+    ],
+    "gifts": [
+      "brown eggs",
+      "a sprig of sage"
+    ],
+    "backstory": "Came to the creek years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Mother Plum",
+    "pronouns": "she / her",
+    "years": "62",
+    "look": "a cook with silver hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "XB0fDUnXU5powFXDhCwa",
+    "name": "Charlotte",
+    "labels": {
+      "description": "soft and a little smoky",
+      "gender": "female"
+    },
+    "age": "old",
+    "accent": "plain prairie",
+    "rate": 0.92,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 0.8,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "kerchief~plain",
+    "body": "blouse~cream",
+    "waist": "apron",
+    "legs": "skirt~grey",
+    "feet": "clogs~pale"
+  },
+  "gen": {
+    "building": "review-tavern",
+    "slot": "cook_1",
+    "role": "cook",
+    "from": "ch_sample_elder",
+    "made": "claude"
+  }
+}

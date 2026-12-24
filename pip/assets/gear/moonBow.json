@@ -1,0 +1,447 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "moonBow",
+  "name": "Moonsteel bow",
+  "notes": "A bow of Moonsteel whose string glows faintly at night: from the storybook, past Highmere.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": ["aimedShot"],
+  "ai": [],
+  "ammo": "arrow",
+  "band": "B4",
+  "bow2d": {
+    "kind": "bow",
+    "w": "#b8cce8",
+    "d": "#7e96c0",
+    "s": "#f0f6ff",
+    "m": "#b8cce8",
+    "h": 7
+  },
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "fns": {
+    "stave": {
+      "do": [
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": {
+                  "t0": "(j - 6) / 6"
+                }
+              },
+              {
+                "let": {
+                  "t1": "(j - 5) / 6"
+                }
+              },
+              {
+                "capsule": {
+                  "a": "add(add(grip, mulS(up, t0 * 9.6)), mulS(back, (1 - t0 * t0) * -0.8 + t0 * t0 * (0.6 + bend * 2.8) - 0.6 * pow(abs(t0), 6)))",
+                  "b": "add(add(grip, mulS(up, t1 * 9.6)), mulS(back, (1 - t1 * t1) * -0.8 + t1 * t1 * (0.6 + bend * 2.8) - 0.6 * pow(abs(t1), 6)))",
+                  "front": [0,0,1],
+                  "g": "=g",
+                  "mat": "=j === 5 || j === 6 ? 'grip' : 'wood'",
+                  "o": {
+                    "dbias": 1.2,
+                    "hi": 0.45
+                  },
+                  "ra": "j === 5 || j === 6 ? 0.85 : 0.62",
+                  "rb": 0.6
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": 12
+          }
+        },
+        {
+          "return": {
+            "bot": "add(add(grip, mulS(up, -9.6)), mulS(back, 0.6 + bend * 2.8 - 0.6))",
+            "top": "add(add(grip, mulS(up, 9.6)), mulS(back, 0.6 + bend * 2.8 - 0.6))"
+          }
+        }
+      ]
+    },
+    "arrow": {
+      "do": [
+        {
+          "let": {
+            "tip": "add(tail, mulS(dir, alen))"
+          }
+        },
+        {
+          "capsule": {
+            "a": "tail",
+            "b": "tip",
+            "front": [0,0,1],
+            "g": "=g",
+            "mat": "cane",
+            "o": {
+              "dbias": 1.4
+            },
+            "ra": 0.26,
+            "rb": 0.26
+          }
+        },
+        {
+          "blob": {
+            "M": "I3",
+            "c": "tip",
+            "g": "=g",
+            "mat": "metal",
+            "o": {
+              "dbias": 1.4
+            },
+            "r": [0.5,0.5,0.5]
+          }
+        },
+        {
+          "let": {
+            "side": "norm(cross(dir, [0, 1, 0.001]))"
+          }
+        },
+        {
+          "each": {
+            "v": "kq",
+            "do": [
+              {
+                "capsule": {
+                  "a": "add(tail, mulS(dir, 0.6))",
+                  "b": "add(add(tail, mulS(dir, -0.6)), mulS(side, kq * 0.9))",
+                  "front": [0,0,1],
+                  "g": "=g",
+                  "mat": "kerchief",
+                  "o": {
+                    "dbias": 1.4
+                  },
+                  "ra": 0.3,
+                  "rb": 0.2
+                }
+              }
+            ],
+            "in": "[-1, 1]"
+          }
+        }
+      ]
+    }
+  },
+  "gate": "highmere",
+  "hair": "shown",
+  "held": {
+    "attacks": ["shoot"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "held2d": {
+    "angle": 90,
+    "at": "t < -7 || t > 7 ? null : abs(kk - (1 - (t / 7) * (t / 7)) * 2.2) < 0.6 ? pal.w : abs(kk + 0.4) < 0.35 ? pal.s : null",
+    "len": 14,
+    "pal": {
+      "w": "#b8cce8",
+      "s": "#f0f6ff"
+    }
+  },
+  "heldProp": "moonBowCarry",
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "held2d": "moonBow",
+            "hand": "hL"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","leather"],
+  "material": "moonsteel",
+  "materials": ["moonsteel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "props3d": {
+    "moonBowAim": [
+      {
+        "let": {
+          "Ls": "sk.sides.L"
+        }
+      },
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "grip": "add(Ls.wr, mulS(norm(sub(Ls.wr, Ls.el)), 1.0))"
+        }
+      },
+      {
+        "let": {
+          "fwd": "norm(sub(grip, Rs.wr))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [0, 1, 0]))"
+        }
+      },
+      {
+        "let": {
+          "bk": "mulS(fwd, -1)"
+        }
+      },
+      {
+        "let": {
+          "dr": "pr.draw ?? 0"
+        }
+      },
+      {
+        "args": {
+          "back": "bk",
+          "bend": "dr",
+          "g": "'gear'",
+          "grip": "grip",
+          "up": "up"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "let": {
+          "nock": "dr > 0.02 ? add(Rs.wr, mulS(fwd, 0.6)) : mulS(add(sv.top, sv.bot), 0.5)"
+        }
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "nock",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      },
+      {
+        "capsule": {
+          "a": "nock",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      },
+      {
+        "if": "dr > 0.02",
+        "then": [
+          {
+            "args": {
+              "alen": "max(9, len(sub(grip, nock)) + 3)",
+              "dir": "fwd",
+              "g": "'gear'",
+              "tail": "nock"
+            },
+            "call": "arrow"
+          }
+        ]
+      }
+    ],
+    "moonBowBack": [
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "cc": "add(T.o, mv(T.M, [0.4 * kx, 5.2 * ky, -4.4 * kz]))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [-0.55, 1, -0.1]))"
+        }
+      },
+      {
+        "args": {
+          "back": "norm(mv(T.M, [0, 0, -1]))",
+          "bend": 0,
+          "g": "'torso'",
+          "grip": "cc",
+          "up": "up"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "torso",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      }
+    ],
+    "moonBowCarry": [
+      {
+        "let": {
+          "hs": "depth(sk.sides.L.wr) >= depth(sk.sides.R.wr) ? 'L' : 'R'"
+        }
+      },
+      {
+        "let": {
+          "Sd": "sk.sides[hs]"
+        }
+      },
+      {
+        "let": {
+          "kq": "hs === 'L' ? 1 : -1"
+        }
+      },
+      {
+        "let": {
+          "grip": "add(Sd.wr, [0, 0.3, 0.5])"
+        }
+      },
+      {
+        "args": {
+          "back": "[0, 0, -1]",
+          "bend": 0,
+          "g": "'gear'",
+          "grip": "grip",
+          "up": "norm([0.12 * kq, 1, 0.3])"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      }
+    ],
+    "moonBowLow": [
+      {
+        "let": {
+          "grip": "add(sk.sides.L.wr, [0, 0.4, 0.4])"
+        }
+      },
+      {
+        "args": {
+          "back": "[0, 0, -1]",
+          "bend": 0,
+          "g": "'gear'",
+          "grip": "grip",
+          "up": "norm([0.15, 1, 0.35])"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      }
+    ]
+  },
+  "ranged": {
+    "kind": "bow",
+    "draw": 1.1,
+    "range": 220,
+    "speed": 260,
+    "spread": 10
+  },
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+      "alt": ["#dce8fa","#a0b6da","#6a80aa","#42547e"],
+      "tex": "met_moonsteel"
+    },
+    "string": {
+      "label": "String",
+      "ramp": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+      "alt": ["#dce8fa","#a0b6da","#6a80aa","#42547e"],
+      "tex": "met_moonsteel"
+    },
+    "grip": {
+      "label": "Grip",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "story",
+  "stats": {
+    "armor": 0,
+    "crit": 0.1,
+    "damage": 7,
+    "luck": 0,
+    "magic": 0,
+    "reach": 9,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 1,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 20,
+    "warmth": 0
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 450,
+  "variants": ["worn","golden"],
+  "wave": "G3"
+}

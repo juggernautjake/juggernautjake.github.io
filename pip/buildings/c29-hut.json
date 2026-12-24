@@ -1,0 +1,125 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "c29-hut",
+  "name": "The Little Shack by the Brook",
+  "kind": "house",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T11:35:38.511Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 112
+  },
+  "exterior": {
+    "type": "hut",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [112,0],
+      [112,96],
+      [0,96]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 112,
+      "D": 96,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_earth_packed","p":{},"pal":{}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[112,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_log_hewn","z1":null}]}}},
+        {"id":"wFront","a":[0,96],"b":[112,96],"role":"front","faces":{"n":{"bands":[{"mat":"wl_log_hewn","z1":null}]}}},
+        {"id":"wLeft","b":[0,96],"t":8,"faces":{"e":{"bands":[{"mat":"wl_log_hewn","z1":null}]}}},
+        {"id":"wRight","a":[112,0],"b":[112,96],"t":8,"faces":{"w":{"bands":[{"mat":"wl_log_hewn","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"frontDoor","label":"the front door","w":32,"u":24,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":36,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"one room (sleep, cook and sit)","kind":"one_room","area":{"rects":[[0,0,112,96]]},"acoustics":{"muffle":1,"space":"room","wet":0.04},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true,"sleep":[{"bed":"r1_bed_single2","who":"role:hermit#1"}]}
+      ],
+      "objects": [
+        {"id":"r1_st_cookstove1","a":"st_cookstove","x":98,"y":48,"rot":"W","effects":{"smoke":{"rate":0.6}},"light":{"rule":"dusk"},"tags":["def:hearth_or_stove","gen:c29-hut","room:r1"]},
+        {"id":"r1_bed_single2","a":"bed_single","x":16,"y":52,"tags":["def:bed_simple","gen:c29-hut","room:r1"]},
+        {"id":"r1_cx_small_chest3","a":"cx_small_chest","x":62,"y":12,"container":{"id":"c_r1_cx_small_chest3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:c29-hut","room:r1"]},
+        {"id":"r1_lt_lamp_banque4","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_st_cookstove1","dx":-1,"dy":-21},"tags":["gen:c29-hut","room:r1"]},
+        {"id":"r1_rug5","a":"rug_turkey","x":56,"y":69,"layer":"floor-decal","tags":["gen:c29-hut","room:r1"]},
+        {"id":"r1_decor6","a":"wd_frame_walnut","x":24,"z":38,"wall":{"u":24,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-hut","room:r1"]},
+        {"id":"r1_decor7","a":"picture_flowers","x":88,"z":44,"wall":{"u":88,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-hut","room:r1"]},
+        {"id":"r1_wear8","a":"wear_water_rings","x":56,"y":14,"layer":"floor-decal","tags":["gen:c29-hut","room:r1"]},
+        {"id":"r1_wear9","a":"wear_scuffs","x":66,"y":88,"layer":"floor-decal","tags":["gen:c29-hut","room:r1"]},
+        {"id":"r1_web10","a":"web_corner","x":10,"z":52,"wall":{"u":10,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-hut","room:r1"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":56,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.58,"when":"day"}},"tags":["gen:effect","gen:c29-hut"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":112,"h":96,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AIoCAgBsAgEAbwIBAAECAgD/AEwCAQD/AFECAQBtAgEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wBNAgMAAQIBAGsCAQABAgEAbwIBAOACAQD/AP8A/wD/AP8A/wD/ALgCAQAVAQEAWwIBABEBAQCBAQEAAwIBAEQCAwAqAgEAQgICAI0BAQAJAgEAZAECAG4BAQABAQEABgEBAAECAwABAgEABAEBAFABAQAKAQEACAEBAAYBAgBTAQEAEwEBAAUBAQBVAQEA/wD/ALgBAQBsAQQAbwEBAGEBAQAMAQEAZAEBAOkBAQABAQEAbgEBAM0BAQByAQEA/wD/AP8AXQ=="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.7,0.66,0.62],"night":[0.18,0.16,0.24]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"bed_r1_bed_single2","label":"Beside the bed","x":37,"y":44,"face":"N","tags":["gen","reserve:bed","bed:r1_bed_single2"]},
+        {"id":"work_hermit_1","label":"Hermit's work","x":78,"y":29,"tags":["gen","reserve:work","role:hermit"]},
+        {"id":"start_door","label":"Just inside the front door","x":40,"y":68,"face":"N","tags":["gen","reserve:start"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 3,
+      "kind": null,
+      "type": "hut",
+      "size": "tiny",
+      "cast": [
+        {"role":"hermit","bed":{"floor":"ground","obj":"r1_bed_single2","room":"r1"},"carries":[],"home":"here","n":1,"standIn":false,"who":"role:hermit#1","work":{"floor":"ground","obj":"r1_st_cookstove1","seat":null,"spot":"work_hermit_1"}}
+      ],
+      "doc": "bg_c29_hut",
+      "index": "1ik2ni7",
+      "seed": 3,
+      "tries": {
+        "layout": 0,
+        "strategy": "single"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_c29_hut. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:c29-hut","hut"]
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_tentacled",
+  "name": "Tentacled",
+  "tags": ["sea"],
+  "size": {
+    "class": "small"
+  },
+  "face": {
+    "blush": true,
+    "mouth": "smile"
+  },
+  "about": "Arms that curl: an octopus, a jellyfish, a squid-thing. Drifts just off the ground, its tentacles waving one after another.",
+  "chains": [
+    {
+      "kind": "tentacle",
+      "amp": 14,
+      "axis": "x",
+      "curl": 8,
+      "hz": 0.7,
+      "parts": ["t0_0","t0_1","t0_2","t0_3"],
+      "phase": 0
+    },
+    {
+      "kind": "tentacle",
+      "amp": 14,
+      "axis": "x",
+      "curl": 8,
+      "hz": 0.7,
+      "parts": ["t1_0","t1_1","t1_2","t1_3"],
+      "phase": 0.16666666666666666
+    },
+    {
+      "kind": "tentacle",
+      "amp": 14,
+      "axis": "x",
+      "curl": 8,
+      "hz": 0.7,
+      "parts": ["t2_0","t2_1","t2_2","t2_3"],
+      "phase": 0.3333333333333333
+    },
+    {
+      "kind": "tentacle",
+      "amp": 14,
+      "axis": "x",
+      "curl": 8,
+      "hz": 0.7,
+      "parts": ["t3_0","t3_1","t3_2","t3_3"],
+      "phase": 0.5
+    },
+    {
+      "kind": "tentacle",
+      "amp": 14,
+      "axis": "x",
+      "curl": 8,
+      "hz": 0.7,
+      "parts": ["t4_0","t4_1","t4_2","t4_3"],
+      "phase": 0.6666666666666666
+    },
+    {
+      "kind": "tentacle",
+      "amp": 14,
+      "axis": "x",
+      "curl": 8,
+      "hz": 0.7,
+      "parts": ["t5_0","t5_1","t5_2","t5_3"],
+      "phase": 0.8333333333333334
+    }
+  ],
+  "gait": {
+    "kind": "hover",
+    "bob": 1,
+    "hover": 2.4,
+    "hz": 0.5,
+    "speed": {
+      "run": "slow",
+      "walk": "crawl"
+    }
+  },
+  "legs": [],
+  "mats": {
+    "octo": ["#ffb8d0","#f088ac","#c4608a","#82405e"],
+    "sucker": ["#fff0f4","#ffd8e2","#e8b0c0","#a87888"]
+  },
+  "parts": [
+    {
+      "id": "mantle",
+      "tags": ["body","head"],
+      "at": [0,9,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "jiggle",
+        "amp": 5,
+        "hz": 0.8
+      },
+      "parent": null,
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [11,12,10],
+        "mat": "octo"
+      }
+    },
+    {
+      "id": "eyeL",
+      "at": [2.4,-0.6,4.4],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "mantle",
+      "shape": {
+        "kind": "eye",
+        "size": [2.6,2.6,2.6]
+      }
+    },
+    {
+      "id": "eyeR",
+      "at": [-2.4,-0.6,4.4],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "mantle",
+      "shape": {
+        "kind": "eye",
+        "size": [2.6,2.6,2.6]
+      }
+    },
+    {
+      "id": "t0_0",
+      "tags": ["tentacle"],
+      "at": [1.7,-4.6,2.94],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "mantle",
+      "rest": [-55,30,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,1,1],
+        "mat": "octo",
+        "r2": 2.2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t0_1",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t0_0",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.15,1,1],
+        "mat": "octo",
+        "r2": 1.75,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t0_2",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t0_1",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.7,1,1],
+        "mat": "octo",
+        "r2": 1.3,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t0_3",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t0_2",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.25,1,1],
+        "mat": "octo",
+        "mat2": "sucker",
+        "r2": 0.85,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t1_0",
+      "tags": [],
+      "at": [3.4,-4.6,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "mantle",
+      "rest": [-55,90,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,1,1],
+        "mat": "octo",
+        "r2": 2.2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t1_1",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t1_0",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.15,1,1],
+        "mat": "octo",
+        "r2": 1.75,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t1_2",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t1_1",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.7,1,1],
+        "mat": "octo",
+        "r2": 1.3,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t1_3",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t1_2",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.25,1,1],
+        "mat": "octo",
+        "mat2": "sucker",
+        "r2": 0.85,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t2_0",
+      "tags": [],
+      "at": [1.7,-4.6,-2.94],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "mantle",
+      "rest": [-55,150,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,1,1],
+        "mat": "octo",
+        "r2": 2.2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t2_1",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t2_0",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.15,1,1],
+        "mat": "octo",
+        "r2": 1.75,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t2_2",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t2_1",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.7,1,1],
+        "mat": "octo",
+        "r2": 1.3,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t2_3",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t2_2",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.25,1,1],
+        "mat": "octo",
+        "mat2": "sucker",
+        "r2": 0.85,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t3_0",
+      "tags": [],
+      "at": [-1.7,-4.6,-2.94],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "mantle",
+      "rest": [-55,210,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,1,1],
+        "mat": "octo",
+        "r2": 2.2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t3_1",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t3_0",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.15,1,1],
+        "mat": "octo",
+        "r2": 1.75,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t3_2",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t3_1",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.7,1,1],
+        "mat": "octo",
+        "r2": 1.3,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t3_3",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t3_2",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.25,1,1],
+        "mat": "octo",
+        "mat2": "sucker",
+        "r2": 0.85,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t4_0",
+      "tags": [],
+      "at": [-3.4,-4.6,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "mantle",
+      "rest": [-55,270,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,1,1],
+        "mat": "octo",
+        "r2": 2.2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t4_1",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t4_0",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.15,1,1],
+        "mat": "octo",
+        "r2": 1.75,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t4_2",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t4_1",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.7,1,1],
+        "mat": "octo",
+        "r2": 1.3,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t4_3",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t4_2",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.25,1,1],
+        "mat": "octo",
+        "mat2": "sucker",
+        "r2": 0.85,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t5_0",
+      "tags": [],
+      "at": [-1.7,-4.6,2.94],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "mantle",
+      "rest": [-55,330,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,1,1],
+        "mat": "octo",
+        "r2": 2.2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t5_1",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t5_0",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [2.15,1,1],
+        "mat": "octo",
+        "r2": 1.75,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t5_2",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t5_1",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.7,1,1],
+        "mat": "octo",
+        "r2": 1.3,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "t5_3",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "t5_2",
+      "rest": [28,0,0],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.25,1,1],
+        "mat": "octo",
+        "mat2": "sucker",
+        "r2": 0.85,
+        "to": [0,-2.6,0]
+      }
+    }
+  ],
+  "plan": "tentacled",
+  "scale": 1.4
+}

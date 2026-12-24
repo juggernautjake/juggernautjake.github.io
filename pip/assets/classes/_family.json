@@ -1,0 +1,8 @@
+{
+  "format": "pip-class-family",
+  "v": 1,
+  "id": "_family",
+  "name": "The family's classes and traits",
+  "notes": ["Creator C43: Pip, Mom and GrandPip have no character file, so their classes and traits live here (Characters → Classes → Who has it). Empty: nobody in the family has a class until the owner gives one."],
+  "who": {}
+}

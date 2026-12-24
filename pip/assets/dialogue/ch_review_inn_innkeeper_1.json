@@ -1,0 +1,295 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_inn_innkeeper_1",
+  "who": "ch_review_inn_innkeeper_1",
+  "name": "Dorothea Wimble",
+  "made": "2026-10-07T15:03:41.664Z",
+  "by": "claude",
+  "job": "j_20261007150232_7e0707",
+  "style": "Brisk and chatty, with homely sayings and a laugh never far off.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, Pip! Porridge is on and the kettle's singing.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "There you are. Come warm your toes by the fire.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, love. The pie's just out and smelling fit to fly.",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well, if it isn't my favourite farmhand.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "verity",
+      "when": "any",
+      "with": "",
+      "text": "Verity polishes the brass till I can see my own nose in it.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "eben",
+      "when": "any",
+      "with": "",
+      "text": "Eben eats like three boys, but he mucks the stalls like five.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "stew",
+      "when": "any",
+      "with": "",
+      "text": "My stew has carrots, barley and a secret. The secret is patience.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cider",
+      "when": "any",
+      "with": "",
+      "text": "Cider's pressed from orchard apples down the lane. Sweet as a Sunday.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "inn",
+      "when": "any",
+      "with": "",
+      "text": "The Golden Goose got its name from a goose that wouldn't leave. She's still on the sign.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "guests",
+      "when": "any",
+      "with": "",
+      "text": "Guests come and go, but a good bed and a hot bowl bring them back.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cellar",
+      "when": "any",
+      "with": "",
+      "text": "Keep the cellar cool and the kegs snug, that's half of innkeeping.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the roof. Best sound in the world with a full pot.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Sunny as butter out there. Prop the door, let the smells wander.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Mind the wet floor, dears!",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Another cider coming up.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Stew's on, bowls are out!",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Now where's my ladle gone?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha! That tickles me right down to my apron strings.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well, I never did! Say that again.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Now that's a sorry business. Come, have some pie.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Off you trot. Mind the lane, and come back hungry.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Dark's coming on. Go home safe, little one.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Honey! My scones will sing for a week. You're a treasure.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "Apples, and ripe ones. Into the pie they go.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hm, well, somebody will want it, I expect.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh, a wet frog. Out to the pond with him, there's a dear.",
+      "mood": "cross",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "How's your Mom? Tell her there's a pie here with her name on.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Does Biscuit still bury every bone he's given? Clever dog.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

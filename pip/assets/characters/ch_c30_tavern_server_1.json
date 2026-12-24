@@ -1,0 +1,247 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_c30_tavern_server_1",
+  "name": "Clara Larkspur",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:c30_tavern",
+    "role:server"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.97,
+    "build": "slim",
+    "type": "feminine",
+    "skin": "skinBrown",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "oval",
+    "eyes": "tired",
+    "eyeColour": "#5a3a2a",
+    "brows": "stern",
+    "nose": "round",
+    "mouth": "smile",
+    "ears": "pointy",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "curly",
+    "colour": "#b8402a",
+    "mode": null
+  },
+  "palette": {
+    "top": "walnut",
+    "bottom": "slate",
+    "under": "shift",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "generous",
+        "chatty",
+        "hard-working"
+      ],
+      "sliders": {
+        "kind": 0.66,
+        "bold": 0.79,
+        "funny": 0.32,
+        "busy": 0.72,
+        "tidy": 0.76,
+        "cheerful": 0.6,
+        "brave": 0.44,
+        "curious": 0.39
+      },
+      "summary": "Warm server at The Merry Kettle."
+    },
+    "location": "The Merry Kettle",
+    "home": "a cottage down the road",
+    "role": "server",
+    "purpose": "the server at The Merry Kettle",
+    "interests": [
+      "birdsong",
+      "the fiddle"
+    ],
+    "topics": [
+      "server",
+      "The Merry Kettle"
+    ],
+    "speech": {
+      "style": "warm and chatty",
+      "dialect": "light country",
+      "catchphrases": [
+        "Coming right up!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Bess Thatcher",
+        "kind": "friend",
+        "level": 3,
+        "note": "old friends"
+      },
+      {
+        "who": "Elias Ashby",
+        "kind": "friend",
+        "level": 3,
+        "note": "old friends"
+      },
+      {
+        "who": "Opal Pickett",
+        "kind": "customer",
+        "level": 1,
+        "note": "a regular"
+      },
+      {
+        "who": "Ada Whitlow",
+        "kind": "customer",
+        "level": 1,
+        "note": "a regular"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "07:00",
+          "to": "10:00",
+          "where": "the town",
+          "doing": "up and about",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "10:00",
+          "to": "14:00",
+          "where": "work",
+          "doing": "taking orders round the tables",
+          "with": "",
+          "act": "",
+          "acts": [
+            "give",
+            "wipe",
+            "reach"
+          ],
+          "at": "r1_table2"
+        },
+        {
+          "from": "14:00",
+          "to": "15:00",
+          "where": "kitchen",
+          "doing": "a quick bite",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "15:00",
+          "to": "22:30",
+          "where": "work",
+          "doing": "carrying trays and wiping tables",
+          "with": "",
+          "act": "",
+          "acts": [
+            "give",
+            "wipe",
+            "reach"
+          ],
+          "at": "r1_table2"
+        },
+        {
+          "from": "22:30",
+          "to": "07:00",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "apples",
+      "a clean tankard"
+    ],
+    "dislikes": [
+      "mud on the floor"
+    ],
+    "gifts": [
+      "a shiny pebble"
+    ],
+    "backstory": "Came to the schoolhouse years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "she / her",
+    "years": "29",
+    "look": "a server with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+    "name": "Alice",
+    "labels": {
+      "description": "confident and British",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "body": "blouse",
+    "armor": "waistcoat~brocade",
+    "waist": "apron",
+    "legs": "skirt~russet",
+    "feet": "shoes~brown"
+  },
+  "gen": {
+    "building": "c30-tavern",
+    "slot": "server_1",
+    "role": "server",
+    "from": "new",
+    "made": "mock"
+  }
+}

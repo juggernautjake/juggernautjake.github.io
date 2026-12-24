@@ -1,0 +1,90 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "satchel",
+  "name": "Leather satchel",
+  "notes": "Pip's leather satchel, always on (16 spaces): a strap from his right shoulder across the chest and back to the bag on his left hip.",
+  "slot": "bag",
+  "layer": "back",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "satchel",
+  "band": "B0",
+  "classAffinity": [],
+  "code3d": {
+    "back/satchel": {
+      "draw": [
+        {"each":{"v":"pts","do":[{"for":{"v":"i","do":[{"capsule":{"a":"add(T.o, mv(T.M, [pts[i][0] * kx, pts[i][1] * ky, pts[i][2] * kz]))","b":"add(T.o, mv(T.M, [pts[i + 1][0] * kx, pts[i + 1][1] * ky, pts[i + 1][2] * kz]))","front":[0,0,1],"g":"gear","mat":"satchelDk","o":{"hi":0.4},"ra":0.75,"rb":0.75}}],"from":0,"lt":true,"to":"pts.length - 1"}}],"in":"[[[3.6, 9.9, 0.2], [2.6, 8.6, 2.6], [0.4, 6.2, 3.4], [-2.0, 3.8, 3.3], [-3.9, 2.2, 2.2]], [[3.6, 9.9, 0.2], [2.4, 8.4, -2.6], [0.0, 5.6, -3.2], [-2.4, 3.4, -2.9], [-3.9, 2.2, -1.8]]]"}},
+        {"let":{"sw":"mulS(p.tail ?? [0, 0, 0], 0.5)"}},
+        {"let":{"bag":"add(add(T.o, mv(T.M, [-5.0 * wx, 1.0 * ky, 0.4 * wz])), sw)"}},
+        {"blob":{"M":"T.M","c":"bag","g":"gear","mat":"satchel","o":{"hi":0.45},"r":[1.5,2.5,3]}},
+        {"blob":{"M":"T.M","c":"add(bag, mv(T.M, [-0.55, 1.2, 0]))","g":"gear","mat":"satchelDk","o":{"hi":0.4},"r":[1.2,1.4,3.1]}},
+        {"blob":{"M":"T.M","c":"add(bag, mv(T.M, [-1.4, 0.0, 0]))","g":"gear","mat":"buckle","o":{"hi":0.6},"r":[0.5,0.6,0.6]}}
+      ]
+    }
+  },
+  "covers": [],
+  "fixed": true,
+  "held": null,
+  "human2d": {
+    "layers": ["back"],
+    "parts": [
+      {"layer":"back","views":["side"],"do":[{"c":"pal.B","rect":["cx - 6 + lean","hipY - 4",4,5]},{"c":"pal.F","rect":["cx - 6 + lean","hipY - 4",4,2]}],"under":true},
+      {"layer":"back","do":[{"if":"side","then":[{"c":"pal.F","line":["cx - 1 + lean","top","cx + 2 + lean","hipY - 3"]},{"return":{}}]},{"let":{"a":"back ? tx0 + tW - 2 + lean : tx0 + 1 + lean"}},{"let":{"b":"back ? tx0 + 1 + lean : tx0 + tW - 2 + lean"}},{"c":"pal.F","line":["a","top + 1","b","hipY - 2"]}],"inner":false},
+      {"layer":"back","views":["front","back"],"do":[{"let":{"x0":"back ? tx0 - 3 + lean : tx0 + tW - 1 + lean"}},{"let":{"y0":"hipY - 4"}},{"for":{"v":"y","do":[{"for":{"v":"x","do":[{"set":["x0 + x","y0 + y","y < 2 ? pal.F : x === 0 || y === 4 ? pal.b : pal.B"]}],"from":0,"lt":true,"to":4}}],"from":0,"lt":true,"to":5}},{"set":["x0 + (back ? 2 : 1)","y0 + 2","pal.K"]}]}
+    ]
+  },
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "pal2d": {
+    "B": "#b07a46",
+    "F": "#8a5a30",
+    "K": "#f2d27a",
+    "b": "#82542e"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "satchel": {
+      "slot": "bag",
+      "bag": [
+        {"let":{"B":"'#b07a46'"}},
+        {"let":{"b":"'#82542e'"}},
+        {"let":{"F":"'#8a5a30'"}},
+        {"let":{"Kc":"'#f2d27a'"}},
+        {"let":{"x0":"view === 'side' ? 10 + L : view === 'back' ? 9 + L : 19 + L"}},
+        {"let":{"y0":"hipY - 4"}},
+        {"for":{"v":"y","do":[{"for":{"v":"x","do":[{"set":["x0 + x","y0 + y","y < 2 ? F : x === 0 || y === 4 ? b : B"]}],"from":0,"lt":true,"to":4}}],"from":0,"lt":true,"to":5}},
+        {"if":"view !== 'side'","then":[{"set":["x0 + (view === 'back' ? 2 : 1)","y0 + 2","Kc"]}]}
+      ],
+      "strap": [
+        {"let":{"c":"'#8a5a30'"}},
+        {"let":{"P0":"view === 'side' ? [15 + L, top, 18 + L, hipY - 3] : view === 'back' ? [18 + L, top + 1, 13 + L, hipY - 2] : [13 + L, top + 1, 18 + L, hipY - 2]"}},
+        {"c":"c","line":["P0[0]","P0[1]","P0[2]","P0[3]"]}
+      ]
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "rig": {
+    "back": "satchel"
+  },
+  "set": null,
+  "src": "story",
+  "stats": null,
+  "value": 8,
+  "variants": [],
+  "wardrobe": {
+    "name": "Leather satchel",
+    "slot": "bag",
+    "art2d": "satchel",
+    "fixed": true,
+    "rig": {
+      "back": "satchel"
+    }
+  }
+}

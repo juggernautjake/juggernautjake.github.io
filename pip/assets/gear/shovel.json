@@ -1,0 +1,88 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "shovel",
+  "name": "Shovel",
+  "notes": "The treasure shovel (treasure.js / held.js): the D-grip, the shaft up past his shoulder, the steel blade. A rig prop (shovelHeld) the game puts in his right hand while he goes about; the dig act draws its own shovel (engine/pip-village-anims.js).",
+  "slot": "weapon",
+  "layer": "held",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["dig"],
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": {
+    "attacks": ["dig"],
+    "grip": 0,
+    "slung": null
+  },
+  "held2d": {
+    "angle": -70,
+    "at": "t < -2 || t > len + 0.5 ? null : t < len - 3.5 ? (ak <= 0.5 ? pal.H : null) : ak <= 1.6 * min(1, (len + 0.5 - t) / 1.5) ? (kk < 0 ? pal.M : pal.m) : null",
+    "len": 15,
+    "pal": {
+      "H": "#74482f",
+      "M": "#c4c8d4",
+      "m": "#8c92a4"
+    }
+  },
+  "heldProp": "shovelHeld",
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","do":[{"held2d":"shovel"}]}
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "material": "wood",
+  "materials": ["wood","iron"],
+  "overlay2d": null,
+  "parts3d": [],
+  "props3d": {
+    "shovelHeld": [
+      {"let":{"sR":"sk.sides.R"}},
+      {"let":{"fwd":"norm(sub(sR.wr, sR.el))"}},
+      {"let":{"grip":"add(sR.wr, mulS(fwd, 0.9))"}},
+      {"let":{"d":"norm(mv(sk.T.M, pr.dir ?? [0.42, 0.86, -0.28]))"}},
+      {"let":{"side0":"cross(d, [0, 0, 1])"}},
+      {"let":{"side":"norm(len(side0) < 0.2 ? cross(d, [1, 0, 0]) : side0)"}},
+      {"let":{"nrm":"norm(cross(side, d))"}},
+      {"let":{"M":"frame3(side, d, nrm)"}},
+      {"let":{"top":"sub(grip, mulS(d, 2.4))"}},
+      {"let":{"neck":"add(grip, mulS(d, 13.2))"}},
+      {"let":{"bc":"add(grip, mulS(d, 15.6))"}},
+      {"capsule":{"a":"top","b":"neck","front":[0,0,1],"g":"gear","mat":"boots","o":{"dbias":1.2,"hi":0.4},"ra":0.7,"rb":0.7}},
+      {"capsule":{"a":"add(top, mulS(side, -1.1))","b":"add(top, mulS(side, 1.1))","front":[0,0,1],"g":"gear","mat":"boots","o":{"dbias":1.3},"ra":0.6,"rb":0.6}},
+      {"blob":{"M":"M","c":"bc","g":"gear","mat":"spade","o":{"dbias":1.2,"hi":0.55},"r":[2,2.7,0.42]}}
+    ]
+  },
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "story",
+  "stats": {
+    "armor": 0,
+    "crit": 0,
+    "damage": 1,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 10,
+    "warmth": 0
+  },
+  "twoHanded": true,
+  "value": 5,
+  "variants": []
+}

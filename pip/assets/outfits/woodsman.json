@@ -1,0 +1,18 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "woodsman",
+  "name": "Woodsman",
+  "roles": [
+    "woodcutter",
+    "farmhand",
+    "lumberjack"
+  ],
+  "notes": "The woodcutter's two-handed axe, work gloves and a flat cap: he chops overhead, slow and hard.",
+  "wear": {
+    "weapon": "woodAxe",
+    "hands": "workGloves",
+    "head": "flatCap"
+  },
+  "wave": "G3"
+}

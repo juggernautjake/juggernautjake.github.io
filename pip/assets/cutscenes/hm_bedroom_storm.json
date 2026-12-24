@@ -1,0 +1,84 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_bedroom_storm",
+  "name": "The storm in the night (hand-made)",
+  "about": "Pip's bedroom, painted full frame: fast asleep with Patches, the calm; the lightning and the face in the clouds, the candle blown out; he jolts awake, looks out, gulps, rolls over and pulls his worried cat close, both eyes open and scared; the slow push-in, a faint echo of the laugh, the fade to the morning. Hand-made in cutscene.js and cutscene-light.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "upper"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"the storm: Pip goes in with Mom (letter.js walkIn), or the page reloads part-way through the storm","mirror":true,"note":"letter.js plays it: game.cutscene.play(\"bedroomStorm\")"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"calm","do":"legacy","until":"strike","est":13.6,"from":"calm","note":"the calm (the owner: see how peacefully he rests for a bit): his breathing, a contented sigh, the candle, the rain","scene":"bedroomStorm","timeout":60},
+    {"id":"strike","do":"legacy","until":"rolled","est":4.8,"from":"strike","note":"the lightning: the white-light storm face in the clouds, the evil laugh, the gust blows the candle out; he jolts awake","scene":"bedroomStorm","timeout":60},
+    {"id":"rolled","do":"legacy","until":"push","est":7.8,"from":"rolled","note":"he rolls over and pulls Patches close: both eyes open and scared, glancing back at the window","scene":"bedroomStorm","timeout":60},
+    {"id":"push","do":"legacy","est":9.2,"from":"push","note":"the slow push-in, the echo of the laugh, the fade to black (then the morning after)","scene":"bedroomStorm","timeout":60}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": true,
+    "facts": [
+      {
+        "label": "The calm",
+        "value": "at 2.4 s the story clock holds for 4.4 s (CALM, XT)"
+      },
+      {
+        "label": "Length",
+        "value": "35.4 s on the wall clock (DUR)"
+      },
+      {
+        "label": "The strike",
+        "value": "9.2 s of story time (13.6 s real)"
+      },
+      {
+        "label": "Rolled over",
+        "value": "17.0 s of story time (21.4 s real)"
+      },
+      {
+        "label": "The fade",
+        "value": "28.8 s of story time"
+      },
+      {
+        "label": "Its numbers",
+        "value": "BEAT, CALM and XT in cutscene.js: tuned by hand against the keyframes, so they change there, not here"
+      }
+    ],
+    "file": "cutscene.js, cutscene-light.js",
+    "params": [],
+    "replay": {
+      "id": "bedroomStorm",
+      "name": "The storm in the night",
+      "about": "Pip's bedroom: the lightning, the face in the clouds, the candle blown out.",
+      "order": 3
+    },
+    "rules": ["Story-critical: a painted full-frame short with its own lighting model; wrapped only, never written again as data.","It runs on the wall clock (performance.now), never on the game's capped frame step: a slow frame never turns into slow motion.","The farm goes quiet while it plays: only its own sounds, on the cutscene bus; the world's come back after (~0.8 s).","Both eyes open and scared when he lies there (the owner); the white-light storm face at the strike.","The calm was shortened by the owner (7.2 → 4.4 s: “way too long to get to the lightning”).","T switches the style mid-shot; Esc, Enter or Space skips, and the morning after still happens."],
+    "scene": "bedroomStorm",
+    "tune": {}
+  }
+}

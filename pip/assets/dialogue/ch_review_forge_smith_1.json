@@ -1,0 +1,335 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_forge_smith_1",
+  "who": "ch_review_forge_smith_1",
+  "name": "Bram Ironwood",
+  "made": "2026-10-07T14:43:11.406Z",
+  "by": "claude",
+  "job": "j_20261007144247_2260a4",
+  "style": "Slow and steady, with a rumbling chuckle and a few forge sayings.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, Pip! Mind the sparks, there's a good lad.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon! The forge is at its best about now.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, Pip. Come warm your hands a while.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well now, a visitor! Come in, come in.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "forge",
+      "when": "any",
+      "with": "",
+      "text": "Iron's like folk. Heat it gently and it'll bend without breaking.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "road",
+      "when": "any",
+      "with": "",
+      "text": "I walk the road in every dawn. The larks and I keep each other company.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "hammer",
+      "when": "any",
+      "with": "",
+      "text": "That hammer was my father's. The handle's been replaced three times, the head twice.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "horseshoes",
+      "when": "any",
+      "with": "",
+      "text": "Horseshoes are simple, but a good one takes a lifetime to learn.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "store",
+      "when": "any",
+      "with": "",
+      "text": "The store's full of nails, hinges and hooks. Ask, and I'll find you one.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "mending tools",
+      "when": "any",
+      "with": "",
+      "text": "A plough blade came in this week with a dent like a dinner plate!",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "smells",
+      "when": "any",
+      "with": "",
+      "text": "Nothing smells finer than coal smoke and fresh bread on a cold morning.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the roof and the forge roaring. Grand.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Hot sun and a hot forge. I'll be glowing like an ember!",
+      "mood": "tired",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "snow",
+      "with": "",
+      "text": "Snow outside, so everyone comes in to stand by my fire.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_3"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "wind",
+      "with": "",
+      "text": "Wind's up. Hear the shutters rattle?",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "weather_4"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Clang, clang, clang!",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hot iron coming through!",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Just a bit more heat.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hmm, nearly there.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha! Splendid!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well, bless my bellows!",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ah, that's a shame, that is.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hmph. Mind my anvil.",
+      "mood": "cross",
+      "key": false,
+      "id": "reaction_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ho ho, that's a good one!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_5"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Off you go, Pip. Mind the road.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Goodnight, lad. The fire and I will bank down.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Honey cakes! You've made an old smith very happy.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "That's kind of you, Pip. Thank you.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hm, well, I'll find a place for it.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Ah, not quite for me, but I know you meant well.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Give your Mom my best. Her kettle spout is fixed, tell her.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "any",
+      "with": "grandpip",
+      "text": "GrandPip and I once argued a whole afternoon over a gate latch.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

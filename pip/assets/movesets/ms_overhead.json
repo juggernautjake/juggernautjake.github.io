@@ -1,0 +1,80 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_overhead",
+  "name": "Axes, maces and hammers: overhead",
+  "notes": ["Creator C42: gear wave G3's \"overhead\" attack set as a document (shared/village-attacks.js). Each weapon keeps its own numbers (power, reach, stamina, crit): the set only says which moves.","Played by: Bearded axe, Flanged mace, Hammer (a G4 tool), Hatchet, Iron-banded cudgel, Lute (a G4 tool), Morning star, Smith's hammer, Wooden bucket (a G4 tool).","The specials (K: the spin for the sweeping sets, the dodge roll, the slide, the pound) are the controller's own, shared by every set."],
+  "defence": {
+    "dodge": "roll",
+    "parry": "cb_pip_parry"
+  },
+  "draw": null,
+  "for": {
+    "types": ["overhead"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": ["c_shoulder","c_lean","c_twirl","c_fumble","c_inspect","c_tap","lookAround"],
+    "idle": "c_idle",
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "A1": {
+      "act": "atk_overhead_air"
+    },
+    "L1": {
+      "act": "atk_overhead_1",
+      "charged": {
+        "act": "atk_overhead_3",
+        "levels": [0.6,1.2]
+      },
+      "next": {
+        "light": "L2"
+      }
+    },
+    "L2": {
+      "act": "atk_overhead_2",
+      "next": {
+        "light": "L3"
+      }
+    },
+    "L3": {
+      "act": "atk_overhead_3",
+      "finisher": true
+    },
+    "R1": {
+      "act": "atk_overhead_run",
+      "finisher": true
+    },
+    "W1": {
+      "act": "atk_overhead_w1",
+      "next": {
+        "light": "W2"
+      }
+    },
+    "W2": {
+      "act": "atk_overhead_w2",
+      "next": {
+        "light": "W3"
+      }
+    },
+    "W3": {
+      "act": "atk_overhead_3",
+      "finisher": true
+    },
+    "root": {
+      "air:light": "A1",
+      "light": "L1",
+      "run:light": "R1",
+      "walk:light": "W1"
+    }
+  }
+}

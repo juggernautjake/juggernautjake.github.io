@@ -1,0 +1,27 @@
+{
+ "format": "pip-arena-template",
+ "v": 1,
+ "id": "at_tavern_brawl",
+ "name": "The tavern brawl room",
+ "about": "The farmhouse's dining room as a tavern: mugs, a tankard, a bottle and a jug on the table, crates by the wall, every one breakable by anyone (a sandbox copy: the real dining room is untouched).",
+ "icon": "crate",
+ "base": "farmhouse",
+ "start": { "floor": "ground", "x": 300, "y": 236, "dir": "E" },
+ "sky": "dusk",
+ "dummy": false,
+ "clear": [{ "floor": "ground", "room": "dining" }],
+ "add": [
+  { "floor": "ground", "obj": { "id": "arMug1", "a": "kw_mug_stone", "x": null, "on": { "id": "kTable", "dx": -14, "dy": -6 }, "layer": "small-object", "label": "a stone mug", "breakable": { "on": true, "by": "anyone", "owner": "nobody" } } },
+  { "floor": "ground", "obj": { "id": "arMug2", "a": "kw_mug_stone", "x": null, "on": { "id": "kTable", "dx": 2, "dy": -7 }, "layer": "small-object", "label": "another mug", "breakable": { "on": true, "by": "anyone", "owner": "nobody" } } },
+  { "floor": "ground", "obj": { "id": "arTankard", "a": "sv_tankard", "x": null, "on": { "id": "kTable", "dx": 16, "dy": -5 }, "layer": "small-object", "label": "the tankard", "breakable": { "on": true, "by": "anyone", "owner": "nobody" } } },
+  { "floor": "ground", "obj": { "id": "arBottle", "a": "kw_bottle", "x": null, "on": { "id": "kTable", "dx": -4, "dy": 2 }, "layer": "small-object", "label": "a bottle", "breakable": { "on": true, "by": "anyone", "owner": "nobody" } } },
+  { "floor": "ground", "obj": { "id": "arJug", "a": "kw_jug", "x": null, "on": { "id": "kTable", "dx": 10, "dy": 3 }, "layer": "small-object", "label": "the jug", "breakable": { "on": true, "by": "anyone", "owner": "nobody" } } },
+  { "floor": "ground", "obj": { "id": "arCrate1", "a": "hh_crate", "x": 392, "y": 246, "rot": "S", "layer": "furniture", "label": "a crate", "breakable": { "on": true, "by": "anyone" } } },
+  { "floor": "ground", "obj": { "id": "arCrate2", "a": "hh_crate", "x": 392, "y": 222, "rot": "S", "layer": "furniture", "label": "another crate", "breakable": { "on": true, "by": "anyone" } } },
+  { "floor": "ground", "obj": { "id": "arBarrel", "a": "hh_barrel_water", "x": 252, "y": 246, "rot": "S", "layer": "furniture", "label": "the apple barrel", "breakable": { "on": true, "hp": 30, "onBreak": { "spill": { "items": [{ "kind": "apple", "n": [2, 3] }] } } } } }
+ ],
+ "wires": [],
+ "puzzle": null,
+ "cast": [],
+ "tags": ["indoors", "breakables"]
+}

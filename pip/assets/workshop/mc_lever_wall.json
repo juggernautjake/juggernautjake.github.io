@@ -1,0 +1,156 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_lever_wall",
+ "name": "Lever (wall)",
+ "label": "Lever (wall)",
+ "era": "1890s",
+ "cat": "Mechanisms/Levers and switches",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "wall",
+ "mount": "wall",
+ "z": 14,
+ "foot": {
+  "w": 8,
+  "d": 4
+ },
+ "meta": {
+  "h": 16
+ },
+ "regions": {
+  "base": {
+   "label": "Base",
+   "mat": "iron"
+  },
+  "arm": {
+   "label": "Arm",
+   "mat": "wood"
+  },
+  "knob": {
+   "label": "Knob",
+   "mat": "paintRed"
+  }
+ },
+ "parts": [
+  {
+   "id": "base",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -3.4,
+    5
+   ],
+   "size": [
+    6,
+    1.2,
+    10
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "base",
+   "bevel": 0.4
+  },
+  {
+   "id": "slot",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -2.4,
+    5
+   ],
+   "size": [
+    1.6,
+    1.2,
+    6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "base"
+  },
+  {
+   "id": "arm",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -1.4,
+    9
+   ],
+   "size": [
+    1.3,
+    1.3,
+    9
+   ],
+   "rot": [
+    -30,
+    0,
+    0
+   ],
+   "region": "arm"
+  },
+  {
+   "id": "knob",
+   "name": "sphere",
+   "kind": "sphere",
+   "pos": [
+    0,
+    0.8,
+    13
+   ],
+   "size": [
+    2.6,
+    2.6,
+    2.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "knob"
+  }
+ ],
+ "states": [
+  "up",
+  "down"
+ ],
+ "stateDefs": {
+  "down": {
+   "parts": {
+    "arm": {
+     "pos": [
+      0,
+      -1.4,
+      1.5
+     ],
+     "rot": [
+      30,
+      0,
+      0
+     ]
+    },
+    "knob": {
+     "pos": [
+      0,
+      0.8,
+      -2.5
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

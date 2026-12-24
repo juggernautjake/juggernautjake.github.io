@@ -1,0 +1,93 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_episode_1",
+  "name": "Episode 1: The Chest and the Storm (hand-made)",
+  "about": "The first story from a new game: a bright day with the treasure maps and the digs, Dawnbringer, the letter, the storm and the night, the next morning. Its beats hold the sky's hour (shared/village-episodes.js); each step here plays the hand-made scene of that beat.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"},
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"a new game: the episode starts on its own (a save past the morning after: it's done)","mirror":true,"note":"shared/village-episodes.js install"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"map","do":"legacy","est":9,"from":"bird","note":"13:00, a bright day: a bird brings the next map (beats start, map, gold, steel)","scene":"treasure","timeout":40},
+    {"id":"sword","do":"legacy","est":6,"from":"raise","note":"Dawnbringer (beat sword)","scene":"sword","timeout":20},
+    {"id":"letter","do":"legacy","until":"bedroom","est":70,"from":"read","note":"the letter and the storm (beats letter, storm; 18:15)","scene":"letter","timeout":600},
+    {"id":"night","do":"legacy","until":"morning","est":36,"from":"bedroom","note":"tucked in (beat bedroom; 22:30)","scene":"letter","timeout":90},
+    {"id":"morning","do":"legacy","est":10,"from":"morning","note":"the next morning (beat morning, 06:30: the episode ends)","scene":"letter","timeout":60}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": true,
+    "facts": [
+      {
+        "label": "start",
+        "value": "13:00 · A bright day"
+      },
+      {
+        "label": "map",
+        "value": "13:00 · A bird brings a map"
+      },
+      {
+        "label": "gold",
+        "value": "13:00 · The first dig"
+      },
+      {
+        "label": "steel",
+        "value": "13:00 · Moonsteel"
+      },
+      {
+        "label": "sword",
+        "value": "13:00 · Dawnbringer"
+      },
+      {
+        "label": "letter",
+        "value": "13:00 · The letter"
+      },
+      {
+        "label": "storm",
+        "value": "18:15 · The storm"
+      },
+      {
+        "label": "bedroom",
+        "value": "22:30 · Tucked in (night)"
+      },
+      {
+        "label": "morning",
+        "value": "06:30 · The next morning (the end)"
+      }
+    ],
+    "file": "shared/village-episodes.js",
+    "params": [],
+    "rules": ["While the episode is on it holds the farm's clock: the time only changes when a beat says so.","No bedtime or morning scene starts on its own during it.","Beats only go forward; a replay never moves the story on."],
+    "scene": "episode",
+    "tune": {}
+  }
+}

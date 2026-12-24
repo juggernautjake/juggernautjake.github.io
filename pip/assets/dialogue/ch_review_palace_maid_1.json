@@ -1,0 +1,265 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_palace_maid_1",
+  "who": "ch_review_palace_maid_1",
+  "name": "Dilly Tumblewick",
+  "made": "2026-10-07T14:52:00.124Z",
+  "by": "claude",
+  "job": "j_20261007145049_1a9ff4",
+  "style": "Chatty and quick, with giggles and half-finished thoughts.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, Pip! I have already swept three rooms and heard two secrets.",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Hello hello! Mind the wet floor, I just did the hall.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening already? The day flew by on my duster.",
+      "mood": "tired",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Pip, is that you? Come, come, I have news.",
+      "mood": "sly",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "bertram",
+      "when": "any",
+      "with": "",
+      "text": "The king hums while he eats. It sounds like a happy kettle.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "posy",
+      "when": "any",
+      "with": "",
+      "text": "Posy and I found a secret cupboard behind the tapestry. It has a spider named Gerald.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cedric",
+      "when": "any",
+      "with": "",
+      "text": "Master Cedric pours his tea in a particular way. I copy it and it tastes better.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "kitchen",
+      "when": "any",
+      "with": "",
+      "text": "The kitchen smells of bread at dawn. That is the best part of any day.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Dusting a palace takes forever. I sing to keep my arms moving.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain, how cosy! I shall light the hall candles and dust slowly.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Sun on the terrace, so I hung the rugs to air. They look quite pleased.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Shine, shine, shine!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Whoops, nearly dropped it.",
+      "mood": "surprised",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "La la, la la lah.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Who left this here?",
+      "mood": "cross",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Eee! That is the nicest thing since warm bread!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh my stars, I did not see you there.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hee hee hee! My cap flew off!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "See you, Pip! Come back and tell me everything.",
+      "mood": "happy",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Night-night. I am off to bed with my feet up.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Lavender! It is my very favourite smell. I could hug you.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "For me? Ooh, my pocket has room.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hmm, I will see if it fits somewhere.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Ah, that is a bit dusty, is it not? I would know.",
+      "mood": "sad",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "pip",
+      "when": "any",
+      "with": "pip",
+      "text": "Does Patches really sit on the roof? I have always wanted a cat on my windowsill.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

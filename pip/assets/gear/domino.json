@@ -1,0 +1,142 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "domino",
+  "name": "Masquerade mask",
+  "notes": "A velvet half-mask over the eyes, for the harvest dance (and for being mysterious at breakfast).",
+  "slot": "face",
+  "layer": "face",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": null,
+  "materials": [],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "m": "main.1",
+      "M": "main.2",
+      "t": "trim.0"
+    },
+    "views": {
+      "front": {
+        "rows": [
+          "",
+          "",
+          "",
+          "",
+          "tmmmmmmmmt",
+          "mm..mm..mm",
+          "mM..mm..Mm",
+          ".mmm..mmm."
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "side": {
+        "rows": [
+          "",
+          "",
+          "",
+          "",
+          "....tmmm.",
+          "....m..m.",
+          "....m..M.",
+          ".....mm.."
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "back": {
+        "rows": [""],
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "red": {
+      "label": "red velvet",
+      "regions": {
+        "main": {
+          "ramp": ["#d0605c","#a83a3a","#7a2a30","#4e1a22"],
+          "alt": ["#ab4f4b","#8a3030","#642227","#40151c"],
+          "tex": "fab_velvet"
+        }
+      }
+    },
+    "black": {
+      "label": "black",
+      "regions": {
+        "main": {
+          "ramp": ["#5d575d","#3a3440","#2e2834","#1e1824"],
+          "alt": ["#4c474c","#302b34","#26212b","#19141e"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [0, -(r[1] * 0.08), r[2] * 0.3]))",
+          "r": "[r[0] + 0.45, 2.2, r[2] * 0.72 + 0.45]",
+          "M": "Hd.M",
+          "mat": "=u[2] < 0.25 ? null : abs(u[0] * (r[0] + 0.45) - r[0] * 0.37 * sign(u[0])) < 0.95 && abs(u[1]) < 0.4 ? null : abs(u[1]) > 0.78 ? 'trim' : tone(TX[\"main\"], u[0] * 8, u[1] * 4, \"main\")",
+          "g": "gear",
+          "o": {
+            "hi": 0.45,
+            "dbias": 1.7
+          }
+        }
+      }
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Velvet",
+      "ramp": ["#8a6aa8","#5c4280","#432e60","#2c1e42"],
+      "alt": ["#71578a","#4b3669","#37264f","#241936"],
+      "tex": "fab_velvet"
+    },
+    "trim": {
+      "label": "Trim",
+      "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+      "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+      "tex": "met_brass"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 6,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

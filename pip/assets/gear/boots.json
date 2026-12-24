@@ -1,0 +1,96 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "boots",
+  "name": "Felted boots",
+  "notes": "A recolour of the body's own shoes.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "feltBoots",
+  "band": "B0",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "from": "Mom",
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "pal2d": {
+    "F": "#c8a070",
+    "f": "#9a7448"
+  },
+  "palFromLook": {
+    "F": "mainR.1",
+    "f": "mainR.2"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "feltBoots": {
+      "slot": "feet",
+      "pal": {
+        "F": "#c8a070",
+        "f": "#9a7448"
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "F",
+      "f": "f"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "knitBoots"
+    }
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 1,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "shoes"
+    },
+    "humanoid": {
+      "huShoes": "shoes"
+    },
+    "prairie": {
+      "momShoes": "shoes"
+    }
+  },
+  "value": 7,
+  "variants": ["knit colours (shared/knit-colors.js)"],
+  "wardrobe": {
+    "name": "Felted boots",
+    "slot": "feet",
+    "art2d": "feltBoots",
+    "from": "Mom",
+    "rig": {
+      "swap": {
+        "shoes": "knitBoots"
+      }
+    }
+  }
+}

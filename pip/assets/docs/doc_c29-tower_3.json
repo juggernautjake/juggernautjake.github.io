@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-tower_3",
+  "kind": "note",
+  "title": "Mind the Stairs",
+  "author": "A mushroom wizard's tower",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Seventy-three steps up."
+        },
+        {
+          "t": "p",
+          "text": "Seventy-four on the way down."
+        },
+        {
+          "t": "p",
+          "text": "Nobody knows why."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-tower"
+  ],
+  "gen": {
+    "building": "c29-tower"
+  }
+}

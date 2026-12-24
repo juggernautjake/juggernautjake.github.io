@@ -1,0 +1,308 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_c30_sheriff_sheriff_1",
+  "who": "ch_c30_sheriff_sheriff_1",
+  "name": "Sheriff Ashby",
+  "made": "2026-10-07T13:28:22.099Z",
+  "by": "mock",
+  "job": "j_20261007132821_827d7b",
+  "style": "plain, slow and kindly",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, deputy-in-training.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, Pip. All quiet on the prairie.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening. Shouldn't you be heading home?",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Howdy. You're the Pip lad, aren't you?",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the law",
+      "when": "",
+      "with": "",
+      "text": "Law's mostly paperwork and lost goats.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "wanted posters",
+      "when": "",
+      "with": "",
+      "text": "The wanted posters? Mostly pie thieves. It's a pie sort of town.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Rufus",
+      "when": "",
+      "with": "",
+      "text": "Rufus is the best help a body could ask for.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "advice",
+      "when": "",
+      "with": "",
+      "text": "Keep your eyes open and your boots laced.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the office",
+      "when": "",
+      "with": "",
+      "text": "The County Jailhouse's been keeping the peace since before your mother was born.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the town",
+      "when": "",
+      "with": "",
+      "text": "A good lawman knows everybody's name, and their dog's.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "All's well!",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Hm. Quiet. Too quiet.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Keys, keys… there they are.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Nobody's going anywhere tonight.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain keeps the troublemakers indoors. Suits me.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Fine weather for a ride.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Well, I'll be!",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Ha! You'd make a fine deputy.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Now that's not right at all.",
+      "mood": "cross",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Stay out of trouble, now.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Home before dark, Pip.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Well, that's mighty thoughtful of you!",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "Thank you kindly, Pip.",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Huh. I'll put it in evidence. Kidding!",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "That's… not regulation. But thank you.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "",
+      "with": "grandpip",
+      "text": "Your GrandPip once caught a runaway hog bare-handed. True story.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "",
+      "with": "mom",
+      "text": "Tell your mother the fence by the creek's mended.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {
+    "keyGive": [
+      {
+        "text": "Here, hold onto these for me. Don't lose them, now!",
+        "mood": "warm"
+      },
+      {
+        "text": "You'll be careful with these? Good lad.",
+        "mood": "warm"
+      }
+    ],
+    "keyTake": [
+      {
+        "text": "Thank you, Pip. Right back on my belt.",
+        "mood": "happy"
+      }
+    ],
+    "keyNo": [
+      {
+        "text": "The keys stay with me, Pip. That's the job.",
+        "mood": "neutral"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_glowing",
+  "name": "Glowing",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "neutral",
+  "anims": {},
+  "auras": [
+    {
+      "tags": ["light"],
+      "slot": "light",
+      "effect": "light",
+      "radius": 40
+    }
+  ],
+  "desc": "A soft glow around them.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "spark",
+  "immune": [],
+  "locomotion": null,
+  "resist": {},
+  "stats": {
+    "add": {},
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {},
+  "when": "always"
+}

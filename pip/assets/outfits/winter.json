@@ -1,0 +1,20 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "winter",
+  "name": "Winter",
+  "roles": [
+    "anyone"
+  ],
+  "notes": "Mom's pom-pom hat and scarf, a flannel shirt, the greatcoat, check trousers, mittens and fur-lined boots.",
+  "wear": {
+    "head": "hat~red~pompom",
+    "neck": "scarf~red~twotone",
+    "body": "shirt~flannel",
+    "armor": "coat",
+    "legs": "trousers~check",
+    "hands": "mittens~red~cream",
+    "feet": "winterBoots"
+  },
+  "wave": "G1"
+}

@@ -1,0 +1,136 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "cb_toss_pebble",
+  "name": "Toss a pebble",
+  "status": "approved",
+  "notes": ["Creator C39: a starter for the combat runtime (shared/village-combat.js); hand-written frame data."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 180,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":0,"hand":[-0.4,-3.6,4]},
+        "armR": {"elbow":0.3,"fist":0,"hand":[1.4,3.4,-2.2]},
+        "lean": -0.1,
+        "twist": -0.3
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 70,
+      "box": {
+        "spawn": {"count":1,"from":"handR","proj":"pj_pebble","range":90,"speed":140}
+      },
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "happy",
+        "armL": {"elbow":0,"fist":0,"hand":[-0.4,-3.6,4]},
+        "armR": {"elbow":0,"fist":0,"hand":[-1.2,2.2,8.4]},
+        "lean": 0.16,
+        "twist": 0.2
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 90,
+      "box": null,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "happy",
+        "armL": {"elbow":0,"fist":0,"hand":[-0.4,-3.6,4]},
+        "armR": {"elbow":0,"fist":0,"hand":[-1.2,2.2,8.4]},
+        "lean": 0.16,
+        "twist": 0.2
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 180,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["throw"],
+    "cost": {
+      "stamina": 5
+    },
+    "role": "special",
+    "types": ["blunt"]
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "cb_toss_pebble",
+    "name": "Toss a pebble",
+    "frames": [
+      {"d":180,"p":{"y":-0.8,"face":"grit","armL":{"hand":[-0.4,-3.6,4]},"armR":{"elbow":0.3,"hand":[1.4,3.4,-2.2]},"lean":-0.1,"twist":-0.3}},
+      {"d":70,"box":{"spawn":{"count":1,"from":"handR","proj":"pj_pebble","range":90,"speed":140}},"p":{"y":-0.8,"face":"happy","armL":{"hand":[-0.4,-3.6,4]},"armR":{"hand":[-1.2,2.2,8.4]},"lean":0.16,"twist":0.2}},
+      {"d":90,"box":null,"p":{"y":-0.8,"face":"happy","armL":{"hand":[-0.4,-3.6,4]},"armR":{"hand":[-1.2,2.2,8.4]},"lean":0.16,"twist":0.2}},
+      {"d":180,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["throw"],
+      "cost": {
+        "stamina": 5
+      },
+      "role": "special",
+      "types": ["blunt"]
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "toss",
+      "pip": "throwAway"
+    },
+    "ms": 520,
+    "who": "any"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "toss",
+    "pip": "throwAway"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "who": "any"
+}

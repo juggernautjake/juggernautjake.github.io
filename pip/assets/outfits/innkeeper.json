@@ -1,0 +1,27 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "innkeeper",
+  "name": "Innkeeper",
+  "roles": [
+    "innkeeper",
+    "shopkeeper",
+    "peddler"
+  ],
+  "notes": "A white shirt, a brocade waistcoat, a work apron, black trousers and brown shoes: welcome, travellers.",
+  "wear": {
+    "body": "shirt",
+    "armor": "waistcoat~brocade",
+    "waist": "apron",
+    "legs": "trousers~black",
+    "feet": "shoes~brown"
+  },
+  "alt": {
+    "label": "with a blouse and skirt",
+    "wear": {
+      "body": "blouse",
+      "legs": "skirt~russet"
+    }
+  },
+  "wave": "G1"
+}

@@ -1,0 +1,41 @@
+{
+  "format": "pip-ability",
+  "v": 1,
+  "id": "ab_stand_firm",
+  "name": "Stand firm",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "skill",
+  "slot": "special",
+  "cast": {
+    "act": null,
+    "channel": 0,
+    "interruptible": true,
+    "move": "none",
+    "time": 150
+  },
+  "cooldown": 15,
+  "cost": {
+    "stamina": 14
+  },
+  "desc": "Feet planted, shield up: harder to knock about.",
+  "effects": [
+    {
+      "kind": "buff",
+      "add": 2,
+      "s": 6,
+      "stat": "armour",
+      "who": "self"
+    }
+  ],
+  "group": "stance",
+  "icon": "shield",
+  "legacy": null,
+  "projectile": null,
+  "range": 0,
+  "requires": {},
+  "sfx": {},
+  "shape": null,
+  "targeting": "self",
+  "vfx": {},
+  "words": ["Not one step!"]
+}

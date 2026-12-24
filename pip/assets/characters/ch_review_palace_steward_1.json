@@ -1,0 +1,253 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_palace_steward_1",
+  "name": "Cedric Pennyfeather",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_palace",
+    "role:steward"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.06,
+    "build": "average",
+    "type": "masculine",
+    "skin": "skinTan",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "sleepy",
+    "eyeColour": "#4a7aa8",
+    "brows": "soft",
+    "nose": "hooked",
+    "mouth": "neutral",
+    "ears": "big",
+    "freckles": 0.5,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "bowl",
+    "colour": "#3a2a22",
+    "mode": null
+  },
+  "palette": {
+    "top": "butternut",
+    "bottom": "slate",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "precise",
+        "devoted",
+        "secretly softhearted"
+      ],
+      "sliders": {
+        "kind": 0.53,
+        "bold": 0.32,
+        "funny": 0.72,
+        "busy": 0.52,
+        "tidy": 0.6,
+        "cheerful": 0.6,
+        "brave": 0.8,
+        "curious": 0.49
+      },
+      "summary": "A fussy but devoted steward who keeps the palace running to the minute with scrolls and lists."
+    },
+    "location": "The Little Palace of Highmere",
+    "home": "The Little Palace of Highmere",
+    "role": "steward",
+    "purpose": "the steward at The Little Palace of Highmere",
+    "interests": [
+      "fishing",
+      "old maps"
+    ],
+    "topics": [
+      "schedules",
+      "the treasury",
+      "the great hall",
+      "tea"
+    ],
+    "speech": {
+      "style": "Polite and formal, with numbered points and the occasional sigh.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Item the first, tea."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "King Bertram Goldenbrook",
+        "kind": "friend",
+        "level": 3,
+        "note": "loyal, though the king is often late"
+      },
+      {
+        "who": "Queen Rosalind Goldenbrook",
+        "kind": "friend",
+        "level": 4,
+        "note": ""
+      },
+      {
+        "who": "Princess Posy Larkmantle",
+        "kind": "friend",
+        "level": 3,
+        "note": "worries over her wanderings"
+      },
+      {
+        "who": "Dilly Tumblewick",
+        "kind": "friend",
+        "level": 4,
+        "note": "they share a pot of tea nightly"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up early",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "work",
+          "doing": "making the beds",
+          "with": "",
+          "act": "",
+          "at": "r1_chair_armchair1"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "kitchen",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "work",
+          "doing": "sweeping and dusting",
+          "with": "",
+          "act": "",
+          "at": "r1_chair_armchair1"
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "home",
+          "doing": "mending by the lamp",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "tidy ledgers",
+      "sharp quills",
+      "shortbread",
+      "clocks"
+    ],
+    "dislikes": [
+      "spills",
+      "late arrivals",
+      "crooked picture frames"
+    ],
+    "gifts": [
+      "fresh quill",
+      "shortbread"
+    ],
+    "backstory": "Came to the chapel years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Master Cedric",
+    "pronouns": "he / him",
+    "years": "45",
+    "look": "a steward with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "name": "Brian",
+    "labels": {
+      "description": "deep and calm",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "bowler",
+    "body": "shirt",
+    "armor": "waistcoat~black",
+    "legs": "trousers~black",
+    "feet": "shoes",
+    "neck": "neckerchief~black"
+  },
+  "gen": {
+    "building": "review-palace",
+    "slot": "steward_1",
+    "role": "steward",
+    "from": "new",
+    "made": "claude"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_c29_palace",
+  "name": "A small palace",
+  "status": "built",
+  "tags": [],
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T11:40:49.404Z",
+    "conflicts": [
+      {"a":"Make it large","text":"A small palace is smaller than the game's palaces come (large or grand). I'll make it large, or keep it small with three rooms?"}
+    ],
+    "index": "1ik2ni7",
+    "seed": 6,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "c29_palace",
+  "cost": {
+    "usd": 0
+  },
+  "created": "2026-10-07T11:40:49.012Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"12 rooms on 2 floors (ground, upper)","why":"the game's three floor slots"},{"verdict":"stand-in","what":"a small footprint, up to 192 × 144 px","why":"the rooms need more room than that: the solver widens it to the cap (O44) or drops the optional rooms"},{"verdict":"stand-in","what":"A small palace is smaller than the game's palaces come (large or grand). I'll make it large, or keep it small with three rooms?","why":"a conflict: my pick is “Make it large”"}],"pips":2,"share":0.6,"word":"Patchy"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_marble_checker","label":"Marble checker","key":"floor:marble checker","rooms":["r1","r3","r5","r6","r7","r8","r9","r10","r11","r12"],"standIn":null,"verdict":"strong","what":"floor: marble checker","why":"matches “Marble checker”"},{"id":"wl_ashlar","label":"Ashlar (cut stone)","key":"wall:ashlar","rooms":["r1","r2","r3","r5","r6","r7","r8","r9","r10","r11","r12"],"standIn":null,"verdict":"strong","what":"wall: ashlar","why":"matches “Ashlar (cut stone)”"},{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone","rooms":["r2"],"standIn":null,"verdict":"strong","what":"floor: flagstone","why":"matches “Flagstone (random)”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards scrubbed pine","rooms":["r4"],"standIn":null,"verdict":"strong","what":"floor: boards scrubbed pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r4"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"throne room","verdict":"stand-in","what":"a throne","why":"“Armchair (GrandPip's, recolourable)” stands in for it (Claude: a fair stand-in: Armchair (GrandPip's, recolourable) will do for throne)"},{"id":"rug_runner_l","label":"Rag runner, long","must":false,"room":"throne room","verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},{"id":"pennant","label":"Pennant","must":false,"room":"throne room","verdict":"strong","what":"banners","why":"matches “Pennant”"},{"id":"picture_portrait_ma","label":"Portrait (Grandma, tintype)","must":false,"room":"throne room","verdict":"strong","what":"portraits","why":"matches “Portrait (Grandma, tintype)”"},{"id":"mannequin","label":"Display dummy","must":false,"room":"throne room","verdict":"stand-in","what":"a suit of armour","why":"“Display dummy” stands in for it (Claude: a fair stand-in: Display dummy will do for suit of armour)"},{"id":"tb_trestle","label":"Trestle table","must":false,"room":"great hall","verdict":"strong","what":"a long table","why":"matches “Trestle table”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"great hall","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"pennant","label":"Pennant","must":false,"room":"great hall","verdict":"strong","what":"banners","why":"matches “Pennant”"},{"id":"sv_tankard","label":"Tankard (pewter)","must":false,"room":"great hall","verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},{"id":"picture_portrait_ma","label":"Portrait (Grandma, tintype)","must":false,"room":"gallery","verdict":"strong","what":"portraits","why":"matches “Portrait (Grandma, tintype)”"},{"id":"picture_landscape_farm","label":"Picture: the farm","must":false,"room":"gallery","verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},{"id":"seat_bench","label":"Bench (pine, backless)","must":false,"room":"gallery","verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},{"id":"plant_fern","label":"Potted fern","must":false,"room":"gallery","verdict":"strong","what":"plants","why":"matches “Potted fern”"},{"id":"st_cookstove","label":"Cookstove (range, small, step-top)","must":false,"room":"kitchen","verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},{"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","must":false,"room":"kitchen","verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},{"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","must":false,"room":"kitchen","verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"kitchen","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"kitchen","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"pantry_shelves","label":"Pantry shelves (preserves)","must":false,"room":"kitchen","verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},{"id":"kw_frying_pan","label":"Frying pan (sheet iron)","must":false,"room":"kitchen","verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"kitchen","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"bd_four_poster","label":"Four-poster bed (canopy)","must":false,"room":"royal chamber 1","verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"royal chamber 1","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"vanity_mirror","label":"Vanity with oval mirror","must":false,"room":"royal chamber 1","verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"royal chamber 1","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"royal chamber 1","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"bd_four_poster","label":"Four-poster bed (canopy)","must":false,"room":"royal chamber 2","verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"royal chamber 2","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"vanity_mirror","label":"Vanity with oval mirror","must":false,"room":"royal chamber 2","verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"royal chamber 2","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"royal chamber 2","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"bd_four_poster","label":"Four-poster bed (canopy)","must":false,"room":"royal chamber 3","verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"royal chamber 3","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"vanity_mirror","label":"Vanity with oval mirror","must":false,"room":"royal chamber 3","verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"royal chamber 3","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"royal chamber 3","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"bd_four_poster","label":"Four-poster bed (canopy)","must":false,"room":"royal chamber 4","verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"royal chamber 4","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"vanity_mirror","label":"Vanity with oval mirror","must":false,"room":"royal chamber 4","verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"royal chamber 4","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"royal chamber 4","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"bd_four_poster","label":"Four-poster bed (canopy)","must":false,"room":"royal chamber 5","verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"royal chamber 5","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"vanity_mirror","label":"Vanity with oval mirror","must":false,"room":"royal chamber 5","verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"royal chamber 5","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"royal chamber 5","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"bd_four_poster","label":"Four-poster bed (canopy)","must":false,"room":"royal chamber 6","verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"royal chamber 6","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"vanity_mirror","label":"Vanity with oval mirror","must":false,"room":"royal chamber 6","verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"royal chamber 6","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"royal chamber 6","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"guard room","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_milking_stool","label":"Milking stool (three legs)","must":false,"room":"guard room","verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},{"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","must":false,"room":"guard room","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},{"id":"wd_hat_hook","label":"Hat on a hook","must":false,"room":"guard room","verdict":"stand-in","what":"a key board","why":"“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"},{"id":"table_card","label":"Card table (walnut, green baize)","must":false,"room":"guard room","verdict":"stand-in","what":"playing cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"},{"id":"cx_treasure","label":"Treasure chest (domed, iron bound)","must":false,"room":"treasury","verdict":"strong","what":"a treasure chest","why":"matches “Treasure chest (domed, iron bound)”"},{"id":"pr_safe","label":"Iron safe (combination dial)","must":false,"room":"treasury","verdict":"strong","what":"a safe","why":"matches “Iron safe (combination dial)”"},{"id":"item_oldCoin","label":"Old coin","must":false,"room":"treasury","verdict":"strong","what":"a heap of gold","why":"matches “Old coin” (Claude agrees)"},{"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","must":false,"room":"treasury","verdict":"strong","what":"an iron door","why":"matches “Cell door (iron bars, heavy box lock)”"}],"pips":4,"rooms":[{"id":"r1","label":"throne room","kind":"throne_room","floor":"ground","n":5,"pips":3,"share":0.85,"strong":3},{"id":"r2","label":"great hall","kind":"great_hall","floor":"ground","n":4,"pips":4,"share":1,"strong":4},{"id":"r3","label":"gallery","kind":"gallery","floor":"ground","n":4,"pips":4,"share":1,"strong":4},{"id":"r4","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},{"id":"r5","label":"royal chamber 1","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},{"id":"r6","label":"royal chamber 2","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},{"id":"r7","label":"royal chamber 3","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},{"id":"r8","label":"royal chamber 4","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},{"id":"r9","label":"royal chamber 5","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},{"id":"r10","label":"royal chamber 6","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},{"id":"r11","label":"guard room","kind":"guard_room","floor":"ground","n":5,"pips":3,"share":0.7999999999999999,"strong":2},{"id":"r12","label":"treasury","kind":"treasury","floor":"ground","n":4,"pips":4,"share":1,"strong":4}],"share":0.97,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the bright feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"throne room","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","room":"great hall","verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"great hall","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"lt_sconce_candle","label":"Candle sconce (tin)","room":"gallery","verdict":"strong","what":"sconces","why":"matches “Candle sconce (tin)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"kitchen","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"royal chamber 1","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"royal chamber 2","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"royal chamber 3","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"royal chamber 4","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"royal chamber 5","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","room":"royal chamber 6","verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},{"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","room":"guard room","verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: hard locks on the outside doors, the stores and the safes","why":"Village.Locks has every kind it needs (lever, warded, padlock)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for kitchen","why":"assets/loot/pantry_common.json"},{"verdict":"strong","what":"a loot table for treasury","why":"assets/loot/strongbox.json"},{"code":false,"verdict":"strong","what":"a treasury on a Master lock","why":"the lock panel's own setup"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"sundayBest","kind":"outfit","role":"steward","verdict":"strong","what":"steward: an outfit","why":"the sundayBest outfit"},{"kind":"act","act":"announce a guest","role":"steward","verdict":"strong","what":"steward: announce a guest","why":"an act the rig or the action library has"},{"label":"townGuard","kind":"outfit","role":"guard","verdict":"strong","what":"guard: an outfit","why":"the townGuard outfit"},{"kind":"act","act":"stand guard","role":"guard","verdict":"strong","what":"guard: stand guard","why":"an act the rig or the action library has"},{"kind":"act","act":"patrol","role":"guard","verdict":"strong","what":"guard: patrol","why":"an act the rig or the action library has"}],"pips":4,"share":1,"word":"Confident"}
+    ],
+    "hash": "yd215j",
+    "index": "1ik2ni7",
+    "matches": [
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r1:throne","must":false,"n":1,"need":"throne","opt":false,"room":"r1","score":0.7,"standIn":"chair_armchair","verdict":"stand-in","what":"a throne","why":"“Armchair (GrandPip's, recolourable)” stands in for it (Claude: a fair stand-in: Armchair (GrandPip's, recolourable) will do for throne)"},
+      {"id":"rug_runner_l","label":"Rag runner, long","asked":null,"key":"r1:rug_runner","must":false,"n":1,"need":"rug_runner","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r1:chandelier","must":false,"n":2,"need":"chandelier","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"pennant","label":"Pennant","asked":null,"key":"r1:flag_banner","must":false,"n":2,"need":"flag_banner","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"banners","why":"matches “Pennant”"},
+      {"id":"picture_portrait_ma","label":"Portrait (Grandma, tintype)","asked":null,"key":"r1:portrait","must":false,"n":2,"need":"portrait","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"portraits","why":"matches “Portrait (Grandma, tintype)”"},
+      {"id":"mannequin","label":"Display dummy","asked":null,"key":"r1:suit_of_armour","must":false,"n":2,"need":"suit_of_armour","opt":true,"room":"r1","score":0.713,"standIn":"mannequin","verdict":"stand-in","what":"a suit of armour","why":"“Display dummy” stands in for it (Claude: a fair stand-in: Display dummy will do for suit of armour)"},
+      {"id":"tb_trestle","label":"Trestle table","asked":null,"key":"r2:table_long","must":false,"n":2,"need":"table_long","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a long table","why":"matches “Trestle table”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r2:chair","must":false,"n":12,"need":"chair","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","asked":null,"key":"r2:hearth","must":false,"n":1,"need":"hearth","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r2:chandelier","must":false,"n":2,"need":"chandelier","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"pennant","label":"Pennant","asked":null,"key":"r2:flag_banner","must":false,"n":2,"need":"flag_banner","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"banners","why":"matches “Pennant”"},
+      {"id":"sv_tankard","label":"Tankard (pewter)","asked":null,"key":"r2:tankards","must":false,"n":6,"need":"tankards","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},
+      {"id":"picture_portrait_ma","label":"Portrait (Grandma, tintype)","asked":null,"key":"r3:portrait","must":false,"n":4,"need":"portrait","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"portraits","why":"matches “Portrait (Grandma, tintype)”"},
+      {"id":"picture_landscape_farm","label":"Picture: the farm","asked":null,"key":"r3:picture","must":false,"n":4,"need":"picture","opt":false,"room":"r3","score":0.98,"standIn":null,"verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},
+      {"id":"seat_bench","label":"Bench (pine, backless)","asked":null,"key":"r3:bench","must":false,"n":2,"need":"bench","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},
+      {"id":"plant_fern","label":"Potted fern","asked":null,"key":"r3:plant","must":false,"n":2,"need":"plant","opt":true,"room":"r3","score":0.97,"standIn":null,"verdict":"strong","what":"plants","why":"matches “Potted fern”"},
+      {"id":"lt_sconce_candle","label":"Candle sconce (tin)","asked":null,"key":"r3:sconce","must":false,"n":3,"need":"sconce","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"sconces","why":"matches “Candle sconce (tin)”"},
+      {"id":"st_cookstove","label":"Cookstove (range, small, step-top)","asked":null,"key":"r4:cookstove","must":false,"n":1,"need":"cookstove","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},
+      {"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","asked":null,"key":"r4:counter","must":false,"n":1,"need":"counter","opt":false,"room":"r4","score":0.9,"standIn":null,"verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},
+      {"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","asked":null,"key":"r4:sink","must":false,"n":1,"need":"sink","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r4:table","must":false,"n":1,"need":"table","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r4:chair","must":false,"n":2,"need":"chair","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"pantry_shelves","label":"Pantry shelves (preserves)","asked":null,"key":"r4:pantry_shelves","must":false,"n":1,"need":"pantry_shelves","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},
+      {"id":"kw_frying_pan","label":"Frying pan (sheet iron)","asked":null,"key":"r4:pots","must":false,"n":2,"need":"pots","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r4:barrel","must":false,"n":1,"need":"barrel","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r4:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bd_four_poster","label":"Four-poster bed (canopy)","asked":null,"key":"r5:bed_grand","must":false,"n":1,"need":"bed_grand","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r5:wardrobe","must":false,"n":1,"need":"wardrobe","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"vanity_mirror","label":"Vanity with oval mirror","asked":null,"key":"r5:vanity","must":false,"n":1,"need":"vanity","opt":true,"room":"r5","score":0.98,"standIn":null,"verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r5:armchair","must":false,"n":2,"need":"armchair","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r5:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r5:chandelier","must":false,"n":1,"need":"chandelier","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"bd_four_poster","label":"Four-poster bed (canopy)","asked":null,"key":"r6:bed_grand","must":false,"n":1,"need":"bed_grand","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r6:wardrobe","must":false,"n":1,"need":"wardrobe","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"vanity_mirror","label":"Vanity with oval mirror","asked":null,"key":"r6:vanity","must":false,"n":1,"need":"vanity","opt":true,"room":"r6","score":0.98,"standIn":null,"verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r6:armchair","must":false,"n":2,"need":"armchair","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r6:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r6:chandelier","must":false,"n":1,"need":"chandelier","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"bd_four_poster","label":"Four-poster bed (canopy)","asked":null,"key":"r7:bed_grand","must":false,"n":1,"need":"bed_grand","opt":false,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r7:wardrobe","must":false,"n":1,"need":"wardrobe","opt":false,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"vanity_mirror","label":"Vanity with oval mirror","asked":null,"key":"r7:vanity","must":false,"n":1,"need":"vanity","opt":true,"room":"r7","score":0.98,"standIn":null,"verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r7:armchair","must":false,"n":2,"need":"armchair","opt":true,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r7:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r7:chandelier","must":false,"n":1,"need":"chandelier","opt":true,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"bd_four_poster","label":"Four-poster bed (canopy)","asked":null,"key":"r8:bed_grand","must":false,"n":1,"need":"bed_grand","opt":false,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r8:wardrobe","must":false,"n":1,"need":"wardrobe","opt":false,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"vanity_mirror","label":"Vanity with oval mirror","asked":null,"key":"r8:vanity","must":false,"n":1,"need":"vanity","opt":true,"room":"r8","score":0.98,"standIn":null,"verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r8:armchair","must":false,"n":2,"need":"armchair","opt":true,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r8:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r8:chandelier","must":false,"n":1,"need":"chandelier","opt":true,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"bd_four_poster","label":"Four-poster bed (canopy)","asked":null,"key":"r9:bed_grand","must":false,"n":1,"need":"bed_grand","opt":false,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r9:wardrobe","must":false,"n":1,"need":"wardrobe","opt":false,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"vanity_mirror","label":"Vanity with oval mirror","asked":null,"key":"r9:vanity","must":false,"n":1,"need":"vanity","opt":true,"room":"r9","score":0.98,"standIn":null,"verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r9:armchair","must":false,"n":2,"need":"armchair","opt":true,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r9:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r9:chandelier","must":false,"n":1,"need":"chandelier","opt":true,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"bd_four_poster","label":"Four-poster bed (canopy)","asked":null,"key":"r10:bed_grand","must":false,"n":1,"need":"bed_grand","opt":false,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"a grand bed","why":"matches “Four-poster bed (canopy)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r10:wardrobe","must":false,"n":1,"need":"wardrobe","opt":false,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"vanity_mirror","label":"Vanity with oval mirror","asked":null,"key":"r10:vanity","must":false,"n":1,"need":"vanity","opt":true,"room":"r10","score":0.98,"standIn":null,"verdict":"strong","what":"a vanity","why":"matches “Vanity with oval mirror”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r10:armchair","must":false,"n":2,"need":"armchair","opt":true,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r10:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_chandelier_tin","label":"Tin chandelier (six candles)","asked":null,"key":"r10:chandelier","must":false,"n":1,"need":"chandelier","opt":true,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"chandeliers","why":"matches “Tin chandelier (six candles)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r11:table","must":false,"n":1,"need":"table","opt":false,"room":"r11","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_milking_stool","label":"Milking stool (three legs)","asked":null,"key":"r11:stool","must":false,"n":3,"need":"stool","opt":false,"room":"r11","score":1,"standIn":null,"verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},
+      {"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","asked":null,"key":"r11:weapon_rack","must":false,"n":1,"need":"weapon_rack","opt":false,"room":"r11","score":0.72,"standIn":"wd_gun_rack","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},
+      {"id":"wd_hat_hook","label":"Hat on a hook","asked":null,"key":"r11:key_board","must":false,"n":1,"need":"key_board","opt":true,"room":"r11","score":0.72,"standIn":"wd_hat_hook","verdict":"stand-in","what":"a key board","why":"“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"},
+      {"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","asked":null,"key":"r11:lantern","must":false,"n":1,"need":"lantern","opt":false,"room":"r11","score":0.9,"standIn":null,"verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},
+      {"id":"table_card","label":"Card table (walnut, green baize)","asked":null,"key":"r11:playing_cards","must":false,"n":1,"need":"playing_cards","opt":true,"room":"r11","score":0.702,"standIn":"table_card","verdict":"stand-in","what":"playing cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"},
+      {"id":"cx_treasure","label":"Treasure chest (domed, iron bound)","asked":null,"key":"r12:treasure_chest","must":false,"n":2,"need":"treasure_chest","opt":false,"room":"r12","score":1,"standIn":null,"verdict":"strong","what":"a treasure chest","why":"matches “Treasure chest (domed, iron bound)”"},
+      {"id":"pr_safe","label":"Iron safe (combination dial)","asked":null,"key":"r12:safe","must":false,"n":1,"need":"safe","opt":false,"room":"r12","score":1,"standIn":null,"verdict":"strong","what":"a safe","why":"matches “Iron safe (combination dial)”"},
+      {"id":"item_oldCoin","label":"Old coin","asked":null,"key":"r12:gold","must":false,"n":2,"need":"gold","opt":true,"room":"r12","score":0.8,"standIn":null,"verdict":"strong","what":"a heap of gold","why":"matches “Old coin” (Claude agrees)"},
+      {"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","asked":null,"key":"r12:iron_door","must":false,"n":1,"need":"iron_door","opt":true,"room":"r12","score":1,"standIn":null,"verdict":"strong","what":"an iron door","why":"matches “Cell door (iron bars, heavy box lock)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"throne room","kind":"throne_room","floor":"ground","n":5,"pips":3,"share":0.85,"strong":3},
+      {"id":"r2","label":"great hall","kind":"great_hall","floor":"ground","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r3","label":"gallery","kind":"gallery","floor":"ground","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r4","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},
+      {"id":"r5","label":"royal chamber 1","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},
+      {"id":"r6","label":"royal chamber 2","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},
+      {"id":"r7","label":"royal chamber 3","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},
+      {"id":"r8","label":"royal chamber 4","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},
+      {"id":"r9","label":"royal chamber 5","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},
+      {"id":"r10","label":"royal chamber 6","kind":"royal_chamber","floor":"upper","n":5,"pips":4,"share":1,"strong":5},
+      {"id":"r11","label":"guard room","kind":"guard_room","floor":"ground","n":5,"pips":3,"share":0.7999999999999999,"strong":2},
+      {"id":"r12","label":"treasury","kind":"treasury","floor":"ground","n":4,"pips":4,"share":1,"strong":4}
+    ]
+  },
+  "generated": [],
+  "jobs": [
+    {
+      "id": "j_20261007114049_59b2cc",
+      "kind": "build.understand",
+      "at": "2026-10-07T11:40:49.321Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007100750_d1166d",
+      "kind": "build.plan",
+      "at": "2026-10-07T11:40:49.959Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Little Palace of Highmere",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"throne","pick":"chair_armchair"},{"n":1,"need":"rug_runner","pick":"rug_runner_l"},{"n":2,"need":"chandelier","pick":"lt_chandelier_tin"},{"n":2,"need":"flag_banner","pick":"pennant"},{"n":2,"need":"portrait","pick":"picture_portrait_ma"},{"n":2,"need":"suit_of_armour","pick":"mannequin"}],"lights":[],"smalls":{"density":"busy","themes":["lt_candelabra","lx_candelabra"]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":2,"need":"table_long","pick":"tb_trestle"},{"n":12,"need":"chair","pick":"ch_captain"},{"n":1,"need":"hearth","pick":"fp_stone"},{"n":2,"need":"chandelier","pick":"lt_chandelier_tin"},{"n":2,"need":"flag_banner","pick":"pennant"},{"n":6,"need":"tankards","pick":"sv_tankard"}],"lights":[],"smalls":{"density":"busy","themes":["sv_tankard","tw_mug","kw_plate","tw_plate_stack","lt_candelabra","lx_candelabra"]}},
+      {"id":"r3","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":4,"need":"portrait","pick":"picture_portrait_ma"},{"n":4,"need":"picture","pick":"picture_landscape_farm"},{"n":2,"need":"bench","pick":"seat_bench"},{"n":2,"need":"plant","pick":"plant_fern"},{"n":3,"need":"sconce","pick":"lt_sconce_candle"}],"lights":[],"smalls":{"density":"busy","themes":[]}},
+      {"id":"r4","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"cookstove","pick":"st_cookstove"},{"n":1,"need":"counter","pick":"ck_base"},{"n":1,"need":"sink","pick":"ck_dry_sink"},{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":2,"need":"chair","pick":"ch_captain"},{"n":1,"need":"pantry_shelves","pick":"pantry_shelves"},{"n":2,"need":"pots","pick":"kw_frying_pan"},{"n":1,"need":"barrel","pick":"water_barrel"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["tw_honey_pot","st_herb_pots","tw_bowl","kw_bowl","pn_basket_bread","fd_loaf"]}},
+      {"id":"r5","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"bed_grand","pick":"bd_four_poster"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"vanity","pick":"vanity_mirror"},{"n":2,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"chandelier","pick":"lt_chandelier_tin"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","st_bud_vase","st_vase_flowers","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r6","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"bed_grand","pick":"bd_four_poster"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"vanity","pick":"vanity_mirror"},{"n":2,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"chandelier","pick":"lt_chandelier_tin"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","st_bud_vase","st_vase_flowers","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r7","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"bed_grand","pick":"bd_four_poster"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"vanity","pick":"vanity_mirror"},{"n":2,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"chandelier","pick":"lt_chandelier_tin"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","st_bud_vase","st_vase_flowers","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r8","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"bed_grand","pick":"bd_four_poster"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"vanity","pick":"vanity_mirror"},{"n":2,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"chandelier","pick":"lt_chandelier_tin"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","st_bud_vase","st_vase_flowers","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r9","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"bed_grand","pick":"bd_four_poster"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"vanity","pick":"vanity_mirror"},{"n":2,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"chandelier","pick":"lt_chandelier_tin"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","st_bud_vase","st_vase_flowers","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r10","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"bed_grand","pick":"bd_four_poster"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"vanity","pick":"vanity_mirror"},{"n":2,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"chandelier","pick":"lt_chandelier_tin"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","st_bud_vase","st_vase_flowers","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r11","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":3,"need":"stool","pick":"ch_milking_stool"},{"n":1,"need":"weapon_rack","pick":"wd_gun_rack"},{"n":1,"need":"key_board","pick":"wd_hat_hook"},{"n":1,"need":"lantern","pick":"lt_lantern_barn"},{"n":1,"need":"playing_cards","pick":"table_card"}],"lights":[],"smalls":{"density":"some","themes":["st_cabinet_card","st_postcard","sv_tankard","tw_mug"]}},
+      {"id":"r12","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":2,"need":"treasure_chest","pick":"cx_treasure"},{"n":1,"need":"safe","pick":"pr_safe"},{"n":2,"need":"gold","pick":"item_oldCoin"},{"n":1,"need":"iron_door","pick":"pr_cell_door"}],"lights":[],"smalls":{"density":"busy","themes":[]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:throne",
+      "need": "throne",
+      "recommended": false,
+      "route": "model",
+      "standIn": "chair_armchair",
+      "standInLabel": "Armchair (GrandPip's, recolourable)",
+      "ticked": false,
+      "usedBy": ["throne room: a throne"],
+      "what": "a throne",
+      "why": "Armchair (GrandPip's, recolourable) stands in for it now"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a small palace"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {"details":"","n":1,"role":"steward","standIn":false},
+      {"details":"","n":1,"role":"guard","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of two floors","text":"of two floors","why":"the palace's usual floors"},
+      {"confirmed":false,"field":"cast","guess":"1 steward, 1 guard","text":"Two people","why":"the palace's usual people for its size"},
+      {"confirmed":false,"field":"lighting","guess":"bright","text":"bright light","why":"the palace's usual light"}
+    ],
+    "conflicts": [
+      {"answer":null,"field":"size","options":["Make it large","Keep it small with three rooms"],"pick":0,"text":"A small palace is smaller than the game's palaces come (large or grand). I'll make it large, or keep it small with three rooms?"}
+    ],
+    "defaults": [
+      {"field":"floors","from":"the palace's usual floors","value":"two floors"},
+      {"field":"cast","from":"the palace's usual people","value":"one steward, one guard"},
+      {"field":"mood","from":"the palace preset","value":"grand"},
+      {"field":"condition","from":"the palace preset","value":"tidy"},
+      {"field":"lighting","from":"the palace preset","value":"bright"},
+      {"field":"security","from":"the palace preset","value":"secure"},
+      {"field":"era","from":"Highmere's storybook era for a palace","value":"storybook"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": true
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Armchair (GrandPip's, recolourable) will do for throne"},
+      {"key":"d2","ok":true,"why":"Card table (walnut, green baize) will do for playing cards"},
+      {"key":"d3","ok":true,"why":"Display dummy will do for suit of armour"},
+      {"key":"d4","ok":true,"why":"Gun rack (empty, powder horn) will do for weapon rack"},
+      {"key":"d5","ok":true,"why":"Hat on a hook will do for key board"},
+      {"key":"d6","ok":true,"why":"Old coin will do for heap of gold"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"throne room","kind":"throne_room","area":[16000,48000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"great hall","kind":"great_hall","area":[16000,48000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r3","label":"gallery","kind":"gallery","area":[6400,20000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r4","label":"kitchen","kind":"kitchen","area":[4800,12000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r5","label":"royal chamber 1","kind":"royal_chamber","area":[6400,16000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r6","label":"royal chamber 2","kind":"royal_chamber","area":[6400,16000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r7","label":"royal chamber 3","kind":"royal_chamber","area":[6400,16000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r8","label":"royal chamber 4","kind":"royal_chamber","area":[6400,16000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r9","label":"royal chamber 5","kind":"royal_chamber","area":[6400,16000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r10","label":"royal chamber 6","kind":"royal_chamber","area":[6400,16000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r11","label":"guard room","kind":"guard_room","area":[3200,9000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r12","label":"treasury","kind":"treasury","area":[2400,8000],"floor":"ground","why":"","zone":"private"}
+    ],
+    "questions": [],
+    "summary": "A grand palace of two floors, about the farmhouse's size. A throne room, a great hall, a gallery, a kitchen, a guard room and a treasury, with six royal chambers upstairs. Two people: a steward and a guard. Kept tidy, bright light, locked up well, in Highmere's storybook style.",
+    "type": {
+      "id": "palace",
+      "why": "from “palace”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T11:40:50.665Z",
+  "versions": [
+    {
+      "at": "2026-10-07T11:40:50.611Z",
+      "building": "buildings/c29-palace.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 153,
+      "seed": 6,
+      "what": "generate"
+    }
+  ]
+}

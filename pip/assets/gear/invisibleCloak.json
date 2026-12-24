@@ -1,0 +1,197 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "invisibleCloak",
+  "name": "Invisibility Cloak",
+  "notes": "Knitted from invisible yarn: you can only just see its edge and a glint. Pip goes see-through (birds land on him).",
+  "slot": "back",
+  "layer": "backCloth",
+  "abilities": ["seeThrough"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B3",
+  "classAffinity": [],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "backCloth",
+      "views": ["front","side"],
+      "do": [
+        {
+          "let": [
+            ["n","tH + 5"]
+          ]
+        },
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],
+                  ["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],
+                  ["yy","top + 1 + j"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "set": [
+                        "xl + i",
+                        "yy",
+                        "j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "w"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "n"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {
+          "let": [
+            ["n","tH + 5"]
+          ]
+        },
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],
+                  ["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],
+                  ["yy","top + 1 + j"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "set": [
+                        "xl + i",
+                        "yy",
+                        "j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "w"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "n"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {
+          "set": ["tx0 + lean + floor(tW / 2) - 1","top","pc(rg.clasp,0,0,1)"]
+        },
+        {
+          "set": ["tx0 + lean + floor(tW / 2)","top","pc(rg.clasp,0,0,2)"]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "cape",
+      "bottom": -6.5,
+      "region": "main",
+      "top": 9.8,
+      "trim": "trim",
+      "width": 1.05,
+      "hi": 0.1
+    },
+    {
+      "kind": "blob",
+      "at": [0,10.2,2.7],
+      "bone": "torso",
+      "r": [0.8,0.7,0.5],
+      "region": "clasp"
+    }
+  ],
+  "rarity": "epic",
+  "recipe": {
+    "knit": {
+      "invisibleYarn": 3,
+      "mistYarn": 1,
+      "pages": 3,
+      "needles": 3
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Invisible yarn",
+      "ramp": ["#ffffff","#eef0f8","#d4d8e8","#aab0c8"],
+      "alt": ["#d1d1d1","#c3c5cb","#aeb1be","#8b90a4"],
+      "tex": null
+    },
+    "trim": {
+      "label": "Dotted edge",
+      "ramp": ["#ffffff","#f0eef8","#c8c4dc","#8a86a8"],
+      "alt": ["#d1d1d1","#c5c3cb","#a4a1b4","#716e8a"],
+      "tex": null
+    },
+    "clasp": {
+      "label": "Glint",
+      "ramp": ["#ffffff","#c8f0ff","#80c8f0","#4a8ac0"],
+      "alt": ["#d1d1d1","#a4c5d1","#69a4c5","#3d719d"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 2,
+    "magic": 2,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 260,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

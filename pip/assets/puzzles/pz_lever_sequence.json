@@ -1,0 +1,166 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_lever_sequence",
+ "name": "Lever sequence",
+ "about": "Three levers pulled in the order the painting shows: middle, left, right. A wrong pull clunks and they all spring back.",
+ "difficulty": 3,
+ "size": {
+  "w": 110,
+  "d": 80
+ },
+ "tags": [
+  "lever",
+  "sequence",
+  "gate"
+ ],
+ "resets": "by itself: a wrong lever resets the order (the levers spring back)",
+ "hint": {
+  "text": "A painting of three geese marching: the middle one leads, then the left, then the right.",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "l1",
+   "a": "mc_lever_floor",
+   "dx": -36,
+   "dy": 4,
+   "label": "the left lever",
+   "trigger": {
+    "inputs": [
+     {
+      "kind": "use",
+      "label": "Pull the left lever"
+     }
+    ]
+   }
+  },
+  {
+   "key": "l2",
+   "a": "mc_lever_floor",
+   "dx": 0,
+   "dy": 4,
+   "label": "the middle lever",
+   "trigger": {
+    "inputs": [
+     {
+      "kind": "use",
+      "label": "Pull the middle lever"
+     }
+    ]
+   }
+  },
+  {
+   "key": "l3",
+   "a": "mc_lever_floor",
+   "dx": 36,
+   "dy": 4,
+   "label": "the right lever",
+   "trigger": {
+    "inputs": [
+     {
+      "kind": "use",
+      "label": "Pull the right lever"
+     }
+    ]
+   }
+  },
+  {
+   "key": "seq",
+   "a": "editor:logic",
+   "dx": 52,
+   "dy": 26,
+   "logic": {
+    "op": "seq",
+    "order": [
+     "l2",
+     "l1",
+     "l3"
+    ],
+    "hint": "the painting: middle, left, right"
+   }
+  },
+  {
+   "key": "gate",
+   "a": "mc_portcullis",
+   "dx": 0,
+   "dy": -30,
+   "label": "the portcullis"
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -40,
+   "dy": -40,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "l1",
+   "to": "seq"
+  },
+  {
+   "from": "l2",
+   "to": "seq"
+  },
+  {
+   "from": "l3",
+   "to": "seq"
+  },
+  {
+   "from": "seq",
+   "when": "on",
+   "to": "gate",
+   "do": "open"
+  }
+ ],
+ "solve": [
+  {
+   "use": "l2"
+  },
+  {
+   "wait": 1
+  },
+  {
+   "use": "l1"
+  },
+  {
+   "wait": 1
+  },
+  {
+   "use": "l3"
+  },
+  {
+   "expect": {
+    "gate": "open"
+   }
+  }
+ ],
+ "fails": [
+  [
+   {
+    "use": "l1"
+   },
+   {
+    "wait": 1
+   },
+   {
+    "use": "l2"
+   },
+   {
+    "wait": 1
+   },
+   {
+    "use": "l3"
+   },
+   {
+    "expect": {
+     "gate": "open"
+    }
+   }
+  ]
+ ]
+}

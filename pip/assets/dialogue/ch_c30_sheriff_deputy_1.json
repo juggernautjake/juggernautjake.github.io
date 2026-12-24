@@ -1,0 +1,305 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_c30_sheriff_deputy_1",
+  "who": "ch_c30_sheriff_deputy_1",
+  "name": "Nell Pickering",
+  "made": "2026-10-07T13:35:03.728Z",
+  "by": "claude",
+  "job": "j_20261007133440_1cc3d9",
+  "style": "Quick and friendly, with a little hum between sentences and a habit of saying 'right then'.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "lobby",
+      "when": "morning",
+      "with": "",
+      "text": "Good morning, Pip! Mind the mat, I just swept it.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "jailhouse",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, Pip. Come to see how the jailhouse runs?",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "lamps",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, Pip. Lamps are lit and the kettle's on.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "greeting",
+      "when": "any",
+      "with": "",
+      "text": "Well, hello there! Right then, what can I do for you?",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "lamps",
+      "when": "any",
+      "with": "",
+      "text": "I trim every lamp myself. A bright jailhouse is a cheerful jailhouse.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Sheriff Ashby",
+      "when": "any",
+      "with": "",
+      "text": "Sheriff Ashby never hurries. Says haste spills the cider.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Seth",
+      "when": "any",
+      "with": "",
+      "text": "Seth asked me a riddle about a clock. I'm still thinking on it.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Seth",
+      "when": "any",
+      "with": "",
+      "text": "Seth Tull is cheeky, but he sweeps his cell without being asked.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "armoury",
+      "when": "any",
+      "with": "",
+      "text": "The armoury's only full of lanterns, ropes and spare blankets. Cosy, really.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "quarters",
+      "when": "any",
+      "with": "",
+      "text": "Upstairs quarters creak at night, but I've grown fond of it.",
+      "mood": "tired",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "The best part of the job is returning lost hats to their owners.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "sheriff's office",
+      "when": "any",
+      "with": "",
+      "text": "The Sheriff's desk has a drawer of peppermints. Don't tell him I know.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_8"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the roof! The cell sounds like a drum today.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "sun",
+      "with": "",
+      "text": "Lovely sun. I'll prop the door open and air the lobby.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Right then, all in order!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "lobby",
+      "when": "any",
+      "with": "",
+      "text": "Mind the step, please!",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Now where's that ring of rags?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "lamps",
+      "when": "any",
+      "with": "",
+      "text": "Lamps first, then tea.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "good news",
+      "when": "any",
+      "with": "",
+      "text": "Oh, how lovely!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "surprise",
+      "when": "any",
+      "with": "",
+      "text": "Goodness! I nearly dropped the lantern!",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "joke",
+      "when": "any",
+      "with": "",
+      "text": "Ha! That's a good one, Pip!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "goodbye",
+      "when": "any",
+      "with": "",
+      "text": "See you soon, Pip. Keep to the path!",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "goodbye",
+      "when": "evening",
+      "with": "",
+      "text": "Goodnight, Pip. I'll leave a lamp burning.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "Peppermint? You're a treasure, Pip!",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "Oh, that's thoughtful. Thank you kindly.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Well, thank you. I'm sure I'll find a use for it.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Hmm, not quite my taste, but it's kind of you.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Your Mom's pies are famous in town. Give her my regards!",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Biscuit sat on the jailhouse step once. Best guard we ever had.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

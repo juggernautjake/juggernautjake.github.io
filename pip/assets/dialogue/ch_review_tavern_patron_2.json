@@ -1,0 +1,95 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_tavern_patron_2",
+  "who": "ch_review_tavern_patron_2",
+  "name": "Nora Fitch",
+  "made": "2026-10-07T14:57:02.511Z",
+  "by": "claude",
+  "job": "j_20261007145545_76a905",
+  "style": "Soft and thoughtful, never in a hurry.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hello, Pip. The window's a lovely spot tonight.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Good afternoon. Mind the yarn on the floor.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "knitting",
+      "when": "any",
+      "with": "",
+      "text": "Stars are the hardest stitch, but worth it.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Lena",
+      "when": "any",
+      "with": "",
+      "text": "Lena learns fast. She'll outstitch me by spring.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Knit, purl, knit.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh! You gave me a start.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Safe home, dear.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Wool! What a treat. I'll knit you something.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

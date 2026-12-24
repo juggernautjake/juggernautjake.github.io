@@ -1,0 +1,76 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_primer",
+  "kind": "book",
+  "title": "McGuffey's Primer",
+  "author": "W. H. McGuffey",
+  "hand": "print",
+  "look": {
+    "binding": "board",
+    "color": "#c8a060",
+    "emblem": "none",
+    "size": "pocket",
+    "paper": "cream",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**ECLECTIC PRIMER**"
+        },
+        {
+          "t": "center",
+          "text": "for young readers"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Lesson 1"
+        },
+        {
+          "t": "center",
+          "text": "A cat. A rat."
+        },
+        {
+          "t": "center",
+          "text": "The cat sees the rat."
+        },
+        {
+          "t": "center",
+          "text": "Can the cat catch the rat?"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Lesson 2"
+        },
+        {
+          "t": "center",
+          "text": "Is it a dog?"
+        },
+        {
+          "t": "center",
+          "text": "It is a dog. It is Biscuit."
+        },
+        {
+          "t": "center",
+          "text": "*(Somebody has written \"Biscuit\" over the dog's name in pencil.)*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

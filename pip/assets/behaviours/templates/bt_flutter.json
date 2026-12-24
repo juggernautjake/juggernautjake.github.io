@@ -1,0 +1,24 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_flutter",
+  "name": "Flutters about",
+  "tags": ["template"],
+  "about": "Drifts from flower to flower and flutters off from anyone who comes close.",
+  "actions": [],
+  "lists": {
+    "fears": [
+      {"match":"@char:pip OR animal","strength":5}
+    ],
+    "likes": [
+      {"match":"flower OR kind:flower","strength":40}
+    ]
+  },
+  "params": {
+    "calm": 2,
+    "idle": "wander"
+  },
+  "rules": [],
+  "spots": {},
+  "uses": []
+}

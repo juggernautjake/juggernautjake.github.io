@@ -1,0 +1,383 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_c30_tavern",
+  "name": "A cosy tavern",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "The mock's cast (pretend, nothing spent): names from the storybook lists, lines from each role's templates.",
+      "people": [
+        {"name":"Bess Thatcher","slot":"barkeep_1","age":"elder","catchphrase":"Coming right up!","dislikes":["mud on the floor"],"from":"new","gifts":["a shiny pebble"],"hook":"","likes":["apples","a clean tankard"],"lines":[{"cat":"greeting","mood":"warm","text":"Morning, Pip! Kettle's on, cider's not.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, sprout! Pull up a stool.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Evening! Busy night at The Merry Kettle.","topic":"","when":"evening"},{"cat":"greeting","mood":"warm","text":"Well now, a new face! Welcome in.","topic":"","when":"any"},{"cat":"smalltalk","mood":"warm","text":"A clean tankard is a happy tankard.","topic":"tankards","when":""},{"cat":"smalltalk","mood":"warm","text":"The secret to good cider? Patience, and a lot of apples.","topic":"cider","when":""},{"cat":"smalltalk","mood":"warm","text":"Clara keeps this place running, don't tell them I said so.","topic":"Clara","when":""},{"cat":"smalltalk","mood":"warm","text":"Folks come for the stew and stay for the stories.","topic":"stories","when":""},{"cat":"smalltalk","mood":"warm","text":"The Merry Kettle has stood here longer than the road has.","topic":"the tavern","when":""},{"cat":"smalltalk","mood":"warm","text":"Mind the third floorboard. It squeaks like a mouse.","topic":"the tavern","when":""},{"cat":"bark","mood":"neutral","text":"Who wants a top-up?","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Mind the step!","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Wipe, polish, shine…","topic":"","when":""},{"cat":"bark","mood":"happy","text":"Coming right up!","topic":"","when":""},{"cat":"weather","mood":"warm","text":"Rain's good for business. Everyone comes in.","topic":"","when":"rain"},{"cat":"weather","mood":"warm","text":"Sun's out! Folks'll want it cold today.","topic":"","when":"sun"},{"cat":"reaction","mood":"laughing","text":"Ha! That's a good one!","topic":"","when":""},{"cat":"reaction","mood":"surprised","text":"Well, I never!","topic":"","when":""},{"cat":"reaction","mood":"sad","text":"Oh dear, oh dear.","topic":"","when":""},{"cat":"farewell","mood":"warm","text":"Off you go! Mind the dark on the road.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Night, Pip. Sleep tight.","topic":"","when":"evening"},{"cat":"gift","mood":"warm","text":"For me? You've made my whole day!","topic":"","when":"love"},{"cat":"gift","mood":"warm","text":"Why, thank you kindly.","topic":"","when":"like"},{"cat":"gift","mood":"warm","text":"Oh! Well, it's the thought that counts.","topic":"","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Hm. I'll find a shelf for it.","topic":"","when":"dislike"},{"cat":"family","mood":"warm","text":"Your mother's apple pie could make a stone smile.","topic":"mom","when":""},{"cat":"family","mood":"warm","text":"GrandPip still plays that banjo? Bring him by some night!","topic":"grandpip","when":""}],"look":"a warm barkeep","nickname":"","reason":"","relationships":[{"kind":"friend","slot":"server_1","level":3,"note":"old friends"},{"kind":"friend","slot":"cook_1","level":3,"note":"old friends"},{"kind":"customer","slot":"patron_1","level":1,"note":"a regular"},{"kind":"customer","slot":"patron_2","level":1,"note":"a regular"}],"speech":"warm and chatty","summary":"Generous barkeep at The Merry Kettle.","topics":["barkeep","The Merry Kettle"],"traits":["warm","hard-working","generous"],"type":"feminine"},
+        {"name":"Clara Larkspur","slot":"server_1","age":"adult","catchphrase":"Coming right up!","dislikes":["mud on the floor"],"from":"new","gifts":["a shiny pebble"],"hook":"","likes":["apples","a clean tankard"],"lines":[{"cat":"greeting","mood":"warm","text":"Morning, Pip! Kettle's on, cider's not.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, sprout! Pull up a stool.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Evening! Busy night at The Merry Kettle.","topic":"","when":"evening"},{"cat":"greeting","mood":"warm","text":"Well now, a new face! Welcome in.","topic":"","when":"any"},{"cat":"smalltalk","mood":"warm","text":"A clean tankard is a happy tankard.","topic":"tankards","when":""},{"cat":"smalltalk","mood":"warm","text":"The secret to good cider? Patience, and a lot of apples.","topic":"cider","when":""},{"cat":"smalltalk","mood":"warm","text":"Bess keeps this place running, don't tell them I said so.","topic":"Bess","when":""},{"cat":"smalltalk","mood":"warm","text":"Folks come for the stew and stay for the stories.","topic":"stories","when":""},{"cat":"smalltalk","mood":"warm","text":"The Merry Kettle has stood here longer than the road has.","topic":"the tavern","when":""},{"cat":"smalltalk","mood":"warm","text":"Mind the third floorboard. It squeaks like a mouse.","topic":"the tavern","when":""},{"cat":"bark","mood":"neutral","text":"Who wants a top-up?","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Mind the step!","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Wipe, polish, shine…","topic":"","when":""},{"cat":"bark","mood":"happy","text":"Coming right up!","topic":"","when":""},{"cat":"weather","mood":"warm","text":"Rain's good for business. Everyone comes in.","topic":"","when":"rain"},{"cat":"weather","mood":"warm","text":"Sun's out! Folks'll want it cold today.","topic":"","when":"sun"},{"cat":"reaction","mood":"laughing","text":"Ha! That's a good one!","topic":"","when":""},{"cat":"reaction","mood":"surprised","text":"Well, I never!","topic":"","when":""},{"cat":"reaction","mood":"sad","text":"Oh dear, oh dear.","topic":"","when":""},{"cat":"farewell","mood":"warm","text":"Off you go! Mind the dark on the road.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Night, Pip. Sleep tight.","topic":"","when":"evening"},{"cat":"gift","mood":"warm","text":"For me? You've made my whole day!","topic":"","when":"love"},{"cat":"gift","mood":"warm","text":"Why, thank you kindly.","topic":"","when":"like"},{"cat":"gift","mood":"warm","text":"Oh! Well, it's the thought that counts.","topic":"","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Hm. I'll find a shelf for it.","topic":"","when":"dislike"},{"cat":"family","mood":"warm","text":"Your mother's apple pie could make a stone smile.","topic":"mom","when":""},{"cat":"family","mood":"warm","text":"GrandPip still plays that banjo? Bring him by some night!","topic":"grandpip","when":""}],"look":"a warm server","nickname":"","reason":"","relationships":[{"kind":"friend","slot":"barkeep_1","level":3,"note":"old friends"},{"kind":"friend","slot":"cook_1","level":3,"note":"old friends"},{"kind":"customer","slot":"patron_1","level":1,"note":"a regular"},{"kind":"customer","slot":"patron_2","level":1,"note":"a regular"}],"speech":"warm and chatty","summary":"Warm server at The Merry Kettle.","topics":["server","The Merry Kettle"],"traits":["generous","chatty","hard-working"],"type":"feminine"},
+        {"name":"Elias Ashby","slot":"cook_1","age":"adult","catchphrase":"Coming right up!","dislikes":["mud on the floor"],"from":"new","gifts":["a shiny pebble"],"hook":"","likes":["apples","a clean tankard"],"lines":[{"cat":"greeting","mood":"warm","text":"Morning, Pip! Kettle's on, cider's not.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, sprout! Pull up a stool.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Evening! Busy night at The Merry Kettle.","topic":"","when":"evening"},{"cat":"greeting","mood":"warm","text":"Well now, a new face! Welcome in.","topic":"","when":"any"},{"cat":"smalltalk","mood":"warm","text":"A clean tankard is a happy tankard.","topic":"tankards","when":""},{"cat":"smalltalk","mood":"warm","text":"The secret to good cider? Patience, and a lot of apples.","topic":"cider","when":""},{"cat":"smalltalk","mood":"warm","text":"Bess keeps this place running, don't tell them I said so.","topic":"Bess","when":""},{"cat":"smalltalk","mood":"warm","text":"Folks come for the stew and stay for the stories.","topic":"stories","when":""},{"cat":"smalltalk","mood":"warm","text":"The Merry Kettle has stood here longer than the road has.","topic":"the tavern","when":""},{"cat":"smalltalk","mood":"warm","text":"Mind the third floorboard. It squeaks like a mouse.","topic":"the tavern","when":""},{"cat":"bark","mood":"neutral","text":"Who wants a top-up?","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Mind the step!","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Wipe, polish, shine…","topic":"","when":""},{"cat":"bark","mood":"happy","text":"Coming right up!","topic":"","when":""},{"cat":"weather","mood":"warm","text":"Rain's good for business. Everyone comes in.","topic":"","when":"rain"},{"cat":"weather","mood":"warm","text":"Sun's out! Folks'll want it cold today.","topic":"","when":"sun"},{"cat":"reaction","mood":"laughing","text":"Ha! That's a good one!","topic":"","when":""},{"cat":"reaction","mood":"surprised","text":"Well, I never!","topic":"","when":""},{"cat":"reaction","mood":"sad","text":"Oh dear, oh dear.","topic":"","when":""},{"cat":"farewell","mood":"warm","text":"Off you go! Mind the dark on the road.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Night, Pip. Sleep tight.","topic":"","when":"evening"},{"cat":"gift","mood":"warm","text":"For me? You've made my whole day!","topic":"","when":"love"},{"cat":"gift","mood":"warm","text":"Why, thank you kindly.","topic":"","when":"like"},{"cat":"gift","mood":"warm","text":"Oh! Well, it's the thought that counts.","topic":"","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Hm. I'll find a shelf for it.","topic":"","when":"dislike"},{"cat":"family","mood":"warm","text":"Your mother's apple pie could make a stone smile.","topic":"mom","when":""},{"cat":"family","mood":"warm","text":"GrandPip still plays that banjo? Bring him by some night!","topic":"grandpip","when":""}],"look":"a warm cook","nickname":"","reason":"","relationships":[{"kind":"friend","slot":"barkeep_1","level":3,"note":"old friends"},{"kind":"friend","slot":"server_1","level":3,"note":"old friends"},{"kind":"customer","slot":"patron_1","level":1,"note":"a regular"},{"kind":"customer","slot":"patron_2","level":1,"note":"a regular"}],"speech":"warm and chatty","summary":"Chatty cook at The Merry Kettle.","topics":["cook","The Merry Kettle"],"traits":["hard-working","warm","generous"],"type":"masculine"},
+        {"name":"Opal Pickett","slot":"patron_1","age":"adult","catchphrase":"Lovely, lovely.","dislikes":["mud on the floor"],"from":"new","gifts":["a shiny pebble"],"hook":"","likes":["pie","a warm blanket"],"lines":[{"cat":"greeting","mood":"warm","text":"Hello there!","topic":"","when":"any"},{"cat":"greeting","mood":"warm","text":"Evening, little one.","topic":"","when":"evening"},{"cat":"smalltalk","mood":"warm","text":"Best seat in The Merry Kettle, this.","topic":"the place","when":""},{"cat":"smalltalk","mood":"warm","text":"Nothing like a warm fire and a full bowl.","topic":"supper","when":""},{"cat":"bark","mood":"neutral","text":"Mm, lovely.","topic":"","when":""},{"cat":"bark","mood":"warm","text":"Ahh…","topic":"","when":""},{"cat":"farewell","mood":"warm","text":"Bye now!","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Oh my!","topic":"","when":""}],"look":"a easy-going patron","nickname":"","reason":"","relationships":[],"speech":"warm and chatty","summary":"Easy-going patron at The Merry Kettle.","topics":["patron","The Merry Kettle"],"traits":["easy-going","cheerful"],"type":"feminine"},
+        {"name":"Ada Whitlow","slot":"patron_2","age":"adult","catchphrase":"Lovely, lovely.","dislikes":["mud on the floor"],"from":"new","gifts":["a shiny pebble"],"hook":"","likes":["pie","a warm blanket"],"lines":[{"cat":"greeting","mood":"warm","text":"Hello there!","topic":"","when":"any"},{"cat":"greeting","mood":"warm","text":"Evening, little one.","topic":"","when":"evening"},{"cat":"smalltalk","mood":"warm","text":"Best seat in The Merry Kettle, this.","topic":"the place","when":""},{"cat":"smalltalk","mood":"warm","text":"Nothing like a warm fire and a full bowl.","topic":"supper","when":""},{"cat":"bark","mood":"neutral","text":"Mm, lovely.","topic":"","when":""},{"cat":"bark","mood":"warm","text":"Ahh…","topic":"","when":""},{"cat":"farewell","mood":"warm","text":"Bye now!","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Oh my!","topic":"","when":""}],"look":"a easy-going patron","nickname":"","reason":"","relationships":[],"speech":"warm and chatty","summary":"Easy-going patron at The Merry Kettle.","topics":["patron","The Merry Kettle"],"traits":["cheerful","easy-going"],"type":"feminine"}
+      ]
+    },
+    "at": "2026-10-07T13:28:15.976Z",
+    "locked": [],
+    "model": null,
+    "people": [
+      {"id":"ch_c30_tavern_barkeep_1","name":"Bess Thatcher","slot":"barkeep_1","from":"new","role":"barkeep","standIn":false},
+      {"id":"ch_c30_tavern_server_1","name":"Clara Larkspur","slot":"server_1","from":"new","role":"server","standIn":false},
+      {"id":"ch_c30_tavern_cook_1","name":"Elias Ashby","slot":"cook_1","from":"new","role":"cook","standIn":false},
+      {"id":"ch_c30_tavern_patron_1","name":"Opal Pickett","slot":"patron_1","from":"new","role":"patron","standIn":true},
+      {"id":"ch_c30_tavern_patron_2","name":"Ada Whitlow","slot":"patron_2","from":"new","role":"patron","standIn":true}
+    ],
+    "reroll": {},
+    "seed": 7,
+    "usd": 0
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T13:28:14.179Z",
+    "conflicts": [],
+    "index": "wrudwd",
+    "seed": 7,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "c30_tavern",
+  "cost": {
+    "usd": 0
+  },
+  "created": "2026-10-07T13:28:13.185Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"4 rooms on 2 floors (ground, cellar)","why":"the game's three floor slots"},{"verdict":"strong","what":"a medium footprint, up to 320 × 208 px","why":"the rooms need about 32% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_oak","label":"Oak boards","key":"floor:boards oak","rooms":["r1","r2"],"standIn":null,"verdict":"strong","what":"floor: boards oak","why":"matches “Oak boards”"},{"id":"wall_upstairs","label":"Wall, upstairs (timber frame, sloped ceiling)","key":"wall:timber frame","rooms":["r1"],"standIn":null,"verdict":"strong","what":"wall: timber frame","why":"matches “Wall, upstairs (timber frame, sloped ceiling)”"},{"id":"wl_panel_flat","label":"Flat panels","key":"wall:panel","rooms":["r2"],"standIn":null,"verdict":"strong","what":"wall: panel","why":"matches “Flat panels”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards scrubbed pine","rooms":["r3"],"standIn":null,"verdict":"strong","what":"floor: boards scrubbed pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r3"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"},{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone","rooms":["r4"],"standIn":null,"verdict":"strong","what":"floor: flagstone","why":"matches “Flagstone (random)”"},{"id":"wl_fieldstone","label":"Fieldstone","key":"wall:fieldstone","rooms":["r4"],"standIn":null,"verdict":"strong","what":"wall: fieldstone","why":"matches “Fieldstone”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"table_side_round","label":"Round side table (walnut tripod)","must":false,"room":"common room","verdict":"strong","what":"round tables","why":"matches “Round side table (walnut tripod)”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"common room","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"seat_bench","label":"Bench (pine, backless)","must":false,"room":"common room","verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},{"id":"tb_trestle","label":"Trestle table","must":false,"room":"common room","verdict":"strong","what":"a long table","why":"matches “Trestle table”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"common room","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"picture_landscape_farm","label":"Picture: the farm","must":false,"room":"common room","verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},{"id":"sv_tankard","label":"Tankard (pewter)","must":false,"room":"common room","verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},{"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","must":false,"room":"bar","verdict":"strong","what":"a bar counter","why":"built as a counter run from the counter kit's modules"},{"id":"ch_milking_stool","label":"Milking stool (three legs)","must":false,"room":"bar","verdict":"stand-in","what":"bar stools","why":"“Milking stool (three legs)” stands in for it (Claude: a fair stand-in: A three-legged stool is a fair seat at a bar, a bit rustic but fitting.)"},{"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","must":false,"room":"bar","verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},{"id":null,"label":null,"must":false,"room":"bar","verdict":"missing","what":"a shelf of bottles","why":"Claude: not a fair a shelf of bottles (A plate shelf shows plates, not bottles, so a bottle shelf would suit better.)"},{"id":"sv_tankard","label":"Tankard (pewter)","must":false,"room":"bar","verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},{"id":"cx_lockbox","label":"Lockbox (steel cash box, lever lock)","must":false,"room":"bar","verdict":"strong","what":"a till","why":"matches “Lockbox (steel cash box, lever lock)”"},{"id":"st_cookstove","label":"Cookstove (range, small, step-top)","must":false,"room":"kitchen","verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},{"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","must":false,"room":"kitchen","verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},{"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","must":false,"room":"kitchen","verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"kitchen","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"kitchen","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"pantry_shelves","label":"Pantry shelves (preserves)","must":false,"room":"kitchen","verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},{"id":"kw_frying_pan","label":"Frying pan (sheet iron)","must":false,"room":"kitchen","verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"kitchen","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","must":false,"room":"keg cellar","verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},{"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","must":false,"room":"keg cellar","verdict":"stand-in","what":"a rack of kegs","why":"“Cider keg on its cradle (spigot)” stands in for it (Claude: a fair stand-in: A cider keg on its cradle reads as a keg well enough, and several can make a rack.)"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"keg cellar","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"crates","label":"Old crates","must":false,"room":"keg cellar","verdict":"strong","what":"crates","why":"matches “Old crates”"},{"id":null,"label":null,"must":false,"room":"common room","verdict":"missing","what":"a dartboard","why":"nothing like it in the library"}],"pips":3,"rooms":[{"id":"r1","label":"common room","kind":"common_room","floor":"ground","n":8,"pips":3,"share":0.8181818181818182,"strong":7},{"id":"r2","label":"bar","kind":"bar","floor":"ground","n":6,"pips":3,"share":0.7454545454545454,"strong":4},{"id":"r3","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},{"id":"r4","label":"keg cellar","kind":"keg_cellar","floor":"cellar","n":4,"pips":4,"share":0.9333333333333332,"strong":3}],"share":0.87,"word":"Mostly"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the warm-dim feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","room":"common room","verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"common room","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bar","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"kitchen","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","room":"keg cellar","verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for kitchen","why":"assets/loot/pantry_common.json"},{"code":true,"verdict":"missing","what":"buying a drink at the bar","why":"needs a helper (O50): the game has no shop or money yet"},{"code":false,"verdict":"strong","what":"a chalkboard menu and a notice","why":"Claude writes it during the build"}],"pips":4,"share":0.94,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"innkeeper","kind":"outfit","role":"barkeep","verdict":"strong","what":"barkeep: an outfit","why":"the innkeeper outfit"},{"kind":"act","act":"wipe a tankard","role":"barkeep","verdict":"stand-in","what":"barkeep: wipe a tankard","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"pour from the keg","role":"barkeep","verdict":"stand-in","what":"barkeep: pour from the keg","why":"no such move yet; an idle or a nearby act stands in"},{"label":"innkeeper","kind":"outfit","role":"server","verdict":"strong","what":"server: an outfit","why":"the innkeeper outfit"},{"kind":"act","act":"carry a tray","role":"server","verdict":"strong","what":"server: carry a tray","why":"an act the rig or the action library has"},{"kind":"act","act":"wipe the tables","role":"server","verdict":"stand-in","what":"server: wipe the tables","why":"no such move yet; an idle or a nearby act stands in"},{"label":"baker","kind":"outfit","role":"cook","verdict":"strong","what":"cook: an outfit","why":"the baker outfit"},{"kind":"act","act":"stir the pot","role":"cook","verdict":"strong","what":"cook: stir the pot","why":"an act the rig or the action library has"},{"kind":"act","act":"chop vegetables","role":"cook","verdict":"strong","what":"cook: chop vegetables","why":"an act the rig or the action library has"}],"pips":3,"share":0.867,"word":"Mostly"}
+    ],
+    "hash": "1b2i211",
+    "index": "wrudwd",
+    "matches": [
+      {"id":"table_side_round","label":"Round side table (walnut tripod)","asked":null,"key":"r1:table_round","must":false,"n":3,"need":"table_round","opt":false,"room":"r1","score":0.98,"standIn":null,"verdict":"strong","what":"round tables","why":"matches “Round side table (walnut tripod)”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r1:chair","must":false,"n":8,"need":"chair","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"seat_bench","label":"Bench (pine, backless)","asked":null,"key":"r1:bench","must":false,"n":2,"need":"bench","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},
+      {"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","asked":null,"key":"r1:hearth","must":false,"n":1,"need":"hearth","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},
+      {"id":"tb_trestle","label":"Trestle table","asked":null,"key":"r1:table_long","must":false,"n":1,"need":"table_long","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a long table","why":"matches “Trestle table”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r1:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"picture_landscape_farm","label":"Picture: the farm","asked":null,"key":"r1:picture","must":false,"n":2,"need":"picture","opt":true,"room":"r1","score":0.98,"standIn":null,"verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r1:lamp","must":false,"n":3,"need":"lamp","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"sv_tankard","label":"Tankard (pewter)","asked":null,"key":"r1:tankards","must":false,"n":4,"need":"tankards","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},
+      {"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","asked":null,"key":"r2:bar_counter","must":false,"n":1,"need":"bar_counter","opt":false,"room":"r2","score":0.9,"standIn":null,"verdict":"strong","what":"a bar counter","why":"built as a counter run from the counter kit's modules"},
+      {"id":"ch_milking_stool","label":"Milking stool (three legs)","asked":null,"key":"r2:bar_stool","must":false,"n":4,"need":"bar_stool","opt":false,"room":"r2","score":0.713,"standIn":"ch_milking_stool","verdict":"stand-in","what":"bar stools","why":"“Milking stool (three legs)” stands in for it (Claude: a fair stand-in: A three-legged stool is a fair seat at a bar, a bit rustic but fitting.)"},
+      {"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","asked":null,"key":"r2:keg","must":false,"n":2,"need":"keg","opt":false,"room":"r2","score":0.97,"standIn":null,"verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},
+      {"id":null,"label":null,"asked":null,"key":"r2:bottle_shelf","must":false,"n":1,"need":"bottle_shelf","opt":false,"room":"r2","score":0.4,"standIn":null,"verdict":"missing","what":"a shelf of bottles","why":"Claude: not a fair a shelf of bottles (A plate shelf shows plates, not bottles, so a bottle shelf would suit better.)"},
+      {"id":"sv_tankard","label":"Tankard (pewter)","asked":null,"key":"r2:tankards","must":false,"n":4,"need":"tankards","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},
+      {"id":"cx_lockbox","label":"Lockbox (steel cash box, lever lock)","asked":null,"key":"r2:till","must":false,"n":1,"need":"till","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a till","why":"matches “Lockbox (steel cash box, lever lock)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r2:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"st_cookstove","label":"Cookstove (range, small, step-top)","asked":null,"key":"r3:cookstove","must":false,"n":1,"need":"cookstove","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},
+      {"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","asked":null,"key":"r3:counter","must":false,"n":1,"need":"counter","opt":false,"room":"r3","score":0.9,"standIn":null,"verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},
+      {"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","asked":null,"key":"r3:sink","must":false,"n":1,"need":"sink","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r3:table","must":false,"n":1,"need":"table","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r3:chair","must":false,"n":2,"need":"chair","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"pantry_shelves","label":"Pantry shelves (preserves)","asked":null,"key":"r3:pantry_shelves","must":false,"n":1,"need":"pantry_shelves","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},
+      {"id":"kw_frying_pan","label":"Frying pan (sheet iron)","asked":null,"key":"r3:pots","must":false,"n":2,"need":"pots","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r3:barrel","must":false,"n":1,"need":"barrel","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r3:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","asked":null,"key":"r4:keg","must":false,"n":4,"need":"keg","opt":false,"room":"r4","score":0.97,"standIn":null,"verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},
+      {"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","asked":null,"key":"r4:keg_rack","must":false,"n":1,"need":"keg_rack","opt":true,"room":"r4","score":0.713,"standIn":"hh_cider_keg","verdict":"stand-in","what":"a rack of kegs","why":"“Cider keg on its cradle (spigot)” stands in for it (Claude: a fair stand-in: A cider keg on its cradle reads as a keg well enough, and several can make a rack.)"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r4:barrel","must":false,"n":2,"need":"barrel","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"crates","label":"Old crates","asked":null,"key":"r4:crate","must":false,"n":2,"need":"crate","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"crates","why":"matches “Old crates”"},
+      {"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","asked":null,"key":"r4:lantern","must":false,"n":1,"need":"lantern","opt":false,"room":"r4","score":0.9,"standIn":null,"verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},
+      {"id":null,"label":null,"asked":null,"key":"r1:dartboard","must":false,"n":1,"need":"dartboard","opt":false,"room":"r1","score":0,"standIn":null,"verdict":"missing","what":"a dartboard","why":"nothing like it in the library"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"common room","kind":"common_room","floor":"ground","n":8,"pips":3,"share":0.8181818181818182,"strong":7},
+      {"id":"r2","label":"bar","kind":"bar","floor":"ground","n":6,"pips":3,"share":0.7454545454545454,"strong":4},
+      {"id":"r3","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},
+      {"id":"r4","label":"keg cellar","kind":"keg_cellar","floor":"cellar","n":4,"pips":4,"share":0.9333333333333332,"strong":3}
+    ]
+  },
+  "generated": [
+    {
+      "id": "doc_c30-tavern_1",
+      "status": "made",
+      "kind": "doc"
+    },
+    {
+      "id": "doc_c30-tavern_2",
+      "status": "made",
+      "kind": "doc"
+    },
+    {
+      "id": "ch_c30_tavern_barkeep_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_c30_tavern_server_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_c30_tavern_cook_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_c30_tavern_patron_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_c30_tavern_patron_2",
+      "status": "made",
+      "kind": "character"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007132813_5c0ba4",
+      "kind": "build.understand",
+      "at": "2026-10-07T13:28:14.161Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007132814_ae3567",
+      "kind": "build.plan",
+      "at": "2026-10-07T13:28:14.801Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007132815_3fbdb8",
+      "kind": "build.cast",
+      "at": "2026-10-07T13:28:15.888Z",
+      "est": 0,
+      "model": null,
+      "only": ["barkeep_1","server_1","cook_1","patron_1","patron_2"],
+      "usd": 0
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Merry Kettle",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":3,"need":"table_round","pick":"tb_pedestal_round"},{"n":8,"need":"chair","pick":"ch_captain"},{"n":2,"need":"bench","pick":"seat_bench"},{"n":1,"need":"hearth","pick":"fp_stone"},{"n":1,"need":"table_long","pick":"tb_trestle"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":2,"need":"picture","pick":"picture_landscape_farm"},{"n":3,"need":"lamp","pick":"lt_lamp_banquet"},{"n":4,"need":"tankards","pick":"sv_tankard"}],"lights":[],"smalls":{"density":"busy","themes":["sv_tankard","tw_mug","sv_tankard","tw_mug","kw_bottle","br_bottle"]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"bar_counter","pick":"ck_base"},{"n":4,"need":"bar_stool","pick":"ch_milking_stool"},{"n":2,"need":"keg","pick":"hh_cider_keg"},{"n":4,"need":"tankards","pick":"sv_tankard"},{"n":1,"need":"till","pick":"cx_lockbox"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["sv_tankard","tw_mug","kw_bottle","br_bottle","sv_tankard","tw_mug"]}},
+      {"id":"r3","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"cookstove","pick":"st_cookstove"},{"n":1,"need":"counter","pick":"ck_base"},{"n":1,"need":"sink","pick":"ck_dry_sink"},{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":2,"need":"chair","pick":"ch_captain"},{"n":1,"need":"pantry_shelves","pick":"pantry_shelves"},{"n":2,"need":"pots","pick":"kw_frying_pan"},{"n":1,"need":"barrel","pick":"water_barrel"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["tw_honey_pot","st_herb_pots","tw_bowl","kw_bowl","pn_basket_bread","fd_loaf"]}},
+      {"id":"r4","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":4,"need":"keg","pick":"hh_cider_keg"},{"n":1,"need":"keg_rack","pick":"hh_cider_keg"},{"n":2,"need":"barrel","pick":"water_barrel"},{"n":2,"need":"crate","pick":"crates"},{"n":1,"need":"lantern","pick":"lt_lantern_barn"}],"lights":[],"smalls":{"density":"busy","themes":[]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:dartboard",
+      "need": "dartboard",
+      "recommended": true,
+      "route": "model",
+      "standIn": null,
+      "standInLabel": null,
+      "ticked": false,
+      "usedBy": ["common room: a dartboard"],
+      "what": "a dartboard (wall-mounted)",
+      "why": "a tavern is known by it; nothing like it in the library"
+    },
+    {
+      "id": "p2",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:bottle_shelf",
+      "need": "bottle_shelf",
+      "recommended": false,
+      "route": "model",
+      "standIn": null,
+      "standInLabel": null,
+      "ticked": false,
+      "usedBy": ["bar: a shelf of bottles"],
+      "what": "shelf of bottles (wall-mounted)",
+      "why": "nothing like it in the library"
+    },
+    {
+      "id": "p3",
+      "kind": "mechanic",
+      "estimate": {
+        "gen": 0,
+        "seconds": 0,
+        "usd": 0
+      },
+      "key": "mech:buying a drink at the bar",
+      "recommended": false,
+      "route": "code",
+      "standIn": null,
+      "ticked": false,
+      "usedBy": ["Tavern"],
+      "what": "buying a drink at the bar",
+      "why": "the game has no shop or money yet"
+    },
+    {
+      "id": "p4",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:wipe a tankard",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["barkeep"],
+      "what": "the barkeep's move: wipe a tankard",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p5",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:pour from the keg",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["barkeep"],
+      "what": "the barkeep's move: pour from the keg",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p6",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:wipe the tables",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["server"],
+      "what": "the server's move: wipe the tables",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a cosy tavern"
+  },
+  "understood": {
+    "notes": "The office and the cellar lock; buying a drink needs code, so that part may come later.",
+    "size": "medium",
+    "cast": [
+      {"details":"broad and kind","n":1,"role":"barkeep","standIn":false},
+      {"details":"surprise me","n":1,"role":"server","standIn":false},
+      {"details":"surprise me","n":1,"role":"cook","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"ground plus cellar, no upstairs","text":"one floor and a cellar","why":"The tavern preset and nothing said about rooms to let."},
+      {"confirmed":false,"field":"size","guess":"medium","text":"about medium size","why":"The tavern's usual size."},
+      {"confirmed":false,"field":"cast","guess":"one server with invented details","text":"a server I'll make up","why":"The owner left the people open."},
+      {"confirmed":false,"field":"mood","guess":"cosy, lived-in, warm-dim","text":"warm, lived-in and dimly lit by lamps","why":"Matches the word cosy and the tavern preset."}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the tavern preset","value":"one floor and a cellar"},
+      {"field":"size","from":"the tavern's usual size","value":"medium"},
+      {"field":"cast","from":"the tavern's usual people","value":"barkeep, server, cook"},
+      {"field":"condition","from":"the tavern preset","value":"lived-in"},
+      {"field":"lighting","from":"the tavern preset","value":"warm-dim"},
+      {"field":"security","from":"the tavern preset","value":"some"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": true,
+      "upper": false
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"A three-legged stool is a fair seat at a bar, a bit rustic but fitting."},
+      {"key":"d2","ok":true,"why":"A cider keg on its cradle reads as a keg well enough, and several can make a rack."},
+      {"key":"d3","ok":false,"why":"A plate shelf shows plates, not bottles, so a bottle shelf would suit better."}
+    ],
+    "needs": [
+      {"mount":"wall","room":"common room","what":"a dartboard","why":"A classic tavern pastime, and the library has no match."}
+    ],
+    "program": [
+      {"id":"r1","label":"common room","kind":"common_room","area":[9600,24000],"floor":"ground","why":"Where the drinking, sitting and warming by the hearth happens.","zone":"public"},
+      {"id":"r2","label":"bar","kind":"bar","area":[3200,9000],"floor":"ground","why":"Every tavern needs somewhere to pour from.","zone":"service"},
+      {"id":"r3","label":"kitchen","kind":"kitchen","area":[4800,12000],"floor":"ground","why":"Hot suppers and pies for the patrons.","zone":"service"},
+      {"id":"r4","label":"keg cellar","kind":"keg_cellar","area":[4800,16000],"floor":"cellar","why":"Cool storage for kegs and barrels.","zone":"service"}
+    ],
+    "questions": [],
+    "summary": "A cosy tavern of one floor and a cellar, about medium size: a common room with a stone hearth, round tables and benches, a bar along one wall, a small kitchen behind it and a keg cellar below. Three people: a broad, kind barkeep, a server I'll make up, and a cook who rules the kitchen. The feel is warm, lived-in and dimly lit by lamps.",
+    "type": {
+      "id": "tavern",
+      "why": "The owner asked for a cosy tavern."
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T13:28:15.976Z",
+  "versions": [
+    {
+      "at": "2026-10-07T13:28:15.036Z",
+      "building": "buildings/c30-tavern.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 84,
+      "seed": 7,
+      "what": "generate"
+    }
+  ]
+}

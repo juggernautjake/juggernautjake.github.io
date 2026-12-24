@@ -1,0 +1,166 @@
+{
+  "format": "pip-interaction",
+  "v": 1,
+  "id": "ix_yoyo",
+  "name": "Pip and the Yo-yo",
+  "status": "preview",
+  "notes": [],
+  "ai": [
+    {
+      "frames": 16,
+      "at": "2026-10-06T17:41:31.633Z",
+      "engine": "claude",
+      "job": "j_20261006174111_9ead23",
+      "mode": "plan",
+      "model": "claude-sonnet-5-5",
+      "prompt": "Pip's painted wooden yo-yo: he's proud of it and a little show-offy",
+      "usd": 0.042041,
+      "uses": ["ix_yoyo_up_and_down","ix_yoyo_walk_the_dog"]
+    },
+    {
+      "frames": 14,
+      "at": "2026-10-06T17:41:49.887Z",
+      "engine": "claude",
+      "job": "j_20261006174131_68c5c0",
+      "mode": "plan",
+      "model": "claude-sonnet-5-5",
+      "prompt": "Pip's painted wooden yo-yo: he's proud of it and a little show-offy",
+      "usd": 0.035574,
+      "uses": ["ix_yoyo_snap","ix_yoyo_loop_the_loop_smash"]
+    }
+  ],
+  "bind": {
+    "states": ["still","spin"],
+    "len": 3,
+    "points": {
+      "grip": [5,5],
+      "string": [5,5],
+      "tip": [8,5]
+    },
+    "shape": "disc",
+    "stringLen": 22
+  },
+  "game": {
+    "id": "ix_yoyo",
+    "name": "Pip and the Yo-yo",
+    "bind": {
+      "states": ["still","spin"],
+      "len": 3,
+      "points": {
+        "grip": [5,5],
+        "string": [5,5],
+        "tip": [8,5]
+      },
+      "shape": "disc",
+      "stringLen": 22
+    },
+    "object": "yoyo",
+    "uses": [
+      {"id":"ix_yoyo_up_and_down","name":"Up and down","frames":[{"d":300,"o":{"at":"handR","axis":[1,0,0],"off":[0,-1.5,0.5],"state":"still"},"p":{"face":"neutral","armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.1,0,0]}},{"d":150,"o":{"at":"handR","axis":[1,0,0],"off":[0,-1.5,0.5],"state":"still"},"p":{"y":-1,"face":"neutral","hair":[-0.449,0.47,-0.3],"armR":{"fist":1,"hand":[1.6,-2.5,4]},"eyes":"look","head":[0.2,0,0],"hem":[-0.449,-0.359],"lean":0.1,"tail":[-0.539,0.522,-0.359]}},{"d":90,"ev":["release","sfx:whoosh"],"o":{"at":"free","axis":[1,0,0],"off":[7,10,5],"state":"spin","tether":"handR"},"p":{"y":-1.5,"face":"neutral","hair":[-0.223,0.25,-0.149],"armR":{"fist":1,"hand":[1.2,-5.5,4.5]},"eyes":"look","head":[0.3,0,0],"hem":[-0.223,-0.179],"lean":0.15,"tail":[-0.268,0.278,-0.179]}},{"d":140,"o":{"at":"free","axis":[1,0,0],"off":[7,2.5,5],"state":"spin","tether":"handR"},"p":{"y":-1,"face":"neutral","hair":[0.134,-0.241,0.089],"armR":{"fist":1,"hand":[1.2,-5,4.2]},"eyes":"look","head":[0.45,0,0],"hem":[0.134,0.107],"lean":0.12,"tail":[0.161,-0.268,0.107]}},{"d":220,"ev":["sfx:swish"],"o":{"at":"free","axis":[1,0,0],"off":[7,2.5,5],"state":"spin","tether":"handR"},"p":{"y":-1,"face":"hum","armR":{"fist":1,"hand":[1.2,-5,4.2]},"eyes":"look","head":[0.45,0,0],"lean":0.12}},{"d":90,"o":{"at":"free","axis":[1,0,0],"off":[7,10,5],"state":"spin","tether":"handR"},"p":{"face":"neutral","hair":[0.314,-0.474,0.209],"armR":{"fist":1,"hand":[1.5,-3,4]},"eyes":"up","head":[0.25,0,0],"hem":[0.314,0.251],"lean":0.05,"tail":[0.377,-0.527,0.251]}},{"d":90,"ev":["catch","sfx:pat"],"o":{"at":"handR","axis":[1,0,0],"hold":true,"off":[0,-1.5,0.5],"state":"still"},"p":{"y":-1,"hair":[0.225,0.445,0.15],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.15,0,0],"hem":[0.225,0.18],"tail":[0.27,0.494,0.18]}},{"d":260,"o":{"at":"handR","axis":[1,0,0],"off":[0,-1.5,0.5],"state":"still"},"p":{"face":"neutral","hair":[0,-0.45,0],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.1,0,0],"mouth":"hum","tail":[0,-0.5,0]}}],"context":"idle","loop":true,"ms":1340},
+      {"id":"ix_yoyo_walk_the_dog","name":"Walk the dog","frames":[{"d":300,"o":{"at":"handR","axis":[1,0,0],"off":[0,-1.5,0.5],"state":"still"},"p":{"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.1,0,0]}},{"d":200,"ev":["sfx:cloth"],"o":{"at":"handR","axis":[1,0,0],"off":[0,-1.5,0.5],"state":"still"},"p":{"y":-2,"face":"excited","hair":[0.894,0.981,0.596],"armR":{"fist":1,"hand":[1.8,6,-0.5]},"eyes":"excited","head":[-0.1,0,0],"hem":[0.894,0.715],"lean":-0.2,"tail":[1.073,1.09,0.715]}},{"d":60,"ev":["release","sfx:whoosh"],"o":{"at":"free","axis":[1,0,0],"off":[7,8,6],"state":"spin","tether":"handR"},"p":{"y":-2.5,"face":"shout","hair":[-2.851,0.547,-1.901],"armR":{"fist":1,"hand":[1,-6,5]},"head":[0.35,0,0],"hem":[-2.851,-2.281],"lean":0.45,"tail":[-3.422,0.608,-2.281],"twist":0.3}},{"d":200,"ev":["contact","sfx:flop","fx:dust"],"o":{"at":"free","axis":[1,0,0],"off":[7,3,17],"state":"spin","tether":"handR"},"p":{"y":-2,"face":"happy","hair":[0.414,-0.383,0.276],"armR":{"fist":1,"hand":[1,-6.5,5]},"eyes":"look","head":[0.45,0,0],"hem":[0.414,0.331],"lean":0.35,"tail":[0.497,-0.425,0.331]}},{"d":300,"ev":["sfx:swish"],"o":{"at":"free","axis":[1,0,0],"off":[7,3,15],"state":"spin","tether":"handR"},"p":{"y":-1,"face":"excited","hair":[0.213,-0.515,0.142],"armR":{"fist":1,"hand":[1,-6.5,5.5]},"eyes":"look","head":[0.45,0,0],"hem":[0.213,0.171],"lean":0.3,"mouth":"grin","tail":[0.256,-0.572,0.171]}},{"d":160,"ev":["step","sfx:stepGrass"],"o":{"at":"free","axis":[1,0,0],"off":[7,3,20],"state":"spin","tether":"handR"},"p":{"x":1,"y":-1,"face":"happy","hair":[-0.713,0.065,-0.142],"armR":{"fist":1,"hand":[1,-6,6]},"eyes":"look","head":[0.45,0.1,0],"hem":[-0.713,-0.171],"lean":0.35,"legL":{"foot":[0.2,0,2.5]},"tail":[-0.856,0.072,-0.171]}},{"d":90,"ev":["sfx:twang"],"o":{"at":"free","axis":[1,0,0],"off":[7,10,10],"state":"spin","tether":"handR"},"p":{"y":-1,"face":"excited","hair":[2.716,-0.2,1.477],"armR":{"fist":1,"hand":[1.8,0,-0.5]},"eyes":"excited","hem":[2.716,1.772],"lean":-0.15,"tail":[3.259,-0.222,1.772]}},{"d":400,"ev":["catch","sfx:pat","fx:sparkle"],"o":{"at":"handR","axis":[1,0,0],"hold":true,"off":[0,-1.5,0.5],"state":"still"},"p":{"face":"happy","hair":[-0.672,-0.495,-0.448],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"blush":true,"head":[0.1,0,0],"hem":[-0.672,-0.538],"mouth":"grin","tail":[-0.807,-0.551,-0.538]}}],"context":"trick","loop":false,"ms":1710},
+      {"id":"ix_yoyo_snap","name":"Snap","frames":[{"d":120,"o":{"at":"handR","axis":[1,0,0],"off":[0,-1,0.8],"state":"still"},"p":{"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"eyes":"look"}},{"d":140,"ev":["sfx:cloth"],"o":{"at":"handR","axis":[1,0,0],"off":[0,-1,0.5],"state":"spin"},"p":{"y":-2,"face":"excited","hair":[0.894,0.981,0.596],"armR":{"fist":1,"hand":[3,-2,-1.5]},"eyes":"angry","head":[0,0.1,0],"hem":[0.894,0.715],"lean":-0.2,"tail":[1.073,1.09,0.715],"twist":-0.3}},{"d":50,"ev":["sfx:whoosh","release"],"o":{"z":"front","at":"free","axis":[1,0,0],"off":[7,19,10],"state":"spin","tether":"handR"},"p":{"y":-1,"face":"shout","hair":[-2.646,-0.211,-1.764],"armR":{"fist":1,"hand":[0.6,-0.5,6]},"eyes":"angry","hem":[-2.646,-2.117],"lean":0.4,"legL":{"foot":[0.2,0,-1.5]},"legR":{"foot":[0.2,0,2.5]},"mouth":"shout","tail":[-3.176,-0.234,-2.117],"twist":0.4}},{"d":60,"ev":["hit","sfx:whack","fx:ring"],"o":{"z":"front","at":"free","axis":[1,0,0],"off":[6,18,27],"state":"spin","tether":"handR"},"p":{"y":-1.5,"face":"shout","hair":[-0.405,0.401,-0.27],"armR":{"fist":1,"hand":[0.5,-1,6]},"eyes":"angry","hem":[-0.405,-0.324],"lean":0.5,"legR":{"foot":[0.2,0,3]},"tail":[-0.486,0.446,-0.324],"twist":0.45}},{"d":70,"ev":["sfx:twang"],"o":{"z":"front","at":"free","axis":[1,0,0],"off":[6,17,14],"state":"spin","tether":"handR"},"p":{"face":"excited","hair":[0.828,-0.99,0.552],"armR":{"fist":1,"hand":[1,-1.5,5.5]},"eyes":"excited","hem":[0.828,0.662],"lean":0.3,"tail":[0.993,-1.1,0.662],"twist":0.2}},{"d":80,"ev":["catch","sfx:pat"],"o":{"at":"handR","axis":[1,0,0],"hold":true,"off":[0,-1,0.8],"state":"still"},"p":{"y":-1.5,"face":"happy","hair":[0.657,0.506,0.438],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"eyes":"happy","hem":[0.657,0.526],"lean":0.15,"sx":1.05,"sy":0.95,"tail":[0.789,0.562,0.526]}},{"d":300,"o":{"at":"handR","axis":[1,0,0],"off":[0,-1,0.8],"state":"still"},"p":{"hair":[0.672,-0.687,0.448],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"blush":true,"hem":[0.672,0.538],"mouth":"grin","tail":[0.807,-0.763,0.538]}}],"combat":{"power":1,"words":["Zip!","Snap!","Whap!"]},"context":"combat","loop":false,"ms":820},
+      {"id":"ix_yoyo_loop_the_loop_smash","name":"Loop-the-loop smash","frames":[{"d":120,"o":{"at":"handR","axis":[1,0,0],"off":[0,-1,0.8],"state":"still"},"p":{"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"eyes":"look"}},{"d":160,"ev":["sfx:cloth"],"o":{"z":"back","at":"free","axis":[1,0,0],"off":[11,6,-3],"state":"spin","tether":"handR"},"p":{"y":-2.5,"face":"excited","hair":[1.33,1.306,0.887],"armR":{"fist":1,"hand":[4,-3,-1]},"eyes":"angry","head":[0,0.1,0],"hem":[1.33,1.064],"lean":-0.3,"side":0.15,"tail":[1.596,1.451,1.064]}},{"d":90,"ev":["sfx:whoosh","release"],"o":{"z":"back","at":"free","axis":[1,0,0],"off":[4,50,2],"state":"spin","tether":"handR"},"p":{"y":1,"face":"excited","hair":[-0.881,-1.736,-0.587],"armR":{"fist":1,"hand":[1.8,8,-0.6]},"eyes":"up","head":[-0.35,0,0],"hem":[-0.881,-0.704],"lean":-0.1,"legL":{"foot":[0.3,0,-0.5]},"tail":[-1.057,-1.929,-0.704]}},{"d":110,"ev":["sfx:swish","fx:ring"],"o":{"z":"front","at":"free","axis":[1,0,0],"off":[3,52,12],"state":"spin","tether":"handR"},"p":{"y":2,"face":"shout","hair":[-0.899,-0.45,-0.599],"armR":{"fist":1,"hand":[1.065,9.168,2.217],"reach":1.073},"eyes":"wide","head":[-0.3,0,0],"hem":[-0.899,-0.719],"lean":0.1,"tail":[-1.078,-0.5,-0.719],"twist":0.3}},{"d":60,"ev":["hit","sfx:whack","sfx:crack","fx:dust"],"o":{"z":"front","at":"free","axis":[1,0,0],"off":[6,3,26],"state":"spin","tether":"handR"},"p":{"y":-3,"face":"shout","hair":[-1.903,2.827,-1.269],"armR":{"fist":1,"hand":[0.213,-1.007,6.577]},"eyes":"angry","head":[0.3,0,0],"hem":[-1.903,-1.522],"lean":0.55,"legL":{"foot":[0.2,0,-2]},"legR":{"foot":[0.2,0,3]},"mouth":"shout","tail":[-2.283,3.141,-1.522],"twist":0.4}},{"d":200,"ev":["catch","sfx:pat"],"o":{"at":"handR","axis":[1,0,0],"hold":true,"off":[0,-1,0.8],"state":"still"},"p":{"y":-2,"face":"happy","hair":[1.022,-0.929,0.682],"armR":{"fist":1,"hand":[1.2,-3.5,4.5]},"eyes":"happy","hem":[1.022,0.818],"lean":0.3,"sx":1.06,"sy":0.93,"tail":[1.227,-1.033,0.818]}},{"d":400,"ev":["fx:sparkle"],"o":{"at":"handR","axis":[1,0,0],"off":[0,-1,0.8],"state":"still"},"p":{"face":"happy","hair":[1.33,-1.018,0.887],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"blush":true,"hem":[1.33,1.064],"mouth":"grin","tail":[1.596,-1.131,1.064]}}],"combat":{"power":3,"words":["Smash!","Wham!","Boing!"]},"context":"combat","loop":false,"ms":1140}
+    ],
+    "who": "pip"
+  },
+  "mood": "",
+  "object": "yoyo",
+  "prompt": "Pip's painted wooden yo-yo: he's proud of it and a little show-offy",
+  "uses": [
+    {
+      "id": "ix_yoyo_up_and_down",
+      "name": "Up and down",
+      "status": "preview",
+      "notes": [],
+      "frames": [
+        {"v":[],"id":"f1","notes":[],"d":300,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1.5,0.5],"state":"still","tether":""},"over":{},"p":{"face":"neutral","armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.1,0,0]}},
+        {"v":[],"id":"f2","notes":[],"d":150,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1.5,0.5],"state":"still","tether":""},"over":{},"p":{"y":-1,"face":"neutral","hair":[-0.449,0.47,-0.3],"armR":{"fist":1,"hand":[1.6,-2.5,4]},"eyes":"look","head":[0.2,0,0],"hem":[-0.449,-0.359],"lean":0.1,"tail":[-0.539,0.522,-0.359]}},
+        {"v":[],"id":"f3","notes":[],"d":90,"ease":"io","ev":[{"kind":"release"},{"name":"whoosh","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,10,5],"state":"spin","tether":"handR"},"over":{},"p":{"y":-1.5,"face":"neutral","hair":[-0.223,0.25,-0.149],"armR":{"fist":1,"hand":[1.2,-5.5,4.5]},"eyes":"look","head":[0.3,0,0],"hem":[-0.223,-0.179],"lean":0.15,"tail":[-0.268,0.278,-0.179]}},
+        {"v":[{"d":140,"at":"2026-10-06T17:42:49.687Z","by":"fit","ev":[],"key":true,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,0.5,5],"state":"spin","tether":"handR"},"p":{"y":-1,"face":"neutral","hair":[0.134,-0.241,0.089],"armR":{"fist":1,"hand":[1.2,-5,4.2]},"eyes":"look","head":[0.45,0,0],"hem":[0.134,0.107],"lean":0.12,"tail":[0.161,-0.268,0.107]},"why":"re-fitted (the ground, the hands)"}],"id":"f4","notes":[],"d":140,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,2.5,5],"state":"spin","tether":"handR"},"over":{},"p":{"y":-1,"face":"neutral","hair":[0.134,-0.241,0.089],"armR":{"fist":1,"hand":[1.2,-5,4.2]},"eyes":"look","head":[0.45,0,0],"hem":[0.134,0.107],"lean":0.12,"tail":[0.161,-0.268,0.107]}},
+        {"v":[{"d":220,"at":"2026-10-06T17:42:49.688Z","by":"fit","ev":[{"name":"swish","kind":"sound"}],"key":true,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,0,5],"state":"spin","tether":"handR"},"p":{"y":-1,"face":"hum","armR":{"fist":1,"hand":[1.2,-5,4.2]},"eyes":"look","head":[0.45,0,0],"lean":0.12},"why":"re-fitted (the ground, the hands)"}],"id":"f5","notes":[],"d":220,"ease":"io","ev":[{"name":"swish","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,2.5,5],"state":"spin","tether":"handR"},"over":{},"p":{"y":-1,"face":"hum","armR":{"fist":1,"hand":[1.2,-5,4.2]},"eyes":"look","head":[0.45,0,0],"lean":0.12}},
+        {"v":[],"id":"f6","notes":[],"d":90,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,10,5],"state":"spin","tether":"handR"},"over":{},"p":{"face":"neutral","hair":[0.314,-0.474,0.209],"armR":{"fist":1,"hand":[1.5,-3,4]},"eyes":"up","head":[0.25,0,0],"hem":[0.314,0.251],"lean":0.05,"tail":[0.377,-0.527,0.251]}},
+        {"v":[],"id":"f7","notes":[],"d":90,"ease":"io","ev":[{"kind":"catch"},{"name":"pat","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":true,"off":[0,-1.5,0.5],"state":"still","tether":""},"over":{},"p":{"y":-1,"hair":[0.225,0.445,0.15],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.15,0,0],"hem":[0.225,0.18],"tail":[0.27,0.494,0.18]}},
+        {"v":[],"id":"f8","notes":[],"d":260,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1.5,0.5],"state":"still","tether":""},"over":{},"p":{"face":"neutral","hair":[0,-0.45,0],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.1,0,0],"mouth":"hum","tail":[0,-0.5,0]}}
+      ],
+      "ai": [],
+      "context": "idle",
+      "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+      "iters": [],
+      "loop": true,
+      "prompt": "bored, standing still: the yo-yo down to the end of its string and back up into his hand, an easy rhythm, his eyes following it"
+    },
+    {
+      "id": "ix_yoyo_walk_the_dog",
+      "name": "Walk the dog",
+      "status": "preview",
+      "notes": [],
+      "frames": [
+        {"v":[],"id":"f1","notes":[],"d":300,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1.5,0.5],"state":"still","tether":""},"over":{},"p":{"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"head":[0.1,0,0]}},
+        {"v":[],"id":"f2","notes":[],"d":200,"ease":"io","ev":[{"name":"cloth","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1.5,0.5],"state":"still","tether":""},"over":{},"p":{"y":-2,"face":"excited","hair":[0.894,0.981,0.596],"armR":{"fist":1,"hand":[1.8,6,-0.5]},"eyes":"excited","head":[-0.1,0,0],"hem":[0.894,0.715],"lean":-0.2,"tail":[1.073,1.09,0.715]}},
+        {"v":[],"id":"f3","notes":[],"d":60,"ease":"io","ev":[{"kind":"release"},{"name":"whoosh","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,8,6],"state":"spin","tether":"handR"},"over":{},"p":{"y":-2.5,"face":"shout","hair":[-2.851,0.547,-1.901],"armR":{"fist":1,"hand":[1,-6,5]},"head":[0.35,0,0],"hem":[-2.851,-2.281],"lean":0.45,"tail":[-3.422,0.608,-2.281],"twist":0.3}},
+        {"v":[],"id":"f4","notes":[],"d":200,"ease":"io","ev":[{"kind":"contact"},{"name":"flop","kind":"sound"},{"name":"dust","kind":"fx"}],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,3,17],"state":"spin","tether":"handR"},"over":{},"p":{"y":-2,"face":"happy","hair":[0.414,-0.383,0.276],"armR":{"fist":1,"hand":[1,-6.5,5]},"eyes":"look","head":[0.45,0,0],"hem":[0.414,0.331],"lean":0.35,"tail":[0.497,-0.425,0.331]}},
+        {"v":[],"id":"f5","notes":[],"d":300,"ease":"io","ev":[{"name":"swish","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,3,15],"state":"spin","tether":"handR"},"over":{},"p":{"y":-1,"face":"excited","hair":[0.213,-0.515,0.142],"armR":{"fist":1,"hand":[1,-6.5,5.5]},"eyes":"look","head":[0.45,0,0],"hem":[0.213,0.171],"lean":0.3,"mouth":"grin","tail":[0.256,-0.572,0.171]}},
+        {"v":[],"id":"f6","notes":[],"d":160,"ease":"io","ev":[{"kind":"step"},{"name":"stepGrass","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,3,20],"state":"spin","tether":"handR"},"over":{},"p":{"x":1,"y":-1,"face":"happy","hair":[-0.713,0.065,-0.142],"armR":{"fist":1,"hand":[1,-6,6]},"eyes":"look","head":[0.45,0.1,0],"hem":[-0.713,-0.171],"lean":0.35,"legL":{"foot":[0.2,0,2.5]},"tail":[-0.856,0.072,-0.171]}},
+        {"v":[],"id":"f7","notes":[],"d":90,"ease":"io","ev":[{"name":"twang","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,10,10],"state":"spin","tether":"handR"},"over":{},"p":{"y":-1,"face":"excited","hair":[2.716,-0.2,1.477],"armR":{"fist":1,"hand":[1.8,0,-0.5]},"eyes":"excited","hem":[2.716,1.772],"lean":-0.15,"tail":[3.259,-0.222,1.772]}},
+        {"v":[],"id":"f8","notes":[],"d":400,"ease":"io","ev":[{"kind":"catch"},{"name":"pat","kind":"sound"},{"name":"sparkle","kind":"fx"}],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":true,"off":[0,-1.5,0.5],"state":"still","tether":""},"over":{},"p":{"face":"happy","hair":[-0.672,-0.495,-0.448],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"blush":true,"head":[0.1,0,0],"hem":[-0.672,-0.538],"mouth":"grin","tail":[-0.807,-0.551,-0.538]}}
+      ],
+      "ai": [],
+      "context": "trick",
+      "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+      "iters": [],
+      "loop": false,
+      "prompt": "throws it down hard so it sleeps, sets it rolling along the ground ahead of him like a little dog on a leash, then a tug and it climbs back into his hand"
+    },
+    {
+      "id": "ix_yoyo_snap",
+      "name": "Snap",
+      "status": "preview",
+      "notes": [],
+      "frames": [
+        {"v":[],"id":"f1","notes":[],"d":120,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1,0.8],"state":"still","tether":""},"over":{},"p":{"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"eyes":"look"}},
+        {"v":[],"id":"f2","notes":[],"d":140,"ease":"io","ev":[{"name":"cloth","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1,0.5],"state":"spin","tether":""},"over":{},"p":{"y":-2,"face":"excited","hair":[0.894,0.981,0.596],"armR":{"fist":1,"hand":[3,-2,-1.5]},"eyes":"angry","head":[0,0.1,0],"hem":[0.894,0.715],"lean":-0.2,"tail":[1.073,1.09,0.715],"twist":-0.3}},
+        {"v":[],"id":"f3","notes":[],"d":50,"ease":"io","ev":[{"name":"whoosh","kind":"sound"},{"kind":"release"}],"key":true,"lock":false,"o":{"z":"front","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[7,19,10],"state":"spin","tether":"handR"},"over":{},"p":{"y":-1,"face":"shout","hair":[-2.646,-0.211,-1.764],"armR":{"fist":1,"hand":[0.6,-0.5,6]},"eyes":"angry","hem":[-2.646,-2.117],"lean":0.4,"legL":{"foot":[0.2,0,-1.5]},"legR":{"foot":[0.2,0,2.5]},"mouth":"shout","tail":[-3.176,-0.234,-2.117],"twist":0.4}},
+        {"v":[],"id":"f4","notes":[],"d":60,"ease":"io","ev":[{"kind":"hit"},{"name":"whack","kind":"sound"},{"name":"ring","kind":"fx"}],"key":true,"lock":false,"o":{"z":"front","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[6,18,27],"state":"spin","tether":"handR"},"over":{},"p":{"y":-1.5,"face":"shout","hair":[-0.405,0.401,-0.27],"armR":{"fist":1,"hand":[0.5,-1,6]},"eyes":"angry","hem":[-0.405,-0.324],"lean":0.5,"legR":{"foot":[0.2,0,3]},"tail":[-0.486,0.446,-0.324],"twist":0.45}},
+        {"v":[],"id":"f5","notes":[],"d":70,"ease":"io","ev":[{"name":"twang","kind":"sound"}],"key":true,"lock":false,"o":{"z":"front","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[6,17,14],"state":"spin","tether":"handR"},"over":{},"p":{"face":"excited","hair":[0.828,-0.99,0.552],"armR":{"fist":1,"hand":[1,-1.5,5.5]},"eyes":"excited","hem":[0.828,0.662],"lean":0.3,"tail":[0.993,-1.1,0.662],"twist":0.2}},
+        {"v":[],"id":"f6","notes":[],"d":80,"ease":"io","ev":[{"kind":"catch"},{"name":"pat","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":true,"off":[0,-1,0.8],"state":"still","tether":""},"over":{},"p":{"y":-1.5,"face":"happy","hair":[0.657,0.506,0.438],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"eyes":"happy","hem":[0.657,0.526],"lean":0.15,"sx":1.05,"sy":0.95,"tail":[0.789,0.562,0.526]}},
+        {"v":[],"id":"f7","notes":[],"d":300,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1,0.8],"state":"still","tether":""},"over":{},"p":{"hair":[0.672,-0.687,0.448],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"blush":true,"hem":[0.672,0.538],"mouth":"grin","tail":[0.807,-0.763,0.538]}}
+      ],
+      "ai": [],
+      "combat": {
+        "power": 1,
+        "words": ["Zip!","Snap!","Whap!"]
+      },
+      "context": "combat",
+      "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+      "iters": [],
+      "loop": false,
+      "prompt": "a quick wind-up and a straight snap forward at chest height: the yo-yo shoots out to the end of its string, hits, and zips back into his hand"
+    },
+    {
+      "id": "ix_yoyo_loop_the_loop_smash",
+      "name": "Loop-the-loop smash",
+      "status": "preview",
+      "notes": [],
+      "frames": [
+        {"v":[],"id":"f1","notes":[],"d":120,"ease":"io","ev":[],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1,0.8],"state":"still","tether":""},"over":{},"p":{"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"eyes":"look"}},
+        {"v":[],"id":"f2","notes":[],"d":160,"ease":"io","ev":[{"name":"cloth","kind":"sound"}],"key":true,"lock":false,"o":{"z":"back","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[11,6,-3],"state":"spin","tether":"handR"},"over":{},"p":{"y":-2.5,"face":"excited","hair":[1.33,1.306,0.887],"armR":{"fist":1,"hand":[4,-3,-1]},"eyes":"angry","head":[0,0.1,0],"hem":[1.33,1.064],"lean":-0.3,"side":0.15,"tail":[1.596,1.451,1.064]}},
+        {"v":[],"id":"f3","notes":[],"d":90,"ease":"io","ev":[{"name":"whoosh","kind":"sound"},{"kind":"release"}],"key":true,"lock":false,"o":{"z":"back","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[4,50,2],"state":"spin","tether":"handR"},"over":{},"p":{"y":1,"face":"excited","hair":[-0.881,-1.736,-0.587],"armR":{"fist":1,"hand":[1.8,8,-0.6]},"eyes":"up","head":[-0.35,0,0],"hem":[-0.881,-0.704],"lean":-0.1,"legL":{"foot":[0.3,0,-0.5]},"tail":[-1.057,-1.929,-0.704]}},
+        {"v":[],"id":"f4","notes":[],"d":110,"ease":"io","ev":[{"name":"swish","kind":"sound"},{"name":"ring","kind":"fx"}],"key":true,"lock":false,"o":{"z":"front","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[3,52,12],"state":"spin","tether":"handR"},"over":{},"p":{"y":2,"face":"shout","hair":[-0.899,-0.45,-0.599],"armR":{"fist":1,"hand":[1.065,9.168,2.217],"reach":1.073},"eyes":"wide","head":[-0.3,0,0],"hem":[-0.899,-0.719],"lean":0.1,"tail":[-1.078,-0.5,-0.719],"twist":0.3}},
+        {"v":[],"id":"f5","notes":[],"d":60,"ease":"io","ev":[{"kind":"hit"},{"name":"whack","kind":"sound"},{"name":"crack","kind":"sound"},{"name":"dust","kind":"fx"}],"key":true,"lock":false,"o":{"z":"front","at":"free","axis":[1,0,0],"grip2":"","hold":false,"off":[6,3,26],"state":"spin","tether":"handR"},"over":{},"p":{"y":-3,"face":"shout","hair":[-1.903,2.827,-1.269],"armR":{"fist":1,"hand":[0.213,-1.007,6.577]},"eyes":"angry","head":[0.3,0,0],"hem":[-1.903,-1.522],"lean":0.55,"legL":{"foot":[0.2,0,-2]},"legR":{"foot":[0.2,0,3]},"mouth":"shout","tail":[-2.283,3.141,-1.522],"twist":0.4}},
+        {"v":[],"id":"f6","notes":[],"d":200,"ease":"io","ev":[{"kind":"catch"},{"name":"pat","kind":"sound"}],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":true,"off":[0,-1,0.8],"state":"still","tether":""},"over":{},"p":{"y":-2,"face":"happy","hair":[1.022,-0.929,0.682],"armR":{"fist":1,"hand":[1.2,-3.5,4.5]},"eyes":"happy","hem":[1.022,0.818],"lean":0.3,"sx":1.06,"sy":0.93,"tail":[1.227,-1.033,0.818]}},
+        {"v":[],"id":"f7","notes":[],"d":400,"ease":"io","ev":[{"name":"sparkle","kind":"fx"}],"key":true,"lock":false,"o":{"z":"auto","at":"handR","axis":[1,0,0],"grip2":"","hold":false,"off":[0,-1,0.8],"state":"still","tether":""},"over":{},"p":{"face":"happy","hair":[1.33,-1.018,0.887],"armR":{"fist":1,"hand":[1.4,-4.2,3.6]},"blush":true,"hem":[1.33,1.064],"mouth":"grin","tail":[1.596,-1.131,1.064]}}
+      ],
+      "ai": [],
+      "combat": {
+        "power": 3,
+        "words": ["Smash!","Wham!","Boing!"]
+      },
+      "context": "combat",
+      "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+      "iters": [],
+      "loop": false,
+      "prompt": "the combo's finisher: one big loop over his head, then he brings it down hard in front of him at the end of the string, a heavy hit, and catches it"
+    }
+  ],
+  "who": "pip"
+}

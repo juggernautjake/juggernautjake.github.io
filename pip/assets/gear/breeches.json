@@ -1,0 +1,168 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "breeches",
+  "name": "Breeches and stockings",
+  "notes": "Knee breeches buttoned at the knee over long wool stockings.",
+  "slot": "legs",
+  "layer": "legs",
+  "regions": {
+    "button": {
+      "label": "Knee band",
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"]
+    },
+    "main": {
+      "label": "Wool",
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"]
+    },
+    "stock": {
+      "label": "Stockings",
+      "alt": ["#dbc9a9","#cdb894","#9b8474","#675454"],
+      "ramp": ["#f4e9d0","#efe4c8","#b1a196","#746467"],
+      "tex": "fab_wool_knit"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black and grey",
+      "regions": {
+        "main": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null},
+        "stock": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_wool_knit"}
+      }
+    },
+    "brown": {
+      "label": "brown wool",
+      "regions": {
+        "main": {"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":null}
+      }
+    },
+    "green": {
+      "label": "hunter green",
+      "regions": {
+        "main": {"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":null},
+        "stock": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#dbc9a9","#cdb894","#9b8474","#675454"],"tex":"fab_wool_knit"}
+      }
+    },
+    "navy": {
+      "label": "navy",
+      "regions": {
+        "main": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null},
+        "stock": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_wool_knit"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.22,
+      "region": "main",
+      "seg": "thigh",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "button",
+      "cuffW": 0.12,
+      "from": 0,
+      "pad": 0.24,
+      "region": "main",
+      "seg": "shin",
+      "to": 0.3
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.3,
+      "pad": 0.1,
+      "region": "stock",
+      "seg": "shin",
+      "to": 0.9
+    },
+    {
+      "kind": "sweep",
+      "from": -1.8,
+      "neck": false,
+      "pad": 0.3,
+      "region": "main",
+      "to": 0.4
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "mom": {},
+    "skirt": {
+      "Q": "stock.1",
+      "q": "stock.2"
+    }
+  },
+  "repaint2d": {
+    "any": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "cuff": "=stock",
+      "patch": "=main",
+      "trousers": "=stock"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "oldTrousers": "=main"
+    },
+    "humanoid": {
+      "huBottom": "=main",
+      "huBottomDk": "=stock",
+      "huStock": "=stock"
+    }
+  },
+  "value": 6,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

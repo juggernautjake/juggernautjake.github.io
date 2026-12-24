@@ -1,0 +1,257 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_inn_stable_hand_1",
+  "name": "Eben Crane",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_inn",
+    "role:stable_hand"
+  ],
+  "body": {
+    "age": "teen",
+    "height": 0.98,
+    "build": "broad",
+    "type": "masculine",
+    "skin": "skinRose",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "round",
+    "eyes": "round",
+    "eyeColour": "#5a7a3a",
+    "brows": "arched",
+    "nose": "long",
+    "mouth": "frown",
+    "ears": "pointy",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": true,
+    "accessories": []
+  },
+  "hair": {
+    "style": "balding",
+    "colour": "#b8402a",
+    "mode": null
+  },
+  "palette": {
+    "top": "indigo",
+    "bottom": "russet",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "gentle",
+        "hungry",
+        "daydreamy",
+        "loyal"
+      ],
+      "sliders": {
+        "kind": 0.56,
+        "bold": 0.48,
+        "funny": 0.36,
+        "busy": 0.39,
+        "tidy": 0.46,
+        "cheerful": 0.6,
+        "brave": 0.56,
+        "curious": 0.72
+      },
+      "summary": "Eben is a gangly, good-natured lad who loves every horse in the stable and forgets everything else."
+    },
+    "location": "The Golden Goose Inn",
+    "home": "The Golden Goose Inn",
+    "role": "stable hand",
+    "purpose": "the stable hand at The Golden Goose Inn",
+    "interests": [
+      "quilting",
+      "birdsong"
+    ],
+    "topics": [
+      "horses",
+      "the stable",
+      "hay",
+      "big dinners"
+    ],
+    "speech": {
+      "style": "Slow and easy, trailing off when he thinks of horses.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Shush now, the horses are listening."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Dorothea Wimble",
+        "kind": "mentor",
+        "level": 3,
+        "note": "Dot keeps his plate full"
+      },
+      {
+        "who": "Verity Sloane",
+        "kind": "friend",
+        "level": 3,
+        "note": "she scolds his boots and mends his sleeves"
+      },
+      {
+        "who": "Alvin Quill",
+        "kind": "customer",
+        "level": 1,
+        "note": "his cart pony is cranky"
+      },
+      {
+        "who": "Lavinia Booth",
+        "kind": "customer",
+        "level": 2,
+        "note": "her mare is a sweetheart"
+      },
+      {
+        "who": "Otis Greer",
+        "kind": "customer",
+        "level": 1,
+        "note": "keeps feeding the donkey cheese"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up and about",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "common room",
+          "doing": "at work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "kitchen",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "common room",
+          "doing": "at work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "home",
+          "doing": "supper and the evening",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:30",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "carrots",
+      "sugar lumps",
+      "brushes",
+      "horse stories"
+    ],
+    "dislikes": [
+      "rough hands near a pony",
+      "being called late for supper"
+    ],
+    "gifts": [
+      "carrots",
+      "sugar lumps"
+    ],
+    "backstory": "Came to the chapel years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Eb",
+    "pronouns": "he / him",
+    "years": "17",
+    "look": "a stable_hand with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "iP95p4xoKVk53GoZ742B",
+    "name": "Chris",
+    "labels": {
+      "description": "casual",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "strawHat",
+    "neck": "neckerchief",
+    "body": "shirt~flannel",
+    "legs": "overalls",
+    "hands": "workGloves",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "review-inn",
+    "slot": "stable_hand_1",
+    "role": "stable_hand",
+    "from": "new",
+    "made": "claude"
+  }
+}

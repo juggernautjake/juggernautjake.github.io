@@ -1,0 +1,207 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "nightshirt",
+  "name": "Nightshirt",
+  "notes": "A long nightshirt (or nightgown) to below the knee, with a placket and long sleeves. For bedtime.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {
+    "main": {
+      "label": "Linen",
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"]
+    },
+    "trim": {
+      "label": "Placket",
+      "ramp": ["#f4e9d0","#efe4c8","#b1a196","#746467"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "b": "trim.2"
+  },
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "body",
+      "views": ["front"],
+      "do": [
+        {"for":{"v":"y","do":[{"set":["tx0 + lean + floor(tW / 2)","y","pal.b"]}],"from":"top + 1","step":2,"to":"top + tH - 4"}}
+      ]
+    },
+    {
+      "layer": "body",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","min(4, FY - hipY - 3)"],["bw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 4)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.main, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "flannel": {
+      "label": "blue flannel check",
+      "regions": {
+        "main": {"alt":["#636d8d","#3e4c78","#3d3c62","#302b49"],"ramp":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"tex":"fab_buffalo"},
+        "trim": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    },
+    "pink": {
+      "label": "pink",
+      "regions": {
+        "main": {"ramp":["#e8bab5","#e0a4a4","#a8767f","#6e4c5a"],"tex":null},
+        "trim": {"ramp":["#d5989c","#c87a86","#985b6b","#653c4e"],"tex":null}
+      }
+    },
+    "stars": {
+      "label": "night stars",
+      "regions": {
+        "main": {"alt":["#eacf90","#e2c070","#a9895c","#6f5746"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_polka"},
+        "trim": {"ramp":["#eacf90","#e2c070","#a9895c","#6f5746"],"tex":null}
+      }
+    },
+    "ticking": {
+      "label": "blue ticking",
+      "regions": {
+        "main": {"alt":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_ticking"},
+        "trim": {"ramp":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "buttons": "trim",
+      "flare": "fit.skirt ? 0.02 : 0.1",
+      "from": -9,
+      "neck": 1.4,
+      "pad": 0.4,
+      "region": "main",
+      "to": 10.5
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.3,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "from": 0,
+      "pad": 0.3,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.96
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "o": "main.1"
+    },
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "repaint2d": {
+    "any": {
+      "t": "main.2",
+      "K": "main.2",
+      "L": "main.1",
+      "T": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "v": "main.2",
+      "t": "main.2",
+      "L": "main.1",
+      "P": "main.1",
+      "T": "main.1",
+      "U": "main.1",
+      "V": "main.1",
+      "l": "main.2"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "o": "main.1"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "=main",
+      "burlapDk": "=main",
+      "roll": "=main",
+      "rope": "=main",
+      "ropeDk": "=main"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "shirt": "=main",
+      "suspender": "=main",
+      "vest": "=main",
+      "vestPatch": "=main"
+    },
+    "humanoid": {
+      "huBelt": "=main",
+      "huTop": "=main",
+      "huTopDk": "=main"
+    },
+    "prairie": {
+      "apron": "=main",
+      "dress": "=main",
+      "dressDot": "=main",
+      "lace": "=trim"
+    }
+  },
+  "value": 3,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

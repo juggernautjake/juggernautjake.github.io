@@ -1,0 +1,81 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "mg_laundry",
+  "name": "Laundry day (as data)",
+  "about": "Mom's laundry day written as steps instead of code: out with the basket, a fresh wash if the line is empty, each piece pinned up in turn (a hum now and then; a jig if the banjo's going), a mannerism and a contented sigh, the basket back in. Played as her own job on the family's kit, step for step the code's. The dev switch pip-dev-scenes picks it (code by default).",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "never",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"out","do":"comeOut","who":"mom"},
+    {"id":"basket","do":"pickUp","who":"mom","item":"basket"},
+    {"id":"basketSnd","do":"sound","at":{"actor":"mom"},"name":"basket"},
+    {"id":"toLine","do":"walk","who":"mom","to":{"spot":"line","offset":[8,6]}},
+    {"id":"wash","do":"prop","action":"fresh","prop":"laundry"},
+    {"id":"setDown","do":"prop","who":"mom","action":"down","prop":"basket"},
+    {
+      "id": "pieces",
+      "do": "loop",
+      "over": "laundry",
+      "steps": [
+        {"id":"toPiece","do":"walk","who":"mom","to":{"piece":true,"offset":[0,5]}},
+        {"id":"faceLine","do":"turn","who":"mom","dir":"N"},
+        {"id":"hang","do":"act","who":"mom","act":"hang","dur":1.6,"wait":false},
+        {
+          "id": "hum",
+          "do": "branch",
+          "if": {"chance":0.35},
+          "then": [
+            {"id":"humLine","do":"say","who":"mom","text":"La-la-laa…","dur":1.6,"mood":"happy","pick":["La-la-laa…","Hm-hmm…","Smells like sunshine!"],"wait":false}
+          ]
+        },
+        {"id":"pin","do":"prop","action":"hang","dur":1.6,"prop":"laundry","rise":1.4},
+        {
+          "id": "jig",
+          "do": "branch",
+          "if": {"flag":"banjo"},
+          "then": [
+            {"id":"jigNow","do":"routine","who":"mom","routine":"jig"}
+          ]
+        }
+      ]
+    },
+    {"id":"manner","do":"routine","who":"mom","routine":"mannerism"},
+    {"id":"faceS","do":"turn","who":"mom","dir":"S"},
+    {"id":"sigh","do":"routine","who":"mom","mood":"happy","routine":"sigh"},
+    {"id":"toBasket","do":"walk","who":"mom","to":{"prop":"basket","offset":[6,-2]}},
+    {"id":"lift","do":"prop","who":"mom","action":"up","prop":"basket"},
+    {"id":"liftSnd","do":"sound","at":{"actor":"mom"},"name":"basket"},
+    {"id":"in","do":"goIn","who":"mom"},
+    {"id":"empty","do":"putDown","who":"mom"}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "log": "Mom hangs the laundry",
+  "migrates": "laundry"
+}

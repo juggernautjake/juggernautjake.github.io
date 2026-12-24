@@ -1,0 +1,82 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_guard_dog",
+  "name": "A guard dog chases strangers",
+  "tags": ["template"],
+  "about": "Stands between strangers and home, barks and keeps them off its patch; never bites Pip or the family (cosy).",
+  "actions": [
+    {
+      "id": "calm",
+      "name": "Calm the guard dog",
+      "anim": "pat",
+      "cooldown": 6,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 40,
+      "prompt": "There, there",
+      "qte": null,
+      "result": {
+        "effect": "calm",
+        "emote": "heart",
+        "line": "",
+        "seconds": 4
+      },
+      "stand": "pat",
+      "while": {
+        "holding": null,
+        "rule": null,
+        "state": "guard"
+      }
+    }
+  ],
+  "lists": {},
+  "params": {
+    "idle": "wander"
+  },
+  "rules": [
+    {
+      "id": "guard",
+      "name": "Guard against strangers",
+      "commit": 0.5,
+      "cooldown": 0,
+      "if": [],
+      "interruptible": true,
+      "needs": [],
+      "priority": 55,
+      "then": {
+        "do": "guard",
+        "from": "$target"
+      },
+      "urgency": 0.8,
+      "when": {
+        "event": "perceives",
+        "target": "role:stranger",
+        "within": 150
+      }
+    },
+    {
+      "id": "door",
+      "name": "Pricks up at a door",
+      "commit": 0,
+      "cooldown": 4,
+      "if": [],
+      "interruptible": true,
+      "needs": [],
+      "priority": 30,
+      "then": {
+        "do": "emote",
+        "emote": "!"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "hears",
+        "target": "door",
+        "within": null
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

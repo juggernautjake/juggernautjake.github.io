@@ -1,0 +1,56 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_timid_critter",
+  "name": "A timid critter",
+  "tags": ["template"],
+  "about": "Creeps out after seeds and crumbs, sneaking when it can, and bolts from Pip, dogs and anything that hunts the moment it's seen (jumpy: a glance is enough).",
+  "actions": [],
+  "lists": {
+    "fears": [
+      {"match":"@char:pip OR biscuit OR role:predator","strength":20}
+    ],
+    "food": [
+      {"match":"edible:seed OR edible:grain OR edible:crumbs OR kind:nut","strength":55}
+    ]
+  },
+  "params": {
+    "calm": 3,
+    "idle": "graze",
+    "spotted": {
+      "do": "flee",
+      "ears": 1,
+      "retry": 6,
+      "wary": 0.4
+    }
+  },
+  "rules": [
+    {
+      "id": "forage",
+      "name": "Creeps out for crumbs and seeds",
+      "commit": 0.4,
+      "cooldown": 12,
+      "if": [
+        {"not":"watched-by:pip"},
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 40,
+      "then": {
+        "style": "sneak",
+        "after": {"at":"spot:home","do":"hoard"},
+        "do": "steal",
+        "to": "$target"
+      },
+      "urgency": 0.5,
+      "when": {
+        "event": "perceives",
+        "target": "edible:seed OR edible:grain OR edible:crumbs OR kind:nut",
+        "within": 160
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

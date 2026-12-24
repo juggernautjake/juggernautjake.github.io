@@ -1,0 +1,158 @@
+{
+  "format": "pip-workshop",
+  "v": 1,
+  "version": 2,
+  "id": "ws_watering_can",
+  "name": "Watering can (model)",
+  "label": "Watering can (model)",
+  "era": "1890s",
+  "updated": "2026-10-06T15:27:38.846Z",
+  "foot": {
+    "w": 16,
+    "d": 12
+  },
+  "meta": {
+    "h": 10
+  },
+  "against": "free",
+  "anim": {},
+  "cat": "Workshop/From sprites",
+  "created": "2026-10-06T15:26:51.823Z",
+  "mount": "floor",
+  "parts": [
+    {
+      "id": "body",
+      "name": "can body",
+      "kind": "lathe",
+      "size": [10.9,10,8.4],
+      "rot": [0,0,0],
+      "pos": [1.64,-5,4.2],
+      "profile": [
+        [0,0.92],
+        [0.15,1],
+        [0.6,0.98],
+        [0.9,0.85],
+        [1,0.8]
+      ],
+      "region": "paint"
+    },
+    {
+      "id": "band",
+      "name": "brass band",
+      "kind": "lathe",
+      "size": [11.4,10.6,1.2],
+      "rot": [0,0,0],
+      "pos": [1.64,-5,4.2],
+      "profile": [
+        [0,1],
+        [1,1]
+      ],
+      "region": "metal"
+    },
+    {
+      "id": "top",
+      "name": "top rim",
+      "kind": "torus",
+      "size": [9.1,8.4,1.2],
+      "rot": [0,0,0],
+      "pos": [1.64,-5,8.4],
+      "region": "paint"
+    },
+    {
+      "id": "handle",
+      "name": "loop handle",
+      "kind": "extrude",
+      "size": [8.5,1.6,7.4],
+      "rot": [0,0,0],
+      "outline": [
+        [-0.5,-0.5],
+        [-0.5,0.1],
+        [-0.3,0.4],
+        [0,0.5],
+        [0.3,0.4],
+        [0.5,0.1],
+        [0.5,-0.5],
+        [0.3,-0.5],
+        [0.3,0],
+        [0.2,0.2],
+        [0,0.3],
+        [-0.2,0.2],
+        [-0.3,0],
+        [-0.3,-0.5]
+      ],
+      "plane": "xz",
+      "pos": [2.55,-6,10.6],
+      "region": "paint"
+    },
+    {
+      "id": "spout",
+      "name": "spout",
+      "kind": "extrude",
+      "size": [8.18,2.5,6.45],
+      "rot": [0,0,0],
+      "outline": [
+        [-0.5,0.5],
+        [-0.35,0.5],
+        [0.5,-0.4],
+        [0.5,-0.5],
+        [0.3,-0.5],
+        [-0.5,0.3]
+      ],
+      "plane": "xz",
+      "pos": [-5.64,-5,5.16],
+      "region": "paint"
+    },
+    {
+      "id": "rose",
+      "name": "brass rose",
+      "kind": "cone",
+      "size": [4.55,5,2.58],
+      "rot": [0,-90,0],
+      "pos": [-9.27,-5,7.1],
+      "region": "metal2"
+    },
+    {
+      "id": "rosecap",
+      "name": "rose face",
+      "kind": "cylinder",
+      "size": [3.64,4,0.65],
+      "rot": [0,90,0],
+      "pos": [-10.64,-5,7.1],
+      "region": "metal"
+    }
+  ],
+  "ref": {
+    "w": 24,
+    "h": 24,
+    "ax": 12,
+    "ay": 21,
+    "frame": 0,
+    "path": "assets/sprites/sp_watering_can.json",
+    "sprite": "sp_watering_can"
+  },
+  "regions": {
+    "paint": {
+      "label": "Paint",
+      "ramp": ["#a8e09a","#62b06a","#3c8050","#245238"]
+    },
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"]
+    },
+    "metal2": {
+      "label": "Second metal",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"]
+    }
+  },
+  "source": {
+    "asset": "spr_watering_can",
+    "frame": 0,
+    "job": "j_20261006152637_5f0ddd",
+    "made": "2026-10-06T15:26:37.174Z",
+    "method": "claude",
+    "sprite": "sp_watering_can"
+  },
+  "stateDefs": {},
+  "states": ["default"],
+  "tags": ["garden","tools","water","modelled"]
+}

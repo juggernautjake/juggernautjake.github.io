@@ -1,0 +1,232 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_c30_sheriff_prisoner_1",
+  "name": "Seth Tull",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:c30_sheriff",
+    "role:prisoner"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.95,
+    "build": "broad",
+    "type": "masculine",
+    "skin": "skinUmber",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "square",
+    "eyes": "round",
+    "eyeColour": "#6a8ab0",
+    "brows": "straight",
+    "nose": "button",
+    "mouth": "smirk",
+    "ears": "round",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "bowl",
+    "colour": "#5a3420",
+    "mode": null
+  },
+  "palette": {
+    "top": "cream",
+    "bottom": "moss",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "cheeky",
+        "sheepish",
+        "chatty"
+      ],
+      "sliders": {
+        "kind": 0.53,
+        "bold": 0.42,
+        "funny": 0.78,
+        "busy": 0.6,
+        "tidy": 0.78,
+        "cheerful": 0.6,
+        "brave": 0.63,
+        "curious": 0.6
+      },
+      "summary": "Cheeky prisoner at The County Jailhouse."
+    },
+    "location": "The County Jailhouse",
+    "home": "The County Jailhouse",
+    "role": "prisoner",
+    "purpose": "Pip could help Seth make amends (C14: a little quest)",
+    "interests": [
+      "the fiddle",
+      "fishing"
+    ],
+    "topics": [
+      "prisoner",
+      "The County Jailhouse"
+    ],
+    "speech": {
+      "style": "quick and cheeky, never mean",
+      "dialect": "light country",
+      "catchphrases": [
+        "Honest!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 1,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Sheriff Pruitt",
+        "kind": "neighbour",
+        "level": 1,
+        "note": "he keeps coming back"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "07:00",
+          "to": "09:00",
+          "where": "cell_r2",
+          "doing": "a slow breakfast",
+          "with": "",
+          "act": "eat",
+          "confine": "r2"
+        },
+        {
+          "from": "09:00",
+          "to": "12:00",
+          "where": "cell_r2",
+          "doing": "pacing the cell",
+          "with": "",
+          "act": "pace",
+          "confine": "r2"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "cell_r2",
+          "doing": "dinner on a tin plate",
+          "with": "",
+          "act": "eat",
+          "confine": "r2"
+        },
+        {
+          "from": "13:00",
+          "to": "16:00",
+          "where": "cell_r2",
+          "doing": "talking through the bars",
+          "with": "",
+          "act": "talk",
+          "confine": "r2"
+        },
+        {
+          "from": "16:00",
+          "to": "21:00",
+          "where": "cell_r2",
+          "doing": "sitting on the cot, humming",
+          "with": "",
+          "act": "sit",
+          "confine": "r2"
+        },
+        {
+          "from": "21:00",
+          "to": "07:00",
+          "where": "cell_r2",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep",
+          "confine": "r2"
+        }
+      ]
+    },
+    "likes": [
+      "pie",
+      "a warm blanket"
+    ],
+    "dislikes": [
+      "mud on the floor"
+    ],
+    "gifts": [
+      "a slice of pie"
+    ],
+    "backstory": "In the cells at The County Jailhouse: sang too loudly after midnight, three nights running.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "Quest hook (C14): Pip could help Seth make amends (C14: a little quest)",
+    "nickname": "",
+    "pronouns": "he / him",
+    "years": "30",
+    "look": "a prisoner with warm hair",
+    "carries": [],
+    "reason": "sang too loudly after midnight, three nights running"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "N2lVS1w4EtoT3dr4eOWO",
+    "name": "Callum",
+    "labels": {
+      "description": "husky and intense",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "strawHat",
+    "neck": "neckerchief",
+    "body": "shirt~flannel",
+    "legs": "overalls",
+    "hands": "workGloves",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "c30-sheriff",
+    "slot": "prisoner_1",
+    "role": "prisoner",
+    "from": "new",
+    "made": "mock"
+  }
+}

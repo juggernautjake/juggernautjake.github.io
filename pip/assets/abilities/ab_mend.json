@@ -1,0 +1,41 @@
+{
+  "format": "pip-ability",
+  "v": 1,
+  "id": "ab_mend",
+  "name": "Mend",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "spell",
+  "slot": "special",
+  "cast": {
+    "act": null,
+    "channel": 0,
+    "interruptible": true,
+    "move": "none",
+    "time": 400
+  },
+  "cooldown": 8,
+  "cost": {
+    "mana": 10
+  },
+  "desc": "A warm hand that takes the sting out.",
+  "effects": [
+    {
+      "kind": "heal",
+      "hp": 15,
+      "who": "target"
+    }
+  ],
+  "group": "mend",
+  "icon": "heart",
+  "legacy": null,
+  "projectile": null,
+  "range": 40,
+  "requires": {},
+  "sfx": {},
+  "shape": null,
+  "targeting": "target",
+  "vfx": {
+    "impact": "sparkle"
+  },
+  "words": ["There, there.","All better."]
+}

@@ -1,0 +1,160 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "book_highmere",
+  "kind": "book",
+  "title": "A Tale of Highmere",
+  "author": "Anonymous",
+  "hand": "print",
+  "look": {
+    "binding": "leather",
+    "color": "#3a3a6a",
+    "emblem": "tower",
+    "size": "octavo",
+    "paper": "cream",
+    "age": 0.45,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "*A Tale of Highmere*"
+        },
+        {
+          "t": "center",
+          "text": "being a true account, as near as anyone can tell"
+        },
+        {
+          "t": "center",
+          "text": ""
+        },
+        {
+          "t": "center",
+          "text": "~"
+        },
+        {
+          "t": "center",
+          "text": ""
+        },
+        {
+          "t": "center",
+          "text": "Printed for the curious, and for children who cannot sleep."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "I. The Tower in the Snow"
+        },
+        {
+          "t": "p",
+          "text": "Far to the north, past the grey hills, the tower of Highmere stands where the snow never melts."
+        },
+        {
+          "t": "p",
+          "text": "It is tall and thin and very old, and it leans a little, the way an old man leans on his stick. Its windows are round, and at night one of them is always lit."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Travellers who have seen it say the light is blue, not yellow like a lamp. They say it flickers like a candle in a draught, though there is never any wind up there that anybody has felt."
+        },
+        {
+          "t": "p",
+          "text": "A wizard lives there, they say, who reads the stars."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "II. The Wizard"
+        },
+        {
+          "t": "p",
+          "text": "Nobody agrees on what he looks like. A tinker who sold him a kettle said he was tall, with a beard like frost on a fence. A shepherd boy said he was small and quick, with ink on every finger."
+        },
+        {
+          "t": "p",
+          "text": "They both agreed on one thing: he had a **purple** cloak, and it smelled of rain."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "What does he do up there, all alone? He reads the stars, as the old folk say, and he writes down what they tell him in a book as wide as a barn door."
+        },
+        {
+          "t": "p",
+          "text": "And when the stars tell him something that matters, he writes a letter. He seals it with purple wax, and he sends it a very long way."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "III. The Emberheart"
+        },
+        {
+          "t": "p",
+          "text": "Long ago, the story goes, a cold king tried to put out every hearth in the land. He wanted the whole world as hollow and still as his own empty crown."
+        },
+        {
+          "t": "p",
+          "text": "A smith from the south forged a little stone that held a coal that would never go out. They called it the *Emberheart*."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "While the Emberheart is kept, the story says, no hearth can be put out for good. The cold may come. The wind may howl down every chimney. But somewhere a fire will hold, and from one fire you can light them all again."
+        },
+        {
+          "t": "p",
+          "text": "Where the Emberheart went, nobody knows. Some say a sailor carried it away over the sea."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "IV. How to Find Highmere"
+        },
+        {
+          "t": "p",
+          "text": "You cannot find Highmere by looking for it. Many have tried, with maps and compasses and good boots, and come home with cold feet and nothing else."
+        },
+        {
+          "t": "p",
+          "text": "Highmere finds *you*, the old folk say: when you have something it needs. Until then, keep your fire lit, and be kind, and listen to the wind."
+        },
+        {
+          "t": "center",
+          "text": ""
+        },
+        {
+          "t": "center",
+          "text": "*The End*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": "read_highmere"
+  }
+}

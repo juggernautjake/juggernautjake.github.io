@@ -1,0 +1,25 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "townGuard",
+  "name": "Town guard",
+  "roles": [
+    "guard",
+    "watchman",
+    "soldier"
+  ],
+  "notes": "A kettle hat, a guard-blue gambeson under the town's tabard, breeches, work boots and a quartered round shield: the watch on the gate.",
+  "wear": {
+    "head": "kettleHat",
+    "body": "shirt",
+    "armor": "gambeson~blue",
+    "waist": "tabard",
+    "legs": "breeches",
+    "feet": "workBoots",
+    "offhand": "roundShield~blue"
+  },
+  "skirtAlt": {
+    "legs": "skirt~grey"
+  },
+  "wave": "G2"
+}

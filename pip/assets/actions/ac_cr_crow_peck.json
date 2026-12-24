@@ -1,0 +1,124 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_crow_peck",
+  "name": "Peck",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its peck; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-12]
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-42],
+        "root": {"y":-0.4,"pitch":9}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-14]
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-42],
+        "root": {"y":-0.4,"pitch":9}
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 380,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [14,0]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_crow_peck",
+    "name": "Peck",
+    "frames": [
+      {"d":160,"p":{"cr":1,"look":[0,-12]}},
+      {"d":90,"p":{"cr":1,"look":[0,-42],"root":{"y":-0.4,"pitch":9}}},
+      {"d":110,"p":{"cr":1,"look":[0,-14]}},
+      {"d":90,"p":{"cr":1,"look":[0,-42],"root":{"y":-0.4,"pitch":9}}},
+      {"d":380,"p":{"cr":1,"look":[14,0]}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": true,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 830,
+    "who": "cr:cr_crow"
+  },
+  "iters": [],
+  "loop": true,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "busy",
+  "prompt": "peck",
+  "track2d": "families",
+  "who": "cr:cr_crow"
+}

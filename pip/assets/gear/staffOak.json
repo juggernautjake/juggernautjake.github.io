@@ -1,0 +1,292 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "staffOak",
+  "name": "Oak staff",
+  "notes": "A gnarled oak staff with a crystal caught in its crown: a long reach, a little magic.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "sweep",
+  "band": "B1",
+  "classAffinity": ["mage","cleric"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["sweep","sweep","overhead"],
+    "grip": 0,
+    "grip2": 4,
+    "slung": "back",
+    "tip": 15.6
+  },
+  "held2d": {
+    "at": "t < -7.44 || t > 13.67 ? null : pow(t - 11.39, 2) + pow(kk, 2) <= 0.97 ? (kk < -0.4 || t < 11.39 - 0.5 ? pal.h : pal.H) : abs(t - 10.61) < 0.55 && ak <= 0.98 ? (pal.W) : abs(t - 12.17) < 0.55 && ak <= 0.9 ? (pal.W) : t >= -6.24 && t <= 10.92 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 14,
+    "fore": true,
+    "pal": {
+      "w": "#d8a46c",
+      "W": "#b07a46",
+      "V": "#82542e",
+      "h": "#ffffff",
+      "H": "#f0eef8",
+      "e": "#ffffff"
+    },
+    "pals": {
+      "ash": {
+        "e": "#f6e6cf"
+      }
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "staffOak"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "material": "wood",
+  "materials": ["wood","ash"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "gilded": {
+      "label": "gilded",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": {
+    "craft": {
+      "stick": 4,
+      "pebble": 1
+    }
+  },
+  "regions": {
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+      "alt": ["#ad8356","#8d6238","#684325","#422813"],
+      "tex": "wd_oak",
+      "materials": {
+        "ash": {
+          "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+          "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+          "tex": "wd_ash"
+        }
+      }
+    },
+    "head": {
+      "label": "Crystal",
+      "ramp": ["#ffffff","#f0eef8","#c8c4dc","#8a86a8"],
+      "alt": ["#d1d1d1","#c5c3cb","#a4a1b4","#716e8a"],
+      "tex": null
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#ffffff","#f5f4fa","#dbd9e8","#b3b0c6"],
+      "alt": ["#ffffff","#f3f1f9","#d3d0e3","#a19eb9"],
+      "tex": null,
+      "materials": {
+        "ash": {
+          "ramp": ["#f6e6cf","#e3c5a2","#c9ab8b","#a99078"],
+          "alt": ["#f0d3a9","#ddb88d","#bd9870","#957659"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "set": "hedgeWizard",
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.03,
+    "damage": 3,
+    "luck": 0,
+    "magic": 1,
+    "reach": 1.7,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 20,
+    "warmth": 0
+  },
+  "tiers": {
+    "wood": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 30,
+      "stats": {
+        "armor": 0,
+        "crit": 0.03,
+        "damage": 3,
+        "luck": 0,
+        "magic": 1,
+        "reach": 1.7,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 20,
+        "warmth": 0
+      }
+    },
+    "ash": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "value": 70,
+      "stats": {
+        "armor": 0,
+        "crit": 0.04,
+        "damage": 4,
+        "luck": 0,
+        "magic": 2,
+        "reach": 1.7,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 29,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 30,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "staffOak",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 14.6))",
+          "r": [1.05,1.05,1.05],
+          "M": "I3",
+          "mat": "=tone(TX[\"head\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"head\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 13.6))",
+          "r": [1,0.45,1],
+          "M": "M",
+          "mat": "wood",
+          "g": "=g",
+          "o": {
+            "hi": 0.5,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 15.6))",
+          "r": [0.85,0.45,0.85],
+          "M": "M",
+          "mat": "wood",
+          "g": "=g",
+          "o": {
+            "hi": 0.5,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -8))",
+          "b": "add(grip, mulS(axis, 14))",
+          "ra": 0.5,
+          "rb": 0.62,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 52.8, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 16))"
+        }
+      }
+    ]
+  }
+}

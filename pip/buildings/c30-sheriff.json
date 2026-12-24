@@ -1,0 +1,354 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "c30-sheriff",
+  "name": "The County Jailhouse",
+  "kind": "custom",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T13:35:04.044Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 256
+  },
+  "exterior": {
+    "type": "sheriff",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [256,0],
+      [256,184],
+      [0,184]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.18},"pal":{"wood":"#ddad75"}},
+        "layers": [
+          {"id":"fl_r2","area":[[14,0,8],[15,0,8],[16,0,8],[17,0,8],[18,0,8],[19,0,8],[20,0,8],[21,0,8],[22,0,8]],"mat":"fl_flagstone","p":{},"pal":{}}
+        ],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":72,"u1":168},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":168,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_brick_buff","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":72,"u1":168},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":168,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":112},{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":112,"u1":184}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wv1_1","a":[72,0],"b":[72,112],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wv2","a":[168,0],"b":[168,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wh3","kind":"knee","a":[0,112],"b":[72,112],"faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]},"s":{"bands":[{"mat":"wl_brick_buff","z1":null}]}}},
+        {"id":"wsb1","kind":"invisible","a":[229,29],"b":[229,101],"t":2},
+        {"id":"wsb2","kind":"invisible","a":[251,29],"b":[251,101],"t":2},
+        {"id":"wsb3","kind":"invisible","a":[229,29],"b":[251,29],"t":2}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":48,"u":32,"wall":"wv2","asset":"op_cased_arch","rooms":["r1","r4"]},
+        {"id":"d2","label":"the door to armoury","w":32,"u":20,"wall":"wv1_1","asset":"dr_panel","rooms":["r3","r1"],"lock":{"id":"lock_d2","type":"lever","combo":null,"difficulty":7,"fail":{"line":"Armoury is locked."},"force":false,"key":{"items":["key_c30-sheriff_ground_d2"]},"locked":false,"noise":"normal","owner":"ch_c30_sheriff_sheriff_1","pick":{"difficulty":7},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]}},
+        {"id":"frontDoor","label":"the front door","w":32,"u":186,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":100,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":100,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":192,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r3","label":"armoury","kind":"armoury","area":{"rects":[[0,0,72,112]]},"acoustics":{"muffle":1,"space":"room","wet":0.04},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true},
+        {"id":"r2","label":"cell","kind":"cell","area":{"rects":[[0,112,72,184]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true,"sleep":[{"bed":"r2_pr_cell_cot4","who":"ch_c30_sheriff_prisoner_1"}]},
+        {"id":"r1","label":"the sheriff's office","kind":"sheriff_office","area":{"rects":[[72,0,168,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true},
+        {"id":"r4","label":"lobby","kind":"lobby","area":{"rects":[[168,0,256,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r3_cx_small_chest1","a":"cx_small_chest","x":30,"y":12,"container":{"id":"c_r3_cx_small_chest1","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":{"id":"lock_r3_cx_small_chest1","type":"box","combo":null,"difficulty":6,"fail":{"line":"Locked tight."},"force":false,"key":{"items":["key_c30-sheriff_ground_c_r3_cx_small_chest1"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":6},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["def:chest","gen:c30-sheriff","room:r3"]},
+        {"id":"r3_weapon_rack2","a":"wd_gun_rack","x":38,"z":34,"wall":{"u":38,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c30-sheriff","room:r3"]},
+        {"id":"r3_water_barrel3","a":"water_barrel","x":59,"y":100,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_water_barrel3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_4","gen:c30-sheriff","room:r3"]},
+        {"id":"r3_crates4","a":"crates","x":59,"y":80,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_crates4","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_4","gen:c30-sheriff","room:r3"]},
+        {"id":"r3_preserve_shelf5","a":"preserve_shelf","x":9,"y":78,"rot":"E","tags":["gen:cluster","cl:r3_8","gen:c30-sheriff","room:r3"]},
+        {"id":"r3_crates6","a":"crates","x":13,"y":102,"rot":"E","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_crates6","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_8","gen:c30-sheriff","room:r3"]},
+        {"id":"r3_water_barrel7","a":"water_barrel","x":13,"y":36,"rot":"E","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_water_barrel7","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_8","gen:c30-sheriff","room:r3"]},
+        {"id":"r3_light8","a":"lt_kitchen_wall","x":14,"z":28,"wall":{"u":14,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r3"]},
+        {"id":"r3_wear9","a":"wear_scuffs","x":46,"y":52,"layer":"floor-decal","tags":["gen:c30-sheriff","room:r3"]},
+        {"id":"r3_wear10","a":"wear_nail_holes","x":32,"z":14,"wall":{"u":32,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c30-sheriff","room:r3"]},
+        {"id":"r2_cellDoor1","label":"the door of cell","a":"pr_cell_door","x":72,"y":164,"rot":"E","lock":{"id":"lock_r2_cellDoor1","type":"bar","combo":null,"difficulty":7,"fail":{"line":"The cell door's locked fast."},"force":true,"key":{"items":["key_c30-sheriff_cells"]},"locked":true,"noise":"normal","owner":"ch_c30_sheriff_sheriff_1","pick":{"difficulty":7},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"params":{"w":32},"tags":["gen:fixture","role:cellDoor","gen:c30-sheriff","room:r2"]},
+        {"id":"r2_bars2","a":"pr_cell_bars","x":72,"y":132,"rot":"E","overlap":true,"params":{"w":20},"tags":["gen:fixture","role:bars","gen:c30-sheriff","room:r2"]},
+        {"id":"r2_bars3","a":"pr_cell_bars","x":72,"y":184,"rot":"E","overlap":true,"params":{"w":20},"tags":["gen:fixture","role:bars","gen:c30-sheriff","room:r2"]},
+        {"id":"r2_pr_cell_cot4","a":"pr_cell_cot","x":10,"y":145,"rot":"E","tags":["def:cell_cot","gen:c30-sheriff","room:r2"]},
+        {"id":"r2_seat_stool5","a":"seat_stool","x":25.5,"y":126,"tags":["gen:c30-sheriff","room:r2"]},
+        {"id":"r1_table_writing_1","a":"table_writing_desk","x":84,"y":98,"rot":"E","interact":{"actions":[],"npc":{"as":"deputy","use":true,"who":["ch_c30_sheriff_sheriff_1","ch_c30_sheriff_deputy_1"]}},"tags":["def:desk","gen:c30-sheriff","room:r1"]},
+        {"id":"r1_deskchair2","a":"ch_captain","x":100.5,"y":89,"rot":"W","tags":["gen:c30-sheriff","room:r1"]},
+        {"id":"r1_st_box3","a":"st_box","x":122,"y":180,"rot":"N","effects":{"smoke":{"rate":0.6}},"light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r1"]},
+        {"id":"r1_cx_strongbox4","a":"cx_strongbox","x":145,"y":12,"container":{"id":"c_r1_cx_strongbox4","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"strongbox"}},"filter":null,"lock":{"id":"lock_r1_cx_strongbox4","type":"padlock","combo":null,"difficulty":6,"fail":{"line":"Locked tight."},"force":false,"key":{"items":["key_c30-sheriff_ground_c_r1_cx_strongbox4"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":6},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the sheriff's office's strongbox"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:c30-sheriff","room:r1"]},
+        {"id":"r1_wanted_posters5","label":"wanted poster","a":"wd_calendar","x":151,"z":40,"wall":{"u":151,"wall":"wBack","face":"s"},"interact":{"actions":[{"id":"read","label":"Look at the wanted poster","type":"document","doc":"doc_wanted"}]},"layer":"wall-mount","tags":["gen:c30-sheriff","room:r1","doc:doc_wanted"]},
+        {"id":"r1_wanted_posters6","label":"wanted poster","a":"wd_calendar","x":87,"z":40,"wall":{"u":87,"wall":"wBack","face":"s"},"interact":{"actions":[{"id":"read","label":"Look at the wanted poster","type":"document","doc":"doc_wanted"}]},"layer":"wall-mount","tags":["gen:c30-sheriff","room:r1","doc:doc_wanted"]},
+        {"id":"r1_chair_armchair9","a":"chair_armchair","x":118,"y":20,"tags":["gen:cluster","cl:r1_93","gen:c30-sheriff","room:r1"]},
+        {"id":"r1_table_side_rou10","a":"table_side_round","x":99,"y":16,"tags":["gen:cluster","cl:r1_93","gen:c30-sheriff","room:r1"]},
+        {"id":"r1_lt_candlestick11","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table_side_rou10","dx":-0.5,"dy":-2},"tags":["cl:r1_93","gen:c30-sheriff","room:r1"]},
+        {"id":"r1_plant_fern12","a":"plant_fern","x":83,"y":16,"tags":["gen:cluster","cl:r1_93","gen:c30-sheriff","room:r1"]},
+        {"id":"r1_plant_fern13","a":"plant_fern","x":157,"y":180,"rot":"W","tags":["gen:cluster","cl:r1_95","gen:c30-sheriff","room:r1"]},
+        {"id":"r1_light14","a":"lt_chandelier_brass","x":120,"y":114,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r1"]},
+        {"id":"r1_st_ink_quill15","a":"st_ink_quill","x":null,"layer":"small-object","on":{"id":"r1_table_writing_1","dx":-0.5,"dy":-2},"tags":["gen:c30-sheriff","room:r1"]},
+        {"id":"r1_rug16","a":"rug_turkey","x":120,"y":113,"layer":"floor-decal","tags":["gen:c30-sheriff","room:r1"]},
+        {"id":"r1_wear17","a":"wear_water_rings","x":148,"y":22,"layer":"floor-decal","tags":["gen:c30-sheriff","room:r1"]},
+        {"id":"r1_doc1","label":"By order of the Sheriff","a":"wd_calendar","x":115,"z":40,"wall":{"u":115,"wall":"wBack","face":"s"},"interact":{"actions":[{"id":"read","label":"Read By order of the Sheriff","type":"document","doc":"doc_c30-sheriff_1"}]},"layer":"wall-mount","tags":["gen:c30-sheriff","room:r1","doc:doc_c30-sheriff_1"]},
+        {"id":"r4_seat_bench1","a":"seat_bench","x":232,"y":10,"tags":["gen:c30-sheriff","room:r4"]},
+        {"id":"r4_seat_bench2","a":"seat_bench","x":192,"y":10,"tags":["gen:c30-sheriff","room:r4"]},
+        {"id":"r4_plant_fern4","a":"plant_fern","x":179,"y":28,"rot":"E","tags":["gen:cluster","cl:r4_123","gen:c30-sheriff","room:r4"]},
+        {"id":"r4_light7","a":"lt_lamp_hall","x":212,"y":105,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r4"]},
+        {"id":"r4_light8","a":"lt_sconce_oil","x":242,"z":28,"wall":{"u":242,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r4"]},
+        {"id":"r4_light9","a":"ln_carriage","x":181,"z":28,"wall":{"u":181,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r4"]},
+        {"id":"r4_wear10","a":"wear_water_rings","x":208,"y":30,"layer":"floor-decal","tags":["gen:c30-sheriff","room:r4"]},
+        {"id":"r4_wear11","a":"wear_scuffs_wall","x":212,"z":10,"wall":{"u":212,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c30-sheriff","room:r4"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":120,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:c30-sheriff"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AGwBAQD/AP8BAQD/AP8AywIBAP8CAQD/AP8A/wD/AFEBAQApAQIA1QEBAP8A/wD/AP8BAQD/AP8A/wD/AP8A/wD/AP8AagEDAP8A/wD/AP8A/wD/AP8A/wD/AP0BAQD/AQEA/wEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ADAIBAP4CAQABAgEA/gIBAP8A/wAEAgEA/QIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wBoAQEA/wEBAP8AAQEBAP8A/wD/AP8A/wD/AP8AXwEBAP8A/wD/AAEBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AegEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wBb"}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"guard_r2","label":"Keep an eye on cell","x":112,"y":148,"face":"W","tags":["gen","reserve:guard","cell:r2"]},
+        {"id":"cell_r2","label":"In cell","x":36,"y":154,"tags":["gen","reserve:prisoner","cell:r2"]},
+        {"id":"seat_r1_deskchair2","label":"Sit at the desk","kind":"seat","x":100.5,"y":89,"attach":{"obj":"r1_deskchair2","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair_armchair9","label":"Sit down","kind":"seat","x":118,"y":20,"attach":{"obj":"r1_chair_armchair9","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"work_sheriff_1","label":"Sheriff's work","x":101,"y":85,"tags":["gen","reserve:work","role:sheriff"]},
+        {"id":"work_deputy_1","label":"Deputy's work","x":101,"y":85,"tags":["gen","reserve:work","role:deputy"]},
+        {"id":"start_door","label":"Just inside the front door","x":202,"y":156,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_prisoner_1_home","label":"Seth Tull's bed","kind":"cast","x":10,"y":155,"attach":{"obj":"r2_pr_cell_cot4"},"tags":["home","gen","gen:cast","bed:r2_pr_cell_cot4"],"who":["ch_c30_sheriff_prisoner_1"]},
+        {"id":"cast_prisoner_1_start","label":"Seth Tull, in cell","kind":"cast","x":36,"y":154,"tags":["start","gen","gen:cast","cell:r2"],"who":["ch_c30_sheriff_prisoner_1"]},
+        {"id":"cast_sheriff_1_work","label":"Sheriff Ashby's work","kind":"cast","x":101,"y":85,"tags":["work","gen","gen:cast","obj:r1_table_writing_1"],"who":["ch_c30_sheriff_sheriff_1"]},
+        {"id":"cast_deputy_1_work","label":"Nell Pickering's work","kind":"cast","x":101,"y":85,"tags":["work","gen","gen:cast","obj:r1_table_writing_1"],"who":["ch_c30_sheriff_deputy_1"]}
+      ]
+    },
+    {
+      "id": "upper",
+      "name": "Upstairs",
+      "kind": "upper",
+      "level": 1,
+      "gameIndex": 1,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.18},"pal":{"wood":"#dfae76"}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":184},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":184,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":184},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":184,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wv1","a":[184,0],"b":[184,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","label":"the door to quarters","w":32,"u":14,"wall":"wv1","asset":"dr_panel","rooms":["r5","hall_upper"]},
+        {"id":"win1","type":"window","w":40,"h":30,"u":26,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":118,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":26,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win4","type":"window","w":40,"h":30,"u":118,"z0":22,"wall":"wFront","asset":"win_living","view":"front"}
+      ],
+      "rooms": [
+        {"id":"r5","label":"quarters","kind":"quarters","area":{"rects":[[0,0,184,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true,"sleep":[{"bed":"r5_bd_rope1","who":"ch_c30_sheriff_sheriff_1"},{"bed":"r5_bd_rope2","who":"ch_c30_sheriff_deputy_1"}]},
+        {"id":"hall_upper","label":"the landing","kind":"hall","area":{"rects":[[184,0,256,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r5_bd_rope1","a":"bd_rope","x":19,"y":46,"tags":["def:bed_simple","gen:c30-sheriff","room:r5"]},
+        {"id":"r5_bd_rope2","a":"bd_rope","x":158,"y":92,"rot":"W","tags":["def:bed_simple","gen:c30-sheriff","room:r5"]},
+        {"id":"r5_ba_washstand_m3","a":"ba_washstand_marble","x":74,"y":16,"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_cx_small_chest4","a":"cx_small_chest","x":134,"y":12,"container":{"id":"c_r5_cx_small_chest4","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_armoire6","a":"armoire","x":13,"y":158,"rot":"E","container":{"id":"c_r5_armoire6","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the armoire"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r5_17","gen:c30-sheriff","room:r5"]},
+        {"id":"r5_dresser_bureau7","a":"dresser_bureau","x":12,"y":116,"rot":"E","container":{"id":"c_r5_dresser_bureau7","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the dresser"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r5_17","gen:c30-sheriff","room:r5"]},
+        {"id":"r5_ba_washstand_m14","a":"ba_washstand_marble","x":173,"y":126,"rot":"W","tags":["gen:cluster","cl:r5_88","gen:c30-sheriff","room:r5"]},
+        {"id":"r5_towel_rail15","a":"towel_rail","x":177,"y":150,"rot":"W","tags":["gen:cluster","cl:r5_88","gen:c30-sheriff","room:r5"]},
+        {"id":"r5_plant_fern16","a":"plant_fern","x":173,"y":176,"rot":"W","tags":["gen:cluster","cl:r5_145","gen:c30-sheriff","room:r5"]},
+        {"id":"r5_light17","a":"lt_lamp_hall","x":92,"y":105,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_light18","a":"lt_betty_lamp","x":92,"z":28,"wall":{"u":92,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_light19","a":"lt_betty_lamp","x":76,"z":28,"wall":{"u":76,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_light20","a":"lt_kitchen_wall","x":106,"z":28,"wall":{"u":106,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_light21","a":"ln_carriage","x":17,"z":28,"wall":{"u":17,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_tw_mug22","a":"tw_mug","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r5_armoire6","dx":-2,"dy":-12},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_tw_mug23","a":"tw_mug","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r5_ba_washstand_m14","dx":0,"dy":-4},"tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_rug24","a":"rug_doormat","x":92,"y":97,"layer":"floor-decal","tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_decor25","a":"picture_flowers","x":80,"z":44,"wall":{"u":80,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"r5_wear26","a":"wear_water_rings","x":156,"y":46,"layer":"floor-decal","tags":["gen:c30-sheriff","room:r5"]},
+        {"id":"hall_upper_cx_blanket1","a":"cx_blanket","x":196,"y":170,"rot":"E","container":{"id":"c_hall_upper_cx_blanket1","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the landing's blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_plant_fern2","a":"plant_fern","x":245,"y":180,"rot":"W","tags":["gen:cluster","cl:hall_upper_3","gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_cx_blanket3","a":"cx_blanket","x":196,"y":98,"rot":"E","container":{"id":"c_hall_upper_cx_blanket3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the landing's blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:hall_upper_9","gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_plant_fern4","a":"plant_fern","x":195,"y":114,"rot":"E","tags":["gen:cluster","cl:hall_upper_9","gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_plant_fern11","a":"plant_fern","x":245,"y":140,"rot":"W","tags":["gen:cluster","cl:hall_upper_80","gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_light15","a":"lt_kitchen_wall","x":218,"z":28,"wall":{"u":218,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_light16","a":"ln_carriage","x":233,"z":28,"wall":{"u":233,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_decor17","a":"mirror_wall","x":215,"z":44,"wall":{"u":215,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c30-sheriff","room:hall_upper"]},
+        {"id":"hall_upper_wear18","a":"wear_mud_tracks","x":215,"y":162,"layer":"floor-decal","tags":["gen:c30-sheriff","room:hall_upper"]},
+        {"id":"fx_motes_upper","a":"editor:effect","x":46,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:c30-sheriff"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/gEBAPkBAQACAQEAAQEBAL8BAQA7AQEAwAEBAAIBAgD9AQEA/wD/AP8A/wD/AP8AKQEBAP4BAgD/AP8A/wAoAQIA/wD/AP8A/wD/ANgBAQDHAQEA/wD/AP8A/wA8AQEA/wD/ABQBAgBgAgEAAQIBAP4CAQABAgEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AoAICAPwCAQD/AP8AAwIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ANwIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wBp"}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"bed_r5_bd_rope1","label":"Beside the bed","x":43,"y":38,"face":"N","tags":["gen","reserve:bed","bed:r5_bd_rope1"]},
+        {"id":"bed_r5_bd_rope2","label":"Beside the bed","x":127,"y":84,"face":"E","tags":["gen","reserve:bed","bed:r5_bd_rope2"]},
+        {"id":"cast_sheriff_1_home","label":"Sheriff Ashby's bed","kind":"cast","x":43,"y":38,"attach":{"obj":"r5_bd_rope1"},"tags":["home","gen","gen:cast","bed:r5_bd_rope1"],"who":["ch_c30_sheriff_sheriff_1"]},
+        {"id":"cast_deputy_1_home","label":"Nell Pickering's bed","kind":"cast","x":127,"y":84,"attach":{"obj":"r5_bd_rope2"},"tags":["home","gen","gen:cast","bed:r5_bd_rope2"],"who":["ch_c30_sheriff_deputy_1"]}
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "stairsUp",
+      "from": "ground",
+      "to": "upper",
+      "foot": {
+        "x": 240,
+        "y": 107
+      },
+      "rise": 6.4,
+      "sides": {
+        "left": "banister",
+        "right": "wall"
+      },
+      "steps": 11,
+      "tread": 7,
+      "width": 20
+    }
+  ],
+  "palettes": {},
+  "assets": [],
+  "keys": [
+    {
+      "id": "key_c30-sheriff_cells",
+      "name": "The cell keys (on an iron ring)",
+      "intentional": "carried by Sheriff Ashby (the sheriff)",
+      "lock": "lock_r2_cellDoor1",
+      "locks": ["lock_r2_cellDoor1"],
+      "look": {
+        "bit": [2,3,3,3],
+        "bow": "clover",
+        "len": 13,
+        "metal": "blackIron"
+      },
+      "start": {
+        "kind": "carried",
+        "role": "sheriff",
+        "who": "ch_c30_sheriff_sheriff_1"
+      }
+    },
+    {
+      "id": "key_c30-sheriff_ground_d2",
+      "name": "The key to armoury",
+      "intentional": "carried by Sheriff Pruitt (the sheriff): the sheriff's office stands open by day",
+      "lock": "lock_d2",
+      "look": {
+        "bit": [2,1,3],
+        "bow": "oval",
+        "len": 15,
+        "metal": "silver"
+      },
+      "start": {
+        "kind": "carried",
+        "role": "sheriff",
+        "who": "ch_c30_sheriff_sheriff_1"
+      }
+    },
+    {
+      "id": "key_c30-sheriff_ground_c_r3_cx_small_chest1",
+      "name": "The key to the small chest",
+      "lock": "lock_r3_cx_small_chest1",
+      "look": {
+        "bit": [1,1,1,1],
+        "bow": "trefoil",
+        "len": 10,
+        "metal": "silver"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r5_dresser_bureau7"
+      }
+    },
+    {
+      "id": "key_c30-sheriff_ground_c_r1_cx_strongbox4",
+      "name": "The key to the strongbox",
+      "lock": "lock_r1_cx_strongbox4",
+      "look": {
+        "bit": [3,1,1],
+        "bow": "round",
+        "len": 13,
+        "metal": "blackIron"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r5_dresser_bureau7"
+      }
+    }
+  ],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 1,
+      "kind": null,
+      "type": "sheriff",
+      "size": "medium",
+      "cast": [
+        {"name":"Seth Tull","from":"new","role":"prisoner","bed":{"floor":"ground","obj":"r2_pr_cell_cot4","room":"r2"},"carries":[],"cell":"r2","character":"ch_c30_sheriff_prisoner_1","day":[{"from":"07:00","to":"09:00","act":"eat","confine":"r2","doing":"a slow breakfast","where":"cell_r2","with":""},{"from":"09:00","to":"12:00","act":"pace","confine":"r2","doing":"pacing the cell","where":"cell_r2","with":""},{"from":"12:00","to":"13:00","act":"eat","confine":"r2","doing":"dinner on a tin plate","where":"cell_r2","with":""},{"from":"13:00","to":"16:00","act":"talk","confine":"r2","doing":"talking through the bars","where":"cell_r2","with":""},{"from":"16:00","to":"21:00","act":"sit","confine":"r2","doing":"sitting on the cot, humming","where":"cell_r2","with":""},{"from":"21:00","to":"07:00","act":"sleep","confine":"r2","doing":"asleep","where":"cell_r2","with":""}],"guard":null,"home":"here","n":1,"reason":"sang too loudly after midnight, three nights running","seat":null,"standIn":false,"who":"role:prisoner#1","work":{"floor":"ground","spot":"cell_r2"}},
+        {"name":"Sheriff Ashby","from":"new","role":"sheriff","bed":{"floor":"upper","obj":"r5_bd_rope1","room":"r5"},"carries":["key_c30-sheriff_cells"],"cell":null,"character":"ch_c30_sheriff_sheriff_1","day":[{"from":"06:00","to":"07:30","act":"idle","doing":"up, boots on","where":"home","with":""},{"from":"07:30","to":"10:00","act":"sit","doing":"at the desk, writing in the ledger","seat":"seat_r1_deskchair2","where":"work","with":""},{"from":"10:00","to":"10:30","act":"rounds","doing":"a round past the cells","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"10:30","to":"12:00","act":"sit","doing":"at the desk, reading the notices","seat":"seat_r1_deskchair2","where":"work","with":""},{"from":"12:00","to":"12:30","act":"rounds","doing":"a round past the cells","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"12:30","to":"13:30","act":"eat","doing":"dinner","where":"the sheriff's office","with":""},{"from":"13:30","to":"14:00","act":"sit","doing":"at the desk","seat":"seat_r1_deskchair2","where":"work","with":""},{"from":"14:00","to":"14:30","act":"rounds","doing":"a round past the cells","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"14:30","to":"16:00","act":"sit","doing":"at the desk, sorting the wanted posters","seat":"seat_r1_deskchair2","where":"work","with":""},{"from":"16:00","to":"16:30","act":"rounds","doing":"a round past the cells","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"16:30","to":"18:00","act":"sit","doing":"at the desk","seat":"seat_r1_deskchair2","where":"work","with":""},{"from":"18:00","to":"18:30","act":"rounds","doing":"the evening round","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"18:30","to":"21:30","act":"sit","doing":"feet up, off duty","where":"home","with":""},{"from":"21:30","to":"06:00","act":"sleep","doing":"asleep","where":"home","with":""}],"guard":null,"home":"here","n":1,"seat":null,"standIn":false,"who":"role:sheriff#1","work":{"floor":"ground","obj":"r1_table_writing_1","seat":"seat_r1_deskchair2","spot":"work_sheriff_1"}},
+        {"name":"Nell Pickering","from":"new","role":"deputy","bed":{"floor":"upper","obj":"r5_bd_rope2","room":"r5"},"carries":[],"cell":null,"character":"ch_c30_sheriff_deputy_1","day":[{"from":"06:30","to":"08:00","act":"idle","doing":"up and about","where":"home","with":""},{"from":"08:00","to":"09:00","act":"rounds","doing":"the morning round","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"09:00","to":"11:00","act":"stand","doing":"standing watch by the cells","where":"guard_r2","with":""},{"from":"11:00","to":"12:00","act":"rounds","doing":"a round past the cells","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"the sheriff's office","with":""},{"from":"13:00","to":"15:00","act":"stand","doing":"standing watch","where":"guard_r2","with":""},{"from":"15:00","to":"16:00","act":"rounds","doing":"a round past the cells","round":["guard_r2"],"where":"guard_r2","with":""},{"from":"16:00","to":"18:00","act":"stand","doing":"standing watch","where":"guard_r2","with":""},{"from":"18:00","to":"21:00","act":"sit","doing":"off duty","where":"home","with":""},{"from":"21:00","to":"06:30","act":"sleep","doing":"asleep","where":"home","with":""}],"guard":"guard_r2","home":"here","n":1,"seat":null,"standIn":false,"who":"role:deputy#1","work":{"floor":"ground","obj":"r1_table_writing_1","seat":"seat_r1_deskchair2","spot":"work_deputy_1"}}
+      ],
+      "castMade": 3,
+      "doc": "bg_c30_sheriff",
+      "index": "wrudwd",
+      "seed": 7,
+      "tries": {
+        "layout": 8,
+        "strategy": "columns"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_c30_sheriff. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:c30-sheriff","sheriff"]
+  }
+}

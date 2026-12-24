@@ -1,0 +1,235 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "orb",
+  "name": "Orb",
+  "notes": "A crystal orb in a brass claw, cloudy until he looks into it: a mage's off hand.",
+  "slot": "offhand",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B2",
+  "classAffinity": ["mage"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": [],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "let": {
+              "x": "round(hL[0])"
+            }
+          },
+          {
+            "let": {
+              "y": "round(hL[1])"
+            }
+          },
+          {
+            "if": "side",
+            "then": [
+              {
+                "rows": [".G.","GgG",".G.",".k."],
+                "x": "x + -1",
+                "y": "y + -4",
+                "pal": "pal"
+              }
+            ],
+            "else": [
+              {
+                "rows": [".G.","GgG",".G.",".k."],
+                "x": "x + -1",
+                "y": "y + -4",
+                "pal": "pal"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": [],
+  "letters2d": {
+    "G": "glow.1",
+    "g": "glow.0",
+    "k": "claw.1"
+  },
+  "material": "quartz",
+  "materials": ["quartz","storm"],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": [
+        ["Lw","sk.sides.L"],
+        ["fwd","norm(sub(Lw.wr,Lw.el))"],
+        ["h","add(Lw.wr,mulS(fwd,1.0))"],
+        ["oz","norm(mv(T.M,[0,0,1]))"],
+        ["ox","norm(sub(Lw.sh,sk.sides.R.sh))"],
+        ["up","norm(add(mv(T.M,[0,1,0]),add(mulS(ox,0.28),mulS(oz,0.32))))"]
+      ]
+    },
+    {
+      "blob": {
+        "c": "add(h, add(mulS(up, 2), add(mulS(ox, 0), mulS(oz, 0.6))))",
+        "r": [1.75,1.75,1.75],
+        "M": "I3",
+        "mat": "=md(round((u[0] + u[1] * 0.6) * 4 + u[2] * 2), 3) === 0 ? 'glow_a' : 'glow'",
+        "g": "gear",
+        "o": {
+          "hi": 0.2,
+          "dbias": 1.2
+        }
+      }
+    },
+    {
+      "for": {
+        "v": "j",
+        "from": 0,
+        "to": 4,
+        "lt": true,
+        "do": [
+          {
+            "let": [
+              ["ca","j / 4 * PI * 2 + 0.4"]
+            ]
+          },
+          {
+            "capsule": {
+              "a": "add(h, add(mulS(up, 0.2), add(mulS(ox, 0), mulS(oz, 0.6))))",
+              "b": "add(add(h, add(mulS(up, 1.4), add(mulS(ox, 0), mulS(oz, 0.6)))), add(mulS(ox, cos(ca) * 1.6), mulS(oz, sin(ca) * 1.6)))",
+              "ra": 0.3,
+              "rb": 0.2,
+              "mat": "claw",
+              "g": "gear",
+              "front": "oz",
+              "o": {
+                "hi": 0.55,
+                "dbias": 1.3
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "presets": {
+    "rose": {
+      "label": "rose quartz",
+      "regions": {
+        "glow": {
+          "ramp": ["#fff0f6","#f8c8dc","#e090b0","#a85a80"],
+          "alt": ["#d1c5ca","#cba4b4","#b87690","#8a4a69"],
+          "tex": null
+        }
+      }
+    },
+    "amethyst": {
+      "label": "amethyst",
+      "regions": {
+        "glow": {
+          "ramp": ["#f8e0ff","#d8a0f0","#a868d0","#6e3a98"],
+          "alt": ["#cbb8d1","#b183c5","#8a55ab","#5a307d"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "glow": {
+      "label": "Crystal",
+      "ramp": ["#ffffff","#f0eef8","#c8c4dc","#8a86a8"],
+      "alt": ["#d1d1d1","#c5c3cb","#a4a1b4","#716e8a"],
+      "tex": null,
+      "materials": {
+        "storm": {
+          "ramp": ["#fbf6ff","#d8c4ff","#a888f0","#6a50c0"],
+          "alt": ["#cecad1","#b1a1d1","#8a70c5","#57429d"],
+          "tex": null
+        }
+      }
+    },
+    "claw": {
+      "label": "Claw",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 2,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "quartz": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 90,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 2,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "storm": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 200,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 3,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 90,
+  "variants": ["colour presets","worn","golden"],
+  "wave": "G4"
+}

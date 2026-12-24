@@ -1,0 +1,68 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "book_storybook",
+  "kind": "book",
+  "title": "The Storybook",
+  "author": "",
+  "hand": "print",
+  "look": {
+    "binding": "board",
+    "color": "#cc5a52",
+    "emblem": "heart",
+    "size": "octavo",
+    "paper": "cream",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Tales for Small Folk**"
+        },
+        {
+          "t": "center",
+          "text": "Dragons, Knights, and a Brave Little Goose"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "The Brave Little Goose"
+        },
+        {
+          "t": "p",
+          "text": "Once upon a time there was a little goose who was not afraid of anything at all, except thunder, and the dark, and the big grey dog at the end of the lane."
+        },
+        {
+          "t": "p",
+          "text": "So, really, she was afraid of quite a lot."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "But when the fox came for the goslings, the little goose stood in the gate and hissed and flapped and honked so loudly that the fox ran all the way to the next county."
+        },
+        {
+          "t": "p",
+          "text": "Being brave, said the goose afterwards, isn't not being scared. It's honking anyway."
+        },
+        {
+          "t": "center",
+          "text": "*The goose wins. She always wins!*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

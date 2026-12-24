@@ -1,0 +1,139 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "gorget",
+  "name": "Gorget",
+  "notes": "A steel collar of overlapping lames round the throat and the top of the chest and back, with a brass rivet at each side.",
+  "slot": "neck",
+  "layer": "neck",
+  "regions": {
+    "main": {
+      "label": "Lames",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"arm_lames"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "arm_lames"
+    },
+    "trim": {
+      "label": "Rivets",
+      "alt": ["#c8b070","#9a8848","#6e6036","#4a3e2c"],
+      "ramp": ["#f2d690","#d8a84a","#a27943","#6b4d37"],
+      "tex": "met_brass_tarnished"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "held": null,
+  "kinds": ["metal"],
+  "material": "iron",
+  "materials": ["iron","steel"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - tH - 2"}}
+      ]
+    },
+    {
+      "layer": "neck",
+      "do": [
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","top + 2","pc(rg.trim, i, 0, md(i, 3) === 0 ? 0 : 2)"]}],"from":1,"lt":true,"to":"tW - 1"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":8.4,"region":"trim","to":8.75}
+      ],
+      "from": 8.4,
+      "hi": 0.65,
+      "neck": false,
+      "pad": 1,
+      "region": "main",
+      "to": 10.9
+    },
+    {
+      "kind": "blob",
+      "at": [3.6,10.2,2.6],
+      "bone": "torso",
+      "hi": 0.65,
+      "r": [0.5,0.5,0.5],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "at": [-3.6,10.2,2.6],
+      "bone": "torso",
+      "hi": 0.65,
+      "r": [0.5,0.5,0.5],
+      "region": "trim"
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "rig": {
+    "neck": null
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 30
+    },
+    "steel": {
+      "band": "B2",
+      "rarity": "rare",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 60
+    }
+  },
+  "value": 30,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

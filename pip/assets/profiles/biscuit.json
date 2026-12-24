@@ -1,0 +1,43 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "Biscuit",
+  "size": "small",
+  "about": "The family's dog: friendly and curious, never bites. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 20,
+    "mana": 0,
+    "perception": 16,
+    "resist": {},
+    "speed": 100,
+    "stamina": 140,
+    "strength": 2
+  },
+  "danger": 0,
+  "diet": "anything",
+  "loot": {
+    "beaten": "dazed"
+  },
+  "nature": "beast",
+  "sentience": "animal",
+  "temperament": {
+    "aggression": 10,
+    "bravery": 55,
+    "curiosity": 85,
+    "friendly": 95,
+    "greedy": 40,
+    "loyalty": 100,
+    "pack": 80,
+    "sneaky": 20,
+    "tameable": 100,
+    "territoriality": 50
+  },
+  "weapons": [],
+  "who": "biscuit"
+}

@@ -1,0 +1,1145 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "wk_play_lute",
+ "name": "Play the lute",
+ "status": "approved",
+ "notes": [
+  "Gear wave G4: the lute's work act (tools/creator/gear-waves/g4-work.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 260,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.04,
+    "side": -0.04,
+    "head": [
+     0.1,
+     0,
+     -0.08
+    ],
+    "armL": {
+     "hand": [
+      1.2,
+      -3.6,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "hum",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.03,
+    "side": -0.04,
+    "head": [
+     0.1,
+     0.05,
+     0
+    ],
+    "armL": {
+     "hand": [
+      1.3,
+      -3.3,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "happy",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 260,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "strum"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.02,
+    "side": -0.04,
+    "head": [
+     0.1,
+     0.1,
+     0.08
+    ],
+    "armL": {
+     "hand": [
+      1.4,
+      -3,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "happy",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f6",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.03,
+    "side": -0.04,
+    "head": [
+     0.1,
+     0.047,
+     0
+    ],
+    "armL": {
+     "hand": [
+      1.3,
+      -3.3,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "hum",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 260,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.04,
+    "side": -0.04,
+    "head": [
+     0.1,
+     -0.006,
+     -0.08
+    ],
+    "armL": {
+     "hand": [
+      1.2,
+      -3.6,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "hum",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f7",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.03,
+    "side": -0.04,
+    "head": [
+     0.1,
+     -0.053,
+     0
+    ],
+    "armL": {
+     "hand": [
+      1.3,
+      -3.3,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "happy",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 260,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "strum"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.02,
+    "side": -0.04,
+    "head": [
+     0.1,
+     -0.1,
+     0.08
+    ],
+    "armL": {
+     "hand": [
+      1.4,
+      -3,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "happy",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f8",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": -0.03,
+    "side": -0.04,
+    "head": [
+     0.1,
+     -0.05,
+     0
+    ],
+    "armL": {
+     "hand": [
+      1.3,
+      -3.3,
+      3
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -2.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "hum",
+    "weapon": {
+     "kind": "lute",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      0.35,
+      0.25
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "wk_play_lute",
+  "name": "Play the lute",
+  "frames": [
+   {
+    "d": 260,
+    "p": {
+     "x": 0.5,
+     "lean": -0.04,
+     "side": -0.04,
+     "head": [
+      0.1,
+      0,
+      -0.08
+     ],
+     "armL": {
+      "hand": [
+       1.2,
+       -3.6,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "hum",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "x": 0.5,
+     "lean": -0.03,
+     "side": -0.04,
+     "head": [
+      0.1,
+      0.05,
+      0
+     ],
+     "armL": {
+      "hand": [
+       1.3,
+       -3.3,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "happy",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 260,
+    "ev": "strum",
+    "p": {
+     "x": 0.5,
+     "lean": -0.02,
+     "side": -0.04,
+     "head": [
+      0.1,
+      0.1,
+      0.08
+     ],
+     "armL": {
+      "hand": [
+       1.4,
+       -3,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "happy",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "x": 0.5,
+     "lean": -0.03,
+     "side": -0.04,
+     "head": [
+      0.1,
+      0.047,
+      0
+     ],
+     "armL": {
+      "hand": [
+       1.3,
+       -3.3,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "hum",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 260,
+    "p": {
+     "x": 0.5,
+     "lean": -0.04,
+     "side": -0.04,
+     "head": [
+      0.1,
+      -0.006,
+      -0.08
+     ],
+     "armL": {
+      "hand": [
+       1.2,
+       -3.6,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "hum",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "x": 0.5,
+     "lean": -0.03,
+     "side": -0.04,
+     "head": [
+      0.1,
+      -0.053,
+      0
+     ],
+     "armL": {
+      "hand": [
+       1.3,
+       -3.3,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "happy",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 260,
+    "ev": "strum",
+    "p": {
+     "x": 0.5,
+     "lean": -0.02,
+     "side": -0.04,
+     "head": [
+      0.1,
+      -0.1,
+      0.08
+     ],
+     "armL": {
+      "hand": [
+       1.4,
+       -3,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "happy",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "x": 0.5,
+     "lean": -0.03,
+     "side": -0.04,
+     "head": [
+      0.1,
+      -0.05,
+      0
+     ],
+     "armL": {
+      "hand": [
+       1.3,
+       -3.3,
+       3
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -2.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "hum",
+     "weapon": {
+      "kind": "lute",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       0.35,
+       0.25
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": true,
+  "map2d": {
+   "pip": "idle",
+   "npc": "stand"
+  },
+  "ms": 1872,
+  "who": "any",
+  "tool": "lute",
+  "work": "play_lute"
+ },
+ "iters": [],
+ "loop": true,
+ "map2d": {
+  "pip": "idle",
+  "npc": "stand"
+ },
+ "mood": "content",
+ "prompt": "",
+ "who": "any",
+ "tool": "lute",
+ "wave": "G4",
+ "work": "play_lute"
+}

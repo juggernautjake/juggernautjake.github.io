@@ -1,0 +1,110 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_prey_flees_predators",
+  "name": "Prey flees predators",
+  "tags": ["template"],
+  "about": "A rabbit bolts from a dog: anything that hunts (role:predator) is run from first, from further away the stronger the fear; a loud sound sends it off too.",
+  "actions": [
+    {
+      "id": "catch",
+      "name": "Try to catch a calm one",
+      "anim": "",
+      "cooldown": 20,
+      "cooldownAll": 8,
+      "fail": {
+        "effect": "shoo",
+        "emote": "!",
+        "line": "",
+        "seconds": 6
+      },
+      "hold": false,
+      "key": "interact",
+      "near": 24,
+      "prompt": "Catch it!",
+      "qte": {
+        "label": "Quick!",
+        "kind": "press",
+        "difficulty": "normal",
+        "window": 0.7
+      },
+      "result": {
+        "chance": 0.65,
+        "effect": "capture",
+        "emote": "heart",
+        "line": "",
+        "pipLine": "Got you! Aww… off you go.",
+        "release": "hop",
+        "seconds": 2.5
+      },
+      "stand": "pickUp",
+      "while": {
+        "holding": null,
+        "rule": null,
+        "state": ["graze","idle","wander","eat"]
+      }
+    }
+  ],
+  "lists": {
+    "predators": [
+      {"match":"role:predator","strength":90}
+    ]
+  },
+  "params": {
+    "calm": 4,
+    "idle": "graze"
+  },
+  "rules": [
+    {
+      "id": "startle",
+      "name": "Startled by a loud noise",
+      "commit": 0.3,
+      "cooldown": 3,
+      "if": [
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 45,
+      "then": {
+        "do": "flee",
+        "from": "$target"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "hears",
+        "target": "",
+        "within": 120
+      }
+    },
+    {
+      "id": "thump",
+      "name": "Thumps a warning, then bolts",
+      "commit": 0.6,
+      "cooldown": 10,
+      "if": [
+        {"fresh":true},
+        {"distance":">110"},
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 98,
+      "then": {
+        "do": "sequence",
+        "steps": [
+          {"id":"qs_rabbit_thump","do":"quickscene"},
+          {"do":"flee","from":"$target"}
+        ]
+      },
+      "urgency": 1,
+      "when": {
+        "event": "perceives",
+        "target": "role:predator",
+        "within": 260
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

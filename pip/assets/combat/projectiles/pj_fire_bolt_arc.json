@@ -1,0 +1,46 @@
+{
+  "format": "pip-projectile",
+  "v": 1,
+  "id": "pj_fire_bolt_arc",
+  "name": "A fire bolt (arcing)",
+  "status": [
+    {
+      "id": "burn",
+      "s": 3
+    }
+  ],
+  "notes": ["Creator C117: the designer's checkpoint: an arcing fire bolt with a trail of embers that burns."],
+  "tags": ["spell","fire"],
+  "body": {
+    "size": 4,
+    "color": "#fff2c0",
+    "core": 2,
+    "glow": "#ff8a3a"
+  },
+  "arc": 14,
+  "band": [10,30],
+  "damage": 1.2,
+  "fx": null,
+  "gravity": 140,
+  "impact": {
+    "kind": "sparks",
+    "color": "#ffb347",
+    "n": 8
+  },
+  "launch": "whoosh",
+  "look": "orb",
+  "onHit": "pop",
+  "onMiss": "pop",
+  "pierce": 0,
+  "radius": 6,
+  "range": 150,
+  "sound": "thockH",
+  "speed": 170,
+  "trail": {
+    "kind": "embers",
+    "color": "#ff9a40",
+    "every": 30
+  },
+  "types": ["fire","magic"],
+  "words": ["Fwoosh!","Sizzle!"]
+}

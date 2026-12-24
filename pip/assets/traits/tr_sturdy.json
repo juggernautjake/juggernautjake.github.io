@@ -1,0 +1,29 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_sturdy",
+  "name": "Sturdy",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "perk",
+  "anims": {},
+  "auras": [],
+  "desc": "Takes a bump well.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "shield",
+  "immune": [],
+  "locomotion": null,
+  "resist": {},
+  "stats": {
+    "add": {
+      "armour": 1,
+      "hp": 15
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {},
+  "when": "always"
+}

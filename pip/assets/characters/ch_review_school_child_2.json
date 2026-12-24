@@ -1,0 +1,211 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_school_child_2",
+  "name": "Jem Cooper",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_school",
+    "role:child",
+    "stand-in"
+  ],
+  "body": {
+    "age": "child",
+    "height": 1.05,
+    "build": "round",
+    "type": "masculine",
+    "skin": "skinUmber"
+  },
+  "face": {
+    "head": "round",
+    "eyes": "happy",
+    "brows": "soft",
+    "nose": "button",
+    "mouth": "grin"
+  },
+  "hair": {
+    "style": "curly",
+    "colour": "#1e1618"
+  },
+  "palette": {
+    "top": "sage",
+    "bottom": "slate",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "cheeky",
+        "quick",
+        "friendly"
+      ],
+      "sliders": {
+        "kind": 0.42,
+        "bold": 0.74,
+        "funny": 0.58,
+        "busy": 0.44,
+        "tidy": 0.77,
+        "cheerful": 0.6,
+        "brave": 0.66,
+        "curious": 0.65
+      },
+      "summary": "A cheerful scamp with a quick tongue and ink on his fingers."
+    },
+    "location": "Prairie Schoolhouse",
+    "home": "a cottage down the road",
+    "role": "child",
+    "purpose": "the child at Prairie Schoolhouse",
+    "interests": [
+      "old maps",
+      "quilting"
+    ],
+    "topics": [
+      "marbles",
+      "recess",
+      "Miss Hollis",
+      "the pond"
+    ],
+    "speech": {
+      "style": "Fast and bouncy, full of 'I bet' and 'guess what'.",
+      "dialect": "light country",
+      "catchphrases": [
+        "I bet I can!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Miss Hollis",
+        "kind": "mentor",
+        "level": 2,
+        "note": "she sees through his fibs"
+      },
+      {
+        "who": "Tilly Pennywhistle",
+        "kind": "friend",
+        "level": 2,
+        "note": "teases Tilly kindly"
+      },
+      {
+        "who": "Wren Alder",
+        "kind": "friend",
+        "level": 3,
+        "note": "plays marbles together"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "seat_r1_chair_armchair11",
+          "doing": "lessons and play",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair_armchair11"
+        },
+        {
+          "from": "12:00",
+          "to": "18:00",
+          "where": "the town",
+          "doing": "playing outside",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "18:00",
+          "to": "20:00",
+          "where": "seat_r1_chair_armchair11",
+          "doing": "supper",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair_armchair11"
+        },
+        {
+          "from": "20:00",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "marbles",
+      "apples",
+      "frogs",
+      "gingerbread"
+    ],
+    "dislikes": [
+      "long sums",
+      "sitting still"
+    ],
+    "gifts": [
+      "marbles",
+      "gingerbread"
+    ],
+    "backstory": "Came to the schoolhouse years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Jem",
+    "pronouns": "he / him",
+    "years": "5",
+    "look": "a child with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "iP95p4xoKVk53GoZ742B",
+    "name": "Chris",
+    "labels": {
+      "description": "casual",
+      "gender": "male"
+    },
+    "age": "child",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1.4,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-school",
+    "slot": "child_2",
+    "role": "child",
+    "from": "ch_sample_lad",
+    "made": "claude"
+  }
+}

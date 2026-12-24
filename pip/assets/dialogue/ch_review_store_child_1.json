@@ -1,0 +1,135 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_store_child_1",
+  "who": "ch_review_store_child_1",
+  "name": "Tilly Pennywhistle",
+  "made": "2026-10-07T14:44:40.151Z",
+  "by": "claude",
+  "job": "j_20261007144412_60eef4",
+  "style": "Quick and eager, with big important words she's not sure of.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "sweeping",
+      "when": "any",
+      "with": "",
+      "text": "Hi, Pip! I've swept twice already today!",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "sweeping",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, Pip! Careful, the floor's still shiny.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Mama",
+      "when": "any",
+      "with": "",
+      "text": "Mama says a clean floor is a kind floor. I think it's just tidy.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "buttons",
+      "when": "any",
+      "with": "",
+      "text": "I found a button under the barrel. A blue one!",
+      "mood": "excited",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "sweets",
+      "when": "any",
+      "with": "",
+      "text": "Sometimes I'm in charge of the penny sweets. Very serious work.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "sweeping",
+      "when": "any",
+      "with": "",
+      "text": "Sweep, sweep, sweep!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hee hee!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Bye, Pip! Come back soon!",
+      "mood": "happy",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "For me? I'll keep it forever!",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "Thank you, Pip!",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Hmm, what is it?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Ew, it's got cobwebs!",
+      "mood": "cross",
+      "key": true,
+      "id": "gift_4"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

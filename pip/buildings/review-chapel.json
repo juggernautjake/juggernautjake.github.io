@@ -1,0 +1,163 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-chapel",
+  "name": "The Little White Chapel",
+  "kind": "church",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:01:44.518Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 192
+  },
+  "exterior": {
+    "type": "chapel",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [192,0],
+      [192,144],
+      [0,144]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 192,
+      "D": 144,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.05},"pal":{"wood":"#cc9f6c"}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[192,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_whitewash","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_whitewash","z1":null}],"u0":0,"u1":136},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":136,"u1":192}]}}},
+        {"id":"wFront","a":[0,144],"b":[192,144],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_whitewash","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_whitewash","z1":null}],"u0":0,"u1":136},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":136,"u1":192}]}}},
+        {"id":"wLeft","b":[0,144],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_whitewash","z1":null}]}}},
+        {"id":"wRight","a":[192,0],"b":[192,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":48},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":48,"u1":144}]}}},
+        {"id":"wv1","a":[136,0],"b":[136,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_whitewash","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":48},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":48,"u1":144}]}}},
+        {"id":"wh2","kind":"knee","a":[136,48],"b":[192,48],"faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]},"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":40,"u":58,"wall":"wv1","asset":"op_cased_arch","rooms":["r1","r2"]},
+        {"id":"d2","label":"the door to vestry","w":32,"u":14,"wall":"wh2","asset":"dr_panel","rooms":["r3","r2"],"hinge":"right","lock":{"id":"lock_d2","type":"pin","combo":null,"difficulty":5,"fail":{"line":"Vestry is locked."},"force":false,"key":{"items":["key_review-chapel_ground_d2"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":5},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"swing":"out"},
+        {"id":"frontDoor","label":"the front door","w":32,"u":64,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":14,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":82,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":14,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win4","type":"window","w":40,"h":30,"u":144,"z0":22,"wall":"wFront","asset":"win_living","view":"front"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"nave","kind":"nave","area":{"rects":[[0,0,136,144]]},"acoustics":{"muffle":1,"space":"hall","wet":0.18},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true},
+        {"id":"r3","label":"vestry","kind":"vestry","area":{"rects":[[136,0,192,48]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true},
+        {"id":"r2","label":"chancel","kind":"chancel","area":{"rects":[[136,48,192,144]]},"acoustics":{"muffle":1,"space":"hall","wet":0.18},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r1_pew1","a":"seat_pew","x":26,"y":54,"rot":"N","tags":["def:pew","gen:review-chapel","room:r1"]},
+        {"id":"r1_pew2","a":"seat_pew","x":70,"y":54,"rot":"N","tags":["def:pew","gen:review-chapel","room:r1"]},
+        {"id":"r1_pew3","a":"seat_pew","x":26,"y":80,"rot":"N","tags":["def:pew","gen:review-chapel","room:r1"]},
+        {"id":"r1_pew4","a":"seat_pew","x":70,"y":80,"rot":"N","tags":["def:pew","gen:review-chapel","room:r1"]},
+        {"id":"r1_pew5","a":"seat_pew","x":26,"y":106,"rot":"N","tags":["def:pew","gen:review-chapel","room:r1"]},
+        {"id":"r1_pew6","a":"seat_pew","x":26,"y":132,"rot":"N","tags":["def:pew","gen:review-chapel","room:r1"]},
+        {"id":"r1_rug7","a":"rug_runner_l","x":68,"y":106,"layer":"floor-decal","tags":["gen:review-chapel","room:r1"]},
+        {"id":"r1_light8","a":"lt_chandelier_brass","x":68,"y":92,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:review-chapel","room:r1"]},
+        {"id":"r1_light9","a":"ln_carriage","x":69,"z":28,"wall":{"u":69,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-chapel","room:r1"]},
+        {"id":"r3_cx_small_chest1","a":"cx_small_chest","x":174,"y":12,"container":{"id":"c_r3_cx_small_chest1","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-chapel","room:r3"]},
+        {"id":"r3_hymnal2","label":"hymnal","a":"wd_calendar","x":151,"z":40,"wall":{"u":151,"wall":"wBack","face":"s"},"interact":{"actions":[{"id":"read","label":"Read This week","type":"document","doc":"doc_review-chapel_1"}]},"layer":"wall-mount","tags":["gen:review-chapel","room:r3","doc:doc_review-chapel_1"]},
+        {"id":"r3_hymnal3","label":"hymnal","a":"wd_calendar","x":171,"z":40,"wall":{"u":171,"wall":"wBack","face":"s"},"interact":{"actions":[{"id":"read","label":"Look at the hymnal","type":"document","doc":"doc_hymnal"}]},"layer":"wall-mount","tags":["gen:review-chapel","room:r3","doc:doc_hymnal"]},
+        {"id":"r3_rug4","a":"rug_hooked","x":164,"y":37.5,"layer":"floor-decal","tags":["gen:review-chapel","room:r3"]},
+        {"id":"r2_table_side_rou1","a":"table_side_round","x":181,"y":101,"rot":"W","tags":["def:altar","gen:review-chapel","room:r2"]},
+        {"id":"r2_chair_armchair10","a":"chair_armchair","x":179,"y":139,"rot":"W","tags":["gen:cluster","cl:r2_65","gen:review-chapel","room:r2"]},
+        {"id":"r2_table_side_rou11","a":"table_side_round","x":181,"y":117,"rot":"W","tags":["gen:cluster","cl:r2_65","gen:review-chapel","room:r2"]},
+        {"id":"r2_lt_candlestick12","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r2_table_side_rou11","dx":-0.5,"dy":-4},"tags":["cl:r2_65","gen:review-chapel","room:r2"]},
+        {"id":"r2_plant_fern13","a":"plant_fern","x":147,"y":129,"rot":"E","tags":["gen:cluster","cl:r2_67","gen:review-chapel","room:r2"]},
+        {"id":"r2_rug14","a":"rug_doormat","x":164,"y":101.5,"layer":"floor-decal","tags":["gen:review-chapel","room:r2"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": []
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"seat_r1_pew1","label":"Sit down","kind":"seat","x":26,"y":54,"attach":{"obj":"r1_pew1","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_pew2","label":"Sit down","kind":"seat","x":70,"y":54,"attach":{"obj":"r1_pew2","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_pew3","label":"Sit down","kind":"seat","x":26,"y":80,"attach":{"obj":"r1_pew3","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_pew4","label":"Sit down","kind":"seat","x":70,"y":80,"attach":{"obj":"r1_pew4","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_pew5","label":"Sit down","kind":"seat","x":26,"y":106,"attach":{"obj":"r1_pew5","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_pew6","label":"Sit down","kind":"seat","x":26,"y":132,"attach":{"obj":"r1_pew6","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r2_chair_armchair10","label":"Sit down","kind":"seat","x":179,"y":139,"attach":{"obj":"r2_chair_armchair10","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"start_door","label":"Just inside the front door","x":80,"y":116,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_preacher_1_start","label":"Where Reverend Amos Fenwick comes in","kind":"cast","x":80,"y":116,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_chapel_preacher_1"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [
+    {
+      "id": "key_review-chapel_ground_d2",
+      "name": "The key to vestry",
+      "intentional": "kept back for a story",
+      "lock": "lock_d2",
+      "look": {
+        "bit": [2,2,1],
+        "bow": "heart",
+        "len": 13,
+        "metal": "iron"
+      },
+      "start": {
+        "kind": "hidden"
+      }
+    }
+  ],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 2,
+      "kind": null,
+      "type": "chapel",
+      "size": "small",
+      "cast": [
+        {"name":"Reverend Amos Fenwick","from":"new","role":"preacher","bed":null,"carries":[],"cell":null,"character":"ch_review_chapel_preacher_1","day":[{"from":"06:30","to":"08:00","act":"","doing":"up and about","where":"the town","with":""},{"from":"08:00","to":"12:00","act":"","doing":"at work","where":"nave","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"nave","with":""},{"from":"13:00","to":"18:00","act":"","doing":"at work","where":"nave","with":""},{"from":"18:00","to":"21:30","act":"","doing":"supper and the evening","where":"the town","with":""},{"from":"21:30","to":"06:30","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:preacher#1","work":null}
+      ],
+      "castMade": 1,
+      "doc": "bg_review_chapel",
+      "index": "1286n0l",
+      "seed": 11,
+      "tries": {
+        "layout": 0,
+        "strategy": "columns"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_chapel. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-chapel","chapel"]
+  }
+}

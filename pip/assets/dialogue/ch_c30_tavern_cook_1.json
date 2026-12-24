@@ -1,0 +1,285 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_c30_tavern_cook_1",
+  "who": "ch_c30_tavern_cook_1",
+  "name": "Elias Ashby",
+  "made": "2026-10-07T13:28:15.873Z",
+  "by": "mock",
+  "job": "j_20261007132815_3fbdb8",
+  "style": "warm and chatty",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, Pip! Kettle's on, cider's not.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, sprout! Pull up a stool.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening! Busy night at The Merry Kettle.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well now, a new face! Welcome in.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "tankards",
+      "when": "",
+      "with": "",
+      "text": "A clean tankard is a happy tankard.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cider",
+      "when": "",
+      "with": "",
+      "text": "The secret to good cider? Patience, and a lot of apples.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Bess",
+      "when": "",
+      "with": "",
+      "text": "Bess keeps this place running, don't tell them I said so.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "stories",
+      "when": "",
+      "with": "",
+      "text": "Folks come for the stew and stay for the stories.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the tavern",
+      "when": "",
+      "with": "",
+      "text": "The Merry Kettle has stood here longer than the road has.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the tavern",
+      "when": "",
+      "with": "",
+      "text": "Mind the third floorboard. It squeaks like a mouse.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Who wants a top-up?",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Mind the step!",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Wipe, polish, shine…",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Coming right up!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain's good for business. Everyone comes in.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Sun's out! Folks'll want it cold today.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Ha! That's a good one!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Well, I never!",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Oh dear, oh dear.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Off you go! Mind the dark on the road.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Night, Pip. Sleep tight.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "For me? You've made my whole day!",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "Why, thank you kindly.",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Oh! Well, it's the thought that counts.",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Hm. I'll find a shelf for it.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "",
+      "with": "mom",
+      "text": "Your mother's apple pie could make a stone smile.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "",
+      "with": "grandpip",
+      "text": "GrandPip still plays that banjo? Bring him by some night!",
+      "mood": "warm",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

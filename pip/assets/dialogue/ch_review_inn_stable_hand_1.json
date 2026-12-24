@@ -1,0 +1,275 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_inn_stable_hand_1",
+  "who": "ch_review_inn_stable_hand_1",
+  "name": "Eben Crane",
+  "made": "2026-10-07T15:03:41.664Z",
+  "by": "claude",
+  "job": "j_20261007150232_7e0707",
+  "style": "Slow and easy, trailing off when he thinks of horses.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Oh. Hey, Pip. Sun's barely up and the mare's already talking.",
+      "mood": "tired",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon. Come see the new foal, if you're quiet.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening already? Hay's done, so I'm yours.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Pip! You smell like apples. Brought any spare?",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "dot",
+      "when": "any",
+      "with": "",
+      "text": "Dot slips me extra bread when she thinks I'm not looking. I'm always looking.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "verity",
+      "when": "any",
+      "with": "",
+      "text": "Verity sews my buttons back on. I keep losing them on purpose, maybe.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "horses",
+      "when": "any",
+      "with": "",
+      "text": "Horses know when you're sad. They lean on you, gentle as a gate.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "chores",
+      "when": "any",
+      "with": "",
+      "text": "Clean straw first, then water, then a scratch behind the ears. Always in that order.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "stable",
+      "when": "any",
+      "with": "",
+      "text": "The stable roof leaks over the third stall. The grey pony doesn't mind.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "dreams",
+      "when": "any",
+      "with": "",
+      "text": "Someday I'll have a farm of my own, with a whole field of foals.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain's drumming the roof. The ponies like it, mostly.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "wind",
+      "with": "",
+      "text": "Wind's up. Hay's going everywhere, hat too.",
+      "mood": "surprised",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Easy, girl. Easy now.",
+      "mood": "warm",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Pitchfork, where'd you go?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Whoa, steady, lads!",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Is it supper yet?",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha! I nearly fell in the trough.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Huh. Did not see that coming.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "That's a shame. Poor thing.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "See you, Pip. Say hi to Biscuit's nose for me.",
+      "mood": "happy",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Night, Pip. I'm off to tell the ponies goodnight.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "A carrot! The grey will follow me about for a week. Thanks, Pip.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "Sugar lumps. Sneaky good ones, too.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Oh. Huh. Thanks, I reckon.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Ugh, a boot-brush with no bristles? Poor ponies.",
+      "mood": "cross",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "any",
+      "with": "grandpip",
+      "text": "Does GrandPip still tell the story of the three-legged mule?",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

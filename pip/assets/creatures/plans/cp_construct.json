@@ -1,0 +1,351 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_construct",
+  "name": "Construct",
+  "tags": ["construct","mechanical"],
+  "size": {
+    "class": "medium"
+  },
+  "face": {
+    "mouth": "flat"
+  },
+  "about": "Made, not born: a clockwork walker, a golem, a little robot. Its gears turn as it walks and its piston puffs.",
+  "chains": [],
+  "gait": {
+    "style": "walk",
+    "kind": "legs",
+    "bob": 0.4,
+    "lift": 1.4,
+    "speed": {
+      "run": "walk",
+      "walk": "slow"
+    },
+    "stride": 4.4
+  },
+  "legs": [
+    {
+      "id": "legL",
+      "bend": "front",
+      "foot": "legL_ft",
+      "lift": 1.4,
+      "lower": "legL_lo",
+      "phase": 0,
+      "side": "L",
+      "upper": "legL_up"
+    },
+    {
+      "id": "legR",
+      "bend": "front",
+      "foot": "legR_ft",
+      "lift": 1.4,
+      "lower": "legR_lo",
+      "phase": 0.5,
+      "side": "R",
+      "upper": "legR_up"
+    }
+  ],
+  "look": {
+    "part": "head",
+    "pitch": 0,
+    "yaw": 50
+  },
+  "mats": {},
+  "parts": [
+    {
+      "id": "body",
+      "tags": ["body","back"],
+      "at": [0,12.2,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": null,
+      "shape": {
+        "kind": "box",
+        "size": [10,9,8],
+        "mat": "brass"
+      }
+    },
+    {
+      "id": "plate",
+      "at": [0,0,4.1],
+      "blend": true,
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "plank",
+        "size": [7,6,0.6],
+        "mat": "iron"
+      }
+    },
+    {
+      "id": "head",
+      "tags": ["head"],
+      "at": [0,7.4,0.4],
+      "joint": {
+        "kind": "hinge",
+        "axis": "y",
+        "max": [0,60,0],
+        "min": [0,-60,0]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "box",
+        "size": [8,6.4,6],
+        "mat": "iron"
+      }
+    },
+    {
+      "id": "eyeL",
+      "at": [1.9,0.6,3.1],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "eye",
+        "size": [2.4,2.4,2.4],
+        "color": "#3a8ad0"
+      }
+    },
+    {
+      "id": "eyeR",
+      "at": [-1.9,0.6,3.1],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "eye",
+        "size": [2.4,2.4,2.4],
+        "color": "#3a8ad0"
+      }
+    },
+    {
+      "id": "antenna",
+      "at": [0,3.2,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "spring",
+        "amp": 12,
+        "axis": "z",
+        "hz": 1.6
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "capsule",
+        "size": [0.6,1,1],
+        "mat": "iron",
+        "r2": 0.6,
+        "to": [0,3,0]
+      }
+    },
+    {
+      "id": "bulb",
+      "at": [0,3.4,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "antenna",
+      "shape": {
+        "kind": "sphere",
+        "size": [1.8,1.8,1.8],
+        "mat": "ember"
+      }
+    },
+    {
+      "id": "gearL",
+      "at": [5.3,0.6,-0.6],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "gear",
+        "axis": "x",
+        "drive": "speed",
+        "hz": 0.5
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "gear",
+        "size": [6,1.2,6],
+        "mat": "brass",
+        "mat2": "iron",
+        "rot": [0,0,90],
+        "teeth": 8
+      }
+    },
+    {
+      "id": "gearR",
+      "at": [-5.3,0.6,-0.6],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "gear",
+        "axis": "x",
+        "dir": -1,
+        "drive": "speed",
+        "hz": 0.5
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "gear",
+        "size": [6,1.2,6],
+        "mat": "brass",
+        "mat2": "iron",
+        "rot": [0,0,90],
+        "teeth": 8
+      }
+    },
+    {
+      "id": "chimney",
+      "at": [2.4,4.6,-2.4],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "cylinder",
+        "size": [2.4,3.4,2.4],
+        "mat": "iron",
+        "off": [0,1.4,0]
+      }
+    },
+    {
+      "id": "piston",
+      "at": [0,2.4,0],
+      "joint": {
+        "kind": "slide",
+        "axis": "y",
+        "max": [0,2,0],
+        "min": [0,-1,0]
+      },
+      "motion": {
+        "kind": "piston",
+        "amp": 9,
+        "axis": "y",
+        "hz": 2
+      },
+      "parent": "chimney",
+      "shape": {
+        "kind": "cylinder",
+        "size": [1.6,2.4,1.6],
+        "mat": "brass",
+        "off": [0,0.6,0]
+      }
+    },
+    {
+      "id": "legL_up",
+      "at": [3,-4.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,2.6,2.6],
+        "mat": "iron",
+        "r2": 2.4,
+        "to": [0,-3.8,0]
+      }
+    },
+    {
+      "id": "legL_lo",
+      "at": [0,-3.8,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legL_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.4,1,1],
+        "mat": "iron",
+        "r2": 2.2,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legL_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legL_lo",
+      "shape": {
+        "kind": "box",
+        "size": [3.2,1.4,4.4],
+        "mat": "brass",
+        "off": [0,0.63,1.1]
+      }
+    },
+    {
+      "id": "legR_up",
+      "at": [-3,-4.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,2.6,2.6],
+        "mat": "iron",
+        "r2": 2.4,
+        "to": [0,-3.8,0]
+      }
+    },
+    {
+      "id": "legR_lo",
+      "at": [0,-3.8,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legR_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.4,1,1],
+        "mat": "iron",
+        "r2": 2.2,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legR_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legR_lo",
+      "shape": {
+        "kind": "box",
+        "size": [3.2,1.4,4.4],
+        "mat": "brass",
+        "off": [0,0.63,1.1]
+      }
+    }
+  ],
+  "plan": "construct",
+  "scale": 1.5
+}

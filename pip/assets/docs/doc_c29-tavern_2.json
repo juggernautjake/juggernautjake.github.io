@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-tavern_2",
+  "kind": "note",
+  "title": "House Rules",
+  "author": "A cosy tavern",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "No singing after midnight."
+        },
+        {
+          "t": "p",
+          "text": "Dogs welcome, cats tolerated."
+        },
+        {
+          "t": "p",
+          "text": "Please wipe your boots."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-tavern"
+  ],
+  "gen": {
+    "building": "c29-tavern"
+  }
+}

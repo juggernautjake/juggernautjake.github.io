@@ -1,0 +1,225 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "flatCap",
+  "name": "Flat cap",
+  "notes": "A tweed cap with a short stiff peak, worn at a tilt.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Tweed",
+      "alt": ["#beb9ac","#a8a49a","#837678","#594c56"],
+      "ramp": ["#8e919a","#6e7486","#5c576b","#433a4e"],
+      "tex": "fab_tweed"
+    },
+    "peak": {
+      "label": "Peak",
+      "ramp": ["#6d686c","#4a4650","#453847","#35283a"]
+    }
+  },
+  "hair": "short",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "C": "main.2",
+      "P": "peak.2",
+      "c": "main.1",
+      "p": "peak.1"
+    },
+    "views": {
+      "back": {
+        "x": -1,
+        "y": -3,
+        "rows": [
+          "..cccccccc..",
+          ".cccccccccc.",
+          "cccccccccccC"
+        ]
+      },
+      "front": {
+        "x": -1,
+        "y": -3,
+        "rows": [
+          "..cccccccc..",
+          ".cccccccccc.",
+          "ccccccccccCC",
+          ".pppppppppp."
+        ]
+      },
+      "side": {
+        "x": -1,
+        "y": -3,
+        "rows": [
+          ".cccccccc....",
+          "ccccccccccc..",
+          "cccccccccCpp.",
+          "..........P.."
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "brown": {
+      "label": "brown tweed",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_tweed"},
+        "peak": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null}
+      }
+    },
+    "check": {
+      "label": "check",
+      "regions": {
+        "main": {"alt":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_madras"},
+        "peak": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "cord": {
+      "label": "corduroy",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#d7b176","#c99a52","#987048","#65483a"],"tex":"fab_corduroy"},
+        "peak": {"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",0],
+          ["R0","r[0] * 0.92 + 0.8"],
+          ["Y0","r[1] * 0.4"],
+          ["R1","r[0] + 0.9"],
+          ["Y1","r[1] * 0.62"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.5},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",1],
+          ["R0","r[0] + 0.9"],
+          ["Y0","r[1] * 0.62"],
+          ["R1","r[0] * 0.8 + 0.8"],
+          ["Y1","r[1] + 1.0"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","max(0, yy - r[1] * 0.4) * 0.22"]]},{"splat":{"g":"gear","mat":"=tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.5},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",2],
+          ["R0","r[0] * 0.8 + 0.8"],
+          ["Y0","r[1] + 1.0"],
+          ["R1","0"],
+          ["Y1","r[1] + 1.6"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (-max(0, ca) * 1.0)"],["z2","max(0, yy - r[1] * 0.4) * 0.22"]]},{"splat":{"g":"gear","mat":"=tone(TX[\"main\"], af * RR, yy, \"main\")","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.5},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",0],
+          ["R0","r[0] + 4.4"],
+          ["Y0","r[1] * 0.36"],
+          ["R1","r[0] * 0.92 + 0.9"],
+          ["Y1","r[1] * 0.46"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.6) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (-(1 - tt) * 0.8)"],["z2","0"]]},{"splat":{"g":"neck","mat":"=ca > 0.55 ? 'peak' : null","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.45},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "value": 5,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

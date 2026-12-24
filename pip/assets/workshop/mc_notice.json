@@ -1,0 +1,177 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_notice",
+ "name": "Notice (a hint)",
+ "label": "Notice (a hint)",
+ "era": "1890s",
+ "cat": "Mechanisms/Secrets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "wall",
+ "mount": "wall",
+ "z": 24,
+ "foot": {
+  "w": 12,
+  "d": 2
+ },
+ "meta": {
+  "h": 12
+ },
+ "regions": {
+  "frame": {
+   "label": "Frame",
+   "mat": "walnut"
+  },
+  "paper": {
+   "label": "Paper",
+   "mat": "paper"
+  },
+  "ink": {
+   "label": "Ink",
+   "mat": "soot"
+  }
+ },
+ "parts": [
+  {
+   "id": "frame",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -1.4,
+    6
+   ],
+   "size": [
+    12,
+    0.8,
+    12
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "frame",
+   "bevel": 0.3
+  },
+  {
+   "id": "paper",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -0.9,
+    6
+   ],
+   "size": [
+    10,
+    0.4,
+    10
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "paper"
+  },
+  {
+   "id": "ln0",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -0.5,
+    -0.65,
+    9
+   ],
+   "size": [
+    7,
+    0.2,
+    0.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "ink",
+   "flat": true
+  },
+  {
+   "id": "ln1",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0.5,
+    -0.65,
+    7
+   ],
+   "size": [
+    5,
+    0.2,
+    0.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "ink",
+   "flat": true
+  },
+  {
+   "id": "ln2",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -0.5,
+    -0.65,
+    5
+   ],
+   "size": [
+    7,
+    0.2,
+    0.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "ink",
+   "flat": true
+  },
+  {
+   "id": "ln3",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0.5,
+    -0.65,
+    3
+   ],
+   "size": [
+    5,
+    0.2,
+    0.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "ink",
+   "flat": true
+  }
+ ],
+ "states": [
+  "default"
+ ],
+ "stateDefs": {},
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

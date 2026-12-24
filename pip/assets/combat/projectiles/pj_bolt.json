@@ -1,0 +1,22 @@
+{
+  "format": "pip-projectile",
+  "v": 1,
+  "id": "pj_bolt",
+  "name": "A crossbow bolt",
+  "notes": ["Creator C39: bow.js flies these (its looks and landings kept); a v2 frame's spawn uses them."],
+  "tags": ["shot","bolt"],
+  "band": [12,28],
+  "damage": 3,
+  "fx": null,
+  "gravity": 0,
+  "look": "bolt",
+  "onHit": "stick",
+  "onMiss": "drop",
+  "pierce": 0,
+  "radius": 4,
+  "range": 160,
+  "sound": "thunk",
+  "speed": 240,
+  "types": ["pierce"],
+  "words": ["Thunk!","Tok!"]
+}

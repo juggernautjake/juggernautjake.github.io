@@ -1,0 +1,205 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "smithHammer",
+  "name": "Smith's hammer",
+  "notes": "The forge's own hammer: also a tool for the anvil. Heavy for its size.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "overhead",
+  "band": "B1",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["overhead","side","overhead"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 7.8
+  },
+  "held2d": {
+    "at": "t < -2.29 || t > 7.58 ? null : (abs(t - 5.38) <= 0.9 && ak <= 1.39) ? (ak > 0.69 ? pal.e : t < 5.38 ? pal.D : pal.M) : t >= -1.09 && t <= 5.93 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 8,
+    "fore": true,
+    "pal": {
+      "m": "#b7b8c2",
+      "M": "#8a8c98",
+      "D": "#5f5868",
+      "w": "#e2b884",
+      "W": "#c0905a",
+      "V": "#8e6438",
+      "e": "#dfdfe4"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "smithHammer"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "iron",
+  "materials": ["iron"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "met_iron"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#e2b884","#c0905a","#8e6438","#5c3e22"],
+      "alt": ["#b5936a","#9a7348","#72502d","#4a321b"],
+      "tex": "wd_hickory"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#dfdfe4","#b3b4bc","#97929d","#857f8b"],
+      "alt": ["#c5c6ce","#a1a3ad","#7f7986","#696170"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 0.9,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 12,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 15,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 2,
+        "luck": 0,
+        "magic": 0,
+        "reach": 0.9,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 12,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 15,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "smithHammer",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 6.9))",
+          "r": [1.4,0.9,0.86],
+          "M": "M",
+          "mat": "=abs(u[0]) > 0.86 ? \"edge\" : tone(TX[\"metal\"], u[0] * 6, u[1] * 4, \"metal\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -1.4))",
+          "b": "add(grip, mulS(axis, 7.6))",
+          "ra": 0.55,
+          "rb": 0.48,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 21.6, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 8.2))"
+        }
+      }
+    ]
+  }
+}

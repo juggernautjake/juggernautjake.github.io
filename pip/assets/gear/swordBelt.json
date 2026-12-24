@@ -1,0 +1,187 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "swordBelt",
+  "name": "Sword belt",
+  "notes": "A wide leather belt with a frog and a scabbard on the left hip: where a one-handed sword rides.",
+  "slot": "waist",
+  "layer": "waist",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["leather"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {
+          "for": {
+            "v": "x",
+            "from": "tx0 + lean",
+            "to": "tx0 + lean + tW",
+            "lt": true,
+            "do": [
+              {
+                "set": ["x","hipY","pc(rg.main,x,0,1)"]
+              }
+            ]
+          }
+        },
+        {
+          "if": "front",
+          "then": [
+            {
+              "set": ["tx0 + lean + floor(tW / 2)","hipY","pc(rg.trim,0,0,0)"]
+            }
+          ]
+        },
+        {
+          "if": "front",
+          "then": [
+            {
+              "for": {
+                "v": "i",
+                "from": 1,
+                "to": 6,
+                "lt": true,
+                "do": [
+                  {
+                    "set": [
+                      "tx0 + lean + tW - 1 + floor(i / 3)",
+                      "hipY + i",
+                      "i === 5 ? pc(rg.trim, 0, 0, 1) : pc(rg.scab, 0, i, 1)"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "if": "side",
+          "then": [
+            {
+              "for": {
+                "v": "i",
+                "from": 1,
+                "to": 6,
+                "lt": true,
+                "do": [
+                  {
+                    "set": [
+                      "tx0 + lean + 1 - floor(i / 2)",
+                      "hipY + i",
+                      "i === 5 ? pc(rg.trim, 0, 0, 1) : pc(rg.scab, 0, i, 1)"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black leather",
+      "regions": {
+        "main": {
+          "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+          "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+          "tex": "lth_wrap"
+        },
+        "scab": {
+          "ramp": ["#5d575d","#3a3440","#2e2834","#1e1824"],
+          "alt": ["#4c474c","#302b34","#26212b","#19141e"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "from": 0.1,
+      "to": 1.3,
+      "pad": 0.55,
+      "neck": false,
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,0.7,4.1],
+      "r": [0.8,0.7,0.4],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [-4.6,0.4,1.6],
+      "b": [-5.2,-6.6,-2],
+      "r": [0.75,0.6],
+      "region": "scab"
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [-5.2,-6.6,-2],
+      "r": [0.6,0.5,0.6],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "trim": {
+      "label": "Buckle and chape",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    },
+    "scab": {
+      "label": "Scabbard",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 10,
+  "variants": ["colour presets","worn"],
+  "wave": "G4"
+}

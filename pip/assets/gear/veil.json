@@ -1,0 +1,134 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "veil",
+  "name": "Veil",
+  "notes": "A short lace veil hanging from a band over the brow: for a wedding, a widow, or a mystery.",
+  "slot": "face",
+  "layer": "face",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": null,
+  "materials": [],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "b": "band.1",
+      "l": "main.0",
+      "L": "main.1"
+    },
+    "views": {
+      "front": {
+        "rows": [
+          "",
+          "",
+          "",
+          "bbbbbbbbbb",
+          "l.l.l.l.l.",
+          ".L.l.l.l.L",
+          "l.l.l.l.l.",
+          ".l.l.l.l.l",
+          "l.l.l.l.l."
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "side": {
+        "rows": [
+          "",
+          "",
+          "",
+          "...bbbbbb",
+          "....l.l.l",
+          ".....l.l.",
+          "....l.l.l",
+          ".....l.l.",
+          "....l.l.l"
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "back": {
+        "rows": [""],
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black lace",
+      "regions": {
+        "main": {
+          "ramp": ["#7a7480","#5a5462","#423c4a","#2c2834"],
+          "alt": ["#645f69","#4a4550","#36313d","#24212b"],
+          "tex": "fab_lace"
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [0, -(r[1] * 0.15), 0.3]))",
+          "r": "[r[0] + 0.7, r[1] * 0.75, r[2] + 0.7]",
+          "M": "Hd.M",
+          "mat": "=u[2] < 0.05 || u[1] > 0.55 ? null : u[1] > 0.42 ? 'band' : md(round(u[0] * 14) + round(u[1] * 10), 2) === 0 ? null : tone(TX[\"main\"], u[0] * 9, u[1] * 9, \"main\")",
+          "g": "gear",
+          "o": {
+            "hi": 0.4,
+            "dbias": 1.7
+          }
+        }
+      }
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Lace",
+      "ramp": ["#fffaf0","#f4ead2","#cdbd9c","#8e7e66"],
+      "alt": ["#d1cdc5","#c8c0ac","#a89b80","#746754"],
+      "tex": null
+    },
+    "band": {
+      "label": "Band",
+      "ramp": ["#5d575d","#3a3440","#2e2834","#1e1824"],
+      "alt": ["#4c474c","#302b34","#26212b","#19141e"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 7,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

@@ -1,0 +1,147 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-school",
+  "name": "Prairie Schoolhouse",
+  "kind": "school",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:55:08.360Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 160
+  },
+  "exterior": {
+    "type": "schoolhouse",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [160,0],
+      [160,112],
+      [0,112]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 160,
+      "D": 112,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.05},"pal":{"wood":"#cc9f6c"}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[160,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":48},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":null}],"u0":48,"u1":160}]}}},
+        {"id":"wFront","a":[0,112],"b":[160,112],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":48},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":null}],"u0":48,"u1":160}]}}},
+        {"id":"wLeft","b":[0,112],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wRight","a":[160,0],"b":[160,112],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":null}]}}},
+        {"id":"wv1","a":[48,0],"b":[48,112],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":32,"u":68,"wall":"wv1","rooms":["r2","r1"]},
+        {"id":"frontDoor","label":"the front door","w":32,"u":88,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":84,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r2","label":"cloakroom","kind":"cloakroom","area":{"rects":[[0,0,48,112]]},"acoustics":{"muffle":1,"space":"room","wet":0.04},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true},
+        {"id":"r1","label":"classroom","kind":"classroom","area":{"rects":[[48,0,160,112]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true,"sound":[{"at":"r1_clock6","bed":"clockTick"}]}
+      ],
+      "objects": [
+        {"id":"r2_seat_bench1","a":"seat_bench","x":24,"y":10,"tags":["gen:review-school","room:r2"]},
+        {"id":"r2_bucket2","a":"bucket","x":42,"y":27,"rot":"W","tags":["gen:review-school","room:r2"]},
+        {"id":"r2_bucket3","a":"bucket","x":42,"y":63,"rot":"W","tags":["gen:review-school","room:r2"]},
+        {"id":"r2_coat_rack6","a":"coat_rack","x":12,"y":66,"rot":"E","tags":["gen:cluster","cl:r2_11","gen:review-school","room:r2"]},
+        {"id":"r2_se_hall_bench7","a":"se_hall_bench","x":10.5,"y":48,"rot":"E","tags":["gen:cluster","cl:r2_11","gen:review-school","room:r2"]},
+        {"id":"r2_plant_fern8","a":"plant_fern","x":37,"y":48,"rot":"W","tags":["gen:cluster","cl:r2_90","gen:review-school","room:r2"]},
+        {"id":"r2_light9","a":"lt_betty_lamp","x":28,"z":28,"wall":{"u":28,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-school","room:r2"]},
+        {"id":"r2_rug10","a":"rug_doormat","x":24,"y":61,"layer":"floor-decal","tags":["gen:review-school","room:r2"]},
+        {"id":"r2_decor11","a":"picture_landscape_farm","x":25,"z":44,"wall":{"u":25,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-school","room:r2"]},
+        {"id":"r1_st_box1","a":"st_box","x":66,"y":16,"effects":{"smoke":{"rate":0.6}},"light":{"rule":"dusk"},"tags":["def:stove","gen:review-school","room:r1"]},
+        {"id":"r1_table_writing_2","a":"table_writing_desk","x":102,"y":18,"tags":["def:desk","gen:review-school","room:r1"]},
+        {"id":"r1_school_desk3","a":"dk_school","x":129,"y":64,"rot":"N","tags":["def:school_desk","gen:review-school","room:r1"]},
+        {"id":"r1_school_desk4","a":"dk_school","x":133,"y":98,"rot":"N","tags":["def:school_desk","gen:review-school","room:r1"]},
+        {"id":"r1_map5","a":"wd_map_county","x":138,"z":44,"wall":{"u":138,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-school","room:r1"]},
+        {"id":"r1_clock6","a":"wd_clock_cuckoo","x":72,"z":44,"wall":{"u":72,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-school","room:r1"]},
+        {"id":"r1_st_slate7","a":"st_slate","x":null,"layer":"small-object","on":{"id":"r1_table_writing_2","dx":-3,"dy":-4},"tags":["gen:review-school","room:r1"]},
+        {"id":"r1_bookshelf_tall10","a":"bookshelf_tall","x":150.5,"y":66,"rot":"W","tags":["gen:cluster","cl:r1_20","gen:review-school","room:r1"]},
+        {"id":"r1_chair_armchair11","a":"chair_armchair","x":147,"y":32,"rot":"W","tags":["gen:cluster","cl:r1_20","gen:review-school","room:r1"]},
+        {"id":"r1_light12","a":"ln_carriage","x":73,"z":28,"wall":{"u":73,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-school","room:r1"]},
+        {"id":"r1_lt_candle_hurr13","a":"lt_candle_hurricane","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table_writing_2","dx":9,"dy":-5},"tags":["gen:review-school","room:r1"]},
+        {"id":"r1_rug14","a":"rug_hooked","x":104,"y":69,"layer":"floor-decal","tags":["gen:review-school","room:r1"]},
+        {"id":"r1_doc1","label":"Today's lesson","a":"wd_calendar","x":105,"z":40,"wall":{"u":105,"wall":"wBack","face":"s"},"interact":{"actions":[{"id":"read","label":"Read Today's lesson","type":"document","doc":"doc_review-school_1"}]},"layer":"wall-mount","tags":["gen:review-school","room:r1","doc:doc_review-school_1"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": []
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"seat_r2_se_hall_bench7","label":"Sit down","kind":"seat","x":10.5,"y":48,"attach":{"obj":"r2_se_hall_bench7","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_school_desk3","label":"Sit down","kind":"seat","x":129,"y":64,"attach":{"obj":"r1_school_desk3","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_school_desk4","label":"Sit down","kind":"seat","x":133,"y":98,"attach":{"obj":"r1_school_desk4","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair_armchair11","label":"Sit down","kind":"seat","x":147,"y":32,"attach":{"obj":"r1_chair_armchair11","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"start_door","label":"Just inside the front door","x":104,"y":84,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_teacher_1_start","label":"Where Miss Hollis comes in","kind":"cast","x":104,"y":84,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_school_teacher_1"]},
+        {"id":"cast_child_1_start","label":"Where Tilly Pennywhistle comes in","kind":"cast","x":104,"y":84,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_store_child_1"]},
+        {"id":"cast_child_2_start","label":"Where Jem Cooper comes in","kind":"cast","x":104,"y":84,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_school_child_2"]},
+        {"id":"cast_child_3_start","label":"Where Wren Alder comes in","kind":"cast","x":104,"y":84,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_school_child_3"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 2,
+      "kind": null,
+      "type": "schoolhouse",
+      "size": "small",
+      "cast": [
+        {"name":"Miss Hollis","from":"ch_sample_teacher","role":"teacher","bed":null,"carries":[],"cell":null,"character":"ch_review_school_teacher_1","day":[{"from":"06:30","to":"08:00","act":"","doing":"up and about","where":"the town","with":""},{"from":"08:00","to":"12:00","act":"","doing":"at work","where":"classroom","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"classroom","with":""},{"from":"13:00","to":"18:00","act":"","doing":"at work","where":"classroom","with":""},{"from":"18:00","to":"21:30","act":"","doing":"supper and the evening","where":"the town","with":""},{"from":"21:30","to":"06:30","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:teacher#1","work":null},
+        {"name":"Tilly Pennywhistle","from":"ch_review_store_child_1","role":"child","bed":null,"carries":[],"cell":null,"character":"ch_review_store_child_1","day":[{"from":"08:00","to":"12:00","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"12:00","to":"13:00","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"dinner from a lunch pail","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"13:00","to":"15:30","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"15:30","to":"08:00","act":"","bld":null,"doing":"home for chores and supper","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"ownDay":[{"from":"08:00","to":"12:00","act":"sit","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"12:00","to":"13:00","act":"sit","doing":"dinner from a lunch pail","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"13:00","to":"15:30","act":"sit","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"15:30","to":"08:00","act":"","doing":"home for chores and supper","where":"the town","with":""}],"seat":{"floor":"ground","item":"r1_school_desk3","spot":"seat_r1_school_desk3"},"shared":["review-store","review-school","review-cottage"],"standIn":true,"who":"role:child#1","work":null},
+        {"name":"Jem Cooper","from":"ch_sample_lad","role":"child","bed":null,"carries":[],"cell":null,"character":"ch_review_school_child_2","day":[{"from":"08:00","to":"12:00","act":"sit","doing":"lessons","seat":"seat_r1_chair_armchair11","where":"seat_r1_chair_armchair11","with":""},{"from":"12:00","to":"13:00","act":"sit","doing":"dinner from a lunch pail","seat":"seat_r1_chair_armchair11","where":"seat_r1_chair_armchair11","with":""},{"from":"13:00","to":"15:30","act":"sit","doing":"lessons","seat":"seat_r1_chair_armchair11","where":"seat_r1_chair_armchair11","with":""},{"from":"15:30","to":"08:00","act":"","doing":"home for chores and supper","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":2,"seat":{"floor":"ground","item":"r1_chair_armchair11","spot":"seat_r1_chair_armchair11"},"standIn":true,"who":"role:child#2","work":null},
+        {"name":"Wren Alder","from":"ch_sample_child","role":"child","bed":null,"carries":[],"cell":null,"character":"ch_review_school_child_3","day":[{"from":"08:00","to":"12:00","act":"sit","doing":"lessons","seat":"seat_r1_school_desk4","where":"seat_r1_school_desk4","with":""},{"from":"12:00","to":"13:00","act":"sit","doing":"dinner from a lunch pail","seat":"seat_r1_school_desk4","where":"seat_r1_school_desk4","with":""},{"from":"13:00","to":"15:30","act":"sit","doing":"lessons","seat":"seat_r1_school_desk4","where":"seat_r1_school_desk4","with":""},{"from":"15:30","to":"08:00","act":"","doing":"home for chores and supper","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":3,"seat":{"floor":"ground","item":"r1_school_desk4","spot":"seat_r1_school_desk4"},"standIn":true,"who":"role:child#3","work":null}
+      ],
+      "castMade": 4,
+      "doc": "bg_review_school",
+      "index": "1286n0l",
+      "seed": 11,
+      "tries": {
+        "layout": 0,
+        "strategy": "bands"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_school. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-school","schoolhouse"]
+  }
+}

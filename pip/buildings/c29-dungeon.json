@@ -1,0 +1,282 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "c29-dungeon",
+  "name": "The Old Keep's Dungeon",
+  "kind": "dungeon",
+  "era": "storybook",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T11:38:28.128Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 256
+  },
+  "exterior": {
+    "type": "dungeon",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [120,0],
+      [120,112],
+      [0,112]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 120,
+      "D": 112,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_flagstone","p":{},"pal":{}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[120,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_rubble","z1":null}]}}},
+        {"id":"wFront","a":[0,112],"b":[120,112],"role":"front","faces":{"n":{"bands":[{"mat":"wl_rubble","z1":null}]}}},
+        {"id":"wLeft","b":[0,112],"t":8,"faces":{"e":{"bands":[{"mat":"wl_rubble","z1":null}]}}},
+        {"id":"wRight","a":[120,0],"b":[120,112],"t":8,"faces":{"w":{"bands":[{"mat":"wl_rubble","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"frontDoor","label":"the front door","w":32,"u":44,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":10,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":70,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"entry","kind":"entry","area":{"rects":[[0,0,120,112]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.42,0.42,0.5],"night":[0.12,0.12,0.18]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r1_cx_treasure1","a":"cx_treasure","x":57,"y":16,"tags":["gen:c29-dungeon","room:r1"]},
+        {"id":"r1_light2","a":"mc_sconce_turn","x":60,"z":28,"wall":{"u":60,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"always"},"tags":["gen:c29-dungeon","room:r1"]},
+        {"id":"r1_rug3","a":"dmg_rubble","x":60,"y":62,"layer":"floor-decal","tags":["gen:c29-dungeon","room:r1"]},
+        {"id":"r1_wear4","a":"wear_water_rings","x":52,"y":18,"layer":"floor-decal","tags":["gen:c29-dungeon","room:r1"]},
+        {"id":"r1_wear5","a":"wear_scuffs","x":26,"y":92,"layer":"floor-decal","tags":["gen:c29-dungeon","room:r1"]},
+        {"id":"r1_web6","a":"web_corner","x":10,"z":52,"wall":{"u":10,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r1"]},
+        {"id":"r1_web7","a":"cobweb","x":110,"z":52,"wall":{"u":110,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r1"]},
+        {"id":"fx_drips_ground","a":"editor:effect","x":60,"y":55,"z":0,"effects":{"drips":{"area":{"w":40,"h":20},"rate":0.8}},"tags":["gen:effect","gen:c29-dungeon"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":30,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.58,"when":"day"}},"tags":["gen:effect","gen:c29-dungeon"]},
+        {"id":"l1","label":"the left lever","a":"mc_lever_floor","x":24,"y":77,"tags":["puzzle:pz_lever_sequence","gen:puzzle"],"trigger":{"inputs":[{"label":"Pull the left lever","kind":"use"}]}},
+        {"id":"l2","label":"the middle lever","a":"mc_lever_floor","x":60,"y":77,"tags":["puzzle:pz_lever_sequence","gen:puzzle"],"trigger":{"inputs":[{"label":"Pull the middle lever","kind":"use"}]}},
+        {"id":"l3","label":"the right lever","a":"mc_lever_floor","x":96,"y":77,"tags":["puzzle:pz_lever_sequence","gen:puzzle"],"trigger":{"inputs":[{"label":"Pull the right lever","kind":"use"}]}},
+        {"id":"seq","a":"editor:logic","x":112,"y":99,"collide":"off","logic":{"hint":"the painting: middle, left, right","op":"seq","order":["ground/l2","ground/l1","ground/l3"]},"overlap":true,"tags":["puzzle:pz_lever_sequence","gen:puzzle"]},
+        {"id":"gate","label":"the portcullis","a":"mc_portcullis","x":60,"y":43,"tags":["puzzle:pz_lever_sequence","gen:puzzle"]},
+        {"id":"notice","label":"the notice","a":"mc_notice","x":20,"z":24,"wall":{"u":20,"wall":"wBack","face":"s"},"interact":{"actions":[{"label":"Read the notice","type":"lore","lines":["A painting of three geese marching: the middle one leads, then the left, then the right."]}]},"tags":["puzzle:pz_lever_sequence","gen:puzzle"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":120,"h":112,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/ALsCAQABAgEAdQICAAECAQB0AgEAdwIBAAICAQB0AgEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wCKAgEAeAICAP8A/wB+AQEAdwEBAHYBAgBVAQEAIQEBAFUBAQCHAQEAaQEBAHYBAQACAQEAGQEBAO0BAQBCAQEAdgEBAAQBAQA2AQIAPAEBABABAQAUAQEABAEEAAkBAQBOAQQAEwEBAFABAQACAQEADQEBAAEBAQAgAQIA6gEBAAIBAQBfAQEA/wD/AP8ArgEBAHcBAQD/AP8A/wCI"}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.46,0.45,0.52],"night":[0.13,0.13,0.19]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"start_door","label":"Just inside the front door","x":60,"y":84,"face":"N","tags":["gen","reserve:start"]}
+      ]
+    },
+    {
+      "id": "cellar",
+      "name": "The cellar",
+      "kind": "cellar",
+      "level": -1,
+      "gameIndex": 2,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_flagstone","p":{},"pal":{}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_brick_buff","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":88,"u1":160},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":160,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_brick_buff","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":88,"u1":160},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":160,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_brick_buff","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":0,"u1":48},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":48,"u1":136},{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":136,"u1":184}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_rubble","z1":null}],"runs":[{"bands":[{"mat":"wl_rubble","z1":null}],"u0":0,"u1":96},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":96,"u1":184}]}}},
+        {"id":"wv1","a":[88,0],"b":[88,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_brick_buff","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":0,"u1":48},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":48,"u1":136},{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":136,"u1":184}]},"e":{"bands":[{"mat":"wl_rubble","z1":null}]}}},
+        {"id":"wv2","a":[160,0],"b":[160,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_rubble","z1":null}]},"e":{"bands":[{"mat":"wl_rubble","z1":null}],"runs":[{"bands":[{"mat":"wl_rubble","z1":null}],"u0":0,"u1":96},{"bands":[{"mat":"wl_rubble","z1":null}],"u0":96,"u1":184}]}}},
+        {"id":"wh4","kind":"knee","a":[160,96],"b":[256,96],"faces":{"n":{"bands":[{"mat":"wl_rubble","z1":null}]},"s":{"bands":[{"mat":"wl_rubble","z1":null}]}}},
+        {"id":"wsb1","kind":"invisible","a":[93,12],"b":[93,73],"t":2},
+        {"id":"wsb2","kind":"invisible","a":[115,12],"b":[115,73],"t":2},
+        {"id":"wsb3","kind":"invisible","a":[93,73],"b":[115,73],"t":2}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":40,"u":10,"wall":"wv2","asset":"op_stone_arch","rooms":["r3","hall_cellar"]},
+        {"id":"d2","type":"opening","w":40,"u":10,"wall":"wh4","asset":"op_stone_arch","rooms":["r3","r2"]},
+        {"id":"d3","type":"opening","w":32,"u":88,"wall":"wv1","rooms":["r6","hall_cellar"]}
+      ],
+      "rooms": [
+        {"id":"r5","label":"cell 2","kind":"cell","area":{"rects":[[0,0,88,48]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true},
+        {"id":"r6","label":"guard room","kind":"guard_room","area":{"rects":[[0,48,88,136]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true},
+        {"id":"r4","label":"cell 1","kind":"cell","area":{"rects":[[0,136,88,184]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true},
+        {"id":"r3","label":"passage 2","kind":"passage","area":{"rects":[[160,0,256,96]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.42,0.42,0.5],"night":[0.12,0.12,0.18]},"dog":true},
+        {"id":"r2","label":"passage 1","kind":"passage","area":{"rects":[[160,96,256,184]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.42,0.42,0.5],"night":[0.12,0.12,0.18]},"dog":true},
+        {"id":"hall_cellar","label":"the cellar passage","kind":"hall","area":{"rects":[[88,0,160,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r5_cellDoor1","label":"the door of cell 2","a":"pr_cell_door","x":44,"y":78,"lock":{"id":"lock_r5_cellDoor1","type":"bar","combo":null,"difficulty":6,"fail":{"line":"The cell door's locked fast."},"force":true,"key":{"items":["key_c29-dungeon_cells"]},"locked":true,"noise":"normal","owner":"guard","pick":{"difficulty":6},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"params":{"w":32},"tags":["gen:fixture","role:cellDoor","gen:c29-dungeon","room:r5"]},
+        {"id":"r5_bars2","a":"pr_cell_bars","x":14,"y":50,"overlap":true,"params":{"w":28},"tags":["gen:fixture","role:bars","gen:c29-dungeon","room:r5"]},
+        {"id":"r5_bars3","a":"pr_cell_bars","x":74,"y":50,"overlap":true,"params":{"w":28},"tags":["gen:fixture","role:bars","gen:c29-dungeon","room:r5"]},
+        {"id":"r5_pr_cell_cot4","a":"pr_cell_cot","x":78,"y":32,"rot":"W","tags":["def:cell_cot","gen:c29-dungeon","room:r5"]},
+        {"id":"r5_cell_window5","a":"pr_cell_window","x":41,"z":38,"wall":{"u":41,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r5"]},
+        {"id":"r5_seat_stool6","a":"seat_stool","x":9.5,"y":13,"breakable":{"on":true},"tags":["gen:c29-dungeon","room:r5"]},
+        {"id":"r5_light7","a":"lt_betty_lamp","x":68,"z":28,"wall":{"u":68,"wall":"wBack","face":"s"},"breakable":{"on":true,"onBreak":{"light":"off"}},"layer":"wall-mount","light":{"rule":"always"},"tags":["gen:c29-dungeon","room:r5"]},
+        {"id":"r5_decor8","a":"wd_frame_walnut","x":16,"z":38,"wall":{"u":16,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r5"]},
+        {"id":"r5_wear9","a":"wear_water_rings","x":72,"y":18,"layer":"floor-decal","tags":["gen:c29-dungeon","room:r5"]},
+        {"id":"r5_wear10","a":"wear_scuffs_wall","x":44,"z":23,"wall":{"u":44,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r5"]},
+        {"id":"r5_web11","a":"web_old","x":78,"z":52,"wall":{"u":78,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r5"]},
+        {"id":"r6_table25","a":"table_sewing","x":19,"y":112,"tags":["gen:table","def:table","gen:c29-dungeon","room:r6"]},
+        {"id":"r6_chair26","a":"ch_milking_stool","x":19,"y":99,"breakable":{"on":true},"tags":["gen:c29-dungeon","room:r6"]},
+        {"id":"r6_chair27","a":"ch_milking_stool","x":19,"y":123,"rot":"N","breakable":{"on":true},"tags":["gen:c29-dungeon","room:r6"]},
+        {"id":"r6_st_cabinet_car28","a":"st_cabinet_card","x":null,"layer":"small-object","on":{"id":"r6_table25","dx":1.5,"dy":-2},"tags":["gen:c29-dungeon","room:r6"]},
+        {"id":"r6_docp1","label":"A scrawled note","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read the scrawled note","type":"document","doc":"doc_c29-dungeon_1"}]},"layer":"small-object","on":{"id":"r6_table25","dx":0,"dy":-2},"tags":["gen:c29-dungeon","room:r6","doc:doc_c29-dungeon_1"]},
+        {"id":"r4_cellDoor1","label":"the door of cell 1","a":"pr_cell_door","x":56,"y":166,"lock":{"id":"lock_r4_cellDoor1","type":"bar","combo":null,"difficulty":6,"fail":{"line":"The cell door's locked fast."},"force":true,"key":{"items":["key_c29-dungeon_cells"]},"locked":true,"noise":"normal","owner":"guard","pick":{"difficulty":6},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"params":{"w":32},"tags":["gen:fixture","role:cellDoor","gen:c29-dungeon","room:r4"]},
+        {"id":"r4_bars2","a":"pr_cell_bars","x":20,"y":138,"overlap":true,"params":{"w":40},"tags":["gen:fixture","role:bars","gen:c29-dungeon","room:r4"]},
+        {"id":"r4_bars3","a":"pr_cell_bars","x":80,"y":138,"overlap":true,"params":{"w":16},"tags":["gen:fixture","role:bars","gen:c29-dungeon","room:r4"]},
+        {"id":"r4_pr_cell_cot4","a":"pr_cell_cot","x":10,"y":169,"rot":"E","tags":["def:cell_cot","gen:c29-dungeon","room:r4"]},
+        {"id":"r3_cobwebs1","a":"cobweb","x":212,"z":38,"wall":{"u":212,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r3_light2","a":"mc_sconce_turn","x":184,"z":28,"wall":{"u":184,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"always"},"tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r3_light3","a":"mc_sconce_turn","x":236,"z":28,"wall":{"u":236,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"always"},"tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r3_rug4","a":"dmg_rubble","x":208,"y":54.5,"layer":"floor-decal","tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r3_wear5","a":"wear_water_rings","x":232,"y":34,"layer":"floor-decal","tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r3_wear6","a":"wear_scuffs_wall","x":212,"z":22,"wall":{"u":212,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r3_web7","a":"web_corner","x":170,"z":52,"wall":{"u":170,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r3_web8","a":"web_corner","x":246,"z":52,"wall":{"u":246,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:r3"]},
+        {"id":"r2_wear1","a":"wear_scuffs","x":234,"y":129,"layer":"floor-decal","tags":["gen:c29-dungeon","room:r2"]},
+        {"id":"hall_cellar_light1","a":"lt_sconce_oil","x":122,"z":28,"wall":{"u":122,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c29-dungeon","room:hall_cellar"]},
+        {"id":"hall_cellar_light2","a":"lt_sconce_candle","x":140.5,"z":28,"wall":{"u":140.5,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:c29-dungeon","room:hall_cellar"]},
+        {"id":"hall_cellar_decor3","a":"picture_landscape_hills","x":119,"z":44,"wall":{"u":119,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-dungeon","room:hall_cellar"]},
+        {"id":"hall_cellar_wear4","a":"wear_water_rings","x":128,"y":90,"layer":"floor-decal","tags":["gen:c29-dungeon","room:hall_cellar"]},
+        {"id":"hall_cellar_wear5","a":"wear_mud_tracks","x":107,"y":126,"layer":"floor-decal","tags":["gen:c29-dungeon","room:hall_cellar"]},
+        {"id":"fx_drips_cellar","a":"editor:effect","x":208,"y":140,"z":0,"effects":{"drips":{"area":{"w":40,"h":20},"rate":0.8}},"tags":["gen:effect","gen:c29-dungeon"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wDOAQEAkgIBAGoBAQCVAgEA/QIBAP8A/wD/AP8A/wD/AP8A/wBOAQIA/wD/AP8A/wD/AP8A/wD/AP8AlQEBAP8BAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AjQIBACYBAQDXAgEA/wABAgEA/wIBAP8A/wD/AA4CAQD/AAECAgABAgEA/AICACcBAQDZAgEAJgEBANUCAQD/AP8ADgEBAPIBAQALAQEAAQEBAP0BAQACAQEAawECAAEBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AGABAQD+AQEAywECAC0BAQDQAQEAMwECAP8A/wD/AP8A/wD/AAcBAQDZAQEAJAEBAAEBAgD+AQEA/wEBAP8A/wD/AP8A/wD/AP8A/QEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AYQIBAPwCAQABAgEA/AICAAECAQD9AgIAAQICANQBAgAlAgEA1gEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/APIBAgD/AP8A/wD/AP8A/wD/AP8A/wD/ABcBAQD/AP8A/wD/AP8A/wD/AP8AjA=="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.46,0.45,0.52],"night":[0.13,0.13,0.19]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "full",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"guard_r5","label":"Keep an eye on cell 2","x":44,"y":88,"face":"N","tags":["gen","reserve:guard","cell:r5"]},
+        {"id":"cell_r5","label":"In cell 2","x":44,"y":30,"tags":["gen","reserve:prisoner","cell:r5"]},
+        {"id":"seat_r6_chair26","label":"Sit at the table","kind":"seat","x":19,"y":99,"attach":{"obj":"r6_chair26","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r6_chair27","label":"Sit at the table","kind":"seat","x":19,"y":123,"attach":{"obj":"r6_chair27","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"guard_r4","label":"Keep an eye on cell 1","x":56,"y":96,"face":"S","tags":["gen","reserve:guard","cell:r4"]},
+        {"id":"cell_r4","label":"In cell 1","x":44,"y":166,"tags":["gen","reserve:prisoner","cell:r4"]}
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "stairsDown",
+      "from": "ground",
+      "to": "cellar",
+      "foot": {
+        "x": 104,
+        "y": 6
+      },
+      "dir": "S",
+      "parts": {
+        "baluster": "iron",
+        "newel": "square",
+        "rail": "iron",
+        "riser": "stone",
+        "stringer": "stone",
+        "tread": "stone"
+      },
+      "rise": 6.4,
+      "steps": 11,
+      "tread": 6,
+      "width": 20
+    }
+  ],
+  "palettes": {},
+  "assets": [],
+  "keys": [
+    {
+      "id": "key_c29-dungeon_cells",
+      "name": "The cell keys (on an iron ring)",
+      "intentional": "carried by the guard (C30 gives it to them)",
+      "lock": "lock_r5_cellDoor1",
+      "locks": ["lock_r5_cellDoor1","lock_r4_cellDoor1"],
+      "look": {
+        "bit": [3,3,3,2],
+        "bow": "ring",
+        "len": 10,
+        "metal": "blackIron"
+      },
+      "start": {
+        "kind": "carried",
+        "role": "guard"
+      }
+    }
+  ],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 1,
+      "kind": null,
+      "type": "dungeon",
+      "size": "medium",
+      "cast": [
+        {"role":"guard","bed":null,"carries":["key_c29-dungeon_cells"],"home":"elsewhere","n":1,"standIn":false,"who":"role:guard#1","work":null}
+      ],
+      "doc": "bg_c29_dungeon",
+      "index": "1ik2ni7",
+      "seed": 209462,
+      "tries": {
+        "layout": 0,
+        "strategy": "single"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_c29_dungeon. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:c29-dungeon","dungeon"]
+  },
+  "mech": {
+    "wires": [
+      {"id":"w1","from":"ground/l1","to":"ground/seq","when":"on"},
+      {"id":"w2","from":"ground/l2","to":"ground/seq","when":"on"},
+      {"id":"w3","from":"ground/l3","to":"ground/seq","when":"on"},
+      {"id":"w4","from":"ground/seq","to":"ground/gate","do":"open","when":"on"}
+    ]
+  }
+}

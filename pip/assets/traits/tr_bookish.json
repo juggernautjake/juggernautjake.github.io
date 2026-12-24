@@ -1,0 +1,29 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_bookish",
+  "name": "Bookish",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "neutral",
+  "anims": {},
+  "auras": [],
+  "desc": "Always reading: a little more mana, a little less brawn.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "book",
+  "immune": [],
+  "locomotion": null,
+  "resist": {},
+  "stats": {
+    "add": {
+      "mana": 10,
+      "strength": -1
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {},
+  "when": "always"
+}

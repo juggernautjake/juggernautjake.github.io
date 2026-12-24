@@ -1,0 +1,350 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "sheriffs-office-with-two-cells-and-o",
+  "name": "The Willow Creek Lockup",
+  "kind": "custom",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-10T13:54:38.219Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 256
+  },
+  "exterior": {
+    "type": "sheriff",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [256,0],
+      [256,184],
+      [0,184]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.18},"pal":{"wood":"#d2a46f"}},
+        "layers": [
+          {"id":"fl_r2","area":[[0,15,23],[1,15,23],[2,15,23],[3,15,23],[4,15,23],[5,15,23],[6,15,23],[7,15,23]],"mat":"fl_flagstone","p":{},"pal":{}},
+          {"id":"fl_r3","area":[[0,24,31],[1,24,31],[2,24,31],[3,24,31],[4,24,31],[5,24,31],[6,24,31],[7,24,31]],"mat":"fl_flagstone","p":{},"pal":{}}
+        ],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":120},{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":120,"u1":192},{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":192,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":128},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":128,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":64},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":64,"u1":184}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_brick_buff","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":0,"u1":64},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":64,"u1":184}]}}},
+        {"id":"wv1","a":[120,0],"b":[120,64],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_brick_buff","z1":null}]}}},
+        {"id":"wv2","a":[128,64],"b":[128,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wv3","a":[192,0],"b":[192,64],"t":8,"faces":{"w":{"bands":[{"mat":"wl_brick_buff","z1":null}]},"e":{"bands":[{"mat":"wl_brick_buff","z1":null}]}}},
+        {"id":"wh4_1_1","kind":"knee","a":[0,64],"b":[128,64],"faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":120},{"bands":[{"mat":"wl_brick_buff","z1":null}],"u0":120,"u1":128}]},"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wsb1","kind":"invisible","a":[5,67],"b":[5,133.5],"t":2},
+        {"id":"wsb2","kind":"invisible","a":[27,67],"b":[27,133.5],"t":2},
+        {"id":"wsb3","kind":"invisible","a":[5,67],"b":[27,67],"t":2}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":40,"u":40,"wall":"wv2","asset":"op_cased_arch","rooms":["r5","r1"]},
+        {"id":"d2","label":"the door to armoury","w":32,"u":66,"wall":"wh4_1_1","asset":"dr_panel","rooms":["r4","r5"],"lock":{"id":"lock_d2","type":"lever","combo":null,"difficulty":7,"fail":{"line":"Armoury is locked."},"force":false,"key":{"items":["key_sheriffs-office-with-two-cells-and-o_ground_d2"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":7},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"swing":"out"},
+        {"id":"frontDoor","label":"the front door","w":32,"u":58,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":12,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":140,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":204,"z0":22,"wall":"wFront","asset":"win_living","view":"front"}
+      ],
+      "rooms": [
+        {"id":"r4","label":"armoury","kind":"armoury","area":{"rects":[[0,0,120,64]]},"acoustics":{"muffle":1,"space":"room","wet":0.04},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true},
+        {"id":"r2","label":"cell 1","kind":"cell","area":{"rects":[[120,0,192,64]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true,"sleep":[{"bed":"r2_pr_cell_cot4","who":"ch_sheriffs_office_with_two_cells_and_o_prisoner_1"}]},
+        {"id":"r3","label":"cell 2","kind":"cell","area":{"rects":[[192,0,256,64]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true},
+        {"id":"r5","label":"lobby","kind":"lobby","area":{"rects":[[0,64,128,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true},
+        {"id":"r1","label":"the sheriff's office","kind":"sheriff_office","area":{"rects":[[128,64,256,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r4_cx_small_chest1","a":"cx_small_chest","x":14,"y":12,"container":{"id":"c_r4_cx_small_chest1","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":{"id":"lock_r4_cx_small_chest1","type":"box","combo":null,"difficulty":6,"fail":{"line":"Locked tight."},"force":false,"key":{"items":["key_sheriffs-office-with-two-cells-and-o_ground_c_r4_cx_small_chest1"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":6},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["def:chest","gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_weapon_rack2","a":"wd_gun_rack","x":50,"z":34,"wall":{"u":50,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_weapon_rack3","a":"wd_gun_rack","x":86,"z":34,"wall":{"u":86,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_water_barrel4","a":"water_barrel","x":105,"y":20,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_water_barrel4","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r4_4","gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_crates5","a":"crates","x":83,"y":20,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_crates5","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r4_4","gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_pn_flour_sack6","a":"pn_flour_sack","x":64,"y":11,"breakable":{"on":true,"respawn":"daily"},"tags":["gen:cluster","cl:r4_4","gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_water_barrel7","a":"water_barrel","x":47,"y":20,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_water_barrel7","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r4_4","gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_preserve_shelf8","a":"preserve_shelf","x":9,"y":54,"rot":"E","tags":["gen:cluster","cl:r4_25","gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r4_light9","a":"lt_sconce_candle","x":24.5,"z":28,"wall":{"u":24.5,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r4"]},
+        {"id":"r2_cellDoor1","label":"the door of cell 1","a":"pr_cell_door","x":166,"y":94,"lock":{"id":"lock_r2_cellDoor1","type":"bar","combo":null,"difficulty":7,"fail":{"line":"The cell door's locked fast."},"force":true,"key":{"items":["key_sheriffs-office-with-two-cells-and-o_cells"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":7},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"params":{"w":32},"tags":["gen:fixture","role:cellDoor","gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_bars2","a":"pr_cell_bars","x":139,"y":66,"overlap":true,"params":{"w":22},"tags":["gen:fixture","role:bars","gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_bars3","a":"pr_cell_bars","x":187,"y":66,"overlap":true,"params":{"w":10},"tags":["gen:fixture","role:bars","gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_pr_cell_cot4","a":"pr_cell_cot","x":139,"y":14,"tags":["def:cell_cot","gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_hh_slop_pail5","a":"hh_slop_pail","x":177,"y":12,"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_cell_window6","a":"pr_cell_window","x":153,"z":38,"wall":{"u":153,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_seat_stool7","a":"seat_stool","x":161.5,"y":13,"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_light8","a":"lt_betty_lamp","x":132,"z":28,"wall":{"u":132,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"always"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r2_wear9","a":"wear_nail_holes","x":156,"z":15,"wall":{"u":156,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r2"]},
+        {"id":"r3_cellDoor1","label":"the door of cell 2","a":"pr_cell_door","x":224,"y":94,"lock":{"id":"lock_r3_cellDoor1","type":"bar","combo":null,"difficulty":7,"fail":{"line":"The cell door's locked fast."},"force":true,"key":{"items":["key_sheriffs-office-with-two-cells-and-o_cells"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":7},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"params":{"w":32},"tags":["gen:fixture","role:cellDoor","gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_bars2","a":"pr_cell_bars","x":200,"y":66,"overlap":true,"params":{"w":16},"tags":["gen:fixture","role:bars","gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_bars3","a":"pr_cell_bars","x":248,"y":66,"overlap":true,"params":{"w":16},"tags":["gen:fixture","role:bars","gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_pr_cell_cot4","a":"pr_cell_cot","x":235,"y":14,"tags":["def:cell_cot","gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_hh_slop_pail5","a":"hh_slop_pail","x":213,"y":12,"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_cell_window6","a":"pr_cell_window","x":213,"z":38,"wall":{"u":213,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_seat_stool7","a":"seat_stool","x":201.5,"y":13,"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_light8","a":"lt_betty_lamp","x":232,"z":28,"wall":{"u":232,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"always"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r3_wear9","a":"wear_nail_holes","x":228,"z":11,"wall":{"u":228,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r3"]},
+        {"id":"r5_seat_bench2","a":"seat_bench","x":120,"y":99,"rot":"W","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r5"]},
+        {"id":"r5_plant_fern3","a":"plant_fern","x":107,"y":81,"tags":["gen:cluster","cl:r5_127","gen:sheriffs-office-with-two-cells-and-o","room:r5"]},
+        {"id":"r5_rug4","a":"rug_doormat","x":64,"y":129.5,"layer":"floor-decal","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r5"]},
+        {"id":"r5_light5","a":"lt_chandelier_tin","x":64,"y":144,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r5"]},
+        {"id":"r5_wear6","a":"wear_scuffs","x":90,"y":121,"layer":"floor-decal","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r5"]},
+        {"id":"r1_dk_school5","a":"dk_school","x":193,"y":141,"tags":["def:desk","gen:sheriffs-office-with-two-cells-and-o","room:r1"]},
+        {"id":"r1_deskchair6","a":"ch_captain","x":193,"y":118,"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1"]},
+        {"id":"r1_cx_strongbox7","a":"cx_strongbox","x":247,"y":177,"rot":"W","container":{"id":"c_r1_cx_strongbox7","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"strongbox"}},"filter":null,"lock":{"id":"lock_r1_cx_strongbox7","type":"padlock","combo":null,"difficulty":6,"fail":{"line":"Locked tight."},"force":false,"key":{"items":["key_sheriffs-office-with-two-cells-and-o_ground_c_r1_cx_strongbox7"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":6},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the sheriff's office's strongbox"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1"]},
+        {"id":"r1_wanted_posters8","label":"wanted posters","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Look at the wanted posters","type":"document","doc":"doc_wanted"}]},"layer":"small-object","on":{"id":"r1_dk_school5","dx":0,"dy":-5},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1","doc:doc_wanted"]},
+        {"id":"r1_rug22","a":"rug_hooked","x":192,"y":137.5,"layer":"floor-decal","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1"]},
+        {"id":"r1_light23","a":"lt_chandelier_brass","x":192,"y":143,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1"]},
+        {"id":"r1_wear24","a":"wear_mud_tracks","x":163,"y":163,"layer":"floor-decal","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1"]},
+        {"id":"r1_docp1","label":"WANTED: The Pie Bandit","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read WANTED: The Pie Bandit","type":"document","doc":"doc_sheriffs-office-with-two-cells-and-o_1"}]},"layer":"small-object","on":{"id":"r1_dk_school5","dx":0,"dy":-2},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1","doc:doc_sheriffs-office-with-two-cells-and-o_1"]},
+        {"id":"r1_docp2","label":"Office Hours","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read Office Hours","type":"document","doc":"doc_sheriffs-office-with-two-cells-and-o_2"}]},"layer":"small-object","on":{"id":"r1_dk_school5","dx":0,"dy":-2},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1","doc:doc_sheriffs-office-with-two-cells-and-o_2"]},
+        {"id":"r1_docp3","label":"Lockup Ledger","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read Lockup Ledger","type":"document","doc":"doc_sheriffs-office-with-two-cells-and-o_3"}]},"layer":"small-object","on":{"id":"r1_dk_school5","dx":0,"dy":-2},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1","doc:doc_sheriffs-office-with-two-cells-and-o_3"]},
+        {"id":"r1_docp4","label":"Scrawled on the Wall","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read Scrawled on the Wall","type":"document","doc":"doc_sheriffs-office-with-two-cells-and-o_4"}]},"layer":"small-object","on":{"id":"r1_dk_school5","dx":0,"dy":-2},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1","doc:doc_sheriffs-office-with-two-cells-and-o_4"]},
+        {"id":"r1_docp5","label":"Town Notice Board","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read Town Notice Board","type":"document","doc":"doc_sheriffs-office-with-two-cells-and-o_5"}]},"layer":"small-object","on":{"id":"r1_dk_school5","dx":0,"dy":-2},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1","doc:doc_sheriffs-office-with-two-cells-and-o_5"]},
+        {"id":"r1_docp6","label":"Armoury","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read Armoury","type":"document","doc":"doc_sheriffs-office-with-two-cells-and-o_6"}]},"layer":"small-object","on":{"id":"r1_dk_school5","dx":0,"dy":-2},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r1","doc:doc_sheriffs-office-with-two-cells-and-o_6"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/APoCAQD/AgEA/wD/AP8A/wD/AP8A3QEBAP8BAQD/AP8A4gIBAP4CAQABAgEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wCpAgEA/gIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/APMBAQD/AAEBAQABAQEA/wABAQEA/gEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ApgEBAP8A/wACAQEA/wD/AP8A7QEBAP8AAQEBAP8A/wD/AP8A/wD/AP8A/wD/AHIBAQD/AP8A/wD/AC8BAQD/AP8A/wD/AP8A/wA5AQEA/gEBAP8AAQECAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A0w=="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"guard_r2","label":"Keep an eye on cell 1","x":166,"y":104,"face":"N","tags":["gen","reserve:guard","cell:r2"]},
+        {"id":"cell_r2","label":"In cell 1","x":156,"y":38,"tags":["gen","reserve:prisoner","cell:r2"]},
+        {"id":"guard_r3","label":"Keep an eye on cell 2","x":224,"y":104,"face":"N","tags":["gen","reserve:guard","cell:r3"]},
+        {"id":"cell_r3","label":"In cell 2","x":224,"y":38,"tags":["gen","reserve:prisoner","cell:r3"]},
+        {"id":"seat_r1_deskchair6","label":"Sit at the desk","kind":"seat","x":193,"y":118,"attach":{"obj":"r1_deskchair6","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"start_door","label":"Just inside the front door","x":74,"y":156,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_prisoner_1_home","label":"Fenwick Doolin's bed","kind":"cast","x":139,"y":24,"attach":{"obj":"r2_pr_cell_cot4"},"tags":["home","gen","gen:cast","bed:r2_pr_cell_cot4"],"who":["ch_sheriffs_office_with_two_cells_and_o_prisoner_1"]},
+        {"id":"cast_prisoner_1_start","label":"Fenwick Doolin, in cell 1","kind":"cast","x":156,"y":38,"tags":["start","gen","gen:cast","cell:r2"],"who":["ch_sheriffs_office_with_two_cells_and_o_prisoner_1"]}
+      ]
+    },
+    {
+      "id": "upper",
+      "name": "Upstairs",
+      "kind": "upper",
+      "level": 1,
+      "gameIndex": 1,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.18},"pal":{"wood":"#ddad75"}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":72,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":72,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wv1","a":[72,0],"b":[72,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","label":"the door to quarters","w":32,"u":76,"wall":"wv1","asset":"dr_panel","rooms":["r6","hall_upper"],"swing":"out"},
+        {"id":"win1","type":"window","w":40,"h":30,"u":98,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":190,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":98,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win4","type":"window","w":40,"h":30,"u":190,"z0":22,"wall":"wFront","asset":"win_living","view":"front"}
+      ],
+      "rooms": [
+        {"id":"r6","label":"quarters","kind":"quarters","area":{"rects":[[72,0,256,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true},
+        {"id":"hall_upper","label":"the landing","kind":"hall","area":{"rects":[[0,0,72,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r6_bd_rope1","a":"bd_rope","x":91,"y":46,"tags":["def:bed_simple","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_bd_rope2","a":"bd_rope","x":235,"y":46,"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_ba_washstand_m3","a":"ba_washstand_marble","x":130,"y":16,"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_cx_small_chest4","a":"cx_small_chest","x":235,"y":57,"container":{"id":"c_r6_cx_small_chest4","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_armoire5","a":"armoire","x":243,"y":102,"rot":"W","container":{"id":"c_r6_armoire5","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the armoire"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r6_14","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_dresser_bureau6","a":"dresser_bureau","x":244,"y":142,"rot":"W","container":{"id":"c_r6_dresser_bureau6","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the dresser"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r6_14","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_cx_blanket7","a":"cx_blanket","x":244,"y":180,"rot":"W","container":{"id":"c_r6_cx_blanket7","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r6_14","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_chair_armchair8","a":"chair_armchair","x":174,"y":20,"tags":["gen:cluster","cl:r6_18","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_table_side_rou9","a":"table_side_round","x":193,"y":16,"tags":["gen:cluster","cl:r6_18","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_lt_candlestick10","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r6_table_side_rou9","dx":-0.5,"dy":-4},"tags":["cl:r6_18","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_plant_fern11","a":"plant_fern","x":209,"y":16,"tags":["gen:cluster","cl:r6_18","gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_lt_lamp_banque12","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r6_armoire5","dx":0,"dy":-7},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_light13","a":"lt_lamp_hall","x":164,"y":105,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_light14","a":"lt_sconce_oil","x":158,"z":28,"wall":{"u":158,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_light15","a":"lt_kitchen_wall","x":178,"z":28,"wall":{"u":178,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_st_book16","a":"st_book","x":null,"layer":"small-object","on":{"id":"r6_dresser_bureau6","dx":-1,"dy":-11},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_tw_mug17","a":"tw_mug","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r6_cx_blanket7","dx":1,"dy":-18},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_rug18","a":"rug_hooked","x":164,"y":105,"layer":"floor-decal","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_decor19","a":"wd_calendar","x":87,"z":38,"wall":{"u":87,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"r6_wear20","a":"wear_water_rings","x":96,"y":30,"layer":"floor-decal","tags":["gen:sheriffs-office-with-two-cells-and-o","room:r6"]},
+        {"id":"hall_upper_cx_blanket1","a":"cx_blanket","x":12,"y":174,"rot":"E","container":{"id":"c_hall_upper_cx_blanket1","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the landing's blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"hall_upper_plant_fern2","a":"plant_fern","x":61,"y":180,"rot":"W","tags":["gen:cluster","cl:hall_upper_1","gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"hall_upper_cx_blanket3","a":"cx_blanket","x":60,"y":154,"rot":"W","container":{"id":"c_hall_upper_cx_blanket3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the landing's blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:hall_upper_3","gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"hall_upper_lt_candle_hurr4","a":"lt_candle_hurricane","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"hall_upper_cx_blanket1","dx":1,"dy":-13},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"hall_upper_light5","a":"lt_betty_lamp","x":32,"z":28,"wall":{"u":32,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"hall_upper_decor6","a":"picture_landscape_hills","x":35,"z":44,"wall":{"u":35,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"hall_upper_wear7","a":"wear_mud_tracks","x":59,"y":102,"layer":"floor-decal","tags":["gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"hall_upper_wear8","a":"wear_scuffs_wall","x":52,"z":9,"wall":{"u":52,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:sheriffs-office-with-two-cells-and-o","room:hall_upper"]},
+        {"id":"fx_motes_upper","a":"editor:effect","x":118,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:sheriffs-office-with-two-cells-and-o"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/gIBAP8AAgIBAP8A/wBNAQEA/wEBAP8A/wABAQEA/wD/AAsBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A7AEBAP8A/wD/AP8AIQEBAP8BAQDwAQIA/wECAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wBQAQEA/wEBAP8AAQEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ABAEBAP8AAQECAP0BAQD/AAEBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wAVAgEA/wD/AP8A/wD/AP8A/wD/AP8A/wDPAgEA/gIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AA4="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"bed_r6_bd_rope1","label":"Beside the bed","x":115,"y":38,"face":"N","tags":["gen","reserve:bed","bed:r6_bd_rope1"]},
+        {"id":"bed_r6_bd_rope2","label":"Beside the bed","x":211,"y":38,"face":"N","tags":["gen","reserve:bed","bed:r6_bd_rope2"]},
+        {"id":"seat_r6_chair_armchair8","label":"Sit down","kind":"seat","x":174,"y":20,"attach":{"obj":"r6_chair_armchair8","side":"seat"},"seat":true,"tags":["gen"]}
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "stairsUp",
+      "from": "ground",
+      "to": "upper",
+      "foot": {
+        "x": 16,
+        "y": 139.5
+      },
+      "rise": 6.4,
+      "steps": 11,
+      "tread": 6.5,
+      "width": 20
+    }
+  ],
+  "palettes": {},
+  "assets": [],
+  "keys": [
+    {
+      "id": "key_sheriffs-office-with-two-cells-and-o_cells",
+      "name": "The cell keys (on an iron ring)",
+      "lock": "lock_r2_cellDoor1",
+      "locks": ["lock_r2_cellDoor1","lock_r3_cellDoor1"],
+      "look": {
+        "bit": [1,3,2],
+        "bow": "clover",
+        "len": 11,
+        "metal": "blackIron"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r6_dresser_bureau6"
+      }
+    },
+    {
+      "id": "key_sheriffs-office-with-two-cells-and-o_ground_d2",
+      "name": "The key to armoury",
+      "intentional": "carried by Fenwick Doolin (the prisoner)",
+      "lock": "lock_d2",
+      "look": {
+        "bit": [3,2,1,2],
+        "bow": "oval",
+        "len": 14,
+        "metal": "brass"
+      },
+      "start": {
+        "kind": "carried",
+        "role": "prisoner",
+        "who": "ch_sheriffs_office_with_two_cells_and_o_prisoner_1"
+      }
+    },
+    {
+      "id": "key_sheriffs-office-with-two-cells-and-o_ground_c_r4_cx_small_chest1",
+      "name": "The key to the small chest",
+      "lock": "lock_r4_cx_small_chest1",
+      "look": {
+        "bit": [3,3,3],
+        "bow": "heart",
+        "len": 15,
+        "metal": "iron"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r6_dresser_bureau6"
+      }
+    },
+    {
+      "id": "key_sheriffs-office-with-two-cells-and-o_ground_c_r1_cx_strongbox7",
+      "name": "The key to the strongbox",
+      "lock": "lock_r1_cx_strongbox7",
+      "look": {
+        "bit": [2,1,3],
+        "bow": "square",
+        "len": 14,
+        "metal": "brass"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r6_dresser_bureau6"
+      }
+    }
+  ],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 1,
+      "kind": null,
+      "type": "sheriff",
+      "size": "medium",
+      "cast": [
+        {"name":"Fenwick Doolin","from":"new","role":"prisoner","bed":{"floor":"ground","obj":"r2_pr_cell_cot4","room":"r2"},"carries":["key_sheriffs-office-with-two-cells-and-o_ground_d2"],"cell":"r2","character":"ch_sheriffs_office_with_two_cells_and_o_prisoner_1","day":[{"from":"07:00","to":"09:00","act":"eat","confine":"r2","doing":"a slow breakfast","where":"cell_r2","with":""},{"from":"09:00","to":"12:00","act":"pace","confine":"r2","doing":"pacing the cell","where":"cell_r2","with":""},{"from":"12:00","to":"13:00","act":"eat","confine":"r2","doing":"dinner on a tin plate","where":"cell_r2","with":""},{"from":"13:00","to":"16:00","act":"talk","confine":"r2","doing":"talking through the bars","where":"cell_r2","with":""},{"from":"16:00","to":"21:00","act":"sit","confine":"r2","doing":"sitting on the cot, humming","where":"cell_r2","with":""},{"from":"21:00","to":"07:00","act":"sleep","confine":"r2","doing":"asleep","where":"cell_r2","with":""}],"guard":null,"home":"here","n":1,"reason":"He took a cooling rhubarb pie from Widow Harrow's windowsill, meaning to pay once he woke up.","seat":null,"standIn":false,"who":"role:prisoner#1","work":{"floor":"ground","spot":"cell_r2"}}
+      ],
+      "castMade": 1,
+      "doc": "bg_sheriffs_office_with_two_cells_and_o",
+      "index": "1wdynh5",
+      "seed": 583234082,
+      "tries": {
+        "layout": 8,
+        "strategy": "bands"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_sheriffs_office_with_two_cells_and_o. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:sheriffs-office-with-two-cells-and-o","sheriff"]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "charm",
+  "name": "Lucky charm",
+  "notes": "A good-luck charm for the satchel: a rabbit's foot, a four-leaf clover pressed in glass, or a little horseshoe. It works from the satchel too.",
+  "slot": "trinket",
+  "layer": "waist",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": "fur",
+  "materials": ["fur","silver"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "views": ["front"],
+      "do": [
+        {
+          "set": ["tx0 + lean + tW - 2","hipY","pc(rg.trim,0,0,1)"]
+        },
+        {
+          "set": ["tx0 + lean + tW - 2","hipY + 1","pc(rg.main,0,0,1)"]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "clover": {
+      "label": "four-leaf clover",
+      "regions": {
+        "main": {
+          "ramp": ["#c8ffd8","#40c070","#24884a","#14562e"],
+          "alt": ["#a4d1b1","#349d5c","#1e703d","#104726"],
+          "tex": null
+        }
+      }
+    },
+    "horseshoe": {
+      "label": "horseshoe",
+      "regions": {
+        "main": {
+          "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+          "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+          "tex": "met_iron"
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [3.4,0.1,2.6],
+      "r": [0.65,1,0.5],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [3.6,1.1,2.7],
+      "b": [3.4,0.6,2.6],
+      "r": [0.2,0.2],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Charm",
+      "ramp": ["#fffaf0","#f4ead2","#cdbd9c","#8e7e66"],
+      "alt": ["#d1cdc5","#c8c0ac","#a89b80","#746754"],
+      "tex": null,
+      "materials": {
+        "silver": {
+          "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+          "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+          "tex": "met_hammered"
+        }
+      }
+    },
+    "trim": {
+      "label": "Cord",
+      "ramp": ["#e07060","#c04838","#8a3030","#5a2028"],
+      "alt": ["#b85c4f","#9d3b2e","#712727","#4a1a21"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "fur": {
+      "band": "B0",
+      "rarity": "common",
+      "value": 5,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 0,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "silver": {
+      "band": "B1",
+      "rarity": "rare",
+      "value": 22,
+      "stats": {
+        "armor": 0,
+        "luck": 2,
+        "magic": 0,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 5,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

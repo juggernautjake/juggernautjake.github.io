@@ -1,0 +1,344 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_c30_sheriff",
+  "name": "A sheriff's office with a jail, a sheriff, a deputy or two and someone in a cell for pie theft",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "Deputy Nell is new; relationships with Seth and Sheriff Ashby are set from her side.",
+      "people": [
+        {"name":"Seth Tull","slot":"prisoner_1","age":"adult","catchphrase":"Honest!","dislikes":["mud on the floor"],"from":"new","gifts":["a slice of pie"],"hook":"Pip could help Seth make amends (C14: a little quest)","likes":["pie","a warm blanket"],"lines":[{"cat":"greeting","mood":"warm","text":"Psst! Pip! Morning!","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Oh, a visitor! Come to break me out? Kidding!","topic":"","when":"any"},{"cat":"greeting","mood":"warm","text":"Evening, Pip. The cot's lumpy tonight.","topic":"","when":"evening"},{"cat":"greeting","mood":"warm","text":"Afternoon. Don't mind me, I'm just… here.","topic":"","when":"afternoon"},{"cat":"smalltalk","mood":"warm","text":"I only sang too loudly after midnight, three nights running. Honest!","topic":"why","when":""},{"cat":"smalltalk","mood":"warm","text":"The sheriff's not so bad. Makes a fine cup of cocoa.","topic":"the sheriff","when":""},{"cat":"smalltalk","mood":"warm","text":"I've counted the bricks. Two hundred and twelve.","topic":"the cell","when":""},{"cat":"smalltalk","mood":"warm","text":"When I get out, I'm going to be good. Mostly.","topic":"the future","when":""},{"cat":"smalltalk","mood":"warm","text":"Is that a pie I smell? No? Just checking.","topic":"pie","when":""},{"cat":"smalltalk","mood":"warm","text":"The spiders in here are my friends now. That one's Gerald.","topic":"the cell","when":""},{"cat":"bark","mood":"neutral","text":"Hmm-hmm-hmm…","topic":"","when":""},{"cat":"bark","mood":"tired","text":"Two hundred and twelve…","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Is it supper yet?","topic":"","when":""},{"cat":"bark","mood":"sly","text":"Psst!","topic":"","when":""},{"cat":"weather","mood":"warm","text":"Rain on the roof. Cosy, almost.","topic":"","when":"rain"},{"cat":"weather","mood":"sad","text":"Sun's out and I'm in. Typical.","topic":"","when":"sun"},{"cat":"reaction","mood":"surprised","text":"Ooh!","topic":"","when":""},{"cat":"reaction","mood":"laughing","text":"Ha! Don't make me laugh, the cot squeaks.","topic":"","when":""},{"cat":"reaction","mood":"sad","text":"Aw, shucks.","topic":"","when":""},{"cat":"farewell","mood":"warm","text":"Come back soon! I'm not going anywhere.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Night, Pip. Leave a candle burning?","topic":"","when":"evening"},{"cat":"gift","mood":"warm","text":"For me? Oh, you're a true friend!","topic":"","when":"love"},{"cat":"gift","mood":"warm","text":"Thank you, Pip!","topic":"","when":"like"},{"cat":"gift","mood":"warm","text":"Oh. Well, it's company.","topic":"","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Hm. I'll give it to Gerald.","topic":"","when":"dislike"},{"cat":"doorOpen","mood":"surprised","text":"Oh! I'd best stay put till the sheriff says so.","topic":"","when":""}],"look":"a cheeky prisoner","nickname":"","reason":"sang too loudly after midnight, three nights running","relationships":[{"kind":"neighbour","slot":"sheriff_1","level":1,"note":"he keeps coming back"}],"speech":"quick and cheeky, never mean","summary":"Cheeky prisoner at The County Jailhouse.","topics":["prisoner","The County Jailhouse"],"traits":["cheeky","sheepish","chatty"],"type":"masculine"},
+        {"name":"Sheriff Ashby","slot":"sheriff_1","age":"adult","catchphrase":"All's well.","dislikes":["mud on the floor"],"from":"new","gifts":["a shiny pebble"],"hook":"","likes":["strong coffee","a quiet night"],"lines":[{"cat":"greeting","mood":"warm","text":"Morning, deputy-in-training.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, Pip. All quiet on the prairie.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Evening. Shouldn't you be heading home?","topic":"","when":"evening"},{"cat":"greeting","mood":"warm","text":"Howdy. You're the Pip lad, aren't you?","topic":"","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Law's mostly paperwork and lost goats.","topic":"the law","when":""},{"cat":"smalltalk","mood":"warm","text":"The wanted posters? Mostly pie thieves. It's a pie sort of town.","topic":"wanted posters","when":""},{"cat":"smalltalk","mood":"warm","text":"Rufus is the best help a body could ask for.","topic":"Rufus","when":""},{"cat":"smalltalk","mood":"warm","text":"Keep your eyes open and your boots laced.","topic":"advice","when":""},{"cat":"smalltalk","mood":"warm","text":"The County Jailhouse's been keeping the peace since before your mother was born.","topic":"the office","when":""},{"cat":"smalltalk","mood":"warm","text":"A good lawman knows everybody's name, and their dog's.","topic":"the town","when":""},{"cat":"bark","mood":"neutral","text":"All's well!","topic":"","when":""},{"cat":"bark","mood":"thoughtful","text":"Hm. Quiet. Too quiet.","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Keys, keys… there they are.","topic":"","when":""},{"cat":"bark","mood":"neutral","text":"Nobody's going anywhere tonight.","topic":"","when":""},{"cat":"weather","mood":"warm","text":"Rain keeps the troublemakers indoors. Suits me.","topic":"","when":"rain"},{"cat":"weather","mood":"warm","text":"Fine weather for a ride.","topic":"","when":"sun"},{"cat":"reaction","mood":"surprised","text":"Well, I'll be!","topic":"","when":""},{"cat":"reaction","mood":"laughing","text":"Ha! You'd make a fine deputy.","topic":"","when":""},{"cat":"reaction","mood":"cross","text":"Now that's not right at all.","topic":"","when":""},{"cat":"farewell","mood":"warm","text":"Stay out of trouble, now.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Home before dark, Pip.","topic":"","when":"evening"},{"cat":"gift","mood":"warm","text":"Well, that's mighty thoughtful of you!","topic":"","when":"love"},{"cat":"gift","mood":"warm","text":"Thank you kindly, Pip.","topic":"","when":"like"},{"cat":"gift","mood":"warm","text":"Huh. I'll put it in evidence. Kidding!","topic":"","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"That's… not regulation. But thank you.","topic":"","when":"dislike"},{"cat":"family","mood":"warm","text":"Your GrandPip once caught a runaway hog bare-handed. True story.","topic":"grandpip","when":""},{"cat":"family","mood":"warm","text":"Tell your mother the fence by the creek's mended.","topic":"mom","when":""},{"cat":"keyGive","mood":"warm","text":"Here, hold onto these for me. Don't lose them, now!","topic":"","when":""},{"cat":"keyGive","mood":"warm","text":"You'll be careful with these? Good lad.","topic":"","when":""},{"cat":"keyTake","mood":"happy","text":"Thank you, Pip. Right back on my belt.","topic":"","when":""},{"cat":"keyNo","mood":"neutral","text":"The keys stay with me, Pip. That's the job.","topic":"","when":""}],"look":"a steady sheriff","nickname":"","reason":"","relationships":[{"kind":"friend","slot":"deputy_1","level":2,"note":"they work together"}],"speech":"plain, slow and kindly","summary":"Patient sheriff at The County Jailhouse.","topics":["sheriff","The County Jailhouse"],"traits":["steady","patient","watchful"],"type":"masculine"},
+        {"name":"Nell Pickering","slot":"deputy_1","age":"adult","catchphrase":"Right then, all in order!","dislikes":["muddy boots on the lobby floor","squeaky hinges"],"from":"new","gifts":["peppermint sticks","a polished tin star"],"hook":"","likes":["apple pie","peppermint sticks","shiny buttons","riddles"],"lines":[{"cat":"greeting","mood":"happy","text":"Good morning, Pip! Mind the mat, I just swept it.","topic":"lobby","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon, Pip. Come to see how the jailhouse runs?","topic":"jailhouse","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Evening, Pip. Lamps are lit and the kettle's on.","topic":"lamps","when":"evening"},{"cat":"greeting","mood":"happy","text":"Well, hello there! Right then, what can I do for you?","topic":"greeting","when":"any"},{"cat":"smalltalk","mood":"happy","text":"I trim every lamp myself. A bright jailhouse is a cheerful jailhouse.","topic":"lamps","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Sheriff Ashby never hurries. Says haste spills the cider.","topic":"Sheriff Ashby","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Seth asked me a riddle about a clock. I'm still thinking on it.","topic":"Seth","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Seth Tull is cheeky, but he sweeps his cell without being asked.","topic":"Seth","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"The armoury's only full of lanterns, ropes and spare blankets. Cosy, really.","topic":"armoury","when":"any"},{"cat":"smalltalk","mood":"tired","text":"Upstairs quarters creak at night, but I've grown fond of it.","topic":"quarters","when":"any"},{"cat":"smalltalk","mood":"happy","text":"The best part of the job is returning lost hats to their owners.","topic":"work","when":"any"},{"cat":"smalltalk","mood":"sly","text":"The Sheriff's desk has a drawer of peppermints. Don't tell him I know.","topic":"sheriff's office","when":"any"},{"cat":"weather","mood":"happy","text":"Rain on the roof! The cell sounds like a drum today.","topic":"weather","when":"rain"},{"cat":"weather","mood":"happy","text":"Lovely sun. I'll prop the door open and air the lobby.","topic":"weather","when":"sun"},{"cat":"bark","mood":"happy","text":"Right then, all in order!","topic":"work","when":"any"},{"cat":"bark","mood":"neutral","text":"Mind the step, please!","topic":"lobby","when":"any"},{"cat":"bark","mood":"thoughtful","text":"Now where's that ring of rags?","topic":"work","when":"any"},{"cat":"bark","mood":"neutral","text":"Lamps first, then tea.","topic":"lamps","when":"any"},{"cat":"reaction","mood":"happy","text":"Oh, how lovely!","topic":"good news","when":"any"},{"cat":"reaction","mood":"surprised","text":"Goodness! I nearly dropped the lantern!","topic":"surprise","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha! That's a good one, Pip!","topic":"joke","when":"any"},{"cat":"farewell","mood":"warm","text":"See you soon, Pip. Keep to the path!","topic":"goodbye","when":"any"},{"cat":"farewell","mood":"warm","text":"Goodnight, Pip. I'll leave a lamp burning.","topic":"goodbye","when":"evening"},{"cat":"gift","mood":"excited","text":"Peppermint? You're a treasure, Pip!","topic":"gift","when":"love"},{"cat":"gift","mood":"happy","text":"Oh, that's thoughtful. Thank you kindly.","topic":"gift","when":"like"},{"cat":"gift","mood":"neutral","text":"Well, thank you. I'm sure I'll find a use for it.","topic":"gift","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Hmm, not quite my taste, but it's kind of you.","topic":"gift","when":"dislike"},{"cat":"family","mood":"warm","text":"Your Mom's pies are famous in town. Give her my regards!","topic":"mom","when":"any"},{"cat":"family","mood":"laughing","text":"Biscuit sat on the jailhouse step once. Best guard we ever had.","topic":"biscuit","when":"any"}],"look":"lean, freckled, tin star, braided hair under a felt hat","nickname":"Deputy Nell","reason":"","relationships":[{"kind":"rival","slot":"prisoner_1","level":1,"note":"he teases her, she out-riddles him"},{"kind":"mentor","slot":"sheriff_1","level":4,"note":"she learns patience from him"}],"speech":"Quick and friendly, with a little hum between sentences and a habit of saying 'right then'.","summary":"A brisk, cheerful deputy who keeps the jailhouse tidy and the lamps trimmed, and secretly loves a good riddle.","topics":["the lamp rounds","Seth's riddles","Sheriff Ashby's patience","keeping the lobby tidy"],"traits":["brisk","kind","tidy","curious"],"type":"feminine"}
+      ]
+    },
+    "at": "2026-10-07T13:35:04.053Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_c30_sheriff_prisoner_1","name":"Seth Tull","slot":"prisoner_1","from":"new","role":"prisoner","standIn":false},
+      {"id":"ch_c30_sheriff_sheriff_1","name":"Sheriff Ashby","slot":"sheriff_1","from":"new","role":"sheriff","standIn":false},
+      {"id":"ch_c30_sheriff_deputy_1","name":"Nell Pickering","slot":"deputy_1","from":"new","role":"deputy","standIn":false}
+    ],
+    "reroll": {
+      "deputy_1": 3
+    },
+    "seed": 7,
+    "usd": 0.094469
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T13:28:18.097Z",
+    "conflicts": [],
+    "index": "wrudwd",
+    "seed": 7,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "c30_sheriff",
+  "cost": {
+    "usd": 0.094469
+  },
+  "created": "2026-10-07T13:28:17.854Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"5 rooms on 2 floors (ground, upper)","why":"the game's three floor slots"},{"verdict":"strong","what":"a medium footprint, up to 320 × 208 px","why":"the rooms need about 22% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r1","r3","r4","r5"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r1","r3","r4","r5"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"},{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone","rooms":["r2"],"standIn":null,"verdict":"strong","what":"floor: flagstone","why":"matches “Flagstone (random)”"},{"id":"wl_brick_buff","label":"Buff brick","key":"wall:brick","rooms":["r2"],"standIn":null,"verdict":"strong","what":"wall: brick","why":"matches “Buff brick”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","must":false,"room":"the sheriff's office","verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"the sheriff's office","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"key_ring","label":"Key ring","must":false,"room":"the sheriff's office","verdict":"strong","what":"a ring of keys","why":"matches “Key ring”"},{"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","must":false,"room":"the sheriff's office","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},{"id":"st_box","label":"Box stove","must":false,"room":"the sheriff's office","verdict":"strong","what":"a stove","why":"matches “Box stove”"},{"id":"cx_strongbox","label":"Strongbox (iron, padlocked)","must":false,"room":"the sheriff's office","verdict":"strong","what":"a strongbox","why":"matches “Strongbox (iron, padlocked)”"},{"id":"pr_cell_bars","label":"Iron-bar cell wall","must":false,"room":"cell","verdict":"strong","what":"cell bars","why":"matches “Iron-bar cell wall”"},{"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","must":false,"room":"cell","verdict":"strong","what":"a cell door","why":"matches “Cell door (iron bars, heavy box lock)”"},{"id":"pr_cell_cot","label":"Cell cot (a plank bunk on chains)","must":false,"room":"cell","verdict":"strong","what":"a cell cot","why":"matches “Cell cot (a plank bunk on chains)”"},{"id":"hh_slop_pail","label":"Slop pail (enamel, lidded)","must":false,"room":"cell","verdict":"strong","what":"a slop bucket","why":"matches “Slop pail (enamel, lidded)”"},{"id":"seat_stool","label":"Kitchen stool (pine)","must":false,"room":"cell","verdict":"strong","what":"a cell stool","why":"matches “Kitchen stool (pine)”"},{"id":"pr_cell_window","label":"Little barred window (cell)","must":false,"room":"cell","verdict":"strong","what":"a barred window","why":"matches “Little barred window (cell)”"},{"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","must":false,"room":"armoury","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"armoury","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"pipeRack","label":"Pipe Rack","must":false,"room":"armoury","verdict":"stand-in","what":"a shield rack","why":"matches “Pipe Rack” (Claude: a fair stand-in: Pipe Rack will do for shield rack)"},{"id":"seat_bench","label":"Bench (pine, backless)","must":false,"room":"lobby","verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},{"id":"wd_calendar","label":"Calendar (feed store)","must":false,"room":"lobby","verdict":"stand-in","what":"a notice board","why":"“Calendar (feed store)” stands in for it (Claude: a fair stand-in: Calendar (feed store) will do for notice board)"},{"id":"wd_clock_cuckoo","label":"Cuckoo clock","must":false,"room":"lobby","verdict":"strong","what":"a clock","why":"matches “Cuckoo clock”"},{"id":"bd_rope","label":"Rope bed","must":false,"room":"quarters","verdict":"strong","what":"a plain bed","why":"matches “Rope bed”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"quarters","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"quarters","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"quarters","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"}],"pips":4,"rooms":[{"id":"r1","label":"the sheriff's office","kind":"sheriff_office","floor":"ground","n":6,"pips":4,"share":0.9555555555555555,"strong":5},{"id":"r2","label":"cell","kind":"cell","floor":"ground","n":6,"pips":4,"share":1,"strong":6},{"id":"r3","label":"armoury","kind":"armoury","floor":"ground","n":3,"pips":3,"share":0.76,"strong":1},{"id":"r4","label":"lobby","kind":"lobby","floor":"ground","n":3,"pips":3,"share":0.8400000000000001,"strong":2},{"id":"r5","label":"quarters","kind":"quarters","floor":"upper","n":4,"pips":4,"share":1,"strong":4}],"share":0.929,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the bright feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"the sheriff's office","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","room":"armoury","verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"lobby","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"quarters","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: cells on bar locks, the armoury on a lever lock","why":"Village.Locks has every kind it needs (bar, lever)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for the sheriff's office","why":"assets/loot/strongbox.json"},{"verdict":"strong","what":"a loot table for quarters","why":"assets/loot/drawer_odds.json"},{"id":"doc:doc_wanted","label":"WANTED poster","mech":false,"need":"wanted_posters","room":"the sheriff's office","verdict":"strong","what":"wanted posters","why":"matches “WANTED poster”"},{"code":false,"verdict":"strong","what":"cell doors with bar locks and the sheriff's key ring","why":"the lock panel's own setup"},{"code":false,"verdict":"strong","what":"wanted posters","why":"Claude writes it during the build"},{"code":false,"verdict":"strong","what":"trying the cell door","why":"an interaction recipe (data)"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"farmhand","kind":"outfit","role":"prisoner","verdict":"strong","what":"prisoner: an outfit","why":"the farmhand outfit"},{"kind":"act","act":"sit in the cell","role":"prisoner","verdict":"strong","what":"prisoner: sit in the cell","why":"an act the rig or the action library has"},{"kind":"act","act":"pace the cell","role":"prisoner","verdict":"strong","what":"prisoner: pace the cell","why":"an act the rig or the action library has"},{"kind":"act","act":"talk through the bars","role":"prisoner","verdict":"strong","what":"prisoner: talk through the bars","why":"an act the rig or the action library has"},{"label":"townGuard","kind":"outfit","role":"sheriff","verdict":"strong","what":"sheriff: an outfit","why":"the townGuard outfit"},{"label":"Morning star","kind":"gear","gearWhat":"a sheriff's star","role":"sheriff","standIn":"brooch","verdict":"strong","what":"sheriff: a sheriff's star","why":"gear: Morning star"},{"kind":"act","act":"lean back at the desk","role":"sheriff","verdict":"strong","what":"sheriff: lean back at the desk","why":"an act the rig or the action library has"},{"kind":"act","act":"check the cells","role":"sheriff","verdict":"strong","what":"sheriff: check the cells","why":"an act the rig or the action library has"},{"label":"townGuard","kind":"outfit","role":"deputy","verdict":"strong","what":"deputy: an outfit","why":"the townGuard outfit"},{"label":"brooch","kind":"gear","gearWhat":"a deputy's badge","role":"deputy","standIn":"brooch","verdict":"stand-in","what":"deputy: a deputy's badge","why":"the brooch stands in"},{"kind":"act","act":"stand guard","role":"deputy","verdict":"strong","what":"deputy: stand guard","why":"an act the rig or the action library has"},{"kind":"act","act":"sweep the office","role":"deputy","verdict":"stand-in","what":"deputy: sweep the office","why":"no such move yet; an idle or a nearby act stands in"}],"pips":4,"share":0.933,"word":"Confident"}
+    ],
+    "hash": "1mrnnsj",
+    "index": "wrudwd",
+    "matches": [
+      {"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","asked":null,"key":"r1:desk","must":false,"n":1,"need":"desk","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r1:chair","must":false,"n":3,"need":"chair","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"doc:doc_wanted","label":"WANTED poster","asked":null,"key":"r1:wanted_posters","must":false,"n":3,"need":"wanted_posters","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"wanted posters","why":"matches “WANTED poster”"},
+      {"id":"key_ring","label":"Key ring","asked":null,"key":"r1:key_ring","must":false,"n":1,"need":"key_ring","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a ring of keys","why":"matches “Key ring”"},
+      {"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","asked":null,"key":"r1:weapon_rack","must":false,"n":1,"need":"weapon_rack","opt":true,"room":"r1","score":0.72,"standIn":"wd_gun_rack","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},
+      {"id":"st_box","label":"Box stove","asked":null,"key":"r1:stove","must":false,"n":1,"need":"stove","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a stove","why":"matches “Box stove”"},
+      {"id":"cx_strongbox","label":"Strongbox (iron, padlocked)","asked":null,"key":"r1:strongbox","must":false,"n":1,"need":"strongbox","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a strongbox","why":"matches “Strongbox (iron, padlocked)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r1:lamp","must":false,"n":2,"need":"lamp","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"pr_cell_bars","label":"Iron-bar cell wall","asked":null,"key":"r2:cell_bars","must":false,"n":1,"need":"cell_bars","opt":false,"room":"r2","score":0.97,"standIn":null,"verdict":"strong","what":"cell bars","why":"matches “Iron-bar cell wall”"},
+      {"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","asked":null,"key":"r2:cell_door","must":false,"n":1,"need":"cell_door","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a cell door","why":"matches “Cell door (iron bars, heavy box lock)”"},
+      {"id":"pr_cell_cot","label":"Cell cot (a plank bunk on chains)","asked":null,"key":"r2:cell_cot","must":false,"n":1,"need":"cell_cot","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a cell cot","why":"matches “Cell cot (a plank bunk on chains)”"},
+      {"id":"hh_slop_pail","label":"Slop pail (enamel, lidded)","asked":null,"key":"r2:cell_bucket","must":false,"n":1,"need":"cell_bucket","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a slop bucket","why":"matches “Slop pail (enamel, lidded)”"},
+      {"id":"seat_stool","label":"Kitchen stool (pine)","asked":null,"key":"r2:cell_stool","must":false,"n":1,"need":"cell_stool","opt":true,"room":"r2","score":0.97,"standIn":null,"verdict":"strong","what":"a cell stool","why":"matches “Kitchen stool (pine)”"},
+      {"id":"pr_cell_window","label":"Little barred window (cell)","asked":null,"key":"r2:cell_window","must":false,"n":1,"need":"cell_window","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a barred window","why":"matches “Little barred window (cell)”"},
+      {"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","asked":null,"key":"r3:weapon_rack","must":false,"n":2,"need":"weapon_rack","opt":false,"room":"r3","score":0.72,"standIn":"wd_gun_rack","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r3:chest","must":false,"n":1,"need":"chest","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"pipeRack","label":"Pipe Rack","asked":null,"key":"r3:shield_rack","must":false,"n":1,"need":"shield_rack","opt":true,"room":"r3","score":0.673,"standIn":"pipeRack","verdict":"stand-in","what":"a shield rack","why":"matches “Pipe Rack” (Claude: a fair stand-in: Pipe Rack will do for shield rack)"},
+      {"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","asked":null,"key":"r3:lantern","must":false,"n":1,"need":"lantern","opt":false,"room":"r3","score":0.9,"standIn":null,"verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},
+      {"id":"seat_bench","label":"Bench (pine, backless)","asked":null,"key":"r4:bench","must":false,"n":2,"need":"bench","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},
+      {"id":"wd_calendar","label":"Calendar (feed store)","asked":null,"key":"r4:notice_board","must":false,"n":1,"need":"notice_board","opt":false,"room":"r4","score":0.72,"standIn":"wd_calendar","verdict":"stand-in","what":"a notice board","why":"“Calendar (feed store)” stands in for it (Claude: a fair stand-in: Calendar (feed store) will do for notice board)"},
+      {"id":"wd_clock_cuckoo","label":"Cuckoo clock","asked":null,"key":"r4:clock","must":false,"n":1,"need":"clock","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a clock","why":"matches “Cuckoo clock”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r4:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bd_rope","label":"Rope bed","asked":null,"key":"r5:bed_simple","must":false,"n":1,"need":"bed_simple","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a plain bed","why":"matches “Rope bed”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r5:chest","must":false,"n":1,"need":"chest","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r5:washstand","must":false,"n":1,"need":"washstand","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r5:chair","must":false,"n":1,"need":"chair","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r5:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"the sheriff's office","kind":"sheriff_office","floor":"ground","n":6,"pips":4,"share":0.9555555555555555,"strong":5},
+      {"id":"r2","label":"cell","kind":"cell","floor":"ground","n":6,"pips":4,"share":1,"strong":6},
+      {"id":"r3","label":"armoury","kind":"armoury","floor":"ground","n":3,"pips":3,"share":0.76,"strong":1},
+      {"id":"r4","label":"lobby","kind":"lobby","floor":"ground","n":3,"pips":3,"share":0.8400000000000001,"strong":2},
+      {"id":"r5","label":"quarters","kind":"quarters","floor":"upper","n":4,"pips":4,"share":1,"strong":4}
+    ]
+  },
+  "generated": [
+    {
+      "id": "doc_c30-sheriff_1",
+      "status": "made",
+      "kind": "doc"
+    },
+    {
+      "id": "ch_c30_sheriff_prisoner_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_c30_sheriff_sheriff_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_c30_sheriff_deputy_1",
+      "status": "made",
+      "kind": "character"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007132817_32e40c",
+      "kind": "build.understand",
+      "at": "2026-10-07T13:28:18.081Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007132818_7f2395",
+      "kind": "build.plan",
+      "at": "2026-10-07T13:28:18.738Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007132819_e917d0",
+      "kind": "build.cast",
+      "at": "2026-10-07T13:28:19.141Z",
+      "est": 0,
+      "model": null,
+      "only": ["prisoner_1","sheriff_1","deputy_1"],
+      "usd": 0
+    },
+    {
+      "id": "j_20261007132821_ab2845",
+      "kind": "build.cast",
+      "at": "2026-10-07T13:28:21.491Z",
+      "est": 0,
+      "model": null,
+      "only": ["deputy_1"],
+      "usd": 0
+    },
+    {
+      "id": "j_20261007132821_827d7b",
+      "kind": "build.cast",
+      "at": "2026-10-07T13:28:22.107Z",
+      "est": 0,
+      "model": null,
+      "only": ["sheriff_1","deputy_1"],
+      "usd": 0
+    },
+    {
+      "id": "j_20261007133328_fb9349",
+      "kind": "build.cast",
+      "at": "2026-10-07T13:34:08.044Z",
+      "est": 0.0210055,
+      "model": "claude-sonnet-5-5",
+      "only": ["deputy_1"],
+      "usd": 0.061082
+    },
+    {
+      "id": "j_20261007133440_1cc3d9",
+      "kind": "build.cast",
+      "at": "2026-10-07T13:35:04.053Z",
+      "est": 0.0300305,
+      "model": "claude-sonnet-5-5",
+      "only": ["deputy_1"],
+      "usd": 0.033387
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The County Jailhouse",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"desk","pick":"table_writing_desk"},{"n":3,"need":"chair","pick":"ch_captain"},{"doc":"doc_wanted","n":3,"need":"wanted_posters","pick":null},{"n":1,"need":"key_ring","pick":"key_ring"},{"n":1,"need":"weapon_rack","pick":"wd_gun_rack"},{"n":1,"need":"stove","pick":"st_box"},{"n":1,"need":"strongbox","pick":"cx_strongbox"},{"n":2,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["st_papers","cx_document_box","st_ledger","sv_tankard","tw_mug","st_ink_quill"]}},
+      {"id":"r2","label":null,"decor":{"rugs":0,"walls":"few"},"items":[{"n":1,"need":"cell_bars","pick":"pr_cell_bars"},{"n":1,"need":"cell_door","pick":"pr_cell_door"},{"n":1,"need":"cell_cot","pick":"pr_cell_cot"},{"n":1,"need":"cell_stool","pick":"seat_stool"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r3","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":2,"need":"weapon_rack","pick":"wd_gun_rack"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"shield_rack","pick":"pipeRack"},{"n":1,"need":"lantern","pick":"lt_lantern_barn"}],"lights":[],"smalls":{"density":"busy","themes":[]}},
+      {"id":"r4","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":2,"need":"bench","pick":"seat_bench"},{"n":1,"need":"notice_board","pick":"wd_calendar"},{"n":1,"need":"clock","pick":"wd_clock_cuckoo"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["st_papers","cx_document_box"]}},
+      {"id":"r5","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed_simple","pick":"bd_rope"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"chair","pick":"ch_captain"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["ps_wash_set","st_book_open","st_book","sv_tankard","tw_mug"]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:weapon_rack",
+      "need": "weapon_rack",
+      "recommended": false,
+      "route": "model",
+      "standIn": "wd_gun_rack",
+      "standInLabel": "Gun rack (empty, powder horn)",
+      "ticked": false,
+      "usedBy": ["the sheriff's office: a weapon rack","armoury: a weapon rack"],
+      "what": "a weapon rack (wall-mounted)",
+      "why": "Gun rack (empty, powder horn) stands in for it now"
+    },
+    {
+      "id": "p2",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:sweep the office",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["deputy"],
+      "what": "the deputy's move: sweep the office",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p3",
+      "kind": "gear",
+      "estimate": {
+        "gen": 0,
+        "seconds": 30,
+        "usd": 0.03
+      },
+      "key": "gear:deputy:a deputy's badge",
+      "recommended": false,
+      "route": "gear",
+      "standIn": "brooch",
+      "ticked": false,
+      "usedBy": ["deputy"],
+      "what": "a deputy's badge",
+      "why": "the brooch stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a sheriff's office with a jail, a sheriff, a deputy or two and someone in a cell for pie theft"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "medium",
+    "cast": [
+      {"details":"","n":1,"role":"prisoner","standIn":false},
+      {"details":"","n":1,"role":"sheriff","standIn":false},
+      {"details":"","n":1,"role":"deputy","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of two floors","text":"of two floors","why":"the sheriff's office's usual floors"},
+      {"confirmed":false,"field":"size","guess":"medium","text":"about the farmhouse's size","why":"nothing said how big, so the sheriff's office's usual size"},
+      {"confirmed":false,"field":"lighting","guess":"bright","text":"bright light","why":"the sheriff's office's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the sheriff's office's usual floors","value":"two floors"},
+      {"field":"size","from":"the sheriff's office's usual size","value":"medium"},
+      {"field":"mood","from":"the sheriff's office preset","value":"proper"},
+      {"field":"condition","from":"the sheriff's office preset","value":"lived-in"},
+      {"field":"lighting","from":"the sheriff's office preset","value":"bright"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": true
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Gun rack (empty, powder horn) will do for weapon rack"},
+      {"key":"d2","ok":true,"why":"Pipe Rack will do for shield rack"},
+      {"key":"d3","ok":true,"why":"Calendar (feed store) will do for notice board"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"the sheriff's office","kind":"sheriff_office","area":[4800,12000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"cell","kind":"cell","area":[1600,3600],"floor":"ground","why":"","zone":"private"},
+      {"id":"r3","label":"armoury","kind":"armoury","area":[2400,6000],"floor":"ground","why":"","zone":"private"},
+      {"id":"r4","label":"lobby","kind":"lobby","area":[3200,9600],"floor":"ground","why":"","zone":"public"},
+      {"id":"r5","label":"quarters","kind":"quarters","area":[3600,8000],"floor":"upper","why":"","zone":"private"}
+    ],
+    "questions": [],
+    "summary": "A sheriff's office of two floors, about the farmhouse's size. A the sheriff's office, a cell, an armoury and a lobby, with a quarters upstairs. Three people: a prisoner, a sheriff and a deputy. Lived-in, bright light, the cells on bar locks.",
+    "type": {
+      "id": "sheriff",
+      "why": "from “sheriff's office”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T13:35:04.053Z",
+  "versions": [
+    {
+      "at": "2026-10-07T13:28:18.947Z",
+      "building": "buildings/c30-sheriff.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 69,
+      "seed": 7,
+      "what": "generate"
+    }
+  ]
+}

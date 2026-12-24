@@ -1,0 +1,248 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "marshmallowSuit",
+  "name": "Marshmallow Suit",
+  "notes": "A puffy suit knitted from marshmallow yarn, toasted at the edges: bonk-proof (he bounces off things), very warm, a little slow.",
+  "slot": "armor",
+  "layer": "armor",
+  "abilities": ["bonkProof"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["tr","trows[j]"],
+                  ["sh","j < tH / 2 ? lean : round(lean / 2)"],
+                  ["mx","(tr.length - 1) / 2"],
+                  ["ow","0"],
+                  ["so","0"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "let": [
+                        ["ch","tr[i]"],
+                        ["X","tx0 + i + sh"],
+                        ["Y","top + j"]
+                      ]
+                    },
+                    {
+                      "if": "(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)",
+                      "then": [
+                        {
+                          "set": [
+                            "X",
+                            "Y",
+                            "(front && abs(i - mx) < ow + 1) || (side && i === tr.length - so - 1) ? pc(rg.trim, X, Y, 1) : pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "tr.length"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "tH - 0"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {
+          "if": "!dress",
+          "then": [
+            {
+              "let": [
+                ["n","2"],
+                ["pw","side ? 8 : tW"]
+              ]
+            },
+            {
+              "for": {
+                "v": "j",
+                "do": [
+                  {
+                    "let": [
+                      ["w","pw + floor(j / 9)"],
+                      ["xl","side ? tx0 + lean - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],
+                      ["yy","hipY + 1 + j"]
+                    ]
+                  },
+                  {
+                    "for": {
+                      "v": "i",
+                      "do": [
+                        {
+                          "if": "!(j === n - 1 && md(i, 2) === 1)",
+                          "then": [
+                            {
+                              "set": [
+                                "xl + i",
+                                "yy",
+                                "j === n - 1 && 1 ? pc(rg.trim, xl + i, yy, 2) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "from": 0,
+                      "lt": true,
+                      "to": "w"
+                    }
+                  }
+                ],
+                "from": 0,
+                "lt": true,
+                "to": "n"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "pink": {
+      "label": "strawberry",
+      "regions": {
+        "main": {
+          "ramp": ["#fff0f4","#ffd0dc","#e8a0b4","#b06a84"],
+          "alt": ["#d1c5c8","#d1abb4","#be8394","#90576c"],
+          "tex": "arm_quilt"
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {
+          "from": 10,
+          "region": "trim",
+          "to": 10.8
+        },
+        {
+          "from": -3.6,
+          "region": "trim",
+          "to": -3
+        }
+      ],
+      "edge": "trim",
+      "from": -3.6,
+      "fromSkirt": 0.2,
+      "neck": false,
+      "open": [0.02,0.02],
+      "pad": 1.36,
+      "region": "main",
+      "to": 10.8
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 1.02,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.15,
+      "from": 0,
+      "pad": 0.94,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.9
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": {
+    "knit": {
+      "marshmallow": 3,
+      "cottonCandy": 1,
+      "pages": 1,
+      "needles": 2
+    }
+  },
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {},
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Marshmallow",
+      "ramp": ["#fffaf0","#f4ead2","#cdbd9c","#8e7e66"],
+      "alt": ["#d1cdc5","#c8c0ac","#a89b80","#746754"],
+      "tex": "arm_quilt"
+    },
+    "trim": {
+      "label": "Toasted edges",
+      "ramp": ["#e8c08a","#c8955a","#9a6a40","#6a4428"],
+      "alt": ["#be9d71","#a47a4a","#7e5734","#573821"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 3,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": -1,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 60,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

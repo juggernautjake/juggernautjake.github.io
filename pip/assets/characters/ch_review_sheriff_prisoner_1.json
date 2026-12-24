@@ -1,0 +1,251 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_sheriff_prisoner_1",
+  "name": "Clem Dobbs",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_sheriff",
+    "role:prisoner"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.07,
+    "build": "slim",
+    "type": "masculine",
+    "skin": "skinBrown",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "oval",
+    "eyes": "tired",
+    "eyeColour": "#7a5a2a",
+    "brows": "stern",
+    "nose": "long",
+    "mouth": "frown",
+    "ears": "pointy",
+    "freckles": 0.5,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": true,
+    "accessories": []
+  },
+  "hair": {
+    "style": "balding",
+    "colour": "#1e1618",
+    "mode": null
+  },
+  "palette": {
+    "top": "slate",
+    "bottom": "slate",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "sheepish",
+        "hungry",
+        "cheerful",
+        "honest"
+      ],
+      "sliders": {
+        "kind": 0.42,
+        "bold": 0.4,
+        "funny": 0.67,
+        "busy": 0.6,
+        "tidy": 0.63,
+        "cheerful": 0.6,
+        "brave": 0.65,
+        "curious": 0.76
+      },
+      "summary": "A baker's cousin with a sweet tooth, locked up for pinching a cooling pie off a windowsill and sorry about it."
+    },
+    "location": "The Sheriff's Office",
+    "home": "The Sheriff's Office",
+    "role": "prisoner",
+    "purpose": "Pip could bake or fetch a rhubarb pie to give back to Widow Dunning, and Clem will help roll the crust.",
+    "interests": [
+      "fishing",
+      "pie"
+    ],
+    "topics": [
+      "the pie",
+      "riddles",
+      "cell 1",
+      "the sheriff's kindness"
+    ],
+    "speech": {
+      "style": "Chatty and apologetic, with a lot of 'honestly' and food comparisons.",
+      "dialect": "light country",
+      "catchphrases": [
+        "It was a very tempting pie."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 1,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Sheriff Hollis Barlow",
+        "kind": "friend",
+        "level": 3,
+        "note": "he's grateful for the extra crusts"
+      },
+      {
+        "who": "Deputy Maud Tilbury",
+        "kind": "neighbour",
+        "level": 1,
+        "note": "she counts the spoons; he understands"
+      },
+      {
+        "who": "Ned Kettleby",
+        "kind": "friend",
+        "level": 3,
+        "note": ""
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "07:00",
+          "to": "09:00",
+          "where": "cell_r2",
+          "doing": "a slow breakfast",
+          "with": "",
+          "act": "eat",
+          "confine": "r2"
+        },
+        {
+          "from": "09:00",
+          "to": "12:00",
+          "where": "cell_r2",
+          "doing": "pacing the cell",
+          "with": "",
+          "act": "pace",
+          "confine": "r2"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "cell_r2",
+          "doing": "dinner on a tin plate",
+          "with": "",
+          "act": "eat",
+          "confine": "r2"
+        },
+        {
+          "from": "13:00",
+          "to": "16:00",
+          "where": "cell_r2",
+          "doing": "talking through the bars",
+          "with": "",
+          "act": "talk",
+          "confine": "r2"
+        },
+        {
+          "from": "16:00",
+          "to": "21:00",
+          "where": "cell_r2",
+          "doing": "sitting on the cot, humming",
+          "with": "",
+          "act": "sit",
+          "confine": "r2"
+        },
+        {
+          "from": "21:00",
+          "to": "07:00",
+          "where": "cell_r2",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep",
+          "confine": "r2"
+        }
+      ]
+    },
+    "likes": [
+      "apple pie",
+      "riddles",
+      "warm blankets",
+      "cinnamon"
+    ],
+    "dislikes": [
+      "cold porridge",
+      "creaky hinges at night"
+    ],
+    "gifts": [
+      "apple pie",
+      "cinnamon sticks"
+    ],
+    "backstory": "In the cells at The Sheriff's Office: Took Widow Dunning's cooling rhubarb pie from her windowsill and ate the lot..",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "Quest hook (C14): Pip could bake or fetch a rhubarb pie to give back to Widow Dunning, and Clem will help roll the crust.",
+    "nickname": "Clem",
+    "pronouns": "he / him",
+    "years": "37",
+    "look": "a prisoner with warm hair",
+    "carries": [],
+    "reason": "Took Widow Dunning's cooling rhubarb pie from her windowsill and ate the lot."
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "onwK4e9ZLuTAKqWW03F9",
+    "name": "Daniel",
+    "labels": {
+      "description": "British and steady",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "strawHat",
+    "neck": "neckerchief",
+    "body": "shirt~flannel",
+    "legs": "overalls",
+    "hands": "workGloves",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "review-sheriff",
+    "slot": "prisoner_1",
+    "role": "prisoner",
+    "from": "new",
+    "made": "claude"
+  }
+}

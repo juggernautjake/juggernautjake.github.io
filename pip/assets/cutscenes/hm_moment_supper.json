@@ -1,0 +1,56 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_supper",
+  "name": "Pip's supper (hand-made)",
+  "about": "Mom calls “Pip! Supper's ready!” from the porch's edge until he comes (at the table if he's indoors); he eats the leg, flexes, Mom claps. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"pip","who":"pip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"the director's third meal beat","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"supper\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":40,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:supper","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "the director's third meal beat"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:supper",
+    "tune": {}
+  }
+}

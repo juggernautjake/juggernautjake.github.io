@@ -1,0 +1,305 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_chapel_preacher_1",
+  "who": "ch_review_chapel_preacher_1",
+  "name": "Reverend Amos Fenwick",
+  "made": "2026-10-07T14:43:46.836Z",
+  "by": "claude",
+  "job": "j_20261007144326_85d3eb",
+  "style": "Slow and warm, with small blessings and the odd gentle joke.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "chapel",
+      "when": "morning",
+      "with": "",
+      "text": "Good morning, Pip! The light is lovely in the nave today.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "chapel",
+      "when": "afternoon",
+      "with": "",
+      "text": "Good afternoon, Pip. Come in and rest your feet a while.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "candles",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, Pip. The candles are just lit.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "blessing",
+      "when": "any",
+      "with": "",
+      "text": "Why, hello there, Pip. Peace on your porch.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "pews",
+      "when": "any",
+      "with": "",
+      "text": "I polish each pew myself. They shine back at me, bless them.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "vestry",
+      "when": "any",
+      "with": "",
+      "text": "The vestry smells of beeswax and old hymn books. My favourite smell.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "bell",
+      "when": "any",
+      "with": "",
+      "text": "The bell has a crack in its voice, but I think it sings all the sweeter.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "I hum while I sweep. The dust seems to leave more politely.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "garden",
+      "when": "any",
+      "with": "",
+      "text": "Wildflowers by the altar make a sermon half-written already.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "road",
+      "when": "any",
+      "with": "",
+      "text": "I walk the road in each morning. The meadowlarks keep me company.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "hymns",
+      "when": "any",
+      "with": "",
+      "text": "A good hymn is like a good stew: best when shared.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "chapel",
+      "when": "any",
+      "with": "",
+      "text": "Folks come in just to sit. That is a fine thing to do here.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_8"
+    },
+    {
+      "cat": "weather",
+      "topic": "rain",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the chapel roof is the gentlest music there is.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "sun",
+      "when": "sun",
+      "with": "",
+      "text": "Sun through the windows paints the floor gold. Lovely.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Hmm hmm, now where's that hymnal?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Just a little polish more.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Bless my buttons!",
+      "mood": "surprised",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "humming",
+      "when": "any",
+      "with": "",
+      "text": "La la, la la, amen.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "joy",
+      "when": "any",
+      "with": "",
+      "text": "Oh, what a joy!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "surprise",
+      "when": "any",
+      "with": "",
+      "text": "Goodness me! You startled my spectacles.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "sorrow",
+      "when": "any",
+      "with": "",
+      "text": "Oh dear. That does weigh on the heart.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "parting",
+      "when": "any",
+      "with": "",
+      "text": "Go gently, Pip. The door is always open.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "parting",
+      "when": "evening",
+      "with": "",
+      "text": "Good night, Pip. Mind the dark road home.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "Wildflowers! They'll sit beside the altar all week. Thank you!",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "How thoughtful. That will find a good use.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Well, thank you, Pip. Kind of you to think of me.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh. Bless you for the thought, though I'll pass it on.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Your Mom's pie at the supper was a sermon all its own.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Give Biscuit a pat from me. He sings along at the bell.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

@@ -1,0 +1,877 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "wk_saw",
+ "name": "Saw",
+ "status": "approved",
+ "notes": [
+  "Gear wave G4: the handSaw's work act (tools/creator/gear-waves/g4-work.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 260,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.2,
+    "x": 0.5,
+    "lean": 0.24,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -0.4,
+      -5.6,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.4,
+      -3.8,
+      2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "handSaw",
+     "at": "hand",
+     "dir": [
+      -0.1,
+      -0.35,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    0
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.222,
+    "x": 0.5,
+    "lean": 0.253,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -0.4,
+      -5.6,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.356,
+      -3.978,
+      2.756
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "handSaw",
+     "at": "hand",
+     "dir": [
+      -0.1,
+      -0.372,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.278,
+    "x": 0.5,
+    "lean": 0.287,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -0.4,
+      -5.6,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.244,
+      -4.422,
+      4.644
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "weapon": {
+     "kind": "handSaw",
+     "at": "hand",
+     "dir": [
+      -0.1,
+      -0.428,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 260,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "rasp"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.3,
+    "x": 0.5,
+    "lean": 0.3,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -0.4,
+      -5.6,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.2,
+      -4.6,
+      5.4
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "weapon": {
+     "kind": "handSaw",
+     "at": "hand",
+     "dir": [
+      -0.1,
+      -0.45,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    1
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.278,
+    "x": 0.5,
+    "lean": 0.287,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -0.4,
+      -5.6,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.244,
+      -4.422,
+      4.644
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "weapon": {
+     "kind": "handSaw",
+     "at": "hand",
+     "dir": [
+      -0.1,
+      -0.428,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    1
+   ]
+  },
+  {
+   "id": "f6",
+   "d": 208,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.222,
+    "x": 0.5,
+    "lean": 0.253,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -0.4,
+      -5.6,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.356,
+      -3.978,
+      2.756
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "handSaw",
+     "at": "hand",
+     "dir": [
+      -0.1,
+      -0.372,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    1
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "wk_saw",
+  "name": "Saw",
+  "frames": [
+   {
+    "d": 260,
+    "p": {
+     "y": -1.2,
+     "x": 0.5,
+     "lean": 0.24,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -0.4,
+       -5.6,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.4,
+       -3.8,
+       2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "handSaw",
+      "at": "hand",
+      "dir": [
+       -0.1,
+       -0.35,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     0
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "y": -1.222,
+     "x": 0.5,
+     "lean": 0.253,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -0.4,
+       -5.6,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.356,
+       -3.978,
+       2.756
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "handSaw",
+      "at": "hand",
+      "dir": [
+       -0.1,
+       -0.372,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     0
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "y": -1.278,
+     "x": 0.5,
+     "lean": 0.287,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -0.4,
+       -5.6,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.244,
+       -4.422,
+       4.644
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "weapon": {
+      "kind": "handSaw",
+      "at": "hand",
+      "dir": [
+       -0.1,
+       -0.428,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     0
+    ]
+   },
+   {
+    "d": 260,
+    "ev": "rasp",
+    "p": {
+     "y": -1.3,
+     "x": 0.5,
+     "lean": 0.3,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -0.4,
+       -5.6,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.2,
+       -4.6,
+       5.4
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "weapon": {
+      "kind": "handSaw",
+      "at": "hand",
+      "dir": [
+       -0.1,
+       -0.45,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     1
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "y": -1.278,
+     "x": 0.5,
+     "lean": 0.287,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -0.4,
+       -5.6,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.244,
+       -4.422,
+       4.644
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "weapon": {
+      "kind": "handSaw",
+      "at": "hand",
+      "dir": [
+       -0.1,
+       -0.428,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     1
+    ]
+   },
+   {
+    "d": 208,
+    "p": {
+     "y": -1.222,
+     "x": 0.5,
+     "lean": 0.253,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -0.4,
+       -5.6,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.356,
+       -3.978,
+       2.756
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "handSaw",
+      "at": "hand",
+      "dir": [
+       -0.1,
+       -0.372,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     1
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": true,
+  "map2d": {
+   "pip": "atkStab",
+   "npc": "stand"
+  },
+  "ms": 1352,
+  "who": "any",
+  "tool": "handSaw",
+  "work": "saw"
+ },
+ "iters": [],
+ "loop": true,
+ "map2d": {
+  "pip": "atkStab",
+  "npc": "stand"
+ },
+ "mood": "content",
+ "prompt": "",
+ "who": "any",
+ "tool": "handSaw",
+ "wave": "G4",
+ "work": "saw"
+}

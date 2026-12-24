@@ -1,0 +1,263 @@
+{
+  "format": "pip-scales",
+  "v": 1,
+  "id": "pip-default",
+  "name": "Pip's Homestead (the default)",
+  "notes": "C34: today's numbers mapped onto the scales with no gameplay change (decision O54). Rev 2, the owner's review of the mismatch report: B0, B3 and B4's rows follow their damage; the weapons fitted to their rows (docs/scales-weapon-fit.md); Dawnbringer's finisher kept at 85.",
+  "size": {
+    "hp": [0.2,0.5,1,2.5,6,15],
+    "hurtD": 0.35,
+    "hurtW": 0.5,
+    "mediumWeight": 50,
+    "reach": [-4,-2,0,6,14,30],
+    "weight": [0.05,0.3,1,4,15,60]
+  },
+  "bands": {
+    "B0": {
+      "stage": "start",
+      "armor": [0,1],
+      "crit": 0.03,
+      "damage": [1,2],
+      "extras": 1,
+      "other": [0,1],
+      "value": [1,10]
+    },
+    "B1": {
+      "stage": "early",
+      "armor": [1,3],
+      "crit": 0.05,
+      "damage": [2,3],
+      "extras": 2,
+      "other": [1,2],
+      "value": [8,40]
+    },
+    "B2": {
+      "stage": "early-mid",
+      "armor": [3,4],
+      "crit": 0.08,
+      "damage": [3,4],
+      "extras": 3,
+      "other": [2,3],
+      "value": [30,120]
+    },
+    "B3": {
+      "stage": "mid",
+      "armor": [4,6],
+      "crit": 0.1,
+      "damage": [4,6],
+      "extras": 4,
+      "other": [3,4],
+      "value": [100,300]
+    },
+    "B4": {
+      "stage": "late",
+      "armor": [6,8],
+      "crit": 0.12,
+      "damage": [6,8],
+      "extras": 5,
+      "other": [4,5],
+      "value": [250,600]
+    },
+    "B5": {
+      "stage": "story",
+      "armor": [8,10],
+      "crit": 0.15,
+      "damage": [8,10],
+      "extras": 9,
+      "other": [5,6],
+      "value": [600,1000000000]
+    }
+  },
+  "chip": 0.9,
+  "danger": [
+    {
+      "dps": [0,0],
+      "hit": [0,0],
+      "hp": [1,20],
+      "level": [1,30],
+      "reach": 10,
+      "speed": 120
+    },
+    {
+      "dps": [0,4],
+      "hit": [1,10],
+      "hp": [21,60],
+      "level": [1,7],
+      "reach": 20,
+      "speed": 100
+    },
+    {
+      "dps": [2,8],
+      "hit": [5,20],
+      "hp": [61,120],
+      "level": [4,12],
+      "reach": 30,
+      "speed": 100
+    },
+    {
+      "dps": [5,15],
+      "hit": [10,30],
+      "hp": [121,250],
+      "level": [13,18],
+      "reach": 90,
+      "speed": 150
+    },
+    {
+      "dps": [10,25],
+      "hit": [20,50],
+      "hp": [251,500],
+      "level": [19,24],
+      "reach": 220,
+      "speed": 180
+    },
+    {
+      "dps": [20,40],
+      "hit": [30,90],
+      "hp": [501,1200],
+      "level": [25,30],
+      "reach": 300,
+      "speed": 220
+    },
+    {
+      "dps": [30,80],
+      "hit": [50,150],
+      "hp": [1201,5000],
+      "level": [25,30],
+      "reach": 400,
+      "speed": 300
+    }
+  ],
+  "escape": {
+    "minDanger": 3,
+    "pipRun": 100,
+    "tellMs": 250
+  },
+  "formula": {
+    "armourFloor": 0.4,
+    "armourPer": 0.06,
+    "crit": 1.5,
+    "physical": ["blunt","sharp","pierce"],
+    "resist": {
+      "-1": 1.3,
+      "-2": 1.6,
+      "0": 1,
+      "1": 0.75,
+      "2": 0.5,
+      "3": 0.3
+    },
+    "strengthBase": 3,
+    "strengthPer": 0.04
+  },
+  "g3Power": 0.8,
+  "gate": "highmere",
+  "gateBand": 3,
+  "gateDanger": 3,
+  "jab": 10,
+  "level": {
+    "armourEvery": 5,
+    "dmgGrowth": 1.07,
+    "hpGrowth": 1.1,
+    "xpBase": 10,
+    "xpPer": 2
+  },
+  "noise": {
+    "perDouble": -6,
+    "ref": 32
+  },
+  "rev": 2,
+  "strength": {
+    "carry": 20,
+    "push": 70
+  },
+  "target": {
+    "B0": [
+      [1,2],
+      [4,6],
+      [8,12],
+      null,
+      null,
+      null
+    ],
+    "B1": [
+      [1,1],
+      [3,4],
+      [5,8],
+      [10,16],
+      null,
+      null
+    ],
+    "B2": [
+      [1,1],
+      [2,3],
+      [4,5],
+      [7,10],
+      [14,20],
+      null
+    ],
+    "B3": [
+      [1,1],
+      [1,2],
+      [3,4],
+      [5,7],
+      [10,14],
+      [24,34]
+    ],
+    "B4": [
+      [1,1],
+      [1,1],
+      [2,3],
+      [3,5],
+      [5,10],
+      [12,24]
+    ],
+    "B5": [
+      [1,1],
+      [1,1],
+      [2,3],
+      [3,5],
+      [5,10],
+      [12,24]
+    ]
+  },
+  "thresholds": [0,0,5,10,25,40,60,90,140,220,null],
+  "tiers": {
+    "size": [11,27,56,112,225],
+    "aiCost": [0.01,0.09,0.5,1],
+    "armor": [0,2,4,7],
+    "cost": [5,10,20,35],
+    "crit": [0.03,0.05,0.08,0.1,0.12],
+    "damage": [5,15,30,60,150],
+    "danger": [0,1,2,3,4,5],
+    "hearing": [-30,-22,-14],
+    "hp": [10,40,120,400,1500],
+    "level": [3,7,12,18,24],
+    "lock": [2,4,6,8],
+    "mana": [25,50,150],
+    "noise": [-34,-24,-14,-6],
+    "reach": [10,20,30,90,220],
+    "resist": [-1,0,3],
+    "sentience": [0,1,2,3,4],
+    "sight": [60,140,240],
+    "speed": [0,15,35,60,85,120,180],
+    "stamina": [50,100,200],
+    "strength": [2,4,6,8],
+    "temperament": [12.5,37.5,62.5,87.5],
+    "time": [50,120,250,500],
+    "toughness": [1,2,3,5,7,9],
+    "value": [10,40,120,300,600],
+    "weaponDamage": [2,3,4,6,8],
+    "weight": [2,15,60,200,800]
+  },
+  "ttk": {
+    "interval": 0.4,
+    "startup": 0.12
+  },
+  "weaponBands": {
+    "B0": [8,16],
+    "B1": [16,24],
+    "B2": [24,36],
+    "B3": [32,48],
+    "B4": [48,64],
+    "B5": [50,100]
+  }
+}

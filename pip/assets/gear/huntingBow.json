@@ -1,0 +1,452 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "huntingBow",
+  "name": "Hunting bow",
+  "notes": "An ash bow with little recurved tips: lighter to draw than the yew, quick to shoot.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": ["aimedShot"],
+  "ai": [],
+  "ammo": "arrow",
+  "band": "B1",
+  "bow2d": {
+    "kind": "bow",
+    "w": "#d4a670",
+    "d": "#ac7e4c",
+    "s": "#e8d8a8",
+    "m": "#d4a670",
+    "h": 7
+  },
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "fns": {
+    "stave": {
+      "do": [
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": {
+                  "t0": "(j - 6) / 6"
+                }
+              },
+              {
+                "let": {
+                  "t1": "(j - 5) / 6"
+                }
+              },
+              {
+                "capsule": {
+                  "a": "add(add(grip, mulS(up, t0 * 9)), mulS(back, (1 - t0 * t0) * -0.8 + t0 * t0 * (0.6 + bend * 2.8) - 0.8 * pow(abs(t0), 6)))",
+                  "b": "add(add(grip, mulS(up, t1 * 9)), mulS(back, (1 - t1 * t1) * -0.8 + t1 * t1 * (0.6 + bend * 2.8) - 0.8 * pow(abs(t1), 6)))",
+                  "front": [0,0,1],
+                  "g": "=g",
+                  "mat": "=j === 5 || j === 6 ? 'grip' : 'wood'",
+                  "o": {
+                    "dbias": 1.2,
+                    "hi": 0.45
+                  },
+                  "ra": "j === 5 || j === 6 ? 0.85 : 0.62",
+                  "rb": 0.6
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": 12
+          }
+        },
+        {
+          "return": {
+            "bot": "add(add(grip, mulS(up, -9)), mulS(back, 0.6 + bend * 2.8 - 0.8))",
+            "top": "add(add(grip, mulS(up, 9)), mulS(back, 0.6 + bend * 2.8 - 0.8))"
+          }
+        }
+      ]
+    },
+    "arrow": {
+      "do": [
+        {
+          "let": {
+            "tip": "add(tail, mulS(dir, alen))"
+          }
+        },
+        {
+          "capsule": {
+            "a": "tail",
+            "b": "tip",
+            "front": [0,0,1],
+            "g": "=g",
+            "mat": "cane",
+            "o": {
+              "dbias": 1.4
+            },
+            "ra": 0.26,
+            "rb": 0.26
+          }
+        },
+        {
+          "blob": {
+            "M": "I3",
+            "c": "tip",
+            "g": "=g",
+            "mat": "metal",
+            "o": {
+              "dbias": 1.4
+            },
+            "r": [0.5,0.5,0.5]
+          }
+        },
+        {
+          "let": {
+            "side": "norm(cross(dir, [0, 1, 0.001]))"
+          }
+        },
+        {
+          "each": {
+            "v": "kq",
+            "do": [
+              {
+                "capsule": {
+                  "a": "add(tail, mulS(dir, 0.6))",
+                  "b": "add(add(tail, mulS(dir, -0.6)), mulS(side, kq * 0.9))",
+                  "front": [0,0,1],
+                  "g": "=g",
+                  "mat": "kerchief",
+                  "o": {
+                    "dbias": 1.4
+                  },
+                  "ra": 0.3,
+                  "rb": 0.2
+                }
+              }
+            ],
+            "in": "[-1, 1]"
+          }
+        }
+      ]
+    }
+  },
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["shoot"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "held2d": {
+    "angle": 90,
+    "at": "t < -7 || t > 7 ? null : abs(kk - (1 - (t / 7) * (t / 7)) * 2.2) < 0.6 ? pal.w : abs(kk + 0.4) < 0.35 ? pal.s : null",
+    "len": 14,
+    "pal": {
+      "w": "#d4a670",
+      "s": "#e8d8a8"
+    }
+  },
+  "heldProp": "huntingBowCarry",
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "held2d": "huntingBow",
+            "hand": "hL"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","leather"],
+  "material": "ash",
+  "materials": ["ash"],
+  "overlay2d": null,
+  "parts3d": [],
+  "props3d": {
+    "huntingBowAim": [
+      {
+        "let": {
+          "Ls": "sk.sides.L"
+        }
+      },
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "grip": "add(Ls.wr, mulS(norm(sub(Ls.wr, Ls.el)), 1.0))"
+        }
+      },
+      {
+        "let": {
+          "fwd": "norm(sub(grip, Rs.wr))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [0, 1, 0]))"
+        }
+      },
+      {
+        "let": {
+          "bk": "mulS(fwd, -1)"
+        }
+      },
+      {
+        "let": {
+          "dr": "pr.draw ?? 0"
+        }
+      },
+      {
+        "args": {
+          "back": "bk",
+          "bend": "dr",
+          "g": "'gear'",
+          "grip": "grip",
+          "up": "up"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "let": {
+          "nock": "dr > 0.02 ? add(Rs.wr, mulS(fwd, 0.6)) : mulS(add(sv.top, sv.bot), 0.5)"
+        }
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "nock",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      },
+      {
+        "capsule": {
+          "a": "nock",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      },
+      {
+        "if": "dr > 0.02",
+        "then": [
+          {
+            "args": {
+              "alen": "max(9, len(sub(grip, nock)) + 3)",
+              "dir": "fwd",
+              "g": "'gear'",
+              "tail": "nock"
+            },
+            "call": "arrow"
+          }
+        ]
+      }
+    ],
+    "huntingBowBack": [
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "cc": "add(T.o, mv(T.M, [0.4 * kx, 5.2 * ky, -4.4 * kz]))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [-0.55, 1, -0.1]))"
+        }
+      },
+      {
+        "args": {
+          "back": "norm(mv(T.M, [0, 0, -1]))",
+          "bend": 0,
+          "g": "'torso'",
+          "grip": "cc",
+          "up": "up"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "torso",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      }
+    ],
+    "huntingBowCarry": [
+      {
+        "let": {
+          "hs": "depth(sk.sides.L.wr) >= depth(sk.sides.R.wr) ? 'L' : 'R'"
+        }
+      },
+      {
+        "let": {
+          "Sd": "sk.sides[hs]"
+        }
+      },
+      {
+        "let": {
+          "kq": "hs === 'L' ? 1 : -1"
+        }
+      },
+      {
+        "let": {
+          "grip": "add(Sd.wr, [0, 0.3, 0.5])"
+        }
+      },
+      {
+        "args": {
+          "back": "[0, 0, -1]",
+          "bend": 0,
+          "g": "'gear'",
+          "grip": "grip",
+          "up": "norm([0.12 * kq, 1, 0.3])"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      }
+    ],
+    "huntingBowLow": [
+      {
+        "let": {
+          "grip": "add(sk.sides.L.wr, [0, 0.4, 0.4])"
+        }
+      },
+      {
+        "args": {
+          "back": "[0, 0, -1]",
+          "bend": 0,
+          "g": "'gear'",
+          "grip": "grip",
+          "up": "norm([0.15, 1, 0.35])"
+        },
+        "as": "sv",
+        "call": "stave"
+      },
+      {
+        "capsule": {
+          "a": "sv.top",
+          "b": "sv.bot",
+          "front": [0,0,1],
+          "g": "gear",
+          "mat": "string",
+          "o": {
+            "dbias": 1.3
+          },
+          "ra": 0.16,
+          "rb": 0.16
+        }
+      }
+    ]
+  },
+  "ranged": {
+    "kind": "bow",
+    "draw": 1,
+    "range": 160,
+    "speed": 215,
+    "spread": 15
+  },
+  "rarity": "common",
+  "recipe": {
+    "craft": {
+      "stick": 3,
+      "yarn": 1
+    }
+  },
+  "regions": {
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    },
+    "string": {
+      "label": "String",
+      "ramp": ["#e8d8a8","#c8b47c","#9a8458","#6a5838"],
+      "alt": ["#baad86","#a09063","#7b6a46","#55462d"],
+      "tex": "fab_burlap"
+    },
+    "grip": {
+      "label": "Grip",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.04,
+    "damage": 3,
+    "luck": 0,
+    "magic": 0,
+    "reach": 6,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 14,
+    "warmth": 0
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 25,
+  "variants": ["worn","golden"],
+  "wave": "G3"
+}

@@ -1,0 +1,335 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_tent_fortune_teller_1",
+  "who": "ch_review_tent_fortune_teller_1",
+  "name": "Madame Odalys Wren",
+  "made": "2026-10-07T14:44:11.250Z",
+  "by": "claude",
+  "job": "j_20261007144347_745459",
+  "style": "Soft and sing-song, with long pauses and a twinkle; ends grand pronouncements with a giggle.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "greeting",
+      "when": "morning",
+      "with": "",
+      "text": "Ah, Pip. The candles flickered. I knew you were coming.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "greeting",
+      "when": "afternoon",
+      "with": "",
+      "text": "Come in, come in, mind the bead curtain, it gossips.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "greeting",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, dear. The stars are just clearing their throats.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "greeting",
+      "when": "any",
+      "with": "",
+      "text": "Welcome to the Bell Tent. Sit, the cushions are friendly.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "tea leaves",
+      "when": "any",
+      "with": "",
+      "text": "Tea leaves tell me you will have a pleasant day. Also they spelled 'cake'.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "her tent",
+      "when": "any",
+      "with": "",
+      "text": "I walk in by the road each day, and the tent hums when I arrive.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cards",
+      "when": "any",
+      "with": "",
+      "text": "My cards are older than the road. They are also a little bent.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the stars",
+      "when": "any",
+      "with": "",
+      "text": "The stars are lazy tonight. They simply will not hurry.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "lucky charms",
+      "when": "any",
+      "with": "",
+      "text": "A lucky charm should be small, shiny and slightly smug.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "her tent",
+      "when": "any",
+      "with": "",
+      "text": "Dim light is kind. Nobody minds their future by candle.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "fortunes",
+      "when": "any",
+      "with": "",
+      "text": "Once I foretold rain for a wedding. It was a happy rain, though.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "crystal ball",
+      "when": "any",
+      "with": "",
+      "text": "The crystal ball is mostly for show. It does make a lovely paperweight.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_8"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the canvas. Hear it? The tent is purring.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "sun",
+      "with": "",
+      "text": "Bright sun today. Even my shadows look cheerful.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "snow",
+      "with": "",
+      "text": "Snow! I foresaw it. Well, my knees did.",
+      "mood": "laughing",
+      "key": false,
+      "id": "weather_3"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "wind",
+      "with": "",
+      "text": "The wind is nosy today. Hold your hat, dear.",
+      "mood": "surprised",
+      "key": false,
+      "id": "weather_4"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Hmm, the leaves say...",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Shuffle, shuffle, cut.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Mind the bead curtain!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Where did I put my spectacles?",
+      "mood": "tired",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "happy",
+      "when": "any",
+      "with": "",
+      "text": "Oh, how splendid!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "surprised",
+      "when": "any",
+      "with": "",
+      "text": "Goodness! Even the cards jumped.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "sad",
+      "when": "any",
+      "with": "",
+      "text": "Oh dear. I did not foresee that.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "reaction",
+      "topic": "laughing",
+      "when": "any",
+      "with": "",
+      "text": "Ha! The tent is laughing too.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_4"
+    },
+    {
+      "cat": "farewell",
+      "topic": "farewell",
+      "when": "any",
+      "with": "",
+      "text": "Go gently, Pip. The road knows you.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "farewell",
+      "when": "evening",
+      "with": "",
+      "text": "Good night. Dream something interesting and tell me.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "Honey cakes! I foresaw this. Truly, I did.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "How lovely. Into my shawl pocket it goes.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Hm. A curious thing. Thank you, dear.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh. The leaves warned me about this one.",
+      "mood": "sad",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "any",
+      "with": "grandpip",
+      "text": "Your GrandPip once asked me for a lucky pocket watch. He found it already.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Biscuit sniffed my tent flap. A fine, honest nose.",
+      "mood": "happy",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

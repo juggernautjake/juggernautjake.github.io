@@ -1,0 +1,260 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "boarSpear",
+  "name": "Boar spear",
+  "notes": "A heavy hunting spear with lugs behind the blade, so whatever it stops stays stopped.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "thrust",
+  "band": "B3",
+  "classAffinity": ["warrior","ranger"],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "held": {
+    "attacks": ["thrust","thrust","lunge"],
+    "grip": 0,
+    "grip2": 5,
+    "slung": "back",
+    "tip": 21
+  },
+  "held2d": {
+    "at": "t < -5.88 || t > 17.88 ? null : t >= 12.79 && t <= 16.38 && ak <= (t < 14.58 ? 1.1 : max(0, (16.38 - t) / 2)) + 0.05 ? (ak > 0.75 ? pal.e : kk < 0 ? pal.m : pal.M) : abs(t - 12.32) < 0.6 && ak <= 1.4 ? (kk < 0 ? pal.f : pal.F) : t >= -4.68 && t <= 12.48 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 18,
+    "fore": true,
+    "pal": {
+      "m": "#e4e8f0",
+      "M": "#aab2c4",
+      "D": "#6e768e",
+      "w": "#ecc894",
+      "W": "#d4a670",
+      "V": "#ac7e4c",
+      "f": "#e4e8f0",
+      "F": "#aab2c4",
+      "e": "#f3f5f8"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "boarSpear"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "steel",
+  "materials": ["steel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#e4e8f0","#aab2c4","#6e768e","#454a60"],
+      "alt": ["#c4ccdc","#8a94aa","#5a6078","#3a3e52"],
+      "tex": "met_hammered"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    },
+    "fit": {
+      "label": "Fittings",
+      "ramp": ["#e4e8f0","#aab2c4","#6e768e","#454a60"],
+      "alt": ["#c4ccdc","#8a94aa","#5a6078","#3a3e52"],
+      "tex": "met_hammered"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#f3f5f8","#c8cdd9","#a1a6b6","#868998"],
+      "alt": ["#e9edf3","#bbc1d0","#8b91a5","#6a6e80"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.08,
+    "damage": 5,
+    "luck": 0,
+    "magic": 0,
+    "reach": 2,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 30,
+    "warmth": 0
+  },
+  "tiers": {
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 160,
+      "stats": {
+        "armor": 0,
+        "crit": 0.08,
+        "damage": 5,
+        "luck": 0,
+        "magic": 0,
+        "reach": 2,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 30,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 160,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "boarSpear",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,0.8))"],
+              ["d","w.dir ?? [0.2,-0.35,1]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "for": {
+          "v": "i",
+          "from": 0,
+          "to": 4,
+          "do": [
+            {
+              "let": [
+                ["kb","i / 4"],
+                ["dd","16.4 + 4.6 * kb"],
+                ["wdt","1.2 * (kb < 0.8 ? 1 - 0.12 * kb : (1 - kb) * 4.4) + 0.12"]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(grip, mulS(axis, dd))",
+                "r": "[wdt, 0.8, 0.42]",
+                "M": "M",
+                "mat": "=abs(u[0]) > 0.72 ? \"edge\" : tone(TX[\"metal\"], i * 2, u[0] * 4, \"metal\")",
+                "g": "=g",
+                "o": {
+                  "hi": 0.58
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 16.4))",
+          "b": "add(grip, mulS(axis, 20.4))",
+          "ra": 0.4,
+          "rb": 0.22,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 15.8)), mulS(side, -1.8))",
+          "b": "add(add(grip, mulS(axis, 15.8)), mulS(side, 1.8))",
+          "ra": 0.45,
+          "rb": 0.45,
+          "mat": "fit",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -6))",
+          "b": "add(grip, mulS(axis, 16))",
+          "ra": 0.55,
+          "rb": 0.55,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 52.8, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 21.4))"
+        }
+      }
+    ]
+  }
+}

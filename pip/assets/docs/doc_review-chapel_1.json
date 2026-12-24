@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_review-chapel_1",
+  "kind": "note",
+  "title": "This week",
+  "author": "Review: a small chapel",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Hymn board**"
+        },
+        {
+          "t": "p",
+          "text": "No. 42, 117, 8"
+        },
+        {
+          "t": "p",
+          "text": "Bake sale after the service."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:review-chapel"
+  ],
+  "gen": {
+    "building": "review-chapel"
+  }
+}

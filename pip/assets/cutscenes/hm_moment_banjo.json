@@ -1,0 +1,55 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_banjo",
+  "name": "Banjo song (hand-made)",
+  "about": "GrandPip picks up his banjo and plays (the theme, now and then one of his other tunes); everyone keeps time with it; Mom dances if she's out; never more than two songs in one sitting. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"GrandPip's day: in his rocker, now and then","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"banjo\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":32,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:banjo","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "GrandPip's day: in his rocker, now and then"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": ["The banjo groove: one shared beat for everything that dances (vil.groove).","Two songs at most in one sitting; the music box plays the theme otherwise.","Not written as data: it drives the song, the groove and the dancing."],
+    "scene": "moment:banjo",
+    "tune": {}
+  }
+}

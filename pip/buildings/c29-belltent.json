@@ -1,0 +1,132 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "c29-belltent",
+  "name": "The Bell Tent",
+  "kind": "custom",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T11:40:04.220Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 160
+  },
+  "exterior": {
+    "type": "tent:bell",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [160,0],
+      [160,112],
+      [0,112]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 160,
+      "D": 112,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_earth_packed","p":{},"pal":{}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[160,0],"role":"back","faces":{"s":{"bands":[{"mat":"fab_burlap","z1":null}]}}},
+        {"id":"wFront","a":[0,112],"b":[160,112],"role":"front","faces":{"n":{"bands":[{"mat":"fab_burlap","z1":null}]}}},
+        {"id":"wLeft","b":[0,112],"t":8,"faces":{"e":{"bands":[{"mat":"fab_burlap","z1":null}]}}},
+        {"id":"wRight","a":[160,0],"b":[160,112],"t":8,"faces":{"w":{"bands":[{"mat":"fab_burlap","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"frontDoor","label":"the front door","w":32,"u":96,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":20,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":100,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":20,"z0":22,"wall":"wFront","asset":"win_living","view":"front"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"inside the tent","kind":"tent_space","area":{"rects":[[0,0,160,112]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r1_cellar_post1","a":"cellar_post","x":80,"y":56.5,"tags":["def:tent_pole","gen:c29-belltent","room:r1"]},
+        {"id":"r1_bd_cot2","a":"bd_cot","x":145,"y":42,"tags":["gen:c29-belltent","room:r1"]},
+        {"id":"r1_cx_small_chest3","a":"cx_small_chest","x":22,"y":12,"container":{"id":"c_r1_cx_small_chest3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"sea_trunk"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:c29-belltent","room:r1"]},
+        {"id":"r1_sf_floor_cushi4","a":"sf_floor_cushion","x":21,"y":108,"tags":["gen:c29-belltent","room:r1"]},
+        {"id":"r1_sf_floor_cushi5","a":"sf_floor_cushion","x":17,"y":88,"tags":["gen:c29-belltent","room:r1"]},
+        {"id":"r1_rug6","a":"rug_hooked_m","x":80,"y":68,"layer":"floor-decal","tags":["gen:c29-belltent","room:r1"]},
+        {"id":"r1_bookshelf_tall7","a":"bookshelf_tall","x":80,"y":13,"tags":["gen:cluster","cl:r1_8","gen:c29-belltent","room:r1"]},
+        {"id":"r1_chair_armchair8","a":"chair_armchair","x":52,"y":20,"tags":["gen:cluster","cl:r1_8","gen:c29-belltent","room:r1"]},
+        {"id":"r1_table_side_rou9","a":"table_side_round","x":105,"y":16,"tags":["gen:cluster","cl:r1_8","gen:c29-belltent","room:r1"]},
+        {"id":"r1_chair_armchair12","a":"chair_armchair","x":13,"y":50,"rot":"E","tags":["gen:cluster","cl:r1_39","gen:c29-belltent","room:r1"]},
+        {"id":"r1_table_side_rou13","a":"table_side_round","x":11,"y":66,"rot":"E","tags":["gen:cluster","cl:r1_39","gen:c29-belltent","room:r1"]},
+        {"id":"r1_lt_candlestick14","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table_side_rou13","dx":-0.5,"dy":-4},"tags":["cl:r1_39","gen:c29-belltent","room:r1"]},
+        {"id":"r1_plant_fern15","a":"plant_fern","x":11,"y":28,"rot":"E","tags":["gen:cluster","cl:r1_39","gen:c29-belltent","room:r1"]},
+        {"id":"r1_light16","a":"lt_chandelier_brass","x":80,"y":74.5,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:c29-belltent","room:r1"]},
+        {"id":"r1_wear17","a":"wear_mud_tracks","x":147,"y":106,"layer":"floor-decal","tags":["gen:c29-belltent","room:r1"]},
+        {"id":"r1_wear18","a":"wear_scuffs_wall","x":84,"z":24,"wall":{"u":84,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:c29-belltent","room:r1"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":40,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:c29-belltent"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":160,"h":112,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/ANACAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/APkCAQCeAgEAoAIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wDCAQEAngEBAAEBAQACAQEAmwEBAAEBAgCcAQEA/wC+AQEA/wD/AP8A/wB0AQEAnwEBAP8APgEBAJwBAgAVAQEAAQEBAP8AQAEBAP8A/wD/ALsBAQD/AOABAQD/AP8A/wDm"}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.7,0.66,0.62],"night":[0.18,0.16,0.24]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"bed_r1_bd_cot2","label":"Beside the bed","x":127,"y":34,"face":"N","tags":["gen","reserve:bed","bed:r1_bd_cot2"]},
+        {"id":"seat_r1_chair_armchair8","label":"Sit down","kind":"seat","x":52,"y":20,"attach":{"obj":"r1_chair_armchair8","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair_armchair12","label":"Sit down","kind":"seat","x":13,"y":50,"attach":{"obj":"r1_chair_armchair12","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"start_door","label":"Just inside the front door","x":112,"y":84,"face":"N","tags":["gen","reserve:start"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 1,
+      "kind": "bell",
+      "type": "tent",
+      "size": "small",
+      "cast": [],
+      "doc": "bg_c29_belltent",
+      "index": "1ik2ni7",
+      "seed": 2,
+      "tries": {
+        "layout": 0,
+        "strategy": "single"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_c29_belltent. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:c29-belltent","tent"]
+  }
+}

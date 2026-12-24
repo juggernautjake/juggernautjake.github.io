@@ -1,0 +1,95 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_inn_guest_1",
+  "who": "ch_review_inn_guest_1",
+  "name": "Alvin Quill",
+  "made": "2026-10-07T15:03:41.664Z",
+  "by": "claude",
+  "job": "j_20261007150232_7e0707",
+  "style": "Grand and sing-song, like a fair-day crier.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ho there, young master! Care to see a button from a faraway king?",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Good evening! The road was long but the stew smells longer.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "peddling",
+      "when": "any",
+      "with": "",
+      "text": "I once sold a spoon to a man who already owned seven. Charming fellow.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "stew",
+      "when": "any",
+      "with": "",
+      "text": "Dot's stew beats any I've had between here and the river.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "wind",
+      "with": "",
+      "text": "Wind like this blows my ribbons clear to the next county.",
+      "mood": "surprised",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Buttons, ribbons, pins and pans!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha! Fine as a fiddle on market day.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Fare thee well! I'll be round again with news.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

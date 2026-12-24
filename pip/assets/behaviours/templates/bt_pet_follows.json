@@ -1,0 +1,46 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_pet_follows",
+  "name": "A pet follows its owner",
+  "tags": ["template"],
+  "about": "Stays close to its owner (Pip unless it says) and wanders near when they stop.",
+  "actions": [
+    {
+      "id": "pet",
+      "name": "Pet it",
+      "anim": "pat",
+      "cooldown": 6,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 22,
+      "prompt": "Pet",
+      "qte": null,
+      "result": {
+        "effect": "befriend",
+        "emote": "heart",
+        "line": "",
+        "seconds": 2
+      },
+      "stand": "pat",
+      "while": {
+        "holding": null,
+        "rule": null,
+        "state": ["follow","idle","wander"]
+      }
+    }
+  ],
+  "lists": {
+    "befriends": [
+      {"match":"$owner","strength":70}
+    ]
+  },
+  "params": {
+    "idle": "wander",
+    "owner": "char:pip"
+  },
+  "rules": [],
+  "spots": {},
+  "uses": []
+}

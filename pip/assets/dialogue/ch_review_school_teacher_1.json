@@ -1,0 +1,275 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_school_teacher_1",
+  "who": "ch_review_school_teacher_1",
+  "name": "Miss Hollis",
+  "made": "2026-10-07T14:45:22.529Z",
+  "by": "claude",
+  "job": "j_20261007144441_236201",
+  "style": "Clear and crisp, like a bell, with a twinkle behind the firm words.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "school",
+      "when": "morning",
+      "with": "",
+      "text": "Good morning, Pip. Boots on the mat, please.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "school",
+      "when": "afternoon",
+      "with": "",
+      "text": "Good afternoon! Come in, the sums are friendly today.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "school",
+      "when": "evening",
+      "with": "",
+      "text": "Still here at this hour? The lamp is lit, so come in.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "school",
+      "when": "any",
+      "with": "",
+      "text": "Welcome to the schoolhouse, Pip. Mind the inkwells.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "tidiness",
+      "when": "any",
+      "with": "",
+      "text": "A tidy room is a tidy mind. I tell the children so daily.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Tilly",
+      "when": "any",
+      "with": "",
+      "text": "Tilly sweeps the floor as if the Queen were visiting. I do admire it.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Jem",
+      "when": "any",
+      "with": "",
+      "text": "Jem has the quickest tongue and the slowest handwriting in the county.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Wren",
+      "when": "any",
+      "with": "",
+      "text": "Wren asked why the sky is blue. I said we shall find out together.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the bell",
+      "when": "any",
+      "with": "",
+      "text": "I ring the bell at nine sharp. Not a minute after, mind.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "flowers",
+      "when": "any",
+      "with": "",
+      "text": "I press wildflowers in the big atlas. Spring is hiding in there.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the roof. A fine day for reading aloud.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "sun",
+      "with": "",
+      "text": "Such sunshine! We may take our lessons by the door.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Eyes on your slates, please.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Chalk, chalk, where is you?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Sit up straight, dears.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Splendid work, that!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh, how lovely!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Goodness! Who left a frog in my desk?",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha! Now that is clever.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Off you go, Pip. Mind the road.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Good evening. Mind the lamplight home.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "Wildflowers! You have made my whole day.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "How thoughtful. Thank you, Pip.",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Well. Thank you. I shall find a use for it.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Hm. Not quite for the classroom, but kindly meant.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "any",
+      "with": "grandpip",
+      "text": "Give GrandPip my regards. He taught me my first riddle.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

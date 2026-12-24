@@ -1,0 +1,146 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "potLid",
+  "name": "Pot-lid shield",
+  "notes": "Mom's big tin pot lid, held by its knob. The very first shield. It goes CLANG.",
+  "slot": "offhand",
+  "layer": "held",
+  "regions": {
+    "boss": {
+      "label": "Knob",
+      "alt": ["#967b65","#7a5a44","#64463f","#473035"],
+      "ramp": ["#c2976a","#b07a46","#885b41","#5c3c36"],
+      "tex": null
+    },
+    "main": {
+      "label": "Tin",
+      "alt": ["#e8eaee","#c0c4cc","#90929e","#62626e"],
+      "ramp": ["#d8dade","#a8acb4","#7a7c88","#52525e"],
+      "tex": "met_iron"
+    },
+    "rim": {
+      "label": "Rim",
+      "ramp": ["#e8eaee","#c0c4cc","#90929e","#62626e"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["block","clang"],
+  "auto2d": false,
+  "band": "B0",
+  "classAffinity": ["farmer","warrior"],
+  "covers": [],
+  "held": {
+    "attacks": ["block","bash"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","behind":"side","do":[{"let":{"x":"round(hL[0])"}},{"let":{"y":"round(hL[1])"}},{"x":"x - (side ? 0 : 2)","y":"y - 2","rows":{"back":[".rrr.","rmmMr","rmbMr","rMMMr",".rrr."],"front":[".rrr.","rmmMr","rmbMr","rMMMr",".rrr."],"side":["r","m","b","M","r"]},"pal":"pal"}]}
+    ]
+  },
+  "kinds": ["metal"],
+  "letters2d": {
+    "M": "main.2",
+    "b": "boss.1",
+    "m": "main.1",
+    "r": "rim.1"
+  },
+  "material": "tin",
+  "materials": ["tin"],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": {
+        "Lw": "sk.sides.L"
+      }
+    },
+    {
+      "let": {
+        "cc": "add(add(Lw.wr, mulS(norm(sub(Lw.wr, Lw.el)), 0.4)), mv(T.M, [-1.4, 0.2, 1.8]))"
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "cc",
+        "g": "gear",
+        "mat": "=dd > 0.86 ? 'rim' : u[2] < 0 ? 'rim' : tone(TX[\"main\"], u[0] * 6, u[1] * 6, \"main\")",
+        "o": {"dbias":1,"hi":0.5},
+        "pre": [
+          ["dd","sqrt(u[0] * u[0] + u[1] * u[1])"]
+        ],
+        "r": [3.4,3.4,0.7],
+        "shape": "1 + 0.5 * max(0, u[2]) * (1 - sqrt(u[0] * u[0] + u[1] * u[1]))"
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "add(cc, mv(T.M, [0, 0, 0.75]))",
+        "g": "gear",
+        "mat": "=tone(TX[\"boss\"], atan2(u[0], u[2]) * 9, u[1] * 9, \"boss\")",
+        "o": {"dbias":1.2,"hi":0.7},
+        "r": [0.9,0.9,0.9]
+      }
+    }
+  ],
+  "presets": {
+    "copper": {
+      "label": "copper",
+      "regions": {
+        "main": {"alt":["#dcb17e","#d09a5c","#9d704f","#68483e"],"ramp":["#c99969","#b87c44","#8d5c3f","#5f3d35"],"tex":"met_hammered"},
+        "rim": {"ramp":["#a2775a","#8a5636","#6f4336","#4d2e30"],"tex":null}
+      }
+    },
+    "enamel": {
+      "label": "blue enamel",
+      "regions": {
+        "main": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null},
+        "rim": {"ramp":["#efe9de","#e8e4dc","#ada1a4","#71646f"],"tex":null}
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "loot",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "tin": {
+      "band": "B0",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 3
+    }
+  },
+  "value": 3,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

@@ -1,0 +1,40 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_postcard",
+  "kind": "note",
+  "title": "A postcard from Kansas",
+  "author": "Aunt Hattie",
+  "hand": "mom",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "white",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "*Dear all,*"
+        },
+        {
+          "t": "p",
+          "text": "The wheat is as tall as a fence and the wind never stops. Cousin Will fell in the creek again. Give Pip a squeeze from me and tell him there is a jar of sand plums on its way."
+        },
+        {
+          "t": "p",
+          "text": "*Love, Aunt Hattie*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

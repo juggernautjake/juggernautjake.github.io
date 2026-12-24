@@ -1,0 +1,746 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "handCrossbow",
+  "name": "Hand crossbow",
+  "notes": "A little crossbow cocked by hand: quick to load, short of reach. It holds its draw without tiring him.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": ["steadyAim"],
+  "ai": [],
+  "ammo": "bolt",
+  "band": "B2",
+  "bow2d": {
+    "kind": "xbow",
+    "w": "#8a5a36",
+    "d": "#603c24",
+    "s": "#e8d8a8",
+    "m": "#8a8c98",
+    "h": 3,
+    "stock": 4
+  },
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["shoot"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "held2d": {
+    "angle": 70,
+    "at": "t < -1 || t > 4 ? null : ak <= 0.6 ? pal.w : abs(t - 3) < 0.6 && ak <= 3 ? pal.m : null",
+    "len": 4,
+    "pal": {
+      "w": "#8a5a36",
+      "m": "#8a8c98"
+    }
+  },
+  "heldProp": "handCrossbowCarry",
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "held2d": "handCrossbow",
+            "hand": "hL"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","metal","leather"],
+  "material": "walnut",
+  "materials": ["walnut"],
+  "overlay2d": null,
+  "parts3d": [],
+  "props3d": {
+    "handCrossbowAim": [
+      {
+        "let": {
+          "Ls": "sk.sides.L"
+        }
+      },
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "base": "add(Rs.wr, mv(T.M, [0, 0.4, 0]))"
+        }
+      },
+      {
+        "let": {
+          "fwd": "norm(sub(Ls.wr, Rs.wr))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [0, 1, 0]))"
+        }
+      },
+      {
+        "let": {
+          "dr": "pr.draw ?? 0"
+        }
+      },
+      {
+        "let": {
+          "loaded": "dr > 0.02"
+        }
+      },
+      {
+        "let": {
+          "side": "norm(cross(fwd, up))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(base, mulS(fwd, -1.2))",
+          "b": "add(base, mulS(fwd, 5.2))",
+          "ra": 0.7,
+          "rb": 0.55,
+          "mat": "=tone(TX['stock'], ang * 2, t * 10, 'stock')",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.3,
+            "hi": 0.45
+          }
+        }
+      },
+      {
+        "let": {
+          "pc": "add(base, mulS(fwd, 4.6000000000000005))"
+        }
+      },
+      {
+        "for": {
+          "v": "j",
+          "from": -4,
+          "to": 4,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["ka","j / 4"],
+                ["kb","(j + 1) / 4"]
+              ]
+            },
+            {
+              "capsule": {
+                "a": "add(add(pc, mulS(side, ka * 2.8)), mulS(fwd, -0.9 * ka * ka))",
+                "b": "add(add(pc, mulS(side, kb * 2.8)), mulS(fwd, -0.9 * kb * kb))",
+                "ra": 0.42,
+                "rb": 0.42,
+                "mat": "metal",
+                "g": "gear",
+                "front": [0,0,1],
+                "o": {
+                  "dbias": 1.35,
+                  "hi": 0.6
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "let": {
+          "latch": "add(base, mulS(fwd, lerp(3.8000000000000003, 1.2, dr)))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, 2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, -2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "if": "loaded",
+        "then": [
+          {
+            "capsule": {
+              "a": "add(latch, mulS(up, 0.5))",
+              "b": "add(add(base, mulS(fwd, 5.8)), mulS(up, 0.5))",
+              "ra": 0.24,
+              "rb": 0.24,
+              "mat": "cane",
+              "g": "gear",
+              "front": [0,0,1],
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          },
+          {
+            "blob": {
+              "c": "add(add(base, mulS(fwd, 6)), mulS(up, 0.5))",
+              "r": [0.42,0.42,0.42],
+              "M": "I3",
+              "mat": "metal",
+              "g": "gear",
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "handCrossbowCarry": [
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "base": "add(Rs.wr, mv(T.M, [0, 0.2, 0.6]))"
+        }
+      },
+      {
+        "let": {
+          "fwd": "norm(mv(T.M, [0.1, -0.35, 1]))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [0, 1, 0.3]))"
+        }
+      },
+      {
+        "let": {
+          "dr": 1
+        }
+      },
+      {
+        "let": {
+          "loaded": false
+        }
+      },
+      {
+        "let": {
+          "side": "norm(cross(fwd, up))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(base, mulS(fwd, -1.2))",
+          "b": "add(base, mulS(fwd, 5.2))",
+          "ra": 0.7,
+          "rb": 0.55,
+          "mat": "=tone(TX['stock'], ang * 2, t * 10, 'stock')",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.3,
+            "hi": 0.45
+          }
+        }
+      },
+      {
+        "let": {
+          "pc": "add(base, mulS(fwd, 4.6000000000000005))"
+        }
+      },
+      {
+        "for": {
+          "v": "j",
+          "from": -4,
+          "to": 4,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["ka","j / 4"],
+                ["kb","(j + 1) / 4"]
+              ]
+            },
+            {
+              "capsule": {
+                "a": "add(add(pc, mulS(side, ka * 2.8)), mulS(fwd, -0.9 * ka * ka))",
+                "b": "add(add(pc, mulS(side, kb * 2.8)), mulS(fwd, -0.9 * kb * kb))",
+                "ra": 0.42,
+                "rb": 0.42,
+                "mat": "metal",
+                "g": "gear",
+                "front": [0,0,1],
+                "o": {
+                  "dbias": 1.35,
+                  "hi": 0.6
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "let": {
+          "latch": "add(base, mulS(fwd, lerp(3.8000000000000003, 1.2, dr)))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, 2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, -2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "if": "loaded",
+        "then": [
+          {
+            "capsule": {
+              "a": "add(latch, mulS(up, 0.5))",
+              "b": "add(add(base, mulS(fwd, 5.8)), mulS(up, 0.5))",
+              "ra": 0.24,
+              "rb": 0.24,
+              "mat": "cane",
+              "g": "gear",
+              "front": [0,0,1],
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          },
+          {
+            "blob": {
+              "c": "add(add(base, mulS(fwd, 6)), mulS(up, 0.5))",
+              "r": [0.42,0.42,0.42],
+              "M": "I3",
+              "mat": "metal",
+              "g": "gear",
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "handCrossbowLow": [
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "base": "add(Rs.wr, mv(T.M, [0, 0.2, 0.6]))"
+        }
+      },
+      {
+        "let": {
+          "fwd": "norm(mv(T.M, [0.1, -0.6, 0.8]))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [0, 1, 0.3]))"
+        }
+      },
+      {
+        "let": {
+          "dr": 0
+        }
+      },
+      {
+        "let": {
+          "loaded": false
+        }
+      },
+      {
+        "let": {
+          "side": "norm(cross(fwd, up))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(base, mulS(fwd, -1.2))",
+          "b": "add(base, mulS(fwd, 5.2))",
+          "ra": 0.7,
+          "rb": 0.55,
+          "mat": "=tone(TX['stock'], ang * 2, t * 10, 'stock')",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.3,
+            "hi": 0.45
+          }
+        }
+      },
+      {
+        "let": {
+          "pc": "add(base, mulS(fwd, 4.6000000000000005))"
+        }
+      },
+      {
+        "for": {
+          "v": "j",
+          "from": -4,
+          "to": 4,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["ka","j / 4"],
+                ["kb","(j + 1) / 4"]
+              ]
+            },
+            {
+              "capsule": {
+                "a": "add(add(pc, mulS(side, ka * 2.8)), mulS(fwd, -0.9 * ka * ka))",
+                "b": "add(add(pc, mulS(side, kb * 2.8)), mulS(fwd, -0.9 * kb * kb))",
+                "ra": 0.42,
+                "rb": 0.42,
+                "mat": "metal",
+                "g": "gear",
+                "front": [0,0,1],
+                "o": {
+                  "dbias": 1.35,
+                  "hi": 0.6
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "let": {
+          "latch": "add(base, mulS(fwd, lerp(3.8000000000000003, 1.2, dr)))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, 2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, -2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "if": "loaded",
+        "then": [
+          {
+            "capsule": {
+              "a": "add(latch, mulS(up, 0.5))",
+              "b": "add(add(base, mulS(fwd, 5.8)), mulS(up, 0.5))",
+              "ra": 0.24,
+              "rb": 0.24,
+              "mat": "cane",
+              "g": "gear",
+              "front": [0,0,1],
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          },
+          {
+            "blob": {
+              "c": "add(add(base, mulS(fwd, 6)), mulS(up, 0.5))",
+              "r": [0.42,0.42,0.42],
+              "M": "I3",
+              "mat": "metal",
+              "g": "gear",
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "handCrossbowBack": [
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "base": "add(T.o, mv(T.M, [-2.4 * kx, 3.4 * ky, -4.2 * kz]))"
+        }
+      },
+      {
+        "let": {
+          "fwd": "norm(mv(T.M, [0.5, 1, -0.1]))"
+        }
+      },
+      {
+        "let": {
+          "up": "norm(mv(T.M, [0, 0, -1]))"
+        }
+      },
+      {
+        "let": {
+          "dr": 0
+        }
+      },
+      {
+        "let": {
+          "loaded": false
+        }
+      },
+      {
+        "let": {
+          "side": "norm(cross(fwd, up))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(base, mulS(fwd, -1.2))",
+          "b": "add(base, mulS(fwd, 5.2))",
+          "ra": 0.7,
+          "rb": 0.55,
+          "mat": "=tone(TX['stock'], ang * 2, t * 10, 'stock')",
+          "g": "torso",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.3,
+            "hi": 0.45
+          }
+        }
+      },
+      {
+        "let": {
+          "pc": "add(base, mulS(fwd, 4.6000000000000005))"
+        }
+      },
+      {
+        "for": {
+          "v": "j",
+          "from": -4,
+          "to": 4,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["ka","j / 4"],
+                ["kb","(j + 1) / 4"]
+              ]
+            },
+            {
+              "capsule": {
+                "a": "add(add(pc, mulS(side, ka * 2.8)), mulS(fwd, -0.9 * ka * ka))",
+                "b": "add(add(pc, mulS(side, kb * 2.8)), mulS(fwd, -0.9 * kb * kb))",
+                "ra": 0.42,
+                "rb": 0.42,
+                "mat": "metal",
+                "g": "torso",
+                "front": [0,0,1],
+                "o": {
+                  "dbias": 1.35,
+                  "hi": 0.6
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "let": {
+          "latch": "add(base, mulS(fwd, lerp(3.8000000000000003, 1.2, dr)))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, 2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "torso",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(pc, mulS(side, -2.8)), mulS(fwd, -0.9))",
+          "b": "latch",
+          "ra": 0.14,
+          "rb": 0.14,
+          "mat": "string",
+          "g": "torso",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "if": "loaded",
+        "then": [
+          {
+            "capsule": {
+              "a": "add(latch, mulS(up, 0.5))",
+              "b": "add(add(base, mulS(fwd, 5.8)), mulS(up, 0.5))",
+              "ra": 0.24,
+              "rb": 0.24,
+              "mat": "cane",
+              "g": "torso",
+              "front": [0,0,1],
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          },
+          {
+            "blob": {
+              "c": "add(add(base, mulS(fwd, 6)), mulS(up, 0.5))",
+              "r": [0.42,0.42,0.42],
+              "M": "I3",
+              "mat": "metal",
+              "g": "torso",
+              "o": {
+                "dbias": 1.5
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "ranged": {
+    "kind": "crossbow",
+    "draw": 0.8,
+    "range": 140,
+    "speed": 240,
+    "spread": 13
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "stock": {
+      "label": "Stock",
+      "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+      "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+      "tex": "wd_walnut"
+    },
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "met_iron"
+    },
+    "string": {
+      "label": "String",
+      "ramp": ["#e8d8a8","#c8b47c","#9a8458","#6a5838"],
+      "alt": ["#baad86","#a09063","#7b6a46","#55462d"],
+      "tex": "fab_burlap"
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.05,
+    "damage": 3,
+    "luck": 0,
+    "magic": 0,
+    "reach": 5,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 16,
+    "warmth": 0
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 60,
+  "variants": ["worn","golden"],
+  "wave": "G3"
+}

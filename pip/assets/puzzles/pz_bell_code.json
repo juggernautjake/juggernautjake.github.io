@@ -1,0 +1,171 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_bell_code",
+ "name": "Bell code",
+ "about": "Ring the three bells (E or a hit) in the order of the song on the notice: left, right, middle, within 20 seconds, and the bell box unlocks.",
+ "difficulty": 3,
+ "size": {
+  "w": 110,
+  "d": 80
+ },
+ "tags": [
+  "bell",
+  "sequence",
+  "chest"
+ ],
+ "resets": "by itself: a wrong bell starts the song over",
+ "hint": {
+  "text": "A song scratched on the notice: ding (left)… DONG (right)… dang (the middle).",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "b1",
+   "a": "mc_bell_hand",
+   "dx": -36,
+   "dy": 4,
+   "label": "the left bell"
+  },
+  {
+   "key": "b2",
+   "a": "mc_bell_hand",
+   "dx": 0,
+   "dy": 4,
+   "label": "the middle bell"
+  },
+  {
+   "key": "b3",
+   "a": "mc_bell_hand",
+   "dx": 36,
+   "dy": 4,
+   "label": "the right bell"
+  },
+  {
+   "key": "seq",
+   "a": "editor:logic",
+   "dx": 52,
+   "dy": 26,
+   "logic": {
+    "op": "seq",
+    "order": [
+     "b1",
+     "b3",
+     "b2"
+    ],
+    "within": 20,
+    "hint": "the song: left, right, middle"
+   }
+  },
+  {
+   "key": "chest",
+   "a": "cx_small_chest",
+   "dx": 0,
+   "dy": -30,
+   "label": "the bell box",
+   "container": {
+    "title": "The bell box",
+    "slots": 6,
+    "contents": {
+     "fixed": [
+      {
+       "kind": "pebble",
+       "n": 2
+      },
+      {
+       "kind": "feather",
+       "n": 1
+      }
+     ]
+    },
+    "lock": {
+     "locked": true,
+     "pick": "unpickable",
+     "type": "box"
+    }
+   },
+   "interact": {
+    "actions": [
+     {
+      "type": "container"
+     }
+    ]
+   }
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -56,
+   "dy": -36,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "b1",
+   "to": "seq"
+  },
+  {
+   "from": "b2",
+   "to": "seq"
+  },
+  {
+   "from": "b3",
+   "to": "seq"
+  },
+  {
+   "from": "seq",
+   "when": "on",
+   "to": "chest",
+   "do": "unlock"
+  }
+ ],
+ "solve": [
+  {
+   "use": "b1"
+  },
+  {
+   "wait": 1.5
+  },
+  {
+   "use": "b3"
+  },
+  {
+   "wait": 1.5
+  },
+  {
+   "use": "b2"
+  },
+  {
+   "expect": {
+    "chest": "unlocked"
+   }
+  }
+ ],
+ "fails": [
+  [
+   {
+    "use": "b1"
+   },
+   {
+    "wait": 1.5
+   },
+   {
+    "use": "b2"
+   },
+   {
+    "wait": 1.5
+   },
+   {
+    "use": "b3"
+   },
+   {
+    "expect": {
+     "chest": "unlocked"
+    }
+   }
+  ]
+ ]
+}

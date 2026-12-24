@@ -1,0 +1,160 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "workGloves",
+  "name": "Work gloves",
+  "notes": "Heavy cowhide gloves with wide gauntlet cuffs: thorns, hay, hot iron.",
+  "slot": "hands",
+  "layer": "hands",
+  "regions": {
+    "main": {
+      "label": "Cowhide",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "ramp": ["#e3cc9e","#d8bc84","#a28669","#6b554d"],
+      "tex": "fab_leather_worn"
+    },
+    "trim": {
+      "label": "Cuff",
+      "alt": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "tex": "fab_leather_worn"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["farmer"],
+  "covers": [],
+  "hands2d": {
+    "S": "main.1",
+    "cuff": "trim.1",
+    "s": "main.2"
+  },
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": {
+    "anchor": "hand",
+    "letters": {
+      "G": "main.2",
+      "c": "trim.1",
+      "g": "main.1"
+    },
+    "views": {
+      "back": {
+        "y": -1,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      },
+      "front": {
+        "y": -1,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      },
+      "side": {
+        "y": -1,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      }
+    },
+    "more": [
+      {
+        "anchor": "handL",
+        "views": {
+          "back": {
+            "y": -1,
+            "rows": [
+              "cc",
+              "gg",
+              "GG"
+            ]
+          },
+          "front": {
+            "y": -1,
+            "rows": [
+              "cc",
+              "gg",
+              "GG"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "parts3d": [],
+  "presets": {
+    "brown": {
+      "label": "brown",
+      "regions": {
+        "main": {"alt":["#967b65","#7a5a44","#64463f","#473035"],"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":"fab_leather_worn"},
+        "trim": {"alt":["#7c5d49","#5e3a26","#52302b","#3d242a"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_leather_worn"}
+      }
+    },
+    "sooty": {
+      "label": "smith's black",
+      "regions": {
+        "main": {"alt":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":"fab_leather_worn"},
+        "trim": {"alt":["#6d686c","#4a4650","#453847","#35283a"],"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":"fab_leather_worn"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,1.25,0],
+      "bone": "handL",
+      "r": [2.05,2,2.05],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,1.25,0],
+      "bone": "handR",
+      "r": [2.05,2,2.05],
+      "region": "main"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.62,
+      "pad": 0.55,
+      "region": "trim",
+      "seg": "fore",
+      "to": 1
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": "farmhand",
+  "src": "shop",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "value": 10,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

@@ -1,0 +1,118 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "chausses",
+  "name": "Mail chausses",
+  "notes": "Mail leggings laced to a belt under the tunic, from the hip to the ankle.",
+  "slot": "legs",
+  "layer": "legs",
+  "regions": {
+    "main": {
+      "label": "Mail",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "rusted": {"alt":["#d08a58","#a8582e","#7a3e2c","#4e2a24"],"ramp":["#a69a92","#7e7470","#5c4c52","#40323c"],"tex":"arm_mail"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "arm_mail"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "held": null,
+  "kinds": ["metal"],
+  "material": "chain",
+  "materials": ["chain","rusted"],
+  "overlay2d": null,
+  "parts3d": [],
+  "prims": [
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "hi": 0.55,
+      "pad": 0.38,
+      "region": "main",
+      "seg": "thigh",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "hi": 0.55,
+      "pad": 0.38,
+      "region": "main",
+      "seg": "shin",
+      "to": 0.95
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "mom": {},
+    "skirt": {}
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "chain": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 45
+    },
+    "rusted": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 14
+    }
+  },
+  "value": 45,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

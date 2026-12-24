@@ -1,0 +1,357 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "shortSword",
+  "name": "Short sword",
+  "notes": "A short, leaf-shaped blade with a brass guard and pommel: quick in the hand.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "slash",
+  "band": "B1",
+  "classAffinity": ["warrior","rogue"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["slash","rising","thrust"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 11.2
+  },
+  "held2d": {
+    "at": "t < -2.76 || t > 10.24 ? null : t >= 1.4 && t <= 8.74 && ak <= (t < 6.94 ? 0.87 : max(0, (8.74 - t) / 2)) + 0.05 ? (ak > 0.59 ? pal.e : kk < 0 ? pal.m : pal.M) : abs(t - 1.01) < 0.6 && ak <= 1.56 ? (kk < 0 ? pal.f : pal.F) : t >= -1.25 && t <= 0.78 && ak <= 0.5 ? (round(t) % 2 ? pal.G : pal.g) : pow(t - -1.56, 2) + pow(kk, 2) <= 0.94 ? (kk < -0.4 || t < -1.56 - 0.5 ? pal.f : pal.F) : null",
+    "len": 11,
+    "fore": true,
+    "pal": {
+      "m": "#f0c08a",
+      "M": "#c88a4a",
+      "D": "#8e5a2e",
+      "f": "#ffe08a",
+      "F": "#e0aa4a",
+      "g": "#c08458",
+      "G": "#9a6038",
+      "e": "#f8e3ca"
+    },
+    "pals": {
+      "iron": {
+        "m": "#b7b8c2",
+        "M": "#8a8c98",
+        "D": "#5f5868",
+        "e": "#dfdfe4"
+      },
+      "steel": {
+        "m": "#e4e8f0",
+        "M": "#aab2c4",
+        "D": "#6e768e",
+        "e": "#f3f5f8"
+      }
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "shortSword"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","leather"],
+  "material": "bronze",
+  "materials": ["bronze","iron","steel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#f0c08a","#c88a4a","#8e5a2e","#5a3818"],
+      "alt": ["#d8a070","#a86e38","#744824","#4a2c14"],
+      "tex": "met_brass_tarnished",
+      "materials": {
+        "iron": {
+          "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+          "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+          "tex": "met_iron"
+        },
+        "steel": {
+          "ramp": ["#e4e8f0","#aab2c4","#6e768e","#454a60"],
+          "alt": ["#c4ccdc","#8a94aa","#5a6078","#3a3e52"],
+          "tex": "met_hammered"
+        }
+      }
+    },
+    "fit": {
+      "label": "Fittings",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    },
+    "grip": {
+      "label": "Grip",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#f8e3ca","#dbb389","#b69477","#947e69"],
+      "alt": ["#f3cda1","#d3a16e","#a57b58","#7b6046"],
+      "tex": null,
+      "materials": {
+        "iron": {
+          "ramp": ["#dfdfe4","#b3b4bc","#97929d","#857f8b"],
+          "alt": ["#c5c6ce","#a1a3ad","#7f7986","#696170"],
+          "tex": null
+        },
+        "steel": {
+          "ramp": ["#f3f5f8","#c8cdd9","#a1a6b6","#868998"],
+          "alt": ["#e9edf3","#bbc1d0","#8b91a5","#6a6e80"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.04,
+    "damage": 3,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 18,
+    "warmth": 0
+  },
+  "tiers": {
+    "bronze": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 30,
+      "stats": {
+        "armor": 0,
+        "crit": 0.04,
+        "damage": 3,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 18,
+        "warmth": 0
+      }
+    },
+    "iron": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "value": 45,
+      "stats": {
+        "armor": 0,
+        "crit": 0.05,
+        "damage": 4,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 26,
+        "warmth": 0
+      }
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 120,
+      "stats": {
+        "armor": 0,
+        "crit": 0.06,
+        "damage": 5,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.15,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 28,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 30,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "shortSword",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "for": {
+          "v": "i",
+          "from": 0,
+          "to": 9,
+          "do": [
+            {
+              "let": [
+                ["kb","i / 9"],
+                ["dd","1.8 + 9.4 * kb"],
+                ["wdt","0.95 * (kb < 0.8 ? 1 - 0.12 * kb : (1 - kb) * 4.4) + 0.12"]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(grip, mulS(axis, dd))",
+                "r": "[wdt, 0.8, 0.42]",
+                "M": "M",
+                "mat": "=abs(u[0]) > 0.72 ? \"edge\" : tone(TX[\"metal\"], i * 2, u[0] * 4, \"metal\")",
+                "g": "=g",
+                "o": {
+                  "hi": 0.58
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 1.8))",
+          "b": "add(grip, mulS(axis, 10.6))",
+          "ra": 0.4,
+          "rb": 0.22,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 1.3)), mulS(side, -2))",
+          "b": "add(add(grip, mulS(axis, 1.3)), mulS(side, 2))",
+          "ra": 0.5,
+          "rb": 0.5,
+          "mat": "fit",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -1.6))",
+          "b": "add(grip, mulS(axis, 1))",
+          "ra": 0.55,
+          "rb": 0.55,
+          "mat": "=tone(TX[\"grip\"], ang * 2, t * 6.24, \"grip\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, -2))",
+          "r": [0.75,0.75,0.75],
+          "M": "I3",
+          "mat": "=tone(TX[\"fit\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"fit\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 11.6))"
+        }
+      }
+    ]
+  }
+}

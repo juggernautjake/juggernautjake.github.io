@@ -1,0 +1,214 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "bonnet",
+  "name": "Sun bonnet",
+  "notes": "A deep calico bonnet that frames the face and shades the neck, tied under the chin with ribbons.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Calico",
+      "alt": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],
+      "ramp": ["#7a86a9","#56689a","#4c4f78","#393556"],
+      "tex": "fab_calico_sprig"
+    },
+    "trim": {
+      "label": "Ribbon",
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"]
+    }
+  },
+  "hair": "tucked",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "B": "main.2",
+      "b": "main.1",
+      "r": "trim.1"
+    },
+    "views": {
+      "back": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...bbbbbb...",
+          ".bbbbbbbbbb.",
+          "bbbbbbbbbbbb",
+          "bbbbbbbbbbbb",
+          "bbbbbbbbbbbb",
+          "bbbbbbbbbbbb",
+          "bbbbbbbbbbbb",
+          "bbbbbbbbbbbb",
+          ".bbbbbbbbbb.",
+          "..bBBBBBBb..",
+          "....rr......"
+        ]
+      },
+      "front": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...bbbbbb...",
+          ".bbbbbbbbbb.",
+          "bbbbbbbbbbbb",
+          "bBBBBBBBBBBb",
+          "bB........Bb",
+          "b..........b",
+          "b..........b",
+          "b..........b",
+          "b..........b",
+          "b..........b",
+          ".r........r."
+        ]
+      },
+      "side": {
+        "x": -2,
+        "y": -2,
+        "rows": [
+          "...bbbbbb....",
+          ".bbbbbbbbbb..",
+          "bbbbbbbbbbbB.",
+          "bbbbbbbbbBB..",
+          "bbbbbbbbB....",
+          "bbbbbbb......",
+          "bbbbbbb......",
+          "bbbbbbb......",
+          "bbbbbb.......",
+          ".bbbbb.......",
+          "......r......"
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "lilac": {
+      "label": "lilac gingham",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],"tex":"fab_gingham"},
+        "trim": {"ramp":["#956d83","#7a4a6a","#643b58","#472a44"],"tex":null}
+      }
+    },
+    "pink": {
+      "label": "pink",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#e8bab5","#e0a4a4","#a8767f","#6e4c5a"],"tex":"fab_calico_sprig"},
+        "trim": {"ramp":["#d5989c","#c87a86","#985b6b","#653c4e"],"tex":null}
+      }
+    },
+    "sky": {
+      "label": "sky blue",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"tex":"fab_calico_sprig"}
+      }
+    },
+    "straw": {
+      "label": "straw",
+      "regions": {
+        "main": {"alt":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"ramp":["#eacf90","#e2c070","#a9895c","#6f5746"],"tex":"fab_straw"},
+        "trim": {"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":null}
+      }
+    },
+    "white": {
+      "label": "white eyelet",
+      "regions": {
+        "main": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_eyelet"},
+        "trim": {"ramp":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "shell",
+      "face": [0.62,0.62],
+      "at": [0,0.7,-0.6],
+      "cut": -0.3,
+      "nape": -0.62,
+      "pad": [0.8,0.8,0.9],
+      "region": "main"
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["ca0","[0, r[1] * 0.08, r[2] * 0.3]"],
+          ["cb0","[0, r[1] * 0.14, r[2] + 1.9]"],
+          ["cax","norm(sub(cb0, ca0))"],
+          ["cln","len2(ca0, cb0)"],
+          ["cra","r[0] + 0.7"],
+          ["crb","r[0] + 1.9"],
+          ["cside0","cross([0, 1, 0], cax)"],
+          ["cside","norm(len(cside0) < 0.2 ? [1, 0, 0] : cside0)"],
+          ["cup","norm(cross(cax, cside))"],
+          ["cslope","(cra - crb) / max(0.01, cln)"],
+          ["NS","max(2, ceil(cln / 0.3))"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","cra + (crb - cra) * tt"],["cc","add(ca0, mulS(cax, cln * tt))"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["ang","2 * PI * ja / NA - PI"],["cg","cos(ang)"],["sg2","sin(ang)"],["dv","add(mulS(cup, cg), mulS(cside, sg2))"]]},{"splat":{"g":"neck","mat":"=cg < -0.55 ? null : tt > 0.84 ? 'trim' : tone(TX[\"main\"], ang * RR, tt * 6, \"main\")","n":"mv(Hd.M, norm(add(dv, mulS(cax, cslope))))","o":{"dbias":0.8,"hi":0.45},"p":"add(Hd.c, mv(Hd.M, add(cc, mulS(dv, RR))))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "capsule",
+      "a": ["r[0] * 0.75","-(r[1] * 0.42)","r[2] * 0.3"],
+      "b": [0.6,"-(r[1] + 0.6)","r[2] * 0.42"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [0.4,0.35],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": ["-(r[0] * 0.75)","-(r[1] * 0.42)","r[2] * 0.3"],
+      "b": [-0.6,"-(r[1] + 0.6)","r[2] * 0.42"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [0.4,0.35],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "at": [0,"-(r[1] + 0.8)","r[2] * 0.45"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [1.2,0.7,0.6],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 1,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 5,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

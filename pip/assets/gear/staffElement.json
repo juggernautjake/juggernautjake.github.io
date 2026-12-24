@@ -1,0 +1,422 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "staffElement",
+  "name": "Elemental staff",
+  "notes": "A staff of black ash with a charged crystal in a brass claw: ember, frost, storm or tide, each guarding against its own.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "sweep",
+  "band": "B2",
+  "classAffinity": ["mage"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["sweep","sweep","overhead"],
+    "grip": 0,
+    "grip2": 4,
+    "slung": "back",
+    "tip": 15
+  },
+  "held2d": {
+    "at": "t < -7.44 || t > 17.2 ? null : pow(t - 11.7, 2) + pow(kk, 2) <= 1.18 ? (kk < -0.4 || t < 11.7 - 0.5 ? pal.h : pal.H) : pow(t - 11.7, 2) + pow(kk, 2) <= 0.81 || (abs(t - 11.7) < 0.6 && ak <= 1.87) || (ak < 0.6 && abs(t - 11.7) <= 1.87) ? (pow(t - 11.7, 2) + pow(kk, 2) > 0.81 ? pal.e : kk < 0 ? pal.m : pal.M) : abs(t - 10.76) < 0.55 && ak <= 0.9 ? (pal.F) : t >= -6.24 && t <= 11.08 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 18,
+    "fore": true,
+    "pal": {
+      "w": "#b07a50",
+      "W": "#8a5a36",
+      "V": "#603c24",
+      "h": "#fff0b0",
+      "H": "#ffb050",
+      "f": "#ffe08a",
+      "F": "#e0aa4a",
+      "e": "#fff8db"
+    },
+    "pals": {
+      "frost": {
+        "h": "#ffffff",
+        "H": "#c8f0ff",
+        "e": "#ffffff"
+      },
+      "storm": {
+        "h": "#fbf6ff",
+        "H": "#d8c4ff",
+        "e": "#fdfbff"
+      },
+      "tide": {
+        "h": "#f0fff8",
+        "H": "#a0f0d8",
+        "e": "#f8fffc"
+      }
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "staffElement"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "material": "fire",
+  "materials": ["fire","frost","storm","tide"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "gilded": {
+      "label": "gilded",
+      "regions": {
+        "fit": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    }
+  },
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+      "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+      "tex": "wd_walnut"
+    },
+    "head": {
+      "label": "Crystal",
+      "ramp": ["#fff0b0","#ffb050","#f07a30","#b84020"],
+      "alt": ["#d1c590","#d19042","#c56427","#97341a"],
+      "tex": null,
+      "materials": {
+        "frost": {
+          "ramp": ["#ffffff","#c8f0ff","#80c8f0","#4a8ac0"],
+          "alt": ["#d1d1d1","#a4c5d1","#69a4c5","#3d719d"],
+          "tex": null
+        },
+        "storm": {
+          "ramp": ["#fbf6ff","#d8c4ff","#a888f0","#6a50c0"],
+          "alt": ["#cecad1","#b1a1d1","#8a70c5","#57429d"],
+          "tex": null
+        },
+        "tide": {
+          "ramp": ["#f0fff8","#a0f0d8","#50c8b0","#2a8a80"],
+          "alt": ["#c5d1cb","#83c5b1","#42a490","#227169"],
+          "tex": null
+        }
+      }
+    },
+    "fit": {
+      "label": "Fittings",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#fff8db","#ffcc8d","#f5a978","#d1836e"],
+      "alt": ["#fff3c0","#ffc073","#f39559","#c6664d"],
+      "tex": null,
+      "materials": {
+        "frost": {
+          "ramp": ["#ffffff","#dbf5ff","#acdbf5","#89b3d6"],
+          "alt": ["#ffffff","#d3f3ff","#99d3f3","#6ea1cd"],
+          "tex": null
+        },
+        "storm": {
+          "ramp": ["#fdfbff","#e6d9ff","#c6b2f5","#9e8dd6"],
+          "alt": ["#fcf8ff","#e0d0ff","#b9a0f3","#8873cd"],
+          "tex": null
+        },
+        "tide": {
+          "ramp": ["#f8fffc","#c1f5e6","#8ddbcc","#75b3ac"],
+          "alt": ["#f3fff9","#b3f3e0","#73d3c0","#55a199"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "set": "hedgeWizard",
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.05,
+    "damage": 4,
+    "luck": 0,
+    "magic": 2,
+    "reach": 1.7,
+    "resist": {
+      "fire": 1,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 29,
+    "warmth": 0
+  },
+  "tiers": {
+    "fire": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 110,
+      "stats": {
+        "armor": 0,
+        "crit": 0.05,
+        "damage": 4,
+        "luck": 0,
+        "magic": 2,
+        "reach": 1.7,
+        "resist": {
+          "fire": 1,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 29,
+        "warmth": 0
+      }
+    },
+    "frost": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 110,
+      "stats": {
+        "armor": 0,
+        "crit": 0.05,
+        "damage": 4,
+        "luck": 0,
+        "magic": 2,
+        "reach": 1.7,
+        "resist": {
+          "fire": 0,
+          "frost": 1,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 29,
+        "warmth": 0
+      }
+    },
+    "storm": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 110,
+      "stats": {
+        "armor": 0,
+        "crit": 0.05,
+        "damage": 4,
+        "luck": 0,
+        "magic": 2,
+        "reach": 1.7,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 1,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 29,
+        "warmth": 0
+      }
+    },
+    "tide": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 110,
+      "stats": {
+        "armor": 0,
+        "crit": 0.05,
+        "damage": 4,
+        "luck": 0,
+        "magic": 2,
+        "reach": 1.7,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 1
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 29,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 110,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "staffElement",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 15))",
+          "r": [1.2,1.2,1.2],
+          "M": "I3",
+          "mat": "=tone(TX[\"head\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"head\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 15))",
+          "r": [0.9,0.9,0.9],
+          "M": "I3",
+          "mat": "=tone(TX[\"fit\"], atan2(u[0], u[2]) * 6, u[1] * 6, \"fit\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "for": {
+          "v": "j",
+          "from": 0,
+          "to": 6,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["fa","j / 6 * PI * 2 + 0.3"],
+                [
+                  "fo",
+                  "norm(add(add(mulS(side, cos(fa)), mulS(nrm, sin(fa))), mulS(axis, j % 2 ? 0.45 : -0.45)))"
+                ]
+              ]
+            },
+            {
+              "capsule": {
+                "a": "add(add(grip, mulS(axis, 15)), mulS(fo, 0.72))",
+                "b": "add(add(grip, mulS(axis, 15)), mulS(fo, 1.5))",
+                "ra": 0.42,
+                "rb": 0.08,
+                "mat": "edge",
+                "g": "=g",
+                "front": "nrm",
+                "o": {
+                  "hi": 0.55
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 15.72))",
+          "b": "add(grip, mulS(axis, 16.5))",
+          "ra": 0.42,
+          "rb": 0.08,
+          "mat": "edge",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 13.8))",
+          "r": [0.8,0.45,0.8],
+          "M": "M",
+          "mat": "fit",
+          "g": "=g",
+          "o": {
+            "hi": 0.5,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -8))",
+          "b": "add(grip, mulS(axis, 14.2))",
+          "ra": 0.5,
+          "rb": 0.56,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 53.28, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 16.9))"
+        }
+      }
+    ]
+  }
+}

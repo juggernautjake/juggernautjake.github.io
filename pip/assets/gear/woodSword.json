@@ -1,0 +1,100 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "woodSword",
+  "name": "Wooden sword",
+  "notes": "GrandPip's whittled practice sword (W4 keepsake, art3d/items-new-arms3d.js): wieldable as data from C9 (arms.js wires it in C12).",
+  "slot": "weapon",
+  "layer": "held",
+  "ramps": {
+    "gkAsh": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+    "gkBrass": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+    "gkIron": ["#a6a8b6","#7e8090","#5a5c6a","#3c3d48"],
+    "gkLeather": ["#c08458","#9a6038","#704024","#4a2816"],
+    "gkMoon": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+    "gkOak": ["#d8a46c","#b07a46","#82542e","#523218"],
+    "gkYew": ["#e8a070","#c0703e","#8e4c28","#5e2e18"]
+  },
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "band": "B0",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "gate": null,
+  "held": {
+    "attacks": ["slash"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 13
+  },
+  "held2d": {
+    "at": "t < -2 || t > len + 0.6 ? null : t < 1.3 ? (ak <= 0.6 ? pal.o : null) : t < 2.2 ? (ak <= 2 ? pal.o : null) : ak > (t < len - 2 ? 1.0 : max(0, (len - t) / 2)) + 0.05 ? null : kk < 0 ? pal.a : pal.A",
+    "len": "max(5, round(wl * 1.15))",
+    "pal": {
+      "A": "#ac7e4c",
+      "a": "#d4a670",
+      "o": "#82542e"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","do":[{"held2d":"woodSword"}]}
+    ]
+  },
+  "kinds": ["wood"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "gift",
+  "stats": {
+    "armor": 0,
+    "crit": 0.03,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.2,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 9,
+    "warmth": 0
+  },
+  "value": 3,
+  "variants": [],
+  "weapon3d": {
+    "kind": "woodSword",
+    "draw": [
+      {"let":{"T":"sk.T"}},
+      {"let":{"back":"w.at === 'back'"}},
+      {"else":[{"let":{"sR":"sk.sides.R"}},{"let":{"fwd":"norm(sub(sR.wr, sR.el))"}},{"let":{"grip":"add(sR.wr, mulS(fwd, 1.2))"}},{"let":{"d":"w.dir ?? [0.25, -0.75, 0.6]"}},{"let":{"axis":"norm(mv(T.M, [d[0], d[1], d[2]]))"}}],"if":"back","then":[{"let":{"grip":"add(T.o, mv(T.M, [-2.6 * kx, 3.6 * ky, -3.9 * kz]))"}},{"let":{"axis":"norm(mv(T.M, [0.55, 1, -0.12]))"}}]},
+      {"let":{"side0":"cross(axis, [0, 1, 0])"}},
+      {"let":{"side":"norm(len(side0) < 0.25 ? cross(axis, [0, 0, -1]) : side0)"}},
+      {"let":{"nrm":"norm(cross(side, axis))"}},
+      {"let":{"M":"frame3(side, axis, nrm)"}},
+      {"let":{"g":"back ? 'torso' : 'gear'"}},
+      {"let":{"held":"back ? 0 : -1.2"}},
+      {"blob":{"M":"I3","c":"add(grip, mulS(axis, -2.3))","g":"=g","mat":"gkOak","o":{"dbias":"held","hi":0.55},"r":[0.8,0.8,0.8]}},
+      {"capsule":{"a":"add(grip, mulS(axis, -2.3 + 0.5))","b":"add(grip, mulS(axis, 1.0))","front":"nrm","g":"=g","mat":"gkOak","o":{"dbias":"held","hi":0.4},"ra":0.6,"rb":0.6}},
+      {"capsule":{"a":"add(add(grip, mulS(axis, 1.4)), mulS(side, -2))","b":"add(add(grip, mulS(axis, 1.4)), mulS(side, 2))","front":"nrm","g":"=g","mat":"gkOak","o":{"hi":0.5},"ra":0.5,"rb":0.5}},
+      {"let":{"L0":1.9}},
+      {"let":{"L1":12.2}},
+      {"let":{"n":9}},
+      {"for":{"v":"i","do":[{"let":{"k":"i / n"}},{"let":{"dd":"L0 + (L1 - L0) * k"}},{"let":{"wdt":"1.1 * (k < 0.8 ? 1 - 0.12 * k : (1 - k) * 4.4) + 0.12"}},{"blob":{"M":"M","c":"add(grip, mulS(axis, dd))","g":"=g","mat":"gkAsh","o":{"hi":0.55},"r":"[wdt, 0.8, 0.3]"}}],"from":0,"to":"n"}},
+      {"return":{"grip":"grip","tip":"add(grip, mulS(axis, L1 + 0.4))"}}
+    ]
+  }
+}

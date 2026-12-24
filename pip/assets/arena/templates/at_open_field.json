@@ -1,0 +1,18 @@
+{
+ "format": "pip-arena-template",
+ "v": 1,
+ "id": "at_open_field",
+ "name": "The open field",
+ "about": "The yard by the porch with nothing added: drop in whoever and whatever you want to try.",
+ "icon": "map",
+ "base": "farmhouse",
+ "start": { "floor": "yard", "x": 0, "y": 0, "dir": "S" },
+ "sky": "day",
+ "dummy": false,
+ "clear": [],
+ "add": [],
+ "wires": [],
+ "puzzle": null,
+ "cast": [],
+ "tags": ["yard"]
+}

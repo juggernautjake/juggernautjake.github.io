@@ -1,0 +1,265 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_palace_royal_3",
+  "who": "ch_review_palace_royal_3",
+  "name": "Princess Posy Larkmantle",
+  "made": "2026-10-07T14:52:00.124Z",
+  "by": "claude",
+  "job": "j_20261007145049_1a9ff4",
+  "style": "Quick and breathless, with lots of 'why' and 'what if'.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Pip! Pip! I found a new corner this morning!",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "You came! Want to see my pebble collection? It has grown.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Shh, it is nearly bedtime, but hello anyway.",
+      "mood": "sly",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh, a friend! Quick, before Cedric finds me.",
+      "mood": "surprised",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "bertram",
+      "when": "any",
+      "with": "",
+      "text": "Papa laughs so loud the chandeliers jingle. I count how many jingle.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cedric",
+      "when": "any",
+      "with": "",
+      "text": "Cedric labelled my pebbles. Now they all have names like 'Grey One'.",
+      "mood": "cross",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "dilly",
+      "when": "any",
+      "with": "",
+      "text": "Dilly showed me a loose stair that squeaks a tune. Do not tell!",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "great hall",
+      "when": "any",
+      "with": "",
+      "text": "The great hall is so big my voice goes round and comes back wearing a hat.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "A princess's job is to ask what everyone is doing, and then help. Mostly.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain! The terrace puddles are the best for jumping in.",
+      "mood": "excited",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "The sun makes the gallery paintings wink. Look, that one just did!",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ooh, what is behind there?",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Tiptoe, tiptoe, tiptoe.",
+      "mood": "sly",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Bun, anyone?",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Wait for me!",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Yippee! That is the best thing all week!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Wait, what? How did you do that?",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Tee-hee! My tiara fell in the soup!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Bye, Pip! Come again soon, I have so much to show you.",
+      "mood": "happy",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Night night. I will dream of dragons that like buns.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "A pebble that sparkles?! I will sleep with it under my pillow.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "Ooh, thank you. I will show it to everyone.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hmm, what does it do?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh. It is a bit scratchy. But thank you, Pip.",
+      "mood": "sad",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Does Biscuit like stairs? Can he visit? I would share my bun.",
+      "mood": "excited",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

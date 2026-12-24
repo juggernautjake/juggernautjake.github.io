@@ -1,0 +1,163 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "earmuffs",
+  "name": "Earmuffs",
+  "notes": "Two fluffy muffs on a band over the head. The hair stays as it is.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "band": {
+      "label": "Band",
+      "ramp": ["#ba605c","#a83a3a","#833039","#592431"]
+    },
+    "main": {
+      "label": "Fluff",
+      "alt": ["#f7f1e3","#f4efe4","#b5a8a9","#766872"],
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],
+      "tex": "fab_sheepskin"
+    }
+  },
+  "hair": "keep",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "M": "main.2",
+      "b": "band.1",
+      "m": "main.1"
+    },
+    "views": {
+      "back": {
+        "x": -1,
+        "y": -1,
+        "rows": [
+          "....bbbb....",
+          "..bb....bb..",
+          ".b........b.",
+          ".b........b.",
+          ".b........b.",
+          "mm........mm",
+          "mM........mM",
+          "mM........mM"
+        ]
+      },
+      "front": {
+        "x": -1,
+        "y": -1,
+        "rows": [
+          "....bbbb....",
+          "..bb....bb..",
+          ".b........b.",
+          ".b........b.",
+          ".b........b.",
+          "mm........mm",
+          "mM........mM",
+          "mM........mM"
+        ]
+      },
+      "side": {
+        "x": 1,
+        "y": -1,
+        "rows": [
+          "....bbb....",
+          "...b.......",
+          "..b........",
+          "..b........",
+          "..b........",
+          ".mm........",
+          ".mM........",
+          ".mM........"
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "blue",
+      "regions": {
+        "band": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null},
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"tex":"fab_sheepskin"}
+      }
+    },
+    "brown": {
+      "label": "brown fur",
+      "regions": {
+        "band": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null},
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#d7c6ad","#c8b49a","#988178","#655256"],"tex":"fab_fur"}
+      }
+    },
+    "pink": {
+      "label": "pink",
+      "regions": {
+        "band": {"ramp":["#d5989c","#c87a86","#985b6b","#653c4e"],"tex":null},
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#e8bab5","#e0a4a4","#a8767f","#6e4c5a"],"tex":"fab_sheepskin"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": ["r[0] + 1.3",-0.8,-0.4],
+      "bone": "head",
+      "r": [2,2.9,2.9],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": ["-(r[0] + 1.3)",-0.8,-0.4],
+      "bone": "head",
+      "r": [2,2.9,2.9],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "a": ["r[0] + 1.0",1,-0.6],
+      "b": [0,"r[1] + 1.4",-0.6],
+      "bone": "head",
+      "r": [0.6,0.6],
+      "region": "band"
+    },
+    {
+      "kind": "capsule",
+      "a": ["-(r[0] + 1.0)",1,-0.6],
+      "b": [0,"r[1] + 1.4",-0.6],
+      "bone": "head",
+      "r": [0.6,0.6],
+      "region": "band"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 5,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

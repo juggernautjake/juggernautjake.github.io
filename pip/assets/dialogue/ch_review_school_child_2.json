@@ -1,0 +1,115 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_school_child_2",
+  "who": "ch_review_school_child_2",
+  "name": "Jem Cooper",
+  "made": "2026-10-07T14:45:22.529Z",
+  "by": "claude",
+  "job": "j_20261007144441_236201",
+  "style": "Fast and bouncy, full of 'I bet' and 'guess what'.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "pond",
+      "when": "any",
+      "with": "",
+      "text": "Pip! Guess what I found by the pond!",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "recess",
+      "when": "morning",
+      "with": "",
+      "text": "Morning! Is it recess yet?",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Miss Hollis",
+      "when": "any",
+      "with": "",
+      "text": "Miss Hollis is strict, but she laughs at my jokes. Sometimes.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "classmates",
+      "when": "any",
+      "with": "",
+      "text": "Wren is clever. Tilly is tidy. I am... quick!",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "sun",
+      "with": "",
+      "text": "Sun! Recess outside, hooray!",
+      "mood": "excited",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "I bet I can!",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha ha! Good one!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "See you, Pip! Race you home!",
+      "mood": "happy",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "Marbles! You are the best!",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Thank you, Pip. Not much use, but kind.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

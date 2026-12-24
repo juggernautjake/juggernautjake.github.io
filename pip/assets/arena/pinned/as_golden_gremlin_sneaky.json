@@ -1,0 +1,2530 @@
+{
+ "format": "pip-arena-session",
+ "v": 1,
+ "id": "as_golden_gremlin_sneaky",
+ "name": "The shiny gremlin, sneaky",
+ "notes": [],
+ "tags": [],
+ "cast": [
+  {
+   "label": "Gremlin",
+   "kind": "creature",
+   "x": -20,
+   "y": -20,
+   "ai": "rules",
+   "control": "ai",
+   "dir": "W",
+   "key": "k1_crgremlin",
+   "ref": "cr_gremlin"
+  },
+  {
+   "label": "a silver spoon (shiny)",
+   "kind": "item",
+   "x": -34,
+   "y": -26,
+   "ai": "defensive",
+   "control": "puppet",
+   "dir": "S",
+   "key": "i2_spoon",
+   "ref": "spoon"
+  }
+ ],
+ "tracks": {
+  "i2_spoon": [],
+  "k1_crgremlin": []
+ },
+ "base": "farmhouse",
+ "created": "2026-10-09T00:32:15.026Z",
+ "golden": {
+  "id": "as_golden_gremlin_sneaky",
+  "expect": [
+   {
+    "kind": "never",
+    "agent": "k1_crgremlin",
+    "by": 308,
+    "rule": "steal",
+    "words": "While Pip watches it, it waits"
+   },
+   {
+    "kind": "rule",
+    "after": 308,
+    "agent": "k1_crgremlin",
+    "by": 368,
+    "rule": "steal",
+    "state": "sneak",
+    "words": "Pip looks away: it sneaks over"
+   },
+   {
+    "kind": "event",
+    "after": 308,
+    "agent": "k1_crgremlin",
+    "by": 518,
+    "type": "spotted",
+    "what": "casual",
+    "words": "Pip turns round halfway: spotted → it acts casual"
+   },
+   {
+    "kind": "order",
+    "first": {
+     "kind": "event",
+     "agent": "k1_crgremlin",
+     "type": "spotted",
+     "what": "casual"
+    },
+    "then": {
+     "kind": "event",
+     "agent": "k1_crgremlin",
+     "type": "take",
+     "what": "spoon"
+    },
+    "words": "he looks away again: back to its card, it takes the spoon"
+   },
+   {
+    "kind": "event",
+    "after": 518,
+    "agent": "k1_crgremlin",
+    "type": "stash",
+    "words": "and stashes it in its hoard (there to take back)"
+   }
+  ],
+  "title": "The shiny gremlin, sneaky"
+ },
+ "iters": null,
+ "metrics": {
+  "frames": 1718,
+  "acts": {},
+  "broken": 0,
+  "damage": 0,
+  "dps": 0,
+  "errors": 0,
+  "fired": 0,
+  "hitRate": 0,
+  "hits": 0,
+  "kills": 0,
+  "misses": 0,
+  "seconds": 28.63,
+  "specials": 0,
+  "stamina": 0,
+  "swings": 0,
+  "ttk": {},
+  "warnings": 0
+ },
+ "pinned": true,
+ "player": "pip",
+ "rec": {
+  "frames": 1718,
+  "cast": [],
+  "events": [
+   [
+    2,
+    "bl",
+    {}
+   ],
+   [
+    2,
+    "fo",
+    {}
+   ],
+   [
+    4,
+    "arena",
+    {
+     "c": {
+      "label": "Gremlin",
+      "kind": "creature",
+      "x": -20,
+      "y": -20,
+      "ai": "rules",
+      "control": "ai",
+      "dir": "W",
+      "key": "k1_crgremlin",
+      "ref": "cr_gremlin"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    6,
+    "arena",
+    {
+     "c": {
+      "label": "a silver spoon (shiny)",
+      "kind": "item",
+      "x": -34,
+      "y": -26,
+      "ai": "defensive",
+      "control": "puppet",
+      "dir": "S",
+      "key": "i2_spoon",
+      "ref": "spoon"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    8,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    14,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    20,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    26,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    32,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    38,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    44,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    50,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    56,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    62,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    68,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    74,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    80,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    86,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    92,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    98,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    104,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    110,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    116,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    122,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    128,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    134,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    140,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    146,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    152,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    158,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    164,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    170,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    176,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    182,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    188,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    194,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    200,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    206,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    212,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    218,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    224,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    230,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    236,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ],
+   [
+    242,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    248,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    254,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    260,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    266,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    272,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    278,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    284,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    290,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    296,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    302,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    308,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    314,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    320,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    326,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    332,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    338,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    344,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    350,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    356,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    362,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    368,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    374,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    380,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    386,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    392,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    398,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    404,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    410,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    416,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    422,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    428,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    434,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    440,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    446,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    452,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    458,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    464,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    470,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    476,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    482,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    488,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    494,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    500,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    506,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    512,
+    "arena",
+    {
+     "dir": "E",
+     "op": "face"
+    }
+   ],
+   [
+    518,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    524,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    530,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    536,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    542,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    548,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    554,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    560,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    566,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    572,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    578,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    584,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    590,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    596,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    602,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    608,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    614,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    620,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    626,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    632,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    638,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    644,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    650,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    656,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    662,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    668,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    674,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    680,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    686,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    692,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    698,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    704,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    710,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    716,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    722,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    728,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    734,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    740,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    746,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    752,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    758,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    764,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    770,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    776,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    782,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    788,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    794,
+    "arena",
+    {
+     "dir": "W",
+     "op": "face"
+    }
+   ],
+   [
+    800,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    806,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    812,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    818,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    824,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    830,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    836,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    842,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    848,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    854,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    860,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    866,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    872,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    878,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    884,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    890,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    896,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    902,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    908,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    914,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    920,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    926,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    932,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    938,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    944,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    950,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    956,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    962,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    968,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    974,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    980,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    986,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    992,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    998,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1004,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1010,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1016,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1022,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1028,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1034,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1040,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1046,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1052,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1058,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1064,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1070,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1076,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1082,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1088,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1094,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1100,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1106,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1112,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1118,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1124,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1130,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1136,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1142,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1148,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1154,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1160,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1166,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1172,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1178,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1184,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1190,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1196,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1202,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1208,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1214,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1220,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1226,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1232,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1238,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1244,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1250,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1256,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1262,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1268,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1274,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1280,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1286,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1292,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1298,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1304,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1310,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1316,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1322,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1328,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1334,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1340,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1346,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1352,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1358,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1364,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1370,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1376,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1382,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1388,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1394,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1400,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1406,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1412,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1418,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1424,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1430,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1436,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1442,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1448,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1454,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1460,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1466,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1472,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1478,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1484,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1490,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1496,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1502,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1508,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1514,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1520,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1526,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1532,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1538,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1544,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1550,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1556,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1562,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1568,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1574,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1580,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1586,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1592,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1598,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1604,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1610,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1616,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1622,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1628,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1634,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1640,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1646,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1652,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1658,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1664,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1670,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1676,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1682,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1688,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1694,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1700,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1706,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ],
+   [
+    1712,
+    "arena",
+    {
+     "dir": "NW",
+     "op": "face"
+    }
+   ]
+  ],
+  "dt": 0.016666666666666666,
+  "trace": [
+   "0d5c0b94",
+   "3768ce2f",
+   "13c6ec72",
+   "9ddbb621",
+   "03f557fb",
+   "53a57a43",
+   "a95bfa9c",
+   "ac515857",
+   "b0044c65",
+   "5e051b50",
+   "a2764049",
+   "28d48f42",
+   "ced5763a",
+   "2fbc1087",
+   "6fc78542",
+   "fe74e8f3",
+   "2c7418d0",
+   "24123df5",
+   "ec3cd734",
+   "b70b6522",
+   "bbaf893a",
+   "6d71f4cf",
+   "9037f3b3",
+   "5e209ca5",
+   "c8f9e00a",
+   "618e23ee",
+   "98696d10",
+   "fc5e7362",
+   "e36586d9"
+  ]
+ },
+ "seed": 7,
+ "sky": "day",
+ "subjects": [
+  {
+   "id": "move:jab",
+   "label": "Pip's jab",
+   "kind": "move",
+   "data": {
+    "pow": 1,
+    "rad": 9,
+    "reach": 13
+   }
+  },
+  {
+   "id": "rule:k1_crgremlin/bh_gremlin:fears:0",
+   "label": "Gremlin: Runs from predator",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives predator within 100 px, it runs away from it."
+   },
+   "data": {
+    "commit": 0.6,
+    "cooldown": 0,
+    "priority": 70,
+    "urgency": 1,
+    "within": 100
+   }
+  },
+  {
+   "id": "rule:k1_crgremlin/steal_shiny",
+   "label": "Gremlin: Steal shiny things (sneakily)",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives shiny but not held by Pip and Pip isn't watching and its mouth or hands are empty, it takes it sneakily, then stashes it at its hoard, then plays the quickscene qs_hoard_cackle. If Pip spots it, it acts casual, and tries again 2.5 s after he looks away."
+   },
+   "data": {
+    "commit": 0.4,
+    "cooldown": 20,
+    "priority": 60,
+    "urgency": 0.7,
+    "within": 0
+   }
+  }
+ ],
+ "template": "at_open_field",
+ "text": "A silver spoon on the grass; the gremlin waits while Pip watches it, then sneaks over, takes the spoon and stashes it in its hoard (§30.10, 3).",
+ "updated": "2026-10-09T00:32:43.861Z",
+ "versions": {
+  "move:jab": "e8322b55",
+  "rule:k1_crgremlin/bh_gremlin:fears:0": "d4dee392",
+  "rule:k1_crgremlin/steal_shiny": "adac9d1e"
+ }
+}

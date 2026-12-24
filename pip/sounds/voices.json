@@ -1,0 +1,448 @@
+{
+ "note": "Pre-rendered voice lines for Mom, GrandPip and Pip's letter. Made by tools/gen-voices.mjs (ElevenLabs eleven_v3); see CREDITS.md.",
+ "model": "eleven_v3",
+ "voices": {
+  "mom": {
+   "name": "Grace",
+   "id": "oWAxZDx7w5VEj9dCyTzz",
+   "why": "Southern American woman, sweet and melodic: a warm, lively old-days prairie mother"
+  },
+  "grandpip": {
+   "name": "Grandpa Alder",
+   "id": "nTMUXLFSfbWmdKKy7nDC",
+   "why": "Voice Library: a warm, seasoned old man, gentle rasp, slow-paced (Oct 2026: replaced Jessie, t0jbNlBVZ17f02VDIeMI, who sounded like a younger man)"
+  },
+  "pip": {
+   "name": "Liam",
+   "id": "TX3LPaxmHKxFdv7VOQHJ",
+   "why": "Pip's own voice (Dayspring's Pip voice; the page plays it ~1.15x for a boy)"
+  }
+ },
+ "lines": {
+  "mom.pie_no": {
+   "who": "mom",
+   "text": "Oh no you don't, Pa! Not 'til supper!",
+   "file": "voices/mom/pie_no.mp3",
+   "fileHash": "5684901cf958",
+   "fileDur": 3
+  },
+  "mom.bravo": {
+   "who": "mom",
+   "text": "Yay! Bravo, Pa!",
+   "file": "voices/mom/bravo.mp3",
+   "fileHash": "48237e01f235",
+   "fileDur": 2.43
+  },
+  "mom.play_it": {
+   "who": "mom",
+   "text": "Play it, Pa!",
+   "file": "voices/mom/play_it.mp3",
+   "fileHash": "aa08a8542e20",
+   "fileDur": 1.42
+  },
+  "mom.our_tune": {
+   "who": "mom",
+   "text": "Ooh, our tune!",
+   "file": "voices/mom/our_tune.mp3",
+   "fileHash": "0d12eea389e0",
+   "fileDur": 1.63
+  },
+  "mom.proud": {
+   "who": "mom",
+   "text": "I'm so proud of you, sweetie!",
+   "file": "voices/mom/proud.mp3",
+   "fileHash": "56fe7218923a",
+   "fileDur": 2.21
+  },
+  "mom.supper": {
+   "who": "mom",
+   "text": "Pip! Supper's ready!",
+   "file": "voices/mom/supper.mp3",
+   "fileHash": "83657d4e057c",
+   "fileDur": 1.71,
+   "far": "voices/mom/supper_far.mp3",
+   "farHash": "04f869acacb8",
+   "farDur": 2.4
+  },
+  "mom.pie_time": {
+   "who": "mom",
+   "text": "Piiip! Pie time!",
+   "file": "voices/mom/pie_time.mp3",
+   "fileHash": "55ad20917d97",
+   "fileDur": 1.86
+  },
+  "mom.try_on": {
+   "who": "mom",
+   "text": "Pip! Come try this on!",
+   "file": "voices/mom/try_on.mp3",
+   "fileHash": "412a7ab2ae04",
+   "fileDur": 1.98,
+   "far": "voices/mom/try_on_far.mp3",
+   "farHash": "5c4783625c85",
+   "farDur": 2.62
+  },
+  "mom.pie_all": {
+   "who": "mom",
+   "text": "Pie for everyone!",
+   "file": "voices/mom/pie_all.mp3",
+   "fileHash": "7ba11c468730",
+   "fileDur": 1.68
+  },
+  "mom.my_boy": {
+   "who": "mom",
+   "text": "There's my boy!",
+   "file": "voices/mom/my_boy.mp3",
+   "fileHash": "39521fb05536",
+   "fileDur": 1.37
+  },
+  "mom.hi": {
+   "who": "mom",
+   "text": "Hi, sweetie!",
+   "file": "voices/mom/hi.mp3",
+   "fileHash": "9fa9600dd712",
+   "fileDur": 1.16
+  },
+  "mom.fits": {
+   "who": "mom",
+   "text": "Oh, look at you! It fits perfectly!",
+   "file": "voices/mom/fits.mp3",
+   "fileHash": "a507e3bdaf48",
+   "fileDur": 3.18
+  },
+  "mom.bedtime": {
+   "who": "mom",
+   "text": "Time for bed!",
+   "file": "voices/mom/bedtime.mp3",
+   "fileHash": "e293d361d5e9",
+   "fileDur": 1.47
+  },
+  "mom.laugh": {
+   "who": "mom",
+   "text": "",
+   "file": "voices/mom/laugh.mp3",
+   "fileHash": "d2bbdbfa391c",
+   "fileDur": 2.87
+  },
+  "mom.storm_in": {
+   "who": "mom",
+   "text": "Pip! Pip, come inside! A storm's rolling in!",
+   "file": "voices/mom/storm_in.mp3",
+   "fileHash": "a1bbcd27492f",
+   "fileDur": 4.17,
+   "far": "voices/mom/storm_in_far.mp3",
+   "farHash": "c32098f7f58f",
+   "farDur": 4.66
+  },
+  "mom.not_safe": {
+   "who": "mom",
+   "text": "Pip! Come in, it's not safe out there!",
+   "file": "voices/mom/not_safe.mp3",
+   "fileHash": "9934eae445dc",
+   "fileDur": 3.18,
+   "far": "voices/mom/not_safe_far.mp3",
+   "farHash": "e6343654dd0d",
+   "farDur": 3.32
+  },
+  "mom.inside_now": {
+   "who": "mom",
+   "text": "Pip! Inside, now, sweetie!",
+   "file": "voices/mom/inside_now.mp3",
+   "fileHash": "4b783f0b0b94",
+   "fileDur": 2.39,
+   "far": "voices/mom/inside_now_far.mp3",
+   "farHash": "342fac554ddd",
+   "farDur": 2.88
+  },
+  "mom.thunder": {
+   "who": "mom",
+   "text": "Pip! Hear that thunder? In you come!",
+   "file": "voices/mom/thunder.mp3",
+   "fileHash": "84b0b79a111f",
+   "fileDur": 2.67,
+   "far": "voices/mom/thunder_far.mp3",
+   "farHash": "99eedd052f14",
+   "farDur": 3.25
+  },
+  "mom.enough": {
+   "who": "mom",
+   "text": "Pip! That's enough now, young man. Inside!",
+   "file": "voices/mom/enough.mp3",
+   "fileHash": "d486c681dff0",
+   "fileDur": 3.24,
+   "far": "voices/mom/enough_far.mp3",
+   "farHash": "b34477a22a80",
+   "farDur": 3.52
+  },
+  "mom.quick_now": {
+   "who": "mom",
+   "text": "That's it, in you come! Quick now!",
+   "file": "voices/mom/quick_now.mp3",
+   "fileHash": "24ab73bd5a5e",
+   "fileDur": 1.85
+  },
+  "mom.gp_inside": {
+   "who": "mom",
+   "text": "GrandPip! Inside, before your knees start complaining!",
+   "file": "voices/mom/gp_inside.mp3",
+   "fileHash": "24afa38379ae",
+   "fileDur": 4.08
+  },
+  "mom.animals_in": {
+   "who": "mom",
+   "text": "Patches! In you come, quick now! Biscuit, to your house, boy!",
+   "file": "voices/mom/animals_in.mp3",
+   "fileHash": "9fa7fe48a3f3",
+   "fileDur": 4.03
+  },
+  "mom.come_here": {
+   "who": "mom",
+   "text": "Oh, sweetie… come here. I've got you.",
+   "match": [
+    "Oh, sweetie… come here."
+   ],
+   "file": "voices/mom/come_here.mp3",
+   "fileHash": "bf4c7e6d7104",
+   "fileDur": 3.64
+  },
+  "mom.there_there": {
+   "who": "mom",
+   "text": "There, there. You're all right. Let's get you inside, nice and dry.",
+   "file": "voices/mom/there_there.mp3",
+   "fileHash": "b4b3e752356a",
+   "fileDur": 4.96
+  },
+  "mom.in_you_go": {
+   "who": "mom",
+   "text": "In you go, sweetie.",
+   "file": "voices/mom/in_you_go.mp3",
+   "fileHash": "17f42c0309aa",
+   "fileDur": 1.21
+  },
+  "grandpip.sigh": {
+   "who": "grandpip",
+   "text": "",
+   "file": "voices/grandpip/sigh.mp3",
+   "fileHash": "6af21842b8de",
+   "fileDur": 1.4
+  },
+  "grandpip.ahh": {
+   "who": "grandpip",
+   "text": "Ahh.",
+   "file": "voices/grandpip/ahh.mp3",
+   "fileHash": "666e2e66ab5f",
+   "fileDur": 1.48
+  },
+  "grandpip.oof": {
+   "who": "grandpip",
+   "text": "Oof…",
+   "file": "voices/grandpip/oof.mp3",
+   "fileHash": "854f82b49776",
+   "fileDur": 1.44
+  },
+  "grandpip.heh": {
+   "who": "grandpip",
+   "text": "Heh heh.",
+   "match": [
+    "Heh heh…"
+   ],
+   "file": "voices/grandpip/heh.mp3",
+   "fileHash": "7b91cbed034a",
+   "fileDur": 1.36
+  },
+  "grandpip.chuckle": {
+   "who": "grandpip",
+   "text": "",
+   "file": "voices/grandpip/chuckle.mp3",
+   "fileHash": "11f5f418a1b3",
+   "fileDur": 2.64
+  },
+  "grandpip.hmph": {
+   "who": "grandpip",
+   "text": "Hmph.",
+   "match": [
+    "Hmph!"
+   ],
+   "file": "voices/grandpip/hmph.mp3",
+   "fileHash": "1d832baf16b2",
+   "fileDur": 2.64
+  },
+  "grandpip.back_in_my_day": {
+   "who": "grandpip",
+   "text": "Hmph… back in my day…",
+   "file": "voices/grandpip/back_in_my_day.mp3",
+   "fileHash": "17830fa7023c",
+   "fileDur": 3.36
+  },
+  "grandpip.cant_a_fella": {
+   "who": "grandpip",
+   "text": "Can't a fella…",
+   "file": "voices/grandpip/cant_a_fella.mp3",
+   "fileHash": "d478d3376aac",
+   "fileDur": 2.56
+  },
+  "grandpip.good_boy": {
+   "who": "grandpip",
+   "text": "Good boy, Biscuit.",
+   "file": "voices/grandpip/good_boy.mp3",
+   "fileHash": "3a8d3ee04359",
+   "fileDur": 2.88
+  },
+  "grandpip.whos_good": {
+   "who": "grandpip",
+   "text": "Who's a good boy?",
+   "file": "voices/grandpip/whos_good.mp3",
+   "fileHash": "5f897de921ba",
+   "fileDur": 1.81
+  },
+  "grandpip.hoo_pie": {
+   "who": "grandpip",
+   "text": "Hoo-hoo! Pie!",
+   "file": "voices/grandpip/hoo_pie.mp3",
+   "fileHash": "9ff414342560",
+   "fileDur": 2.88
+  },
+  "grandpip.that_pipe": {
+   "who": "grandpip",
+   "text": "Hrmph… now THAT'S a pipe.",
+   "file": "voices/grandpip/that_pipe.mp3",
+   "fileHash": "ad840e00153d",
+   "fileDur": 2.96
+  },
+  "grandpip.dig_up": {
+   "who": "grandpip",
+   "text": "Where'd you dig this up, sprout?",
+   "file": "voices/grandpip/dig_up.mp3",
+   "fileHash": "dbb6147f9b7d",
+   "fileDur": 2.32
+  },
+  "grandpip.hello": {
+   "who": "grandpip",
+   "text": "Hm? Well, hello there, sprout.",
+   "file": "voices/grandpip/hello.mp3",
+   "fileHash": "37ca63107fdd",
+   "fileDur": 3.6
+  },
+  "grandpip.finest": {
+   "who": "grandpip",
+   "text": "Mm. Finest kind.",
+   "match": [
+    "Finest kind."
+   ],
+   "file": "voices/grandpip/finest.mp3",
+   "fileHash": "50754a37267e",
+   "fileDur": 2.89
+  },
+  "grandpip.storm_going": {
+   "who": "grandpip",
+   "text": "Hoo. That's a big one. I'm goin'.",
+   "file": "voices/grandpip/storm_going.mp3",
+   "fileHash": "8a85871e6b0f",
+   "fileDur": 2.88
+  },
+  "grandpip.atta_boy": {
+   "who": "grandpip",
+   "text": "Hoo-hoo! That's my boy!",
+   "file": "voices/grandpip/atta_boy.mp3",
+   "fileHash": "c673ac977429",
+   "fileDur": 2.72
+  },
+  "pip.letter_0": {
+   "who": "pip",
+   "text": "To whoever finds this chest…",
+   "file": "voices/pip/letter_0.mp3",
+   "fileHash": "22ec3c7614cd",
+   "fileDur": 1.73
+  },
+  "pip.letter_1": {
+   "who": "pip",
+   "text": "If you are reading this… I did not make it home.",
+   "file": "voices/pip/letter_1.mp3",
+   "fileHash": "730f23838a16",
+   "fileDur": 5.12
+  },
+  "pip.letter_2": {
+   "who": "pip",
+   "text": "Take the Emberheart Pendant, and the sword Dawnbringer, to the wizard Orrin Vael, in the town of Highmere. Far to the north… past the Thistlewood, and over the Greyspine Pass.",
+   "file": "voices/pip/letter_2.mp3",
+   "fileHash": "f119584e747c",
+   "fileDur": 13.12
+  },
+  "pip.letter_3": {
+   "who": "pip",
+   "text": "Trust no one else with them. Show him the pendant. He will know.",
+   "file": "voices/pip/letter_3.mp3",
+   "fileHash": "a4db133d1a64",
+   "fileDur": 6.24
+  },
+  "pip.letter_4": {
+   "who": "pip",
+   "text": "This is more important than anything you have ever done. The fate of the whole world… rests on your success!",
+   "file": "voices/pip/letter_4.mp3",
+   "fileHash": "667d464f2abd",
+   "fileDur": 10.45
+  },
+  "pip.letter_5": {
+   "who": "pip",
+   "text": "Do not wait. Do not tell strangers. Keep the sword close.",
+   "file": "voices/pip/letter_5.mp3",
+   "fileHash": "dc2fae063ce6",
+   "fileDur": 5.37
+  },
+  "pip.letter_6": {
+   "who": "pip",
+   "text": "For something old… has woken beneath the mountains.",
+   "file": "voices/pip/letter_6.mp3",
+   "fileHash": "f6e05e38d17b",
+   "fileDur": 3.87
+  },
+  "pip.letter_7": {
+   "who": "pip",
+   "text": "The Hollow King… is stirring.",
+   "file": "voices/pip/letter_7.mp3",
+   "fileHash": "2270c2f4b32c",
+   "fileDur": 3.01
+  },
+  "pip.letter_8": {
+   "who": "pip",
+   "text": "…and he is looking for the pendant.",
+   "file": "voices/pip/letter_8.mp3",
+   "fileHash": "9dd9d429cbdf",
+   "fileDur": 2.48
+  },
+  "pip.letter_b1": {
+   "who": "pip",
+   "text": "Take the pendant and this sword, and find the wizard Orrin Vael, far to the north.",
+   "file": "voices/pip/letter_b1.mp3",
+   "fileHash": "c504116587db",
+   "fileDur": 5.6
+  },
+  "pip.letter_b2": {
+   "who": "pip",
+   "text": "Tell no one.",
+   "file": "voices/pip/letter_b2.mp3",
+   "fileHash": "5fd5d41730ff",
+   "fileDur": 1.44
+  },
+  "pip.letter_b3": {
+   "who": "pip",
+   "text": "The fate of the whole world… rests on your success.",
+   "file": "voices/pip/letter_b3.mp3",
+   "fileHash": "4c09d993e71e",
+   "fileDur": 4.32
+  },
+  "pip.letter_9": {
+   "who": "pip",
+   "text": "Signed… S.",
+   "file": "voices/pip/letter_9.mp3",
+   "fileHash": "85e1820cb70d",
+   "fileDur": 2.09
+  },
+  "pip.letter_end": {
+   "who": "pip",
+   "text": "The fate of… the whole world…?",
+   "file": "voices/pip/letter_end.mp3",
+   "fileHash": "be500956b11a",
+   "fileDur": 3.12
+  }
+ }
+}

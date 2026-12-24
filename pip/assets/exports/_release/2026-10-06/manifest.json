@@ -1,0 +1,2347 @@
+{
+  "format": "pip-release",
+  "v": 1,
+  "name": "release",
+  "at": "2026-10-06T23:47:33.997Z",
+  "assets": [
+    {
+      "id": "sp_c20t_knight",
+      "kind": "sprite",
+      "path": "assets/sprites/sp_c20t_knight.json",
+      "source": "imported",
+      "licence": "own",
+      "cleared": {
+        "as": "redrawn",
+        "note": "test: sp_c20t_knight",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "sp_watering_can_2d",
+      "kind": "sprite twin",
+      "path": "assets/sprites/sp_watering_can.2d.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sp_watering_can",
+      "kind": "sprite",
+      "path": "assets/sprites/sp_watering_can.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "spr_watering_can",
+      "kind": "library sprite",
+      "path": "assets/sprite-assets/spr_watering_can.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ch_c20t_hero",
+      "kind": "character",
+      "path": "assets/characters/ch_c20t_hero.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ch_c20t_hero",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_adult_hammer_at_the_anvil",
+      "kind": "action",
+      "path": "assets/actions/ac_adult_hammer_at_the_anvil.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_attack_heavy",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_attack_heavy.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_attack_heavy",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_attack_light",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_attack_light.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_attack_light",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_block",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_block.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_block",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_cast",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_cast.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_cast",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_death",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_death.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_death",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_dodge",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_dodge.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_dodge",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_hurt",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_hurt.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_hurt",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_jump",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_jump.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_jump",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_c20t_hero_parry",
+      "kind": "action",
+      "path": "assets/actions/ac_c20t_hero_parry.json",
+      "source": "derived",
+      "licence": "own",
+      "credit": "a test picture",
+      "cleared": {
+        "as": "own",
+        "note": "test: ac_c20t_hero_parry",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ac_pip_happy_skip",
+      "kind": "action",
+      "path": "assets/actions/ac_pip_happy_skip.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_flail_1",
+      "kind": "action",
+      "path": "assets/actions/atk_flail_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_flail_2",
+      "kind": "action",
+      "path": "assets/actions/atk_flail_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_flail_3",
+      "kind": "action",
+      "path": "assets/actions/atk_flail_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_flail_air",
+      "kind": "action",
+      "path": "assets/actions/atk_flail_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_flail_run",
+      "kind": "action",
+      "path": "assets/actions/atk_flail_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead2h_1",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead2h_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead2h_2",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead2h_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead2h_3",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead2h_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead2h_air",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead2h_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead2h_idle",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead2h_idle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead2h_run",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead2h_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead_1",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead_2",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead_3",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead_air",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_overhead_run",
+      "kind": "action",
+      "path": "assets/actions/atk_overhead_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash2h_1",
+      "kind": "action",
+      "path": "assets/actions/atk_slash2h_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash2h_2",
+      "kind": "action",
+      "path": "assets/actions/atk_slash2h_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash2h_3",
+      "kind": "action",
+      "path": "assets/actions/atk_slash2h_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash2h_air",
+      "kind": "action",
+      "path": "assets/actions/atk_slash2h_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash2h_idle",
+      "kind": "action",
+      "path": "assets/actions/atk_slash2h_idle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash2h_run",
+      "kind": "action",
+      "path": "assets/actions/atk_slash2h_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash_1",
+      "kind": "action",
+      "path": "assets/actions/atk_slash_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash_2",
+      "kind": "action",
+      "path": "assets/actions/atk_slash_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash_3",
+      "kind": "action",
+      "path": "assets/actions/atk_slash_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash_air",
+      "kind": "action",
+      "path": "assets/actions/atk_slash_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_slash_run",
+      "kind": "action",
+      "path": "assets/actions/atk_slash_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_stab_1",
+      "kind": "action",
+      "path": "assets/actions/atk_stab_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_stab_2",
+      "kind": "action",
+      "path": "assets/actions/atk_stab_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_stab_3",
+      "kind": "action",
+      "path": "assets/actions/atk_stab_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_stab_air",
+      "kind": "action",
+      "path": "assets/actions/atk_stab_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_stab_run",
+      "kind": "action",
+      "path": "assets/actions/atk_stab_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep1h_1",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep1h_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep1h_2",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep1h_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep1h_3",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep1h_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep1h_air",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep1h_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep1h_idle",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep1h_idle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep1h_run",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep1h_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep_1",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep_2",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep_3",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep_air",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep_idle",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep_idle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_sweep_run",
+      "kind": "action",
+      "path": "assets/actions/atk_sweep_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_thrust_1",
+      "kind": "action",
+      "path": "assets/actions/atk_thrust_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_thrust_2",
+      "kind": "action",
+      "path": "assets/actions/atk_thrust_2.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_thrust_3",
+      "kind": "action",
+      "path": "assets/actions/atk_thrust_3.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_thrust_air",
+      "kind": "action",
+      "path": "assets/actions/atk_thrust_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_thrust_idle",
+      "kind": "action",
+      "path": "assets/actions/atk_thrust_idle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "atk_thrust_run",
+      "kind": "action",
+      "path": "assets/actions/atk_thrust_run.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_carry",
+      "kind": "action",
+      "path": "assets/actions/wk_carry.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_chop",
+      "kind": "action",
+      "path": "assets/actions/wk_chop.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_fish",
+      "kind": "action",
+      "path": "assets/actions/wk_fish.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_hammer",
+      "kind": "action",
+      "path": "assets/actions/wk_hammer.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_harvest",
+      "kind": "action",
+      "path": "assets/actions/wk_harvest.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_mine",
+      "kind": "action",
+      "path": "assets/actions/wk_mine.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_mow",
+      "kind": "action",
+      "path": "assets/actions/wk_mow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_pitch",
+      "kind": "action",
+      "path": "assets/actions/wk_pitch.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_playFiddle",
+      "kind": "action",
+      "path": "assets/actions/wk_playFiddle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_playFlute",
+      "kind": "action",
+      "path": "assets/actions/wk_playFlute.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_playLute",
+      "kind": "action",
+      "path": "assets/actions/wk_playLute.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_rake",
+      "kind": "action",
+      "path": "assets/actions/wk_rake.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_saw",
+      "kind": "action",
+      "path": "assets/actions/wk_saw.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_stir",
+      "kind": "action",
+      "path": "assets/actions/wk_stir.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wk_till",
+      "kind": "action",
+      "path": "assets/actions/wk_till.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ix_hh_broom_corn_mom",
+      "kind": "interaction",
+      "path": "assets/interactions/ix_hh_broom_corn_mom.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ix_yoyo",
+      "kind": "interaction",
+      "path": "assets/interactions/ix_yoyo.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sc_secret_handshake",
+      "kind": "group scene",
+      "path": "assets/scenes/sc_secret_handshake.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sc_toss_in_the_air",
+      "kind": "group scene",
+      "path": "assets/scenes/sc_toss_in_the_air.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cs_demo_biscuit_hat",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/cs_demo_biscuit_hat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cs_demo_biscuit_jumps",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/cs_demo_biscuit_jumps.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cs_demo_branch_together",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/cs_demo_branch_together.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cs_demo_mom_lamp",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/cs_demo_mom_lamp.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_bedroom_storm",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_bedroom_storm.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_episode_1",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_episode_1.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_letter",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_letter.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_banjo",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_banjo.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_chat",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_chat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_cheer",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_cheer.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_doze",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_doze.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_drink",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_drink.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_feed",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_feed.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_gift",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_gift.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_knit",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_knit.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_laundry",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_laundry.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_leg",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_leg.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_pie",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_pie.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_pie_all",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_pie_all.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_pipe",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_pipe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_quilt",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_quilt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_snack",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_snack.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_stalk",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_stalk.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_stray",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_stray.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_supper",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_supper.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_theme",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_theme.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_walk",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_walk.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_moment_yarn",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_moment_yarn.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_morning",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_morning.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_sword",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_sword.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hm_treasure_maps",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/hm_treasure_maps.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mg_laundry",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/mg_laundry.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mg_quilt",
+      "kind": "cutscene",
+      "path": "assets/cutscenes/mg_quilt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "amulet",
+      "kind": "gear",
+      "path": "assets/gear/amulet.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "apron",
+      "kind": "gear",
+      "path": "assets/gear/apron.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "archerGlove",
+      "kind": "gear",
+      "path": "assets/gear/archerGlove.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "armingSword",
+      "kind": "gear",
+      "path": "assets/gear/armingSword.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "axe",
+      "kind": "gear",
+      "path": "assets/gear/axe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "backpack",
+      "kind": "gear",
+      "path": "assets/gear/backpack.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "backScabbard",
+      "kind": "gear",
+      "path": "assets/gear/backScabbard.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "bascinet",
+      "kind": "gear",
+      "path": "assets/gear/bascinet.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "battleAxe",
+      "kind": "gear",
+      "path": "assets/gear/battleAxe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "beardedAxe",
+      "kind": "gear",
+      "path": "assets/gear/beardedAxe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "bedroll",
+      "kind": "gear",
+      "path": "assets/gear/bedroll.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "belt",
+      "kind": "gear",
+      "path": "assets/gear/belt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "blouse",
+      "kind": "gear",
+      "path": "assets/gear/blouse.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "boarSpear",
+      "kind": "gear",
+      "path": "assets/gear/boarSpear.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "boltCase",
+      "kind": "gear",
+      "path": "assets/gear/boltCase.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "bonnet",
+      "kind": "gear",
+      "path": "assets/gear/bonnet.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "boots",
+      "kind": "gear",
+      "path": "assets/gear/boots.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "bow",
+      "kind": "gear",
+      "path": "assets/gear/bow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "bowler",
+      "kind": "gear",
+      "path": "assets/gear/bowler.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "bracers",
+      "kind": "gear",
+      "path": "assets/gear/bracers.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "breastplate",
+      "kind": "gear",
+      "path": "assets/gear/breastplate.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "breeches",
+      "kind": "gear",
+      "path": "assets/gear/breeches.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "brigandine",
+      "kind": "gear",
+      "path": "assets/gear/brigandine.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "brooch",
+      "kind": "gear",
+      "path": "assets/gear/brooch.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "bubbleHelmet",
+      "kind": "gear",
+      "path": "assets/gear/bubbleHelmet.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "buckler",
+      "kind": "gear",
+      "path": "assets/gear/buckler.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cape",
+      "kind": "gear",
+      "path": "assets/gear/cape.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cardigan",
+      "kind": "gear",
+      "path": "assets/gear/cardigan.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "censer",
+      "kind": "gear",
+      "path": "assets/gear/censer.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "chainFlail",
+      "kind": "gear",
+      "path": "assets/gear/chainFlail.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "charm",
+      "kind": "gear",
+      "path": "assets/gear/charm.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "chausses",
+      "kind": "gear",
+      "path": "assets/gear/chausses.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "circlet",
+      "kind": "gear",
+      "path": "assets/gear/circlet.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cloak",
+      "kind": "gear",
+      "path": "assets/gear/cloak.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cloakOfTides",
+      "kind": "gear",
+      "path": "assets/gear/cloakOfTides.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "clogs",
+      "kind": "gear",
+      "path": "assets/gear/clogs.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "club",
+      "kind": "gear",
+      "path": "assets/gear/club.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "coat",
+      "kind": "gear",
+      "path": "assets/gear/coat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "compositeBow",
+      "kind": "gear",
+      "path": "assets/gear/compositeBow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "crossbow",
+      "kind": "gear",
+      "path": "assets/gear/crossbow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "cudgel",
+      "kind": "gear",
+      "path": "assets/gear/cudgel.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "dawnCloak",
+      "kind": "gear",
+      "path": "assets/gear/dawnCloak.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "dirk",
+      "kind": "gear",
+      "path": "assets/gear/dirk.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "domino",
+      "kind": "gear",
+      "path": "assets/gear/domino.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "earmuffs",
+      "kind": "gear",
+      "path": "assets/gear/earmuffs.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "earrings",
+      "kind": "gear",
+      "path": "assets/gear/earrings.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "emberMantle",
+      "kind": "gear",
+      "path": "assets/gear/emberMantle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "eyepatch",
+      "kind": "gear",
+      "path": "assets/gear/eyepatch.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "feltHat",
+      "kind": "gear",
+      "path": "assets/gear/feltHat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "fiddle",
+      "kind": "gear",
+      "path": "assets/gear/fiddle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "fishingPole",
+      "kind": "gear",
+      "path": "assets/gear/fishingPole.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "fishingSpear",
+      "kind": "gear",
+      "path": "assets/gear/fishingSpear.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "flail",
+      "kind": "gear",
+      "path": "assets/gear/flail.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "flatCap",
+      "kind": "gear",
+      "path": "assets/gear/flatCap.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "flute",
+      "kind": "gear",
+      "path": "assets/gear/flute.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "fullPlate",
+      "kind": "gear",
+      "path": "assets/gear/fullPlate.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "gambeson",
+      "kind": "gear",
+      "path": "assets/gear/gambeson.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "gauntlets",
+      "kind": "gear",
+      "path": "assets/gear/gauntlets.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "gloves",
+      "kind": "gear",
+      "path": "assets/gear/gloves.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "gorget",
+      "kind": "gear",
+      "path": "assets/gear/gorget.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "greatHelm",
+      "kind": "gear",
+      "path": "assets/gear/greatHelm.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "greaves",
+      "kind": "gear",
+      "path": "assets/gear/greaves.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "halberd",
+      "kind": "gear",
+      "path": "assets/gear/halberd.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "halfPlate",
+      "kind": "gear",
+      "path": "assets/gear/halfPlate.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hammer",
+      "kind": "gear",
+      "path": "assets/gear/hammer.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "handCrossbow",
+      "kind": "gear",
+      "path": "assets/gear/handCrossbow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "handLantern",
+      "kind": "gear",
+      "path": "assets/gear/handLantern.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "handSaw",
+      "kind": "gear",
+      "path": "assets/gear/handSaw.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hat",
+      "kind": "gear",
+      "path": "assets/gear/hat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hatchet",
+      "kind": "gear",
+      "path": "assets/gear/hatchet.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "heaterShield",
+      "kind": "gear",
+      "path": "assets/gear/heaterShield.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "heavyCrossbow",
+      "kind": "gear",
+      "path": "assets/gear/heavyCrossbow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "helmNasal",
+      "kind": "gear",
+      "path": "assets/gear/helmNasal.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hipQuiver",
+      "kind": "gear",
+      "path": "assets/gear/hipQuiver.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hoe",
+      "kind": "gear",
+      "path": "assets/gear/hoe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hollowBaneHood",
+      "kind": "gear",
+      "path": "assets/gear/hollowBaneHood.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "holySymbol",
+      "kind": "gear",
+      "path": "assets/gear/holySymbol.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "hood",
+      "kind": "gear",
+      "path": "assets/gear/hood.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "huntingBow",
+      "kind": "gear",
+      "path": "assets/gear/huntingBow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "invisibleCloak",
+      "kind": "gear",
+      "path": "assets/gear/invisibleCloak.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "jacket",
+      "kind": "gear",
+      "path": "assets/gear/jacket.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "javelin",
+      "kind": "gear",
+      "path": "assets/gear/javelin.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "jerkin",
+      "kind": "gear",
+      "path": "assets/gear/jerkin.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "kerchief",
+      "kind": "gear",
+      "path": "assets/gear/kerchief.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "kettleHat",
+      "kind": "gear",
+      "path": "assets/gear/kettleHat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "kilt",
+      "kind": "gear",
+      "path": "assets/gear/kilt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "kiteShield",
+      "kind": "gear",
+      "path": "assets/gear/kiteShield.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "knife",
+      "kind": "gear",
+      "path": "assets/gear/knife.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "knuckles",
+      "kind": "gear",
+      "path": "assets/gear/knuckles.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ladle",
+      "kind": "gear",
+      "path": "assets/gear/ladle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "leatherCap",
+      "kind": "gear",
+      "path": "assets/gear/leatherCap.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "locket",
+      "kind": "gear",
+      "path": "assets/gear/locket.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "longsword",
+      "kind": "gear",
+      "path": "assets/gear/longsword.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "lute",
+      "kind": "gear",
+      "path": "assets/gear/lute.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mace",
+      "kind": "gear",
+      "path": "assets/gear/mace.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mailCoif",
+      "kind": "gear",
+      "path": "assets/gear/mailCoif.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mailHauberk",
+      "kind": "gear",
+      "path": "assets/gear/mailHauberk.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mailShirt",
+      "kind": "gear",
+      "path": "assets/gear/mailShirt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mantle",
+      "kind": "gear",
+      "path": "assets/gear/mantle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "marshmallowSuit",
+      "kind": "gear",
+      "path": "assets/gear/marshmallowSuit.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "mittens",
+      "kind": "gear",
+      "path": "assets/gear/mittens.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "moccasins",
+      "kind": "gear",
+      "path": "assets/gear/moccasins.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "moonBow",
+      "kind": "gear",
+      "path": "assets/gear/moonBow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "moonDagger",
+      "kind": "gear",
+      "path": "assets/gear/moonDagger.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "moonSword",
+      "kind": "gear",
+      "path": "assets/gear/moonSword.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "morningStar",
+      "kind": "gear",
+      "path": "assets/gear/morningStar.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "neckerchief",
+      "kind": "gear",
+      "path": "assets/gear/neckerchief.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "nightcap",
+      "kind": "gear",
+      "path": "assets/gear/nightcap.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "nightshirt",
+      "kind": "gear",
+      "path": "assets/gear/nightshirt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "orb",
+      "kind": "gear",
+      "path": "assets/gear/orb.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "overalls",
+      "kind": "gear",
+      "path": "assets/gear/overalls.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pants",
+      "kind": "gear",
+      "path": "assets/gear/pants.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pauldrons",
+      "kind": "gear",
+      "path": "assets/gear/pauldrons.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pendant",
+      "kind": "gear",
+      "path": "assets/gear/pendant.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pickaxe",
+      "kind": "gear",
+      "path": "assets/gear/pickaxe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pinafore",
+      "kind": "gear",
+      "path": "assets/gear/pinafore.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pitchfork",
+      "kind": "gear",
+      "path": "assets/gear/pitchfork.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pitchforkWeapon",
+      "kind": "gear",
+      "path": "assets/gear/pitchforkWeapon.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "poncho",
+      "kind": "gear",
+      "path": "assets/gear/poncho.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "potLid",
+      "kind": "gear",
+      "path": "assets/gear/potLid.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "pouch",
+      "kind": "gear",
+      "path": "assets/gear/pouch.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "prairieDress",
+      "kind": "gear",
+      "path": "assets/gear/prairieDress.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "psychicBeanie",
+      "kind": "gear",
+      "path": "assets/gear/psychicBeanie.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "quarterstaff",
+      "kind": "gear",
+      "path": "assets/gear/quarterstaff.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "quiver",
+      "kind": "gear",
+      "path": "assets/gear/quiver.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "rake",
+      "kind": "gear",
+      "path": "assets/gear/rake.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "recurveBow",
+      "kind": "gear",
+      "path": "assets/gear/recurveBow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ridingBoots",
+      "kind": "gear",
+      "path": "assets/gear/ridingBoots.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ring",
+      "kind": "gear",
+      "path": "assets/gear/ring.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "robe",
+      "kind": "gear",
+      "path": "assets/gear/robe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "robeArmored",
+      "kind": "gear",
+      "path": "assets/gear/robeArmored.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ropeBelt",
+      "kind": "gear",
+      "path": "assets/gear/ropeBelt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "roundShield",
+      "kind": "gear",
+      "path": "assets/gear/roundShield.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sabatons",
+      "kind": "gear",
+      "path": "assets/gear/sabatons.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sabre",
+      "kind": "gear",
+      "path": "assets/gear/sabre.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sallet",
+      "kind": "gear",
+      "path": "assets/gear/sallet.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sandals",
+      "kind": "gear",
+      "path": "assets/gear/sandals.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sash",
+      "kind": "gear",
+      "path": "assets/gear/sash.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "satchel",
+      "kind": "gear",
+      "path": "assets/gear/satchel.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "scaleCoat",
+      "kind": "gear",
+      "path": "assets/gear/scaleCoat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "scarf",
+      "kind": "gear",
+      "path": "assets/gear/scarf.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "scythe",
+      "kind": "gear",
+      "path": "assets/gear/scythe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "shawl",
+      "kind": "gear",
+      "path": "assets/gear/shawl.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "shirt",
+      "kind": "gear",
+      "path": "assets/gear/shirt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "shoes",
+      "kind": "gear",
+      "path": "assets/gear/shoes.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "shorts",
+      "kind": "gear",
+      "path": "assets/gear/shorts.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "shortSword",
+      "kind": "gear",
+      "path": "assets/gear/shortSword.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "shovel",
+      "kind": "gear",
+      "path": "assets/gear/shovel.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sickle",
+      "kind": "gear",
+      "path": "assets/gear/sickle.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "skirt",
+      "kind": "gear",
+      "path": "assets/gear/skirt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sling",
+      "kind": "gear",
+      "path": "assets/gear/sling.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "slingPouch",
+      "kind": "gear",
+      "path": "assets/gear/slingPouch.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "slingshot",
+      "kind": "gear",
+      "path": "assets/gear/slingshot.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "smithHammer",
+      "kind": "gear",
+      "path": "assets/gear/smithHammer.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "smock",
+      "kind": "gear",
+      "path": "assets/gear/smock.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "spaghettiScarf",
+      "kind": "gear",
+      "path": "assets/gear/spaghettiScarf.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "spear",
+      "kind": "gear",
+      "path": "assets/gear/spear.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "spectacles",
+      "kind": "gear",
+      "path": "assets/gear/spectacles.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "spellbook",
+      "kind": "gear",
+      "path": "assets/gear/spellbook.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "squeakyBoots",
+      "kind": "gear",
+      "path": "assets/gear/squeakyBoots.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "staffDawn",
+      "kind": "gear",
+      "path": "assets/gear/staffDawn.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "staffElement",
+      "kind": "gear",
+      "path": "assets/gear/staffElement.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "staffOak",
+      "kind": "gear",
+      "path": "assets/gear/staffOak.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "steelHelm",
+      "kind": "gear",
+      "path": "assets/gear/steelHelm.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "steelMail",
+      "kind": "gear",
+      "path": "assets/gear/steelMail.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "stormriderCape",
+      "kind": "gear",
+      "path": "assets/gear/stormriderCape.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "strawHat",
+      "kind": "gear",
+      "path": "assets/gear/strawHat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sunsteelPlateKnit",
+      "kind": "gear",
+      "path": "assets/gear/sunsteelPlateKnit.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sweater",
+      "kind": "gear",
+      "path": "assets/gear/sweater.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "sword",
+      "kind": "gear",
+      "path": "assets/gear/sword.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "swordBelt",
+      "kind": "gear",
+      "path": "assets/gear/swordBelt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "tabard",
+      "kind": "gear",
+      "path": "assets/gear/tabard.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "throwingKnives",
+      "kind": "gear",
+      "path": "assets/gear/throwingKnives.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "toolBelt",
+      "kind": "gear",
+      "path": "assets/gear/toolBelt.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "topHat",
+      "kind": "gear",
+      "path": "assets/gear/topHat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "torch",
+      "kind": "gear",
+      "path": "assets/gear/torch.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "towerShield",
+      "kind": "gear",
+      "path": "assets/gear/towerShield.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "trousers",
+      "kind": "gear",
+      "path": "assets/gear/trousers.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "tunic",
+      "kind": "gear",
+      "path": "assets/gear/tunic.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "veil",
+      "kind": "gear",
+      "path": "assets/gear/veil.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "vest",
+      "kind": "gear",
+      "path": "assets/gear/vest.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wadingBoots",
+      "kind": "gear",
+      "path": "assets/gear/wadingBoots.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "waistcoat",
+      "kind": "gear",
+      "path": "assets/gear/waistcoat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "walkingStaff",
+      "kind": "gear",
+      "path": "assets/gear/walkingStaff.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wand",
+      "kind": "gear",
+      "path": "assets/gear/wand.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "warhammer",
+      "kind": "gear",
+      "path": "assets/gear/warhammer.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "winterBoots",
+      "kind": "gear",
+      "path": "assets/gear/winterBoots.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "wizardHat",
+      "kind": "gear",
+      "path": "assets/gear/wizardHat.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "woodAxe",
+      "kind": "gear",
+      "path": "assets/gear/woodAxe.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "woodPail",
+      "kind": "gear",
+      "path": "assets/gear/woodPail.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "woodSword",
+      "kind": "gear",
+      "path": "assets/gear/woodSword.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "workBoots",
+      "kind": "gear",
+      "path": "assets/gear/workBoots.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "workGloves",
+      "kind": "gear",
+      "path": "assets/gear/workGloves.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "yewBow",
+      "kind": "gear",
+      "path": "assets/gear/yewBow.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "st_teal_lantern_c20t",
+      "kind": "style",
+      "path": "assets/styles/st_teal_lantern_c20t.json",
+      "source": "derived",
+      "licence": "licensed",
+      "cleared": {
+        "as": "licensed",
+        "note": "test: st_teal_lantern_c20t",
+        "by": "owner",
+        "date": "2026-10-06"
+      }
+    },
+    {
+      "id": "ws_farm_bench",
+      "kind": "workshop model",
+      "path": "assets/workshop/ws_farm_bench.json",
+      "source": "hand",
+      "licence": "own"
+    },
+    {
+      "id": "ws_watering_can",
+      "kind": "workshop model",
+      "path": "assets/workshop/ws_watering_can.json",
+      "source": "hand",
+      "licence": "own"
+    }
+  ],
+  "credits": [
+    {
+      "id": "ch_c20t_hero",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_attack_heavy",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_attack_light",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_block",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_cast",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_death",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_dodge",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_hurt",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_jump",
+      "credit": "a test picture",
+      "licence": "own"
+    },
+    {
+      "id": "ac_c20t_hero_parry",
+      "credit": "a test picture",
+      "licence": "own"
+    }
+  ]
+}

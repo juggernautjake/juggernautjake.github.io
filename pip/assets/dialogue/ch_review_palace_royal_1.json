@@ -1,0 +1,285 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_palace_royal_1",
+  "who": "ch_review_palace_royal_1",
+  "name": "King Bertram Goldenbrook",
+  "made": "2026-10-07T15:11:20.646Z",
+  "by": "mock",
+  "job": "j_20261007151120_fe4873",
+  "style": "Booming and cheerful, laughs mid-sentence, calls everyone 'friend'.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Good morning, young Pip! Have you had breakfast? Have two!",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Ha! A visitor after lunch, the best kind.",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, friend. The candles make my crown look grand, do they not?",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Pip! Come in, come in, mind the rug.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "isolde",
+      "when": "any",
+      "with": "",
+      "text": "Isolde beat me at chess again. Three moves! I blame the draught.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "posy",
+      "when": "any",
+      "with": "",
+      "text": "Posy tried my crown on and it fell past her nose. Dear me, it was funny.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cedric",
+      "when": "any",
+      "with": "",
+      "text": "Cedric has written my whole day on a scroll. I am only allowed to nap at three.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "dilly",
+      "when": "any",
+      "with": "",
+      "text": "Dilly dusts my crown every morning. I have never once seen her do it.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "throne room",
+      "when": "any",
+      "with": "",
+      "text": "The throne is rather hard. I have three cushions on it and still it grumbles.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Being king is mostly nodding and tasting soup. I am very good at both.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "gallery",
+      "when": "any",
+      "with": "",
+      "text": "Once I hid a pie in the gallery. Nobody has found it. It may be a statue by now.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the roof! Perfect for hot soup and a long story.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Sunshine on the terrace. I shall take my tea out there and wave at sparrows.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hmm, where did my sceptre go?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Fine, fine, very fine!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Is that cake I smell?",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ho ho, off I go.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hurrah! The whole hall shall hear of this!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well, bless my beard, I did not see that coming.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha ha ha! Oh, my crown is slipping!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Off with you, then, and come back hungry!",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Sleep well, friend. The moon looks lovely from the terrace.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "For me? I shall put it right beside my favourite spoon!",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "Now that is a handsome thing. Thank you, friend.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Ah. Interesting. Very, er, round.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Hm, not quite for a king, but I appreciate the thought.",
+      "mood": "sad",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "any",
+      "with": "grandpip",
+      "text": "Your GrandPip sounds a fine fellow. I should like to swap tall tales with him.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

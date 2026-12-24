@@ -1,0 +1,192 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "smock",
+  "name": "Farmer's smock",
+  "notes": "The old countryman's overshirt: loose to the knee, gathered in smocking across the chest, full sleeves. Worn over everything for the dirty work.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {
+    "main": {
+      "label": "Linen",
+      "ramp": ["#dbc9a9","#cdb894","#9b8474","#675454"]
+    },
+    "trim": {
+      "label": "Smocking",
+      "alt": ["#967b65","#7a5a44","#64463f","#473035"],
+      "ramp": ["#dbc9a9","#cdb894","#9b8474","#675454"],
+      "tex": "fab_twill"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["farmer"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "s": "trim.2"
+  },
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "body",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","min(4, FY - hipY - 3)"],["bw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 3)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.main, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    },
+    {
+      "layer": "body",
+      "views": ["front","back"],
+      "do": [
+        {"for":{"v":"x","do":[{"if":"md(x, 2) === 0","then":[{"set":["x","top + 2","pal.s"]},{"set":["x + 1","top + 3","pal.s"]}]}],"from":"tx0 + lean + 1","lt":true,"to":"tx0 + lean + tW - 2"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "smock blue",
+      "regions": {
+        "main": {"ramp":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"tex":null},
+        "trim": {"alt":["#636d8d","#3e4c78","#3d3c62","#302b49"],"ramp":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"tex":"fab_twill"}
+      }
+    },
+    "sage": {
+      "label": "sage",
+      "regions": {
+        "main": {"ramp":["#b8c2a1","#9fb08a","#7d7e6d","#555150"],"tex":null},
+        "trim": {"alt":["#728765","#4e6a44","#47503f","#363635"],"ramp":["#b8c2a1","#9fb08a","#7d7e6d","#555150"],"tex":"fab_twill"}
+      }
+    },
+    "white": {
+      "label": "Sunday white",
+      "regions": {
+        "main": {"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":null},
+        "trim": {"alt":["#dbc9a9","#cdb894","#9b8474","#675454"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_twill"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":6.2,"region":"trim","to":8.6},
+        {"from":9.9,"region":"trim","to":10.6}
+      ],
+      "flare": 0.1,
+      "from": -7,
+      "fromSkirt": -2,
+      "neck": 1.2,
+      "pad": 0.5,
+      "region": "main",
+      "to": 10.6
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.42,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.18,
+      "from": 0,
+      "pad": 0.4,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.92
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {}
+  },
+  "repaint2d": {
+    "any": {
+      "t": "main.2",
+      "K": "main.1",
+      "L": "main.1",
+      "T": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "v": "main.2",
+      "t": "main.2",
+      "L": "main.1",
+      "P": "main.1",
+      "T": "main.1",
+      "U": "main.1",
+      "V": "main.1",
+      "l": "main.2"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "c": "main.a1",
+      "o": "main.1"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "=main",
+      "burlapDk": "=main",
+      "roll": "=main",
+      "rope": "=main",
+      "ropeDk": "=main"
+    }
+  },
+  "set": "farmhand",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 1,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "shirt": "=main",
+      "suspender": "=main",
+      "vest": "=main",
+      "vestPatch": "=main"
+    },
+    "humanoid": {
+      "huBelt": "=main",
+      "huTop": "=main",
+      "huTopDk": "=main"
+    }
+  },
+  "value": 8,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

@@ -1,0 +1,108 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_crow_caw",
+  "name": "Caw!",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its caw; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 140,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,10]
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 120,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,32],
+        "root": {"y":0.6,"pitch":-7}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 220,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,34],
+        "root": {"y":0.6,"pitch":-8,"sy":1.06}
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 200,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [6,8]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_crow_caw",
+    "name": "Caw!",
+    "frames": [
+      {"d":140,"p":{"cr":1,"look":[0,10]}},
+      {"d":120,"p":{"cr":1,"look":[0,32],"root":{"y":0.6,"pitch":-7}}},
+      {"d":220,"p":{"cr":1,"look":[0,34],"root":{"y":0.6,"pitch":-8,"sy":1.06}}},
+      {"d":200,"p":{"cr":1,"look":[6,8]}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 680,
+    "who": "cr:cr_crow"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "bold",
+  "prompt": "caw!",
+  "track2d": "families",
+  "who": "cr:cr_crow"
+}

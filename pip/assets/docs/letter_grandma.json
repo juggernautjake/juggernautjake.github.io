@@ -1,0 +1,57 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "letter_grandma",
+  "kind": "letter",
+  "title": "A letter from Grandma",
+  "author": "Grandma",
+  "hand": "grandma",
+  "look": {
+    "binding": "paper",
+    "color": "#e8d6a8",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "aged",
+    "age": 0.5,
+    "ink": "#3a3a6a"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "My dear girl,"
+        },
+        {
+          "t": "p",
+          "text": "Here is the quilt at last. Every block is from a dress you grew out of, so you'll be warm in your new home and never forget where you came from."
+        },
+        {
+          "t": "p",
+          "text": "Hang the sampler somewhere the morning sun can find it. Keep the fire lit, the kettle on, and the door open to neighbours."
+        },
+        {
+          "t": "p",
+          "text": "*All my love,*"
+        },
+        {
+          "t": "p",
+          "text": "*Mother*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": "read_letter_grandma"
+  },
+  "letter": {
+    "seal": "#b0486a",
+    "stamp": "M",
+    "sign": "Mother"
+  },
+  "say": [
+    "Grandma's letter. Mom keeps it tucked in the mirror.",
+    "Grandma's handwriting is so curly!"
+  ]
+}

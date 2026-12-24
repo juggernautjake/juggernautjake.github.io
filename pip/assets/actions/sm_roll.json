@@ -1,0 +1,1046 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "sm_roll",
+ "name": "Dodge roll",
+ "status": "approved",
+ "notes": [
+  "Wave A1 (creator C40.4): a special move's animation made rig first (tools/creator/waves/a1-verbs.mjs); keyframes as data, 2D derived from the rig."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 50,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -3.2,
+    "x": 0.5,
+    "lean": 0.5,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.4,
+      -4.6,
+      3.4
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.4,
+      -4.6,
+      3.4
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.5,
+      0,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.5,
+      0,
+      -1.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    1
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 60,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -6.4,
+    "rotY": 6,
+    "lean": 0.85,
+    "head": [
+     0.5,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "legL": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    1
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 60,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -6.4,
+    "rot": [
+     1.047,
+     0,
+     0
+    ],
+    "rotY": 6,
+    "lean": 0.85,
+    "head": [
+     0.5,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "legL": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    1
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 60,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -6.4,
+    "rot": [
+     2.094,
+     0,
+     0
+    ],
+    "rotY": 6,
+    "lean": 0.85,
+    "head": [
+     0.5,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "legL": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    0
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 60,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "step"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -6.4,
+    "rot": [
+     3.142,
+     0,
+     0
+    ],
+    "rotY": 6,
+    "lean": 0.85,
+    "head": [
+     0.5,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "legL": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    1
+   ]
+  },
+  {
+   "id": "f6",
+   "d": 60,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -6.4,
+    "rot": [
+     4.189,
+     0,
+     0
+    ],
+    "rotY": 6,
+    "lean": 0.85,
+    "head": [
+     0.5,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "legL": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    0
+   ]
+  },
+  {
+   "id": "f7",
+   "d": 60,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -6.4,
+    "rot": [
+     5.236,
+     0,
+     0
+    ],
+    "rotY": 6,
+    "lean": 0.85,
+    "head": [
+     0.5,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1,
+      -3.2,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "legL": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.5,
+      4.2,
+      2.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    1
+   ]
+  },
+  {
+   "id": "f8",
+   "d": 60,
+   "ease": "out",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -2.4,
+    "x": 0.5,
+    "lean": 0.24,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      2.2,
+      -5.6,
+      1.6
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      2.2,
+      -5.4,
+      1.4
+     ],
+     "fist": 0,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.6,
+      0,
+      1.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "happy"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    2
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "sm_roll",
+  "name": "Dodge roll",
+  "who": "any",
+  "loop": false,
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "map2d": {
+   "pip": "pickup",
+   "npc": "stand"
+  },
+  "ms": 470,
+  "track2d": "derived",
+  "frames": [
+   {
+    "p": {
+     "y": -3.2,
+     "x": 0.5,
+     "lean": 0.5,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.4,
+       -4.6,
+       3.4
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.4,
+       -4.6,
+       3.4
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.5,
+       0,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.5,
+       0,
+       -1.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 50,
+    "m2d": [
+     "pickup",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -6.4,
+     "rotY": 6,
+     "lean": 0.85,
+     "head": [
+      0.5,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "legL": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 60,
+    "m2d": [
+     "pickup",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -6.4,
+     "rot": [
+      1.047,
+      0,
+      0
+     ],
+     "rotY": 6,
+     "lean": 0.85,
+     "head": [
+      0.5,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "legL": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 60,
+    "m2d": [
+     "dive",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -6.4,
+     "rot": [
+      2.094,
+      0,
+      0
+     ],
+     "rotY": 6,
+     "lean": 0.85,
+     "head": [
+      0.5,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "legL": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 60,
+    "m2d": [
+     "dive",
+     0
+    ]
+   },
+   {
+    "p": {
+     "y": -6.4,
+     "rot": [
+      3.142,
+      0,
+      0
+     ],
+     "rotY": 6,
+     "lean": 0.85,
+     "head": [
+      0.5,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "legL": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 60,
+    "ev": "step",
+    "m2d": [
+     "pickup",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -6.4,
+     "rot": [
+      4.189,
+      0,
+      0
+     ],
+     "rotY": 6,
+     "lean": 0.85,
+     "head": [
+      0.5,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "legL": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 60,
+    "m2d": [
+     "dive",
+     0
+    ]
+   },
+   {
+    "p": {
+     "y": -6.4,
+     "rot": [
+      5.236,
+      0,
+      0
+     ],
+     "rotY": 6,
+     "lean": 0.85,
+     "head": [
+      0.5,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1,
+       -3.2,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "legL": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.5,
+       4.2,
+       2.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 60,
+    "m2d": [
+     "dive",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -2.4,
+     "x": 0.5,
+     "lean": 0.24,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       2.2,
+       -5.6,
+       1.6
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       2.2,
+       -5.4,
+       1.4
+      ],
+      "fist": 0,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.6,
+       0,
+       1.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "happy"
+    },
+    "d": 60,
+    "m2d": [
+     "pickup",
+     2
+    ]
+   }
+  ]
+ },
+ "iters": [],
+ "loop": false,
+ "map2d": {
+  "pip": "pickup",
+  "npc": "stand"
+ },
+ "mood": "",
+ "prompt": "",
+ "who": "any",
+ "track2d": "derived",
+ "wave": "A1"
+}

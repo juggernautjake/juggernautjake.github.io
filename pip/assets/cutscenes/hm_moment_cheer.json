@@ -1,0 +1,55 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_cheer",
+  "name": "GrandPip cheers Pip on (hand-made)",
+  "about": "GrandPip comes down off the porch to cheer Pip on. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"when Pip's busy in the yard","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"cheer\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":20,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:cheer","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "when Pip's busy in the yard"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:cheer",
+    "tune": {}
+  }
+}

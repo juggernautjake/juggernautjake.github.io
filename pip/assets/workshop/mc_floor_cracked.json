@@ -1,0 +1,246 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_floor_cracked",
+ "name": "Cracked floorboards",
+ "label": "Cracked floorboards",
+ "era": "1890s",
+ "cat": "Mechanisms/Secrets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "flat",
+ "foot": {
+  "w": 20,
+  "d": 14
+ },
+ "meta": {
+  "h": 1
+ },
+ "regions": {
+  "boards": {
+   "label": "Boards",
+   "mat": "oak"
+  },
+  "crack": {
+   "label": "Cracks",
+   "mat": "soot"
+  },
+  "hole": {
+   "label": "Hole",
+   "mat": "soot"
+  }
+ },
+ "parts": [
+  {
+   "id": "b1",
+   "name": "plank",
+   "kind": "plank",
+   "pos": [
+    0,
+    -2,
+    0.5
+   ],
+   "size": [
+    20,
+    3.4,
+    1
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "boards",
+   "grain": "x"
+  },
+  {
+   "id": "b2",
+   "name": "plank",
+   "kind": "plank",
+   "pos": [
+    0,
+    -5.5,
+    0.5
+   ],
+   "size": [
+    20,
+    3.4,
+    1
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "boards",
+   "grain": "x"
+  },
+  {
+   "id": "b3",
+   "name": "plank",
+   "kind": "plank",
+   "pos": [
+    0,
+    -9,
+    0.5
+   ],
+   "size": [
+    20,
+    3.4,
+    1
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "boards",
+   "grain": "x"
+  },
+  {
+   "id": "b4",
+   "name": "plank",
+   "kind": "plank",
+   "pos": [
+    0,
+    -12.4,
+    0.5
+   ],
+   "size": [
+    20,
+    3.2,
+    1
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "boards",
+   "grain": "x"
+  },
+  {
+   "id": "c1",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -2,
+    -6,
+    1.05
+   ],
+   "size": [
+    7,
+    0.5,
+    0.2
+   ],
+   "rot": [
+    0,
+    0,
+    18
+   ],
+   "region": "crack",
+   "flat": true
+  },
+  {
+   "id": "c2",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    2.5,
+    -8.5,
+    1.05
+   ],
+   "size": [
+    5,
+    0.5,
+    0.2
+   ],
+   "rot": [
+    0,
+    0,
+    -30
+   ],
+   "region": "crack",
+   "flat": true
+  },
+  {
+   "id": "c3",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -5,
+    -10,
+    1.05
+   ],
+   "size": [
+    4,
+    0.4,
+    0.2
+   ],
+   "rot": [
+    0,
+    0,
+    50
+   ],
+   "region": "crack",
+   "flat": true
+  },
+  {
+   "id": "hole",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -7,
+    0.15
+   ],
+   "size": [
+    15,
+    9,
+    0.3
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "hole",
+   "hidden": true,
+   "flat": true
+  }
+ ],
+ "states": [
+  "whole",
+  "broken"
+ ],
+ "stateDefs": {
+  "broken": {
+   "parts": {
+    "b2": {
+     "hidden": true
+    },
+    "b3": {
+     "hidden": true
+    },
+    "c1": {
+     "hidden": true
+    },
+    "c2": {
+     "hidden": true
+    },
+    "c3": {
+     "hidden": true
+    },
+    "hole": {
+     "hidden": false
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

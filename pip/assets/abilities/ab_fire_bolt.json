@@ -1,0 +1,55 @@
+{
+  "format": "pip-ability",
+  "v": 1,
+  "id": "ab_fire_bolt",
+  "name": "Fire bolt",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "spell",
+  "slot": "special",
+  "cast": {
+    "act": "ab_cast_bolt",
+    "channel": 0,
+    "interruptible": true,
+    "move": "none",
+    "time": 300
+  },
+  "cooldown": 1.5,
+  "cost": {
+    "mana": 8
+  },
+  "desc": "A little bolt of fire: it lights what it touches.",
+  "effects": [
+    {
+      "tags": ["spell","fire"],
+      "kind": "damage",
+      "power": 1.2,
+      "types": ["fire","magic"]
+    },
+    {
+      "status": "burn",
+      "kind": "status",
+      "s": 3
+    },
+    {
+      "tags": ["fire"],
+      "kind": "trigger"
+    }
+  ],
+  "group": "bolt",
+  "icon": "flame",
+  "legacy": null,
+  "projectile": "pj_fire_bolt",
+  "range": 140,
+  "requires": {},
+  "sfx": {
+    "cast": "whiff",
+    "impact": "pop"
+  },
+  "shape": null,
+  "targeting": "direction",
+  "vfx": {
+    "cast": "embers",
+    "impact": "embers"
+  },
+  "words": ["Spark!","Fwoosh!"]
+}

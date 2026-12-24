@@ -1,0 +1,206 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_c30_tavern_patron_1",
+  "name": "Elias Bramble",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:c30_tavern",
+    "role:patron",
+    "stand-in"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.97,
+    "build": "average",
+    "type": "masculine",
+    "skin": "skinRose",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "oval",
+    "eyes": "sleepy",
+    "eyeColour": "#5a3a2a",
+    "brows": "thick",
+    "nose": "long",
+    "mouth": "smirk",
+    "ears": "big",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": "beard",
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "wavy",
+    "colour": "#c8742c",
+    "mode": null
+  },
+  "palette": {
+    "top": "sage",
+    "bottom": "walnut",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "easy-going",
+        "cheerful"
+      ],
+      "sliders": {
+        "kind": 0.37,
+        "bold": 0.74,
+        "funny": 0.44,
+        "busy": 0.5,
+        "tidy": 0.4,
+        "cheerful": 0.6,
+        "brave": 0.59,
+        "curious": 0.43
+      },
+      "summary": "Easy-going patron at The Merry Kettle."
+    },
+    "location": "The Merry Kettle",
+    "home": "a cottage down the road",
+    "role": "patron",
+    "purpose": "the patron at The Merry Kettle",
+    "interests": [
+      "old maps",
+      "the fiddle"
+    ],
+    "topics": [
+      "patron",
+      "The Merry Kettle"
+    ],
+    "speech": {
+      "style": "warm and chatty",
+      "dialect": "light country",
+      "catchphrases": [
+        "Lovely, lovely."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "11:30",
+          "where": "the town",
+          "doing": "at work about town",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "11:30",
+          "to": "13:30",
+          "where": "seat_r1_chair3",
+          "doing": "a bite and a cider",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair3"
+        },
+        {
+          "from": "13:30",
+          "to": "17:00",
+          "where": "the town",
+          "doing": "back to work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "17:00",
+          "to": "22:00",
+          "where": "seat_r1_chair3",
+          "doing": "an evening by the fire",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair3"
+        },
+        {
+          "from": "22:00",
+          "to": "06:00",
+          "where": "the town",
+          "doing": "gone home",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "pie",
+      "a warm blanket"
+    ],
+    "dislikes": [
+      "mud on the floor"
+    ],
+    "gifts": [
+      "a shiny pebble"
+    ],
+    "backstory": "Came to the inn years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "he / him",
+    "years": "48",
+    "look": "a patron with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "name": "Will",
+    "labels": {
+      "description": "friendly and relaxed",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "c30-tavern",
+    "slot": "patron_1",
+    "role": "patron",
+    "from": "new",
+    "made": "mock"
+  }
+}

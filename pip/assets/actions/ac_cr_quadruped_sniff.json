@@ -1,0 +1,196 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_quadruped_sniff",
+  "name": "Sniff",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-08T00:00:00.000Z",
+      "text": "Keyed by hand for C48.5 (the first creature actions); the in-betweens are the studio's own."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 220,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[22,-8,0],"neck":[40,-10,0],"tail1":[-6,10,0]},
+        "look": [-10,10],
+        "root": {"y":-0.4,"pitch":6}
+      }
+    },
+    {
+      "v": [
+        {"d":110,"at":"2026-10-08T06:59:08.846Z","by":"you","ev":[],"key":false,"p":{"cr":1},"why":"in-between re-made"}
+      ],
+      "id": "f2",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[24,-4,0],"neck":[42,-5,0],"snout":[2,0,0],"tail1":[-3,5,0]},
+        "look": [-5,5],
+        "root": {"y":-0.5,"pitch":6.5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 140,
+      "ease": "io",
+      "ev": [
+        {"name":"pat","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[26,0,0],"neck":[44,0,0],"snout":[4,0,0]},
+        "root": {"y":-0.6,"pitch":7}
+      }
+    },
+    {
+      "v": [
+        {"d":110,"at":"2026-10-08T06:59:08.846Z","by":"you","ev":[],"key":false,"p":{"cr":1},"why":"in-between re-made"}
+      ],
+      "id": "f4",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[24,4,0],"neck":[42,5,0],"snout":[2,0,0],"tail1":[-3,-5,0]},
+        "look": [5,5],
+        "root": {"y":-0.5,"pitch":6.5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 220,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[22,8,0],"neck":[40,10,0],"tail1":[-6,-10,0]},
+        "look": [10,10],
+        "root": {"y":-0.4,"pitch":6}
+      }
+    },
+    {
+      "v": [
+        {"d":110,"at":"2026-10-08T06:59:08.846Z","by":"you","ev":[],"key":false,"p":{"cr":1},"why":"in-between re-made"}
+      ],
+      "id": "f6",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[24,4,0],"neck":[42,5,0],"snout":[2,0,0],"tail1":[-3,-5,0]},
+        "look": [5,5],
+        "root": {"y":-0.5,"pitch":6.5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f7",
+      "notes": [],
+      "d": 140,
+      "ease": "io",
+      "ev": [
+        {"name":"pat","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[26,0,0],"neck":[44,0,0],"snout":[4,0,0]},
+        "root": {"y":-0.6,"pitch":7}
+      }
+    },
+    {
+      "v": [
+        {"d":110,"at":"2026-10-08T06:59:08.846Z","by":"you","ev":[],"key":false,"p":{"cr":1},"why":"in-between re-made"}
+      ],
+      "id": "f8",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "j": {"head":[24,-4,0],"neck":[42,-5,0],"snout":[2,0,0],"tail1":[-3,5,0]},
+        "look": [-5,5],
+        "root": {"y":-0.5,"pitch":6.5}
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_quadruped_sniff",
+    "name": "Sniff",
+    "frames": [
+      {"d":220,"p":{"cr":1,"j":{"head":[22,-8,0],"neck":[40,-10,0],"tail1":[-6,10,0]},"look":[-10,10],"root":{"y":-0.4,"pitch":6}}},
+      {"d":110,"p":{"cr":1,"j":{"head":[24,-4,0],"neck":[42,-5,0],"snout":[2,0,0],"tail1":[-3,5,0]},"look":[-5,5],"root":{"y":-0.5,"pitch":6.5}}},
+      {"d":140,"ev":"sfx:pat","p":{"cr":1,"j":{"head":[26,0,0],"neck":[44,0,0],"snout":[4,0,0]},"root":{"y":-0.6,"pitch":7}}},
+      {"d":110,"p":{"cr":1,"j":{"head":[24,4,0],"neck":[42,5,0],"snout":[2,0,0],"tail1":[-3,-5,0]},"look":[5,5],"root":{"y":-0.5,"pitch":6.5}}},
+      {"d":220,"p":{"cr":1,"j":{"head":[22,8,0],"neck":[40,10,0],"tail1":[-6,-10,0]},"look":[10,10],"root":{"y":-0.4,"pitch":6}}},
+      {"d":110,"p":{"cr":1,"j":{"head":[24,4,0],"neck":[42,5,0],"snout":[2,0,0],"tail1":[-3,-5,0]},"look":[5,5],"root":{"y":-0.5,"pitch":6.5}}},
+      {"d":140,"ev":"sfx:pat","p":{"cr":1,"j":{"head":[26,0,0],"neck":[44,0,0],"snout":[4,0,0]},"root":{"y":-0.6,"pitch":7}}},
+      {"d":110,"p":{"cr":1,"j":{"head":[24,-4,0],"neck":[42,-5,0],"snout":[2,0,0],"tail1":[-3,5,0]},"look":[-5,5],"root":{"y":-0.5,"pitch":6.5}}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": true,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 1160,
+    "who": "cr:cp_quadruped"
+  },
+  "iters": [],
+  "loop": true,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "curious",
+  "prompt": "sniffs along the ground, nose down, side to side",
+  "track2d": "families",
+  "who": "cr:cp_quadruped"
+}

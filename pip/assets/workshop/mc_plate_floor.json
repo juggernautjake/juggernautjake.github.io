@@ -1,0 +1,99 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_plate_floor",
+ "name": "Floor plate",
+ "label": "Floor plate",
+ "era": "1890s",
+ "cat": "Mechanisms/Buttons and plates",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "flat",
+ "foot": {
+  "w": 14,
+  "d": 10
+ },
+ "meta": {
+  "h": 2
+ },
+ "regions": {
+  "slab": {
+   "label": "Slab",
+   "mat": "stone"
+  },
+  "top": {
+   "label": "Top",
+   "mat": "hearthstone"
+  }
+ },
+ "parts": [
+  {
+   "id": "slab",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -5,
+    0.6
+   ],
+   "size": [
+    14,
+    10,
+    1.2
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "slab",
+   "bevel": 0.4
+  },
+  {
+   "id": "top",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -5,
+    1.6
+   ],
+   "size": [
+    11,
+    7.5,
+    1
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "top",
+   "bevel": 0.3,
+   "pattern": "speckle"
+  }
+ ],
+ "states": [
+  "up",
+  "down"
+ ],
+ "stateDefs": {
+  "down": {
+   "parts": {
+    "top": {
+     "pos": [
+      0,
+      -5,
+      1.05
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

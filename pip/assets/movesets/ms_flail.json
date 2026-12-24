@@ -1,0 +1,80 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_flail",
+  "name": "Flails: whirl",
+  "notes": ["Creator C42: gear wave G3's \"flail\" attack set as a document (shared/village-attacks.js). Each weapon keeps its own numbers (power, reach, stamina, crit): the set only says which moves.","Played by: Ball-and-chain flail, Threshing flail.","The specials (K: the spin for the sweeping sets, the dodge roll, the slide, the pound) are the controller's own, shared by every set."],
+  "defence": {
+    "dodge": "roll",
+    "parry": "cb_pip_parry"
+  },
+  "draw": null,
+  "for": {
+    "types": ["flail"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": ["c_shoulder","c_lean","c_twirl","c_fumble","c_inspect","c_tap","lookAround"],
+    "idle": "c_idle",
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "A1": {
+      "act": "atk_flail_air"
+    },
+    "L1": {
+      "act": "atk_flail_1",
+      "charged": {
+        "act": "atk_flail_3",
+        "levels": [0.6,1.2]
+      },
+      "next": {
+        "light": "L2"
+      }
+    },
+    "L2": {
+      "act": "atk_flail_2",
+      "next": {
+        "light": "L3"
+      }
+    },
+    "L3": {
+      "act": "atk_flail_3",
+      "finisher": true
+    },
+    "R1": {
+      "act": "atk_flail_run",
+      "finisher": true
+    },
+    "W1": {
+      "act": "atk_flail_w1",
+      "next": {
+        "light": "W2"
+      }
+    },
+    "W2": {
+      "act": "atk_flail_w2",
+      "next": {
+        "light": "W3"
+      }
+    },
+    "W3": {
+      "act": "atk_flail_3",
+      "finisher": true
+    },
+    "root": {
+      "air:light": "A1",
+      "light": "L1",
+      "run:light": "R1",
+      "walk:light": "W1"
+    }
+  }
+}

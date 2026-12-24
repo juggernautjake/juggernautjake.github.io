@@ -1,0 +1,25 @@
+{
+ "format": "pip-spawns",
+ "v": 1,
+ "id": "homestead",
+ "name": "The farm's ambient life",
+ "zone": "homestead",
+ "about": "Who comes and goes on the farm by themselves (creator PLAN §32.6, C66.5). One zone until C64.1's zones: the whole farm. Density is how many to a 100 × 100 px patch of where they live; cap is the most at once. The farm's own critters (butterflies, fireflies, the songbirds) and the meadow's rabbits keep their own code: they're listed here so the table shows everything, and they're read, not run, from it.",
+ "decorCap": 40,
+ "wakeRange": 120,
+ "entries": [
+  { "id": "beetles", "label": "Garden beetles", "what": "cr_beetle", "kind": "creature", "scale": 0.65, "density": 0.6, "group": [1, 2], "cap": 3, "time": ["day"], "season": ["spring", "summer", "autumn"], "weather": ["clear", "cloud"], "where": "garden | woodpile | yard", "behaviour": "bt_curious", "despawn": "walks off out of sight when its time is over" },
+  { "id": "yard-birds", "label": "Sparrows (the little brown yard birds)", "what": "cr_yard_bird", "kind": "creature", "scale": 0.65, "density": 0.25, "group": [1, 3], "cap": 4, "time": ["dawn", "day"], "season": ["spring", "summer", "autumn"], "weather": ["clear", "cloud", "fog"], "where": "meadow | yard", "behaviour": "bt_birds_scatter", "despawn": "flies off when its time is over or once it has scattered" },
+  { "id": "crows", "label": "Crows on the fence tops", "what": "cr_crow", "kind": "creature", "scale": 0.55, "density": 0.5, "group": [1, 2], "cap": 3, "time": ["dawn", "day"], "season": [], "weather": ["clear", "cloud", "fog", "rain"], "where": "fence | meadow", "behaviour": "bt_crop_pest", "despawn": "flaps off when its time is over, or once Pip shoos it" },
+  { "id": "hens", "label": "Hens pecking round the yard", "what": "cr_hen", "kind": "creature", "scale": 0.72, "density": 0.12, "group": [2, 3], "cap": 3, "time": ["dawn", "day"], "season": [], "weather": ["clear", "cloud", "fog"], "where": "yard | garden", "behaviour": "bt_yard_hen", "despawn": "wanders off home up the road by dusk" },
+  { "id": "chicks", "label": "Chicks after the hens", "what": "cr_chick", "kind": "creature", "scale": 0.65, "density": 0.08, "group": [1, 3], "cap": 3, "time": ["day"], "season": ["spring", "summer"], "weather": ["clear", "cloud"], "where": "yard", "behaviour": "bt_yard_hen", "despawn": "follows the hens home" },
+  { "id": "mice", "label": "Mice by the woodpile", "what": "cr_mouse", "kind": "creature", "scale": 0.65, "density": 1.2, "group": [1, 2], "cap": 2, "time": ["dusk", "night", "dawn"], "season": [], "weather": [], "where": "woodpile", "behaviour": "bt_timid_critter", "despawn": "scampers back under the woodpile" },
+  { "id": "squirrels", "label": "Squirrels on the fences and the woodpile", "what": "cr_squirrel", "kind": "creature", "scale": 0.6, "density": 0.3, "group": [1, 1], "cap": 2, "time": ["day"], "season": ["spring", "summer", "autumn"], "weather": ["clear", "cloud"], "where": "woodpile | fence", "behaviour": "bt_timid_critter", "despawn": "scampers off along the fence" },
+  { "id": "fox", "label": "A fox at dusk", "what": "cr_fox", "kind": "creature", "scale": 0.8, "density": 0.02, "group": [1, 1], "cap": 1, "time": ["dusk", "night"], "season": [], "weather": ["clear", "cloud", "fog"], "where": "meadow | road", "behaviour": "bt_sneaky_raider", "despawn": "slinks off home across the road" },
+  { "id": "frogs", "label": "Frogs by the water", "what": "cr_frog", "kind": "creature", "scale": 0.65, "density": 0.8, "group": [1, 2], "cap": 3, "time": ["dusk", "night", "dawn"], "season": ["spring", "summer", "autumn"], "weather": ["clear", "cloud", "fog", "rain"], "where": "water-edge | bank", "behaviour": "bt_timid_critter", "despawn": "plops into the water" },
+  { "id": "rabbits", "label": "Wild rabbits", "what": "cr_rabbit", "kind": "creature", "owner": "wildlife", "density": 0.2, "group": [1, 3], "cap": 4, "time": ["dawn", "dusk"], "season": ["spring", "summer", "autumn"], "weather": [], "where": "meadow", "behaviour": "bt_prey_flees_predators", "despawn": "hops off home over the road when dawn or dusk is over" },
+  { "id": "butterflies", "label": "Butterflies", "what": "butterfly", "kind": "critter", "owner": "core", "density": 3, "group": [1, 1], "cap": 3, "time": ["dawn", "day"], "season": [], "weather": ["clear", "cloud", "fog", "rain"], "where": "garden", "behaviour": null, "despawn": "gone at dusk or in a storm" },
+  { "id": "fireflies", "label": "Fireflies", "what": "firefly", "kind": "critter", "owner": "core", "density": 0.2, "group": [1, 1], "cap": 14, "time": ["dusk", "night"], "season": [], "weather": [], "where": "yard", "behaviour": null, "despawn": "gone by day" },
+  { "id": "songbirds", "label": "Songbirds (sparrows, bluebirds, cardinals, robins, finches)", "what": "bird", "kind": "critter", "owner": "core", "density": 0.1, "group": [1, 4], "cap": 6, "time": ["dawn", "day"], "season": [], "weather": [], "where": "fence | yard | meadow", "behaviour": null, "despawn": "fly off when startled" }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "warhammer",
+  "name": "Warhammer",
+  "notes": "A long war hammer: a square face for knocking, a spike behind it, swung with both hands.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "overhead",
+  "band": "B3",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "held": {
+    "attacks": ["overhead","side","overhead"],
+    "grip": 0,
+    "grip2": -3.2,
+    "slung": "back",
+    "tip": 14.6
+  },
+  "held2d": {
+    "at": "t < -4.63 || t > 12.89 ? null : (abs(t - 9.44) <= 0.9 && ak <= 1.7) || (kk < 0 && -kk <= 3.1 && abs(t - 9.44) <= 0.9 * (1 - (-kk - 1.7) / 1.9) && -kk > 1.7) ? (ak > 1 ? pal.e : t < 9.44 ? pal.D : pal.M) : t >= 10.3 && t <= 11.39 && ak <= 0.5 * (11.39 - t) / 1.09 + 0.35 ? (kk < 0 ? pal.m : pal.M) : t >= -3.12 && t <= -0.78 && ak <= 0.5 ? (round(t) % 2 ? pal.G : pal.g) : t >= -3.43 && t <= 9.83 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 13,
+    "fore": true,
+    "pal": {
+      "m": "#e4e8f0",
+      "M": "#aab2c4",
+      "D": "#6e768e",
+      "w": "#e2b884",
+      "W": "#c0905a",
+      "V": "#8e6438",
+      "g": "#c08458",
+      "G": "#9a6038",
+      "e": "#f3f5f8"
+    },
+    "pals": {
+      "moonsteel": {
+        "m": "#f0f6ff",
+        "M": "#b8cce8",
+        "D": "#7e96c0",
+        "e": "#f8fbff"
+      }
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "warhammer"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood","leather"],
+  "material": "steel",
+  "materials": ["steel","moonsteel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#e4e8f0","#aab2c4","#6e768e","#454a60"],
+      "alt": ["#c4ccdc","#8a94aa","#5a6078","#3a3e52"],
+      "tex": "met_hammered",
+      "materials": {
+        "moonsteel": {
+          "ramp": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+          "alt": ["#dce8fa","#a0b6da","#6a80aa","#42547e"],
+          "tex": "met_moonsteel"
+        }
+      }
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#e2b884","#c0905a","#8e6438","#5c3e22"],
+      "alt": ["#b5936a","#9a7348","#72502d","#4a321b"],
+      "tex": "wd_hickory"
+    },
+    "grip": {
+      "label": "Grip",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#f3f5f8","#c8cdd9","#a1a6b6","#868998"],
+      "alt": ["#e9edf3","#bbc1d0","#8b91a5","#6a6e80"],
+      "tex": null,
+      "materials": {
+        "moonsteel": {
+          "ramp": ["#f8fbff","#d1def0","#abbbd6","#8c99b7"],
+          "alt": ["#f3f8ff","#c6d6ed","#98abcd","#7181a6"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.06,
+    "damage": 4,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.4,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 24,
+    "warmth": 0
+  },
+  "tiers": {
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 210,
+      "stats": {
+        "armor": 0,
+        "crit": 0.06,
+        "damage": 4,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.4,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 24,
+        "warmth": 0
+      }
+    },
+    "moonsteel": {
+      "band": "B4",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 400,
+      "stats": {
+        "armor": 0,
+        "crit": 0.08,
+        "damage": 5,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.4,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 26,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 210,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "warhammer",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 12.1))",
+          "r": [1.8,1.1,1.05],
+          "M": "M",
+          "mat": "=abs(u[0]) > 0.86 ? \"edge\" : tone(TX[\"metal\"], u[0] * 6, u[1] * 4, \"metal\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 12.1)), mulS(side, -1.8))",
+          "b": "add(add(grip, mulS(axis, 11.5)), mulS(side, -3.6))",
+          "ra": 0.55,
+          "rb": 0.12,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 13.2))",
+          "b": "add(grip, mulS(axis, 14.6))",
+          "ra": 0.5,
+          "rb": 0.08,
+          "mat": "=tone(TX[\"metal\"], ang * 2, t * 4, \"metal\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -4))",
+          "b": "add(grip, mulS(axis, -1))",
+          "ra": 0.6,
+          "rb": 0.6,
+          "mat": "=tone(TX[\"grip\"], ang * 2, t * 7.2, \"grip\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -4.4))",
+          "b": "add(grip, mulS(axis, 12.6))",
+          "ra": 0.55,
+          "rb": 0.55,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 40.8, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 15))"
+        }
+      }
+    ]
+  }
+}

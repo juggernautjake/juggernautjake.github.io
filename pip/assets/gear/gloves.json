@@ -1,0 +1,159 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "gloves",
+  "name": "Gloves",
+  "notes": "Fitted gloves to the wrist: soft leather, or knitted wool for the cold.",
+  "slot": "hands",
+  "layer": "hands",
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "materials": {
+        "wool": {"alt":["#945964","#7a3446","#642d41","#472136"],"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":"fab_wool_knit"}
+      },
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "hands2d": {
+    "S": "main.1",
+    "cuff": "main.1",
+    "s": "main.2"
+  },
+  "held": null,
+  "kinds": ["leather","cloth"],
+  "material": "leather",
+  "materials": ["leather","wool"],
+  "overlay2d": {
+    "anchor": "hand",
+    "letters": {
+      "G": "main.2",
+      "c": "main.1",
+      "g": "main.1"
+    },
+    "views": {
+      "back": {
+        "y": -1,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      },
+      "front": {
+        "y": -1,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      },
+      "side": {
+        "y": -1,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      }
+    },
+    "more": [
+      {
+        "anchor": "handL",
+        "views": {
+          "back": {
+            "y": -1,
+            "rows": [
+              "cc",
+              "gg",
+              "GG"
+            ]
+          },
+          "front": {
+            "y": -1,
+            "rows": [
+              "cc",
+              "gg",
+              "GG"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black kid",
+      "regions": {
+        "main": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "brown": {
+      "label": "brown",
+      "regions": {
+        "main": {"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":null}
+      }
+    },
+    "cream": {
+      "label": "cream",
+      "regions": {
+        "main": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,1.25,0],
+      "bone": "handL",
+      "r": [1.95,1.9,1.95],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,1.25,0],
+      "bone": "handR",
+      "r": [1.95,1.9,1.95],
+      "region": "main"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.84,
+      "pad": 0.28,
+      "region": "main",
+      "seg": "fore",
+      "to": 1
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "value": 4,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

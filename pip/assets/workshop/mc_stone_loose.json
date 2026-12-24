@@ -1,0 +1,473 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_stone_loose",
+ "name": "Stone wall, one stone loose",
+ "label": "Stone wall, one stone loose",
+ "era": "1890s",
+ "cat": "Mechanisms/Secrets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "wall",
+ "mount": "floor",
+ "foot": {
+  "w": 24,
+  "d": 8
+ },
+ "meta": {
+  "h": 30
+ },
+ "regions": {
+  "stone": {
+   "label": "Stones",
+   "mat": "stone"
+  },
+  "loose": {
+   "label": "Loose stone",
+   "mat": "hearthstone"
+  },
+  "mortar": {
+   "label": "Mortar",
+   "mat": "mortar"
+  }
+ },
+ "parts": [
+  {
+   "id": "core",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -4,
+    15
+   ],
+   "size": [
+    24,
+    7,
+    30
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "mortar",
+   "hidden": false
+  },
+  {
+   "id": "s00",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -8,
+    -0.3,
+    3
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s01",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -0.3,
+    3
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s02",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    8,
+    -0.3,
+    3
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s10",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -6,
+    -0.3,
+    9
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s11",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    2,
+    -0.3,
+    9
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s12",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    10,
+    -0.3,
+    9
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s20",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -8,
+    -0.3,
+    15
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s21",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -0.3,
+    15
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s22",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    8,
+    -0.3,
+    15
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s30",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -6,
+    -0.3,
+    21
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s31",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    2,
+    -0.3,
+    21
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s32",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    10,
+    -0.3,
+    21
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s40",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -8,
+    -0.3,
+    27
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s41",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -0.3,
+    27
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "s42",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    8,
+    -0.3,
+    27
+   ],
+   "size": [
+    7.2,
+    1,
+    5.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "stone",
+   "bevel": 0.5,
+   "pattern": "speckle"
+  },
+  {
+   "id": "loose",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    0.2,
+    9
+   ],
+   "size": [
+    7.4,
+    1.6,
+    5.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "loose",
+   "bevel": 0.6
+  }
+ ],
+ "states": [
+  "in",
+  "out"
+ ],
+ "stateDefs": {
+  "out": {
+   "parts": {
+    "loose": {
+     "pos": [
+      5,
+      4,
+      0.8
+     ],
+     "rot": [
+      0,
+      0,
+      20
+     ]
+    },
+    "core": {
+     "hidden": true
+    },
+    "s00": {
+     "hidden": true
+    },
+    "s01": {
+     "hidden": true
+    },
+    "s02": {
+     "hidden": true
+    },
+    "s10": {
+     "hidden": true
+    },
+    "s11": {
+     "hidden": true
+    },
+    "s12": {
+     "hidden": true
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

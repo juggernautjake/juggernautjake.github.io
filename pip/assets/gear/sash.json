@@ -1,0 +1,131 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sash",
+  "name": "Sash",
+  "notes": "A wide cloth sash wound round the waist and knotted at the side, the ends hanging.",
+  "slot": "waist",
+  "layer": "waist",
+  "regions": {
+    "buckle": {
+      "label": "Knot",
+      "ramp": ["#a45f55","#8e3a32","#713033","#4f242e"]
+    },
+    "main": {
+      "label": "Silk-look cotton",
+      "ramp": ["#c8786b","#b8554a","#8d4243","#5f2e37"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {"let":[["found",0],["by","dress ? top + tH - 1 : hipY - 2"]]},
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"]]},{"for":{"v":"i","do":[{"if":"tr[i] === 'K'","then":[{"let":[["found",1],["by","top + j"]]},{"set":["tx0 + i + sh","top + j","pc(rg.main, tx0 + i, top + j, i === tr.length - 1 ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH"}},
+        {"if":"!found","then":[{"for":{"v":"x","do":[{"set":["x","by","pc(rg.main, x, by, 1)"]}],"from":"tx0 + lean","lt":true,"to":"tx0 + lean + tW"}}]},
+        {"if":"front","then":[{"set":["tx0 + lean + floor(tW / 2)","by","pc(rg.main, 0, 0, 1)"]},{"set":["tx0 + lean + floor(tW / 2) - 1","by","pc(rg.main, 0, 0, 2)"]}]},
+        {"for":{"v":"x","do":[{"set":["x","by - 1","pc(rg.main, x, by - 1, 1)"]}],"from":"tx0 + lean","lt":true,"to":"tx0 + lean + tW"}},
+        {"if":"front","then":[{"set":["tx0 + lean + 1","by + 1","pc(rg.main, 0, 0, 2)"]},{"set":["tx0 + lean + 1","by + 2","pc(rg.main, 0, 0, 1)"]},{"set":["tx0 + lean + 2","by + 1","pc(rg.buckle, 0, 0, 1)"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "blue",
+      "regions": {
+        "buckle": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null},
+        "main": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null}
+      }
+    },
+    "gold": {
+      "label": "gold",
+      "regions": {
+        "buckle": {"ramp":["#d7b176","#c99a52","#987048","#65483a"],"tex":null},
+        "main": {"ramp":["#d6b669","#c8a040","#98743d","#654a34"],"tex":null}
+      }
+    },
+    "green": {
+      "label": "green",
+      "regions": {
+        "buckle": {"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":null},
+        "main": {"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":null}
+      }
+    },
+    "plaid": {
+      "label": "tartan",
+      "regions": {
+        "buckle": {"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":null},
+        "main": {"alt":["#a45f55","#8e3a32","#713033","#4f242e"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"fab_plaid"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "from": -0.6,
+      "neck": false,
+      "pad": 0.5,
+      "region": "main",
+      "to": 1.6
+    },
+    {
+      "kind": "blob",
+      "at": [-3.4,0.5,2.8],
+      "bone": "torso",
+      "r": [1.1,1,0.9],
+      "region": "buckle"
+    },
+    {
+      "kind": "capsule",
+      "a": [-3.6,0.2,3],
+      "b": [-4.4,-4.2,3.2],
+      "bone": "torso",
+      "r": [0.6,0.5],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "a": [-3.3,0.2,3.2],
+      "b": [-3.6,-3.6,3.6],
+      "bone": "torso",
+      "r": [0.6,0.5],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 4,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

@@ -1,0 +1,164 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "bedroll",
+  "name": "Bedroll",
+  "notes": "A wool blanket rolled tight and strapped across his shoulders: a night under the stars, anywhere.",
+  "slot": "back",
+  "layer": "back",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["leather"],
+  "letters2d": {
+    "M": "main.1",
+    "m": "main.2",
+    "T": "trim.1"
+  },
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {
+          "rows": ["MMTMMMMTMM","MmTmmmmTmM"],
+          "x": "tx0 + lean - 1",
+          "y": "top - 2",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "backCloth",
+      "views": ["front"],
+      "under": true,
+      "do": [
+        {
+          "rows": ["MM","Mm"],
+          "x": "tx0 + lean - 2",
+          "y": "top - 2",
+          "pal": "pal"
+        },
+        {
+          "rows": ["MM","mM"],
+          "x": "tx0 + lean + tW",
+          "y": "top - 2",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["side"],
+      "do": [
+        {
+          "rows": [".MM.","MmMm",".mm."],
+          "x": "tx0 + lean - 2",
+          "y": "top - 2",
+          "pal": "pal"
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "red": {
+      "label": "red blanket",
+      "regions": {
+        "main": {
+          "ramp": ["#d07a6a","#a84e44","#7a3434","#4e2228"],
+          "alt": ["#ab6457","#8a4038","#642b2b","#401c21"],
+          "tex": "fab_wool_felt"
+        }
+      }
+    },
+    "plaid": {
+      "label": "plaid",
+      "regions": {
+        "main": {
+          "ramp": ["#8a9ac0","#5a6a98","#3e4a70","#2a3048"],
+          "alt": ["#717e9d","#4a577d","#333d5c","#22273b"],
+          "tex": "fab_plaid"
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [-4.6,10.4,-3.6],
+      "b": [4.6,10.4,-3.6],
+      "r": [1.7,1.7],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [-2.2,12,-3.6],
+      "b": [-2.2,8.8,-3.6],
+      "r": [0.35,0.35],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [2.2,12,-3.6],
+      "b": [2.2,8.8,-3.6],
+      "r": [0.35,0.35],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": {
+    "knit": {
+      "yarn": 3,
+      "pages": 1,
+      "needles": 1
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Wool",
+      "ramp": ["#d8ccb4","#b8aa90","#8a7c6a","#5e5248"],
+      "alt": ["#b1a794","#978b76","#716657","#4d433b"],
+      "tex": "fab_wool_felt"
+    },
+    "trim": {
+      "label": "Straps",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 6,
+  "variants": ["colour presets","worn"],
+  "wave": "G4"
+}

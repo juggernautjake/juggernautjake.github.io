@@ -1,0 +1,99 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "yewBow",
+  "name": "Yew bow",
+  "notes": "A longbow of yew (W4 keepsake). Crit 0.08 keeps it in band B2 (the owner's good-not-crazy rule before Highmere). Drawn with the bow's own stave, in yew.",
+  "slot": "weapon",
+  "layer": "held",
+  "ramps": {
+    "gkAsh": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+    "gkBrass": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+    "gkIron": ["#a6a8b6","#7e8090","#5a5c6a","#3c3d48"],
+    "gkLeather": ["#c08458","#9a6038","#704024","#4a2816"],
+    "gkMoon": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+    "gkOak": ["#d8a46c","#b07a46","#82542e","#523218"],
+    "gkYew": ["#e8a070","#c0703e","#8e4c28","#5e2e18"]
+  },
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["aimedShot"],
+  "ammo": "arrow",
+  "band": "B3",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "fns": {
+    "stave": {
+      "do": [
+        {"for":{"v":"j","do":[{"let":{"t0":"(j - 6) / 6"}},{"let":{"t1":"(j - 5) / 6"}},{"capsule":{"a":"add(add(grip, mulS(up, t0 * 9.6)), mulS(back, (1 - t0 * t0) * -0.8 + t0 * t0 * (0.6 + bend * 2.8)))","b":"add(add(grip, mulS(up, t1 * 9.6)), mulS(back, (1 - t1 * t1) * -0.8 + t1 * t1 * (0.6 + bend * 2.8)))","front":[0,0,1],"g":"=g","mat":"=wood","o":{"dbias":1.2,"hi":0.4},"ra":"j === 5 || j === 6 ? 0.85 : 0.62","rb":0.62}}],"from":0,"lt":true,"to":12}},
+        {"return":{"bot":"add(add(grip, mulS(up, -1 * 9.6)), mulS(back, (1 - -1 * -1) * -0.8 + -1 * -1 * (0.6 + bend * 2.8)))","top":"add(add(grip, mulS(up, 1 * 9.6)), mulS(back, (1 - 1 * 1) * -0.8 + 1 * 1 * (0.6 + bend * 2.8)))"}}
+      ]
+    }
+  },
+  "gate": "highmere",
+  "held": {
+    "attacks": ["shoot"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "held2d": {
+    "angle": 90,
+    "at": "t < -8.5 || t > 8.5 ? null : abs(kk - (1 - (t / 8.3) * (t / 8.3)) * 2.6) < 0.6 ? pal.w : abs(kk - (1 - (t / 8.3) * (t / 8.3)) * 2.6 + 0.9) < 0.45 ? pal.d : abs(kk + 0.4) < 0.35 && abs(t) < 8.2 ? pal.s : null",
+    "len": 16,
+    "pal": {
+      "w": "#c0703e",
+      "d": "#8e4c28",
+      "s": "#f6f2e8"
+    }
+  },
+  "heldProp": "yewBowCarry",
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","do":[{"held2d":"yewBow"}]}
+    ]
+  },
+  "kinds": ["wood"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "props3d": {
+    "yewBowCarry": [
+      {"let":{"hs":"depth(sk.sides.L.wr) >= depth(sk.sides.R.wr) ? 'L' : 'R'"}},
+      {"let":{"Sd":"sk.sides[hs]"}},
+      {"let":{"kq":"hs === 'L' ? 1 : -1"}},
+      {"let":{"grip":"add(Sd.wr, [0, 0.3, 0.5])"}},
+      {"args":{"back":"[0, 0, -1]","bend":0.1,"g":"'gear'","grip":"grip","up":"norm([0.12 * kq, 1, 0.3])","wood":"'gkYew'"},"as":"sv","call":"stave"},
+      {"capsule":{"a":"sv.top","b":"sv.bot","front":[0,0,1],"g":"gear","mat":"lace","o":{"dbias":1.3},"ra":0.16,"rb":0.16}}
+    ]
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "loot",
+  "stats": {
+    "armor": 0,
+    "crit": 0.08,
+    "damage": 4,
+    "luck": 0,
+    "magic": 0,
+    "reach": 7,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 11,
+    "warmth": 0
+  },
+  "twoHanded": true,
+  "value": 30,
+  "variants": []
+}

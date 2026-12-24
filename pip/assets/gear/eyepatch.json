@@ -1,0 +1,161 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "eyepatch",
+  "name": "Eyepatch",
+  "notes": "A black leather patch over one eye on a string: for pirates, and for boys who've been reading about pirates.",
+  "slot": "face",
+  "layer": "face",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": null,
+  "materials": [],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "o": "main.1",
+      "s": "strap.1"
+    },
+    "views": {
+      "front": {
+        "rows": [
+          "",
+          "",
+          "",
+          "",
+          "ssssss....",
+          "......oo..",
+          "......oo..",
+          ".........."
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "side": {
+        "rows": [
+          "",
+          "",
+          "",
+          "",
+          "sssss....",
+          ".....oo..",
+          ".....oo.."
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "back": {
+        "rows": [""],
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "red": {
+      "label": "red patch",
+      "regions": {
+        "main": {
+          "ramp": ["#e07060","#c04838","#8a3030","#5a2028"],
+          "alt": ["#b85c4f","#9d3b2e","#712727","#4a1a21"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [r[0] * 0.37, -(r[1] * 0.1), r[2] * 0.93 + 0.4]))",
+          "r": [1.7,1.6,0.5],
+          "M": "Hd.M",
+          "mat": "main",
+          "g": "gear",
+          "o": {
+            "hi": 0.4,
+            "dbias": 1.8
+          }
+        }
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {
+          "v": "j",
+          "from": 0,
+          "to": 9,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["aa","-0.5 + j / 9 * 3.8"]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(Hd.c, mv(Hd.M, [sin(aa) * (r[0] + 0.25), r[1] * 0.18 - cos(aa) * 1.2, cos(aa) * (r[2] + 0.25)]))",
+                "r": [0.28,0.28,0.28],
+                "M": "I3",
+                "mat": "strap",
+                "g": "gear",
+                "o": {
+                  "hi": 0.4,
+                  "dbias": 1.2
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Patch",
+      "ramp": ["#5d575d","#3a3440","#2e2834","#1e1824"],
+      "alt": ["#4c474c","#302b34","#26212b","#19141e"],
+      "tex": null
+    },
+    "strap": {
+      "label": "String",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 3,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

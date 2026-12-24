@@ -1,0 +1,23 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "leatherScout",
+  "name": "Leather scout",
+  "roles": [
+    "scout",
+    "ranger",
+    "hunter",
+    "poacher"
+  ],
+  "notes": "A leather cap, a dark leather jerkin, bracers, breeches, tall riding boots and a hooded cloak in moss green: quiet in the woods.",
+  "wear": {
+    "head": "leatherCap~dark",
+    "body": "shirt~chambray",
+    "armor": "jerkin~dark",
+    "hands": "bracers~green",
+    "legs": "breeches~green",
+    "feet": "ridingBoots~brown",
+    "back": "cloak"
+  },
+  "wave": "G2"
+}

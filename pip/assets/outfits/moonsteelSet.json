@@ -1,0 +1,22 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "moonsteelSet",
+  "name": "Moonsteel",
+  "roles": [
+    "knight",
+    "guardian",
+    "Pip"
+  ],
+  "notes": "The Moonlit set: the nasal helm, the mail shirt and the gauntlets in Moonsteel, silver-blue and never rusting, over a shirt and breeches, with a kite shield.",
+  "wear": {
+    "head": "helmNasal@moonsteel",
+    "body": "shirt",
+    "armor": "mailShirt@moonsteel",
+    "hands": "gauntlets@moonsteel",
+    "legs": "breeches",
+    "feet": "workBoots",
+    "offhand": "kiteShield~moon"
+  },
+  "wave": "G2"
+}

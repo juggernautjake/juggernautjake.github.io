@@ -1,0 +1,1321 @@
+{
+  "rock_creak": [
+    {
+      "file": "rock_creak_alt1.mp3",
+      "desc": "Real antique rocking chair creak at natural pitch; airy and a little woody.",
+      "source": "https://freesound.org/people/alienistcog/sounds/124972/",
+      "author": "alienistcog",
+      "license": "CC0"
+    },
+    {
+      "file": "rock_creak_alt2.mp3",
+      "desc": "Rocking-chair creak, pitched down and muffled; short and rounded.",
+      "source": "https://freesound.org/people/JK129645/sounds/547466/",
+      "author": "JK129645",
+      "license": "CC0"
+    },
+    {
+      "file": "rock_creak_alt3.mp3",
+      "desc": "Oak floorboard creak slowed way down; very low, dull groan.",
+      "source": "https://bigsoundbank.com/squeaking-parquet-1-s3051.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "snore": [
+    {
+      "file": "snore_alt1.mp3",
+      "desc": "Very soft, subtle snore; barely there, sleepy breathing.",
+      "source": "https://freesound.org/people/jaredpass24/sounds/235255/",
+      "author": "jaredpass24",
+      "license": "CC0"
+    },
+    {
+      "file": "snore_alt2.mp3",
+      "desc": "Deeper, muffled old-man snore (slightly slowed).",
+      "source": "https://bigsoundbank.com/man-snoring-s0170.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "pipe_puff": [
+    {
+      "file": "pipe_puff_alt1.mp3",
+      "desc": "Soft exhale of pipe smoke after lighting; breathy.",
+      "source": "https://freesound.org/people/athenspublic/sounds/266772/",
+      "author": "athenspublic",
+      "license": "CC0"
+    },
+    {
+      "file": "pipe_puff_alt2.mp3",
+      "desc": "Quick lip puffs while getting a pipe going.",
+      "source": "https://freesound.org/people/allencote/sounds/81066/",
+      "author": "allencote",
+      "license": "CC0"
+    },
+    {
+      "file": "pipe_puff_alt3.mp3",
+      "desc": "A drag and puff (cigarette recording, muffled to sit like a pipe).",
+      "source": "https://bigsoundbank.com/cigarette-1-s2132.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "pipe_suck": [
+    {
+      "file": "pipe_suck_alt1.mp3",
+      "desc": "Slow, soft drag with a faint crackle of tobacco.",
+      "source": "https://bigsoundbank.com/cigarette-2-s2133.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "pipe_suck_alt2.mp3",
+      "desc": "Short pipe draw, quick and light.",
+      "source": "https://freesound.org/people/allencote/sounds/81066/",
+      "author": "allencote",
+      "license": "CC0"
+    }
+  ],
+  "cough_smoke": [
+    {
+      "file": "cough_smoke_alt1.mp3",
+      "desc": "A single dry man's cough, short.",
+      "source": "https://bigsoundbank.com/man-cough-s0488.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "cough_smoke_alt2.mp3",
+      "desc": "Two raspy little coughs.",
+      "source": "https://bigsoundbank.com/man-cough-5-s2183.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "cough_smoke_alt3.mp3",
+      "desc": "Chesty smoker's cough, rougher.",
+      "source": "https://freesound.org/people/riippumattog/sounds/827098/",
+      "author": "riippumattog",
+      "license": "CC0"
+    }
+  ],
+  "cane_tap": [
+    {
+      "file": "cane_tap_alt1.mp3",
+      "desc": "Walking cane tapping a path as someone walks.",
+      "source": "https://freesound.org/people/haulaway/sounds/828466/",
+      "author": "haulaway",
+      "license": "CC0"
+    },
+    {
+      "file": "cane_tap_alt2.mp3",
+      "desc": "Wooden stick on a floor; lighter tap.",
+      "source": "https://freesound.org/people/black_trillium/sounds/869018/",
+      "author": "black_trillium",
+      "license": "CC0"
+    },
+    {
+      "file": "cane_tap_alt3.mp3",
+      "desc": "Clean, cartoon-style wooden tap.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "chuckle_gp": [
+    {
+      "file": "chuckle_gp_alt1.mp3",
+      "desc": "Warm man's laugh, slightly deepened; \"ho-ho\".",
+      "source": "https://bigsoundbank.com/laugh-s0475.html",
+      "author": "anonyme",
+      "license": "CC0"
+    },
+    {
+      "file": "chuckle_gp_alt2.mp3",
+      "desc": "Breathy, wheezy chuckle.",
+      "source": "https://freesound.org/people/giddster/sounds/336534/",
+      "author": "giddster",
+      "license": "CC0"
+    }
+  ],
+  "knit_click": [
+    {
+      "file": "knit_click_alt1.mp3",
+      "desc": "Metal needles knitting, another take; quiet clicks.",
+      "source": "https://freesound.org/people/HanulSkyGirl/sounds/505486/",
+      "author": "HanulSkyGirl",
+      "license": "CC0"
+    },
+    {
+      "file": "knit_click_alt2.mp3",
+      "desc": "Crisp double metal click; cartoon-clear needle tick.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "broom_sweep": [
+    {
+      "file": "broom_sweep_alt1.mp3",
+      "desc": "Stiff broom stroke on a hard floor; scratchier.",
+      "source": "https://bigsoundbank.com/broom-s0024.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "broom_sweep_alt2.mp3",
+      "desc": "Short, light straw-broom flick.",
+      "source": "https://bigsoundbank.com/straw-broom-s0163.html",
+      "author": "DavidGreck",
+      "license": "CC0"
+    }
+  ],
+  "pour_water": [
+    {
+      "file": "pour_water_alt1.mp3",
+      "desc": "Garden watering on tomato plants; gentle steady stream.",
+      "source": "https://bigsoundbank.com/watering-tomatoes-s0818.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "pour_water_alt2.mp3",
+      "desc": "Water poured into a container; more of a \"glug\".",
+      "source": "https://bigsoundbank.com/cold-water-in-mug-s1156.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "laundry_flap": [
+    {
+      "file": "laundry_flap_alt1.mp3",
+      "desc": "Cloth flapping in the wind.",
+      "source": "https://bigsoundbank.com/flag-in-the-wind-1-s1632.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "laundry_flap_alt2.mp3",
+      "desc": "Short snap of a shaken flag-cloth.",
+      "source": "https://bigsoundbank.com/flag-6-s1792.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "basket_creak": [
+    {
+      "file": "basket_creak_alt1.mp3",
+      "desc": "Dry, crackly wicker basket creak.",
+      "source": "https://bigsoundbank.com/creaking-of-wicker-s0865.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "basket_creak_alt2.mp3",
+      "desc": "Wicker basket stretched; slower creak.",
+      "source": "https://freesound.org/people/sheepfilms/sounds/202965/",
+      "author": "sheepfilms",
+      "license": "CC0"
+    }
+  ],
+  "kibble_pour": [
+    {
+      "file": "kibble_pour_alt1.mp3",
+      "desc": "Dry pet food poured into a bowl; clean and crisp.",
+      "source": "https://freesound.org/people/nataliabm09/sounds/531480/",
+      "author": "nataliabm09",
+      "license": "CC0"
+    },
+    {
+      "file": "kibble_pour_alt2.mp3",
+      "desc": "Biscuits rattling into a bowl; busier, fuller pour.",
+      "source": "https://freesound.org/people/Caitlin_100/sounds/365654/",
+      "author": "Caitlin_100",
+      "license": "CC0"
+    },
+    {
+      "file": "kibble_pour_alt3.mp3",
+      "desc": "Pellets trickling into a metal bowl; light.",
+      "source": "https://freesound.org/people/Rehanjo/sounds/593610/",
+      "author": "Rehanjo",
+      "license": "CC0"
+    }
+  ],
+  "dish_clink": [
+    {
+      "file": "dish_clink_alt1.mp3",
+      "desc": "Teaspoon tinks on a small plate; bright.",
+      "source": "https://bigsoundbank.com/teaspoon-placed-on-a-plate-s1194.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "dish_clink_alt2.mp3",
+      "desc": "Fork set down on a wooden table; softer.",
+      "source": "https://bigsoundbank.com/fork-placed-on-table-s1197.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "pie_set": [
+    {
+      "file": "pie_set_alt1.mp3",
+      "desc": "Smaller plate set on a wooden table; lighter.",
+      "source": "https://bigsoundbank.com/small-plate-set-on-table-s1190.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "pie_set_alt2.mp3",
+      "desc": "Large dish set down on wood (another take).",
+      "source": "https://bigsoundbank.com/large-plate-set-on-table-s1189.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "door_open": [
+    {
+      "file": "door_open_alt1.mp3",
+      "desc": "Wooden door opening with a longer swing (game-style).",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "door_open_alt2.mp3",
+      "desc": "Real light interior door opening; latch and swing.",
+      "source": "https://bigsoundbank.com/light-door-s0224.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "door_open_alt3.mp3",
+      "desc": "Heavy wooden barn door; slow and creaky.",
+      "source": "https://bigsoundbank.com/wooden-barn-door-s0538.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "door_close": [
+    {
+      "file": "door_close_alt1.mp3",
+      "desc": "Firmer wooden door close.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "door_close_alt2.mp3",
+      "desc": "Wooden door shutting, medium.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "door_close_alt3.mp3",
+      "desc": "Real light interior door closing; soft latch.",
+      "source": "https://bigsoundbank.com/light-door-s0224.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "step_wood": [
+    {
+      "file": "step_wood_alt1.mp3",
+      "desc": "Footstep on wood, another variation.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "step_wood_alt2.mp3",
+      "desc": "RPG-style leather-soled step, slightly scuffy.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "step_wood_alt3.mp3",
+      "desc": "Real man's footstep on a wooden floor; natural.",
+      "source": "https://bigsoundbank.com/man-footsteps-on-the-wooden-floor-s0165.html",
+      "author": "DavidGreck",
+      "license": "CC0"
+    }
+  ],
+  "step_grass": [
+    {
+      "file": "step_grass_alt1.mp3",
+      "desc": "Footstep in grass, another variation.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "step_grass_alt2.mp3",
+      "desc": "Footstep in grass, softer variation.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "step_grass_alt3.mp3",
+      "desc": "Heavier landing on grass (a jump).",
+      "source": "https://bigsoundbank.com/jumping-on-grass-1-s1839.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "bark": [
+    {
+      "file": "bark_alt1.mp3",
+      "desc": "Happy cocker spaniel bark while playing; bright.",
+      "source": "https://freesound.org/people/Ñado/sounds/844670/",
+      "author": "Ñado",
+      "license": "CC0"
+    },
+    {
+      "file": "bark_alt2.mp3",
+      "desc": "Big German shepherd bark; deep and bold.",
+      "source": "https://bigsoundbank.com/barking-dog-inside-s0112.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "bark_alt3.mp3",
+      "desc": "Older dog's gruff single bark.",
+      "source": "https://bigsoundbank.com/old-dog-barking-1-s2352.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "yip": [
+    {
+      "file": "yip_alt1.mp3",
+      "desc": "Excited high yelp.",
+      "source": "https://freesound.org/people/qubodup/sounds/752093/",
+      "author": "qubodup",
+      "license": "CC0"
+    },
+    {
+      "file": "yip_alt2.mp3",
+      "desc": "Small bark pitched up into a yappy yip; cartoonier.",
+      "source": "https://bigsoundbank.com/small-dog-barking-s0612.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "whine": [
+    {
+      "file": "whine_alt1.mp3",
+      "desc": "Longer pleading whine; begging.",
+      "source": "https://freesound.org/people/5ro4/sounds/701268/",
+      "author": "5ro4",
+      "license": "CC0"
+    },
+    {
+      "file": "whine_alt2.mp3",
+      "desc": "Short high whine.",
+      "source": "https://freesound.org/people/esperri/sounds/118970/",
+      "author": "esperri",
+      "license": "CC0"
+    },
+    {
+      "file": "whine_alt3.mp3",
+      "desc": "Young shepherd whining while waiting; restless.",
+      "source": "https://freesound.org/people/qubodup/sounds/752093/",
+      "author": "qubodup",
+      "license": "CC0"
+    }
+  ],
+  "pant": [
+    {
+      "file": "pant_alt1.mp3",
+      "desc": "Lighter, quicker panting.",
+      "source": "https://freesound.org/people/Angellu16/sounds/533825/",
+      "author": "Angellu16",
+      "license": "CC0"
+    },
+    {
+      "file": "pant_alt2.mp3",
+      "desc": "Heavier panting from big dogs after a run.",
+      "source": "https://bigsoundbank.com/dogs-breathing-s1547.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "howl": [
+    {
+      "file": "howl_alt1.mp3",
+      "desc": "Beagle howl; loud, full \"a-wooo\".",
+      "source": "https://freesound.org/people/frontiersoundfx/sounds/456750/",
+      "author": "frontiersoundfx",
+      "license": "CC0"
+    },
+    {
+      "file": "howl_alt2.mp3",
+      "desc": "Basset hound bay; short and comic.",
+      "source": "https://freesound.org/people/mpfeiffer/sounds/115423/",
+      "author": "mpfeiffer",
+      "license": "CC0"
+    },
+    {
+      "file": "howl_alt3.mp3",
+      "desc": "Hound baying, a second phrase.",
+      "source": "https://freesound.org/people/craigsmith/sounds/479618/",
+      "author": "craigsmith",
+      "license": "CC0"
+    }
+  ],
+  "sniff": [
+    {
+      "file": "sniff_alt1.mp3",
+      "desc": "Steady snuffling, nose to the floor.",
+      "source": "https://freesound.org/people/chillaquil/sounds/849077/",
+      "author": "chillaquil",
+      "license": "CC0"
+    },
+    {
+      "file": "sniff_alt2.mp3",
+      "desc": "Quick terrier sniffs.",
+      "source": "https://freesound.org/people/SpaceJoe/sounds/483039/",
+      "author": "SpaceJoe",
+      "license": "CC0"
+    }
+  ],
+  "dog_shake": [
+    {
+      "file": "dog_shake_alt1.mp3",
+      "desc": "Big full-body shake-off; ears flapping, no jingle.",
+      "source": "https://freesound.org/people/jocelynlopez/sounds/635115/",
+      "author": "jocelynlopez",
+      "license": "CC0"
+    },
+    {
+      "file": "dog_shake_alt2.mp3",
+      "desc": "Shaking off dirt after play.",
+      "source": "https://freesound.org/people/PicklesSuck/sounds/547569/",
+      "author": "PicklesSuck",
+      "license": "CC0"
+    },
+    {
+      "file": "dog_shake_alt3.mp3",
+      "desc": "Shake with a metal tag jingling.",
+      "source": "https://freesound.org/people/peridactyloptrix/sounds/237123/",
+      "author": "peridactyloptrix",
+      "license": "CC0"
+    }
+  ],
+  "dog_scratch": [
+    {
+      "file": "dog_scratch_alt1.mp3",
+      "desc": "Scratching with tags jingling (foley); rhythmic.",
+      "source": "https://freesound.org/people/Youmenanna/sounds/189688/",
+      "author": "Youmenanna",
+      "license": "CC0"
+    },
+    {
+      "file": "dog_scratch_alt2.mp3",
+      "desc": "Real dog scratching, a second burst.",
+      "source": "https://freesound.org/people/peridactyloptrix/sounds/237123/",
+      "author": "peridactyloptrix",
+      "license": "CC0"
+    }
+  ],
+  "dog_flop": [
+    {
+      "file": "dog_flop_alt1.mp3",
+      "desc": "Just the contented dog sigh, no thump.",
+      "source": "https://freesound.org/people/Caap/sounds/427172/",
+      "author": "Caap",
+      "license": "CC0"
+    },
+    {
+      "file": "dog_flop_alt2.mp3",
+      "desc": "Heavier body thump with a big-dog huff.",
+      "source": "https://kenney.nl/assets/impact-sounds + https://bigsoundbank.com/dogs-breathing-s1547.html",
+      "author": "Kenney (Kenney.nl) + Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "bone_gnaw": [
+    {
+      "file": "bone_gnaw_alt1.mp3",
+      "desc": "Quieter, steady gnawing on a big bone.",
+      "source": "https://freesound.org/people/YOH/sounds/260880/",
+      "author": "YOH",
+      "license": "CC0"
+    },
+    {
+      "file": "bone_gnaw_alt2.mp3",
+      "desc": "Large dog working a split bone; crunchier.",
+      "source": "https://freesound.org/people/FOSSarts/sounds/854169/",
+      "author": "FOSSarts",
+      "license": "CC0"
+    }
+  ],
+  "tail_thump": [
+    {
+      "file": "tail_thump_alt1.mp3",
+      "desc": "Foley tail thumps on the floor; slow, even rhythm.",
+      "source": "https://freesound.org/people/gyzhor/sounds/49093/",
+      "author": "gyzhor",
+      "license": "CC0"
+    },
+    {
+      "file": "tail_thump_alt2.mp3",
+      "desc": "One burst of a real tail wag on wood.",
+      "source": "https://freesound.org/people/tallandtrue/sounds/657779/",
+      "author": "tallandtrue",
+      "license": "CC0"
+    }
+  ],
+  "meow": [
+    {
+      "file": "meow_alt1.mp3",
+      "desc": "Longer, chatty meow.",
+      "source": "https://bigsoundbank.com/meow-cat-10-s1898.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "meow_alt2.mp3",
+      "desc": "Tiny short mew.",
+      "source": "https://bigsoundbank.com/little-meow-of-a-cat-s0494.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "meow_alt3.mp3",
+      "desc": "Drawn-out asking meow.",
+      "source": "https://bigsoundbank.com/meow-cat-2-s1890.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "purr": [
+    {
+      "file": "purr_alt1.mp3",
+      "desc": "Gentle purr, softer and slower (loop).",
+      "source": "https://bigsoundbank.com/cat-purring-3-s1010.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "purr_alt2.mp3",
+      "desc": "Loud, close purr from a young cat; rumbly (loop).",
+      "source": "https://bigsoundbank.com/cat-purr-s0436.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "hiss": [
+    {
+      "file": "hiss_alt1.mp3",
+      "desc": "Softer, breathier hiss.",
+      "source": "https://freesound.org/people/Zabuhailo/sounds/146963/",
+      "author": "Zabuhailo",
+      "license": "CC0"
+    },
+    {
+      "file": "hiss_alt2.mp3",
+      "desc": "Growl that turns into a hiss; more serious.",
+      "source": "https://bigsoundbank.com/growling-cat-1-s1885.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "catfight": [
+    {
+      "file": "catfight_alt1.mp3",
+      "desc": "Grumbly cat complaint-yowl, no scuffle.",
+      "source": "https://bigsoundbank.com/cat-complaining-s0658.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "catfight_alt2.mp3",
+      "desc": "Real night cat-fight yowl; realistic, not cartoon.",
+      "source": "https://bigsoundbank.com/two-cats-fighting-s0817.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "catfight_alt3.mp3",
+      "desc": "Cartoon scuffle: a pitched-up cat growl over a quick cloth flurry.",
+      "source": "https://bigsoundbank.com/cat-roar-2-s1882.html + https://kenney.nl/assets/rpg-audio",
+      "author": "Joseph SARDIN + Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "cat_trill": [
+    {
+      "file": "cat_trill_alt1.mp3",
+      "desc": "A trill right after chattering; curious.",
+      "source": "https://freesound.org/people/CatPhony/sounds/850103/",
+      "author": "CatPhony",
+      "license": "CC0"
+    }
+  ],
+  "cat_land": [
+    {
+      "file": "cat_land_alt1.mp3",
+      "desc": "Cat landing during zoomies; scrambly.",
+      "source": "https://freesound.org/people/qubodup/sounds/855106/",
+      "author": "qubodup",
+      "license": "CC0"
+    },
+    {
+      "file": "cat_land_alt2.mp3",
+      "desc": "Soft cartoon paw thump.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "cat_jump": [
+    {
+      "file": "cat_jump_alt1.mp3",
+      "desc": "Scramble and jump onto the sofa.",
+      "source": "https://freesound.org/people/qubodup/sounds/855106/",
+      "author": "qubodup",
+      "license": "CC0"
+    }
+  ],
+  "cat_chirp_bird": [
+    {
+      "file": "cat_chirp_bird_alt1.mp3",
+      "desc": "Quick chatter at a bird, chatter only.",
+      "source": "https://freesound.org/people/CatPhony/sounds/850103/",
+      "author": "CatPhony",
+      "license": "CC0"
+    }
+  ],
+  "chirp": [
+    {
+      "file": "chirp_alt1.mp3",
+      "desc": "European robin song phrase; liquid and sweet.",
+      "source": "https://bigsoundbank.com/robin-1-s1667.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "chirp_alt2.mp3",
+      "desc": "Nightingale phrase; rich and varied.",
+      "source": "https://bigsoundbank.com/common-nightingale-2-s3087.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "chirp_alt3.mp3",
+      "desc": "Blackbird; mellow, fluty whistle.",
+      "source": "https://bigsoundbank.com/common-blackbird-12-s3485.html",
+      "author": "Le tiroir du fond",
+      "license": "CC0"
+    },
+    {
+      "file": "chirp_alt4.mp3",
+      "desc": "Blackcap warbler; quick bright warble.",
+      "source": "https://bigsoundbank.com/eurasian-blackcap-2-s3467.html",
+      "author": "Le tiroir du fond",
+      "license": "CC0"
+    },
+    {
+      "file": "chirp_alt5.mp3",
+      "desc": "Single tiny tweet from a small cage bird.",
+      "source": "https://freesound.org/people/qubodup/sounds/812033/",
+      "author": "qubodup",
+      "license": "CC0"
+    },
+    {
+      "file": "chirp_alt6.mp3",
+      "desc": "American goldfinch call; light \"per-chick\".",
+      "source": "https://freesound.org/people/TRP/sounds/616983/",
+      "author": "TRP",
+      "license": "CC0"
+    }
+  ],
+  "owl": [
+    {
+      "file": "owl_alt1.mp3",
+      "desc": "Tawny owl hoot; closer and clearer.",
+      "source": "https://bigsoundbank.com/tawny-owl-1-s1763.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "owl_alt2.mp3",
+      "desc": "Long-eared owl soft single \"hoo\".",
+      "source": "https://bigsoundbank.com/long-eared-owl-1-s0936.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "owl_alt3.mp3",
+      "desc": "Another tawny owl phrase, distant.",
+      "source": "https://bigsoundbank.com/tawny-owl-4-s3460.html",
+      "author": "Le tiroir du fond",
+      "license": "CC0"
+    }
+  ],
+  "bird_takeoff": [
+    {
+      "file": "bird_takeoff_alt1.mp3",
+      "desc": "Pigeon leaving a branch; bigger wings.",
+      "source": "https://bigsoundbank.com/flight-of-a-pigeon-s0840.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "bird_takeoff_alt2.mp3",
+      "desc": "Foley wingbeats; softer, steady flaps.",
+      "source": "https://bigsoundbank.com/flight-of-a-pigeon-s0476.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "bird_takeoff_alt3.mp3",
+      "desc": "Quick small-bird flutter-off.",
+      "source": "https://bigsoundbank.com/flight-bird-2-s2892.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "bird_hop": [
+    {
+      "file": "bird_hop_alt1.mp3",
+      "desc": "Tiny wing flick, like a hop.",
+      "source": "https://bigsoundbank.com/flight-bird-4-s2894.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "bush_rustle": [
+    {
+      "file": "bush_rustle_alt1.mp3",
+      "desc": "Hands through leaf litter; drier and crunchier.",
+      "source": "https://freesound.org/people/SpliceSound/sounds/260130/",
+      "author": "SpliceSound",
+      "license": "CC0"
+    },
+    {
+      "file": "bush_rustle_alt2.mp3",
+      "desc": "Branches wiggled; twiggy rustle.",
+      "source": "https://freesound.org/people/Simonus18/sounds/733731/",
+      "author": "Simonus18",
+      "license": "CC0"
+    }
+  ],
+  "leaves": [
+    {
+      "file": "leaves_alt1.mp3",
+      "desc": "Short swish of tall grass leaves.",
+      "source": "https://bigsoundbank.com/miscanthus-sinensis-3-s1813.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "leaves_alt2.mp3",
+      "desc": "Breeze moving through a tree.",
+      "source": "https://bigsoundbank.com/wind-in-a-tree-s0659.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "leaves_alt3.mp3",
+      "desc": "Leafy branches shaken with a stick.",
+      "source": "https://freesound.org/people/Imp_sounds/sounds/840568/",
+      "author": "Imp_sounds",
+      "license": "CC0"
+    }
+  ],
+  "tree_shake": [
+    {
+      "file": "tree_shake_alt1.mp3",
+      "desc": "Short shake of a leafy branch.",
+      "source": "https://freesound.org/people/Imp_sounds/sounds/840568/",
+      "author": "Imp_sounds",
+      "license": "CC0"
+    },
+    {
+      "file": "tree_shake_alt2.mp3",
+      "desc": "Branches knocked together; woody.",
+      "source": "https://freesound.org/people/Simonus18/sounds/733731/",
+      "author": "Simonus18",
+      "license": "CC0"
+    }
+  ],
+  "gust": [
+    {
+      "file": "gust_alt1.mp3",
+      "desc": "Breeze swelling in a big tree.",
+      "source": "https://bigsoundbank.com/wind-in-a-tree-s0659.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "gust_alt2.mp3",
+      "desc": "Light gust through tall grass; airy.",
+      "source": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "gust_alt3.mp3",
+      "desc": "Foley wind swell; clean and smooth.",
+      "source": "https://bigsoundbank.com/wind-s0595.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "wind_loop": [
+    {
+      "file": "wind_loop_alt1.mp3",
+      "desc": "Wind in a tree with a little birdsong (loop).",
+      "source": "https://bigsoundbank.com/wind-in-a-tree-s0659.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "wind_loop_alt2.mp3",
+      "desc": "High forest canopy wind; distant (loop).",
+      "source": "https://bigsoundbank.com/forest-wind-in-the-trees-s0904.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "wind_loop_alt3.mp3",
+      "desc": "Soft foley wind; very even (loop).",
+      "source": "https://bigsoundbank.com/wind-s0595.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "rain_loop": [
+    {
+      "file": "rain_loop_alt1.mp3",
+      "desc": "Rain on an umbrella; pattery canvas sound (loop).",
+      "source": "https://bigsoundbank.com/rain-under-an-umbrella-s2679.html",
+      "author": "Pierre SIBANARCO",
+      "license": "CC0"
+    },
+    {
+      "file": "rain_loop_alt2.mp3",
+      "desc": "Big drops on stone; sparser (loop).",
+      "source": "https://bigsoundbank.com/rain-on-concrete-s1289.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "crickets_loop": [
+    {
+      "file": "crickets_loop_alt1.mp3",
+      "desc": "A single field cricket; crisp and close (loop).",
+      "source": "https://bigsoundbank.com/field-cricket-s1020.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "crickets_loop_alt2.mp3",
+      "desc": "Chorus of night insects; airy (loop).",
+      "source": "https://bigsoundbank.com/nocturnal-insects-4-s1470.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "crickets_loop_alt3.mp3",
+      "desc": "Big green grasshopper at night; buzzier (loop).",
+      "source": "https://bigsoundbank.com/insect-song-3-s3186.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "fire_loop": [
+    {
+      "file": "fire_loop_alt1.mp3",
+      "desc": "Open hearth, soft and steady (loop).",
+      "source": "https://bigsoundbank.com/fireplace-2-s0031.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "fire_loop_alt2.mp3",
+      "desc": "Outdoor branch fire; bigger and livelier (loop).",
+      "source": "https://bigsoundbank.com/big-branching-fire-1-s0987.html",
+      "author": "JosephSardin",
+      "license": "CC0"
+    }
+  ],
+  "fruit_thud": [
+    {
+      "file": "fruit_thud_alt1.mp3",
+      "desc": "Another apple dropping on grass; lighter.",
+      "source": "https://freesound.org/people/bruno.auzet/sounds/706431/",
+      "author": "bruno.auzet",
+      "license": "CC0"
+    },
+    {
+      "file": "fruit_thud_alt2.mp3",
+      "desc": "Firmer thump on grass.",
+      "source": "https://bigsoundbank.com/jumping-on-grass-2-s1840.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "fruit_thud_alt3.mp3",
+      "desc": "Soft cartoon thud.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "dig": [
+    {
+      "file": "dig_alt1.mp3",
+      "desc": "Shovel into soil; bigger.",
+      "source": "https://bigsoundbank.com/dig-with-a-shovel-s1305.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "dig_alt2.mp3",
+      "desc": "Fingers in dirt; softer.",
+      "source": "https://freesound.org/people/SpliceSound/sounds/260130/",
+      "author": "SpliceSound",
+      "license": "CC0"
+    },
+    {
+      "file": "dig_alt3.mp3",
+      "desc": "Small scoop in wet sand.",
+      "source": "https://freesound.org/people/f3bbbo/sounds/651294/",
+      "author": "f3bbbo",
+      "license": "CC0"
+    }
+  ],
+  "squish": [
+    {
+      "file": "squish_alt1.mp3",
+      "desc": "Juicier squish (sped up).",
+      "source": "https://bigsoundbank.com/gore-grapefruit-1-s2587.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "squish_alt2.mp3",
+      "desc": "Firmer vegetable squelch (sped up).",
+      "source": "https://bigsoundbank.com/gore-zucchini-2-s2583.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "squish_alt3.mp3",
+      "desc": "Cartoon smooch-squeak and plop.",
+      "source": "https://freesound.org/people/Breviceps/sounds/444494/",
+      "author": "Breviceps",
+      "license": "CC0"
+    }
+  ],
+  "worm_squeak": [
+    {
+      "file": "worm_squeak_alt1.mp3",
+      "desc": "Tiny short mouse-like squeak.",
+      "source": "https://freesound.org/people/FairCashew/sounds/684866/",
+      "author": "FairCashew",
+      "license": "CC0"
+    },
+    {
+      "file": "worm_squeak_alt2.mp3",
+      "desc": "Rubber toy squeak, pitched up; cartoony.",
+      "source": "https://freesound.org/people/mjvilches/sounds/362199/",
+      "author": "mjvilches",
+      "license": "CC0"
+    }
+  ],
+  "worm_raspberry": [
+    {
+      "file": "worm_raspberry_alt1.mp3",
+      "desc": "Dry little raspberry.",
+      "source": "https://freesound.org/people/oldedgar/sounds/97979/",
+      "author": "oldedgar",
+      "license": "CC0"
+    },
+    {
+      "file": "worm_raspberry_alt2.mp3",
+      "desc": "Classic cartoon raspberry, sped up tiny.",
+      "source": "https://freesound.org/people/craigsmith/sounds/845949/",
+      "author": "craigsmith",
+      "license": "CC0"
+    },
+    {
+      "file": "worm_raspberry_alt3.mp3",
+      "desc": "Wetter raspberry, sped up.",
+      "source": "https://freesound.org/people/flowerdove2168/sounds/466900/",
+      "author": "flowerdove2168",
+      "license": "CC0"
+    }
+  ],
+  "apple_crunch": [
+    {
+      "file": "apple_crunch_alt1.mp3",
+      "desc": "Raw carrot crunch; sharper.",
+      "source": "https://bigsoundbank.com/raw-carrot-crunched-1-s1594.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "apple_crunch_alt2.mp3",
+      "desc": "Dry biscuit crunch.",
+      "source": "https://bigsoundbank.com/eat-a-rusk-s0407.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "apple_crunch_alt3.mp3",
+      "desc": "Lighter apple bite.",
+      "source": "https://bigsoundbank.com/apple-crunched-2-s1114.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "pip_chew": [
+    {
+      "file": "pip_chew_alt1.mp3",
+      "desc": "Crunchy carrot chewing.",
+      "source": "https://bigsoundbank.com/raw-carrot-crunched-1-s1594.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "pip_chew_alt2.mp3",
+      "desc": "Softer apple chewing.",
+      "source": "https://bigsoundbank.com/apple-crunched-5-s3083.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "pip_chew_alt3.mp3",
+      "desc": "Biscuit chewing.",
+      "source": "https://bigsoundbank.com/eat-a-rusk-s0407.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "pip_gulp": [
+    {
+      "file": "pip_gulp_alt1.mp3",
+      "desc": "Soft quick swallow.",
+      "source": "https://freesound.org/people/haus.the.child/sounds/829847/",
+      "author": "haus.the.child",
+      "license": "CC0"
+    },
+    {
+      "file": "pip_gulp_alt2.mp3",
+      "desc": "Drink and swallow from a flask.",
+      "source": "https://bigsoundbank.com/drink-from-the-gourd-1-s3247.html",
+      "author": "Joseph SARDIN & Axeline T.",
+      "license": "CC0"
+    }
+  ],
+  "munch": [
+    {
+      "file": "munch_alt1.mp3",
+      "desc": "Muffled apple munching.",
+      "source": "https://bigsoundbank.com/apple-crunched-4-s3082.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "munch_alt2.mp3",
+      "desc": "Muffled carrot munch.",
+      "source": "https://bigsoundbank.com/raw-carrot-crunched-1-s1594.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "whack": [
+    {
+      "file": "whack_alt1.mp3",
+      "desc": "Heavier cartoon punch thump.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "whack_alt2.mp3",
+      "desc": "Soft, padded thud.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "whack_alt3.mp3",
+      "desc": "Raw straw-target hit, no layering.",
+      "source": "https://bigsoundbank.com/an-arrow-on-a-target-s0548.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "stick_snap": [
+    {
+      "file": "stick_snap_alt1.mp3",
+      "desc": "Twig breaking; louder crack.",
+      "source": "https://bigsoundbank.com/broken-twigs-1-s1299.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "stick_snap_alt2.mp3",
+      "desc": "Small twig snap.",
+      "source": "https://bigsoundbank.com/broken-twigs-1-s1299.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "arrow_release": [
+    {
+      "file": "arrow_release_alt1.mp3",
+      "desc": "Bow shot, second take.",
+      "source": "https://bigsoundbank.com/archery-s0549.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "arrow_release_alt2.mp3",
+      "desc": "Release with the arrow whooshing past.",
+      "source": "https://freesound.org/people/saturdaysoundguy/sounds/394180/",
+      "author": "saturdaysoundguy",
+      "license": "CC0"
+    }
+  ],
+  "arrow_thunk": [
+    {
+      "file": "arrow_thunk_alt1.mp3",
+      "desc": "Arrow into a straw target; real.",
+      "source": "https://bigsoundbank.com/an-arrow-on-a-target-s0548.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "arrow_thunk_alt2.mp3",
+      "desc": "Cartoon thunk with a wobble; longer.",
+      "source": "https://bigsoundbank.com/planted-cartoon-1-s1950.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "arrow_thunk_alt3.mp3",
+      "desc": "Solid wooden thud.",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "bow_creak": [
+    {
+      "file": "bow_creak_alt1.mp3",
+      "desc": "Rope creak under tension; tighter.",
+      "source": "https://bigsoundbank.com/rope-1-s3420.html",
+      "author": "Joseph SARDIN & Axeline T.",
+      "license": "CC0"
+    },
+    {
+      "file": "bow_creak_alt2.mp3",
+      "desc": "Rope or bowstring stretch.",
+      "source": "https://bigsoundbank.com/rope-s0554.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ],
+  "pickup": [
+    {
+      "file": "pickup_alt1.mp3",
+      "desc": "Quick cloth grab.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "pickup_alt2.mp3",
+      "desc": "Grab from a bag; rustly.",
+      "source": "https://freesound.org/people/Eyewer/sounds/435769/",
+      "author": "Eyewer",
+      "license": "CC0"
+    },
+    {
+      "file": "pickup_alt3.mp3",
+      "desc": "Small leather item picked up.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "pocket": [
+    {
+      "file": "pocket_alt1.mp3",
+      "desc": "Jeans pocket rustle; quiet.",
+      "source": "https://freesound.org/people/Sheyvan/sounds/476804/",
+      "author": "Sheyvan",
+      "license": "CC0"
+    },
+    {
+      "file": "pocket_alt2.mp3",
+      "desc": "Cloth and belt rustle.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "pocket_alt3.mp3",
+      "desc": "Soft fabric rustle.",
+      "source": "https://freesound.org/people/Kawgrim/sounds/584866/",
+      "author": "Kawgrim",
+      "license": "CC0"
+    }
+  ],
+  "craft_tinker": [
+    {
+      "file": "craft_tinker_alt1.mp3",
+      "desc": "Small metal click.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    },
+    {
+      "file": "craft_tinker_alt2.mp3",
+      "desc": "Small box of bits shaken.",
+      "source": "https://freesound.org/people/gerainsan/sounds/423717/",
+      "author": "gerainsan",
+      "license": "CC0"
+    },
+    {
+      "file": "craft_tinker_alt3.mp3",
+      "desc": "Buckle/handle jingle.",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney (Kenney.nl)",
+      "license": "CC0"
+    }
+  ],
+  "whoosh_small": [
+    {
+      "file": "whoosh_small_alt1.mp3",
+      "desc": "Sharper bamboo swish.",
+      "source": "https://bigsoundbank.com/whoosh-10-s1798.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "whoosh_small_alt2.mp3",
+      "desc": "Rope whoosh; airy.",
+      "source": "https://bigsoundbank.com/whoosh-3-s1795.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    },
+    {
+      "file": "whoosh_small_alt3.mp3",
+      "desc": "Flat board whoosh; fuller.",
+      "source": "https://bigsoundbank.com/whoosh-6-s1799.html",
+      "author": "Joseph SARDIN",
+      "license": "CC0"
+    }
+  ]
+}

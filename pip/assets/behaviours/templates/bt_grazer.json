@@ -1,0 +1,44 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_grazer",
+  "name": "Grazers",
+  "tags": ["template"],
+  "about": "Wanders and grazes on grass; eats greens it finds when hungry.",
+  "actions": [
+    {
+      "id": "shoo",
+      "name": "Shoo it off the crops",
+      "anim": "",
+      "cooldown": 2,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 60,
+      "prompt": "Shoo!",
+      "qte": null,
+      "result": {
+        "effect": "shoo",
+        "line": "",
+        "seconds": 6
+      },
+      "stand": "celebrate",
+      "while": {
+        "holding": null,
+        "rule": null,
+        "state": ["graze","eat","idle","wander"]
+      }
+    }
+  ],
+  "lists": {
+    "food": [
+      {"match":"edible:grass OR edible:vegetable","strength":50}
+    ]
+  },
+  "params": {
+    "idle": "graze"
+  },
+  "rules": [],
+  "spots": {},
+  "uses": []
+}

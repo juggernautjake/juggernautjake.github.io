@@ -1,0 +1,887 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "wk_pitch",
+ "name": "Pitch hay",
+ "status": "approved",
+ "notes": [
+  "Gear wave G4: the pitchfork's work act (tools/creator/gear-waves/g4-work.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 240,
+   "ease": "out",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "load"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.6,
+    "x": 0.5,
+    "lean": 0.3,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -10.58,
+      -23.51,
+      12.7
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.2,
+      -4.6,
+      4
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "pitchfork",
+     "at": "hand",
+     "dir": [
+      0.05,
+      -0.55,
+      0.85
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkThrust",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 192,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.55,
+    "x": 0.5,
+    "lean": -0.015,
+    "twist": -0.225,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -9.365,
+      -1.963,
+      5.65
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.35,
+      0.8,
+      2.65
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "happy",
+    "weapon": {
+     "kind": "pitchfork",
+     "at": "hand",
+     "dir": [
+      0.163,
+      0.538,
+      0.437
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkThrust",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 200,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "toss"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.2,
+    "x": 0.5,
+    "lean": -0.12,
+    "twist": -0.3,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -8.96,
+      5.22,
+      3.3
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.4,
+      2.6,
+      2.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "happy",
+    "weapon": {
+     "kind": "pitchfork",
+     "at": "hand",
+     "dir": [
+      0.2,
+      0.9,
+      0.3
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkThrust",
+    1
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 160,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.4,
+    "x": 0.5,
+    "lean": -0.035,
+    "twist": -0.15,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -12.795,
+      -2.28,
+      9.115
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.3,
+      0.3,
+      2.6
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "pitchfork",
+     "at": "hand",
+     "dir": [
+      0.15,
+      0.5,
+      0.65
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkThrust",
+    1
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 220,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.6,
+    "x": 0.5,
+    "lean": 0.05,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -16.63,
+      -9.78,
+      14.93
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.2,
+      -2,
+      3
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "pitchfork",
+     "at": "hand",
+     "dir": [
+      0.1,
+      0.1,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkThrust",
+    2
+   ]
+  },
+  {
+   "id": "f6",
+   "d": 176,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.1,
+    "x": 0.5,
+    "lean": 0.175,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -13.605,
+      -16.645,
+      13.815
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.2,
+      -3.3,
+      3.5
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "pitchfork",
+     "at": "hand",
+     "dir": [
+      0.075,
+      -0.225,
+      0.925
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkThrust",
+    2
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "wk_pitch",
+  "name": "Pitch hay",
+  "frames": [
+   {
+    "d": 240,
+    "ev": "load",
+    "p": {
+     "y": -1.6,
+     "x": 0.5,
+     "lean": 0.3,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -10.58,
+       -23.51,
+       12.7
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.2,
+       -4.6,
+       4
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "pitchfork",
+      "at": "hand",
+      "dir": [
+       0.05,
+       -0.55,
+       0.85
+      ]
+     }
+    },
+    "m2d": [
+     "atkThrust",
+     0
+    ]
+   },
+   {
+    "d": 192,
+    "p": {
+     "y": -0.55,
+     "x": 0.5,
+     "lean": -0.015,
+     "twist": -0.225,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -9.365,
+       -1.963,
+       5.65
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.35,
+       0.8,
+       2.65
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "happy",
+     "weapon": {
+      "kind": "pitchfork",
+      "at": "hand",
+      "dir": [
+       0.163,
+       0.538,
+       0.437
+      ]
+     }
+    },
+    "m2d": [
+     "atkThrust",
+     0
+    ]
+   },
+   {
+    "d": 200,
+    "ev": "toss",
+    "p": {
+     "y": -0.2,
+     "x": 0.5,
+     "lean": -0.12,
+     "twist": -0.3,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -8.96,
+       5.22,
+       3.3
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.4,
+       2.6,
+       2.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "happy",
+     "weapon": {
+      "kind": "pitchfork",
+      "at": "hand",
+      "dir": [
+       0.2,
+       0.9,
+       0.3
+      ]
+     }
+    },
+    "m2d": [
+     "atkThrust",
+     1
+    ]
+   },
+   {
+    "d": 160,
+    "p": {
+     "y": -0.4,
+     "x": 0.5,
+     "lean": -0.035,
+     "twist": -0.15,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -12.795,
+       -2.28,
+       9.115
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.3,
+       0.3,
+       2.6
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "pitchfork",
+      "at": "hand",
+      "dir": [
+       0.15,
+       0.5,
+       0.65
+      ]
+     }
+    },
+    "m2d": [
+     "atkThrust",
+     1
+    ]
+   },
+   {
+    "d": 220,
+    "p": {
+     "y": -0.6,
+     "x": 0.5,
+     "lean": 0.05,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -16.63,
+       -9.78,
+       14.93
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.2,
+       -2,
+       3
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "pitchfork",
+      "at": "hand",
+      "dir": [
+       0.1,
+       0.1,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "atkThrust",
+     2
+    ]
+   },
+   {
+    "d": 176,
+    "p": {
+     "y": -1.1,
+     "x": 0.5,
+     "lean": 0.175,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -13.605,
+       -16.645,
+       13.815
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.2,
+       -3.3,
+       3.5
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "pitchfork",
+      "at": "hand",
+      "dir": [
+       0.075,
+       -0.225,
+       0.925
+      ]
+     }
+    },
+    "m2d": [
+     "atkThrust",
+     2
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": true,
+  "map2d": {
+   "pip": "atkThrust",
+   "npc": "stand"
+  },
+  "ms": 1188,
+  "who": "any",
+  "tool": "pitchfork",
+  "work": "pitch"
+ },
+ "iters": [],
+ "loop": true,
+ "map2d": {
+  "pip": "atkThrust",
+  "npc": "stand"
+ },
+ "mood": "content",
+ "prompt": "",
+ "who": "any",
+ "tool": "pitchfork",
+ "wave": "G4",
+ "work": "pitch"
+}

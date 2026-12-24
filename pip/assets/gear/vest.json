@@ -1,0 +1,99 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "vest",
+  "name": "Knitted vest",
+  "notes": "A sleeveless knitted shell over the chest, a V opening, trim round its edges, over the body's own top.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "vest~green~cream",
+  "band": "B0",
+  "classAffinity": [],
+  "code3d": {
+    "body/knitVest": {
+      "arm": [
+        {"use":"body/peasant/arm"}
+      ],
+      "legs": [
+        {"use":"body/peasant/legs"}
+      ],
+      "torso": [
+        {"use":"body/peasant/torso"},
+        {"blob":{"M":"T.M","c":"add(T.o, mv(T.M, [0, 3.6 * ky, 0]))","g":"torso","mat":"=u[1] > 0.78 || u[1] < -0.5 ? null : u[2] > 0.55 && abs(u[0]) < 0.06 + max(0, u[1] - 0.05) * 0.5 ? null : abs(u[0]) > 0.82 && u[1] > 0.25 ? null : u[1] < -0.4 || u[1] > 0.7 ? 'vestTrim' : u[2] > 0.5 && abs(u[0]) < 0.12 + max(0, u[1] - 0.05) * 0.5 ? 'vestTrim' : round(u[1] * 9) % 2 ? 'vestMain' : 'vestDk'","o":{"dbias":0.4,"hi":0.35},"r":"[5.75 * kx, 5.2 * ky, 4.05 * kz]"}}
+      ]
+    }
+  },
+  "covers": [],
+  "from": "Mom",
+  "held": null,
+  "human2d": {
+    "layer": "body",
+    "parts": [
+      {"layer":"body","do":[{"let":{"y1":"tH - 2"}},{"let":{"ccx":"(tW - 1) / 2"}},{"for":{"v":"j","do":[{"let":{"tr":"trows[j]"}},{"let":{"shx":"j < tH / 2 ? lean : round(lean / 2)"}},{"for":{"v":"i","do":[{"if":"tr[i] !== '.'","then":[{"if":"j >= 1 && j <= y1","then":[{"else":[{"set":["tx0 + i + shx","top + j","j === y1 ? pal.T : side && i === tr.length - 1 ? pal.T : j % 2 ? pal.M : pal.m"]}],"if":"front && abs(i - ccx) < max(0, 3 - j)","then":[]}]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH"}}]}
+    ]
+  },
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "pal2d": {
+    "M": "#6ab060",
+    "T": "#fff6e2",
+    "m": "#4a8a48"
+  },
+  "palFromLook": {
+    "M": "mainR.1",
+    "T": "trimR.1",
+    "m": "mainR.2"
+  },
+  "parts3d": [
+    {
+      "sweep": {
+        "from": "-0.9 * ky",
+        "g": "torso",
+        "mat": "=ca > 0.5 && abs(sa) < 0.07 + max(0, h / ky - 3.8) * 0.06 ? null : abs(sa) > 0.86 && h > 6.4 * ky ? null : h < -0.9 * ky + 0.55 || h > 8.9 * ky - 0.55 ? 'vestTrim' : ca > 0.45 && abs(sa) < 0.14 + max(0, h / ky - 3.8) * 0.06 ? 'vestTrim' : round(h / ky * 1.8) % 2 ? 'vestMain' : 'vestDk'",
+        "o": {"dbias":0.4,"hi":0.35},
+        "pad": 0.36,
+        "to": "8.9 * ky"
+      }
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "rig": {
+    "body": "knitVest"
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 9,
+  "variants": ["knit colours (shared/knit-colors.js)"],
+  "wardrobe": {
+    "name": "Knitted vest",
+    "slot": "body",
+    "art2d": "vest~green~cream",
+    "from": "Mom",
+    "rig": {
+      "body": "knitVest"
+    }
+  }
+}

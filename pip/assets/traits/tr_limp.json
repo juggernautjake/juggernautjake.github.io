@@ -1,0 +1,30 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_limp",
+  "name": "Limp",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "debuff",
+  "anims": {},
+  "auras": [],
+  "desc": "A bad leg: a short, careful step on the right.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "cane",
+  "immune": [],
+  "locomotion": {
+    "run": "tr_limp_run",
+    "speed": 0.8,
+    "walk": "tr_limp_walk"
+  },
+  "resist": {},
+  "stats": {
+    "add": {},
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {},
+  "when": "always"
+}

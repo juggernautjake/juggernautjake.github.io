@@ -1,0 +1,295 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_store_shopkeeper_1",
+  "who": "ch_review_store_shopkeeper_1",
+  "name": "Marigold Pennywhistle",
+  "made": "2026-10-07T14:44:40.151Z",
+  "by": "claude",
+  "job": "j_20261007144412_60eef4",
+  "style": "Brisk and friendly, counting things aloud as she talks.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "shop",
+      "when": "morning",
+      "with": "",
+      "text": "Good morning, Pip! Mind the broom, Tilly's been busy.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "shop",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, Pip. Come in, the light's lovely on the shelves.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "shop",
+      "when": "evening",
+      "with": "",
+      "text": "Evening already? Come in before I turn the sign.",
+      "mood": "tired",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "shop",
+      "when": "any",
+      "with": "",
+      "text": "Well, hello there! What can I find for you?",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "shop",
+      "when": "any",
+      "with": "",
+      "text": "Forty jars of jam, and I count them every morning. Twice.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Tilly",
+      "when": "any",
+      "with": "",
+      "text": "Tilly sweeps better than I do. Don't tell her, she'll want a raise in peppermints.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "stockroom",
+      "when": "any",
+      "with": "",
+      "text": "The stockroom smells of cinnamon and string. My favourite smell.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "office",
+      "when": "any",
+      "with": "",
+      "text": "The ledger in the office never lies. Sometimes I wish it would.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "family history",
+      "when": "any",
+      "with": "",
+      "text": "My husband built this counter. It still hums when I knock on it.",
+      "mood": "sad",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "new stock",
+      "when": "any",
+      "with": "",
+      "text": "Ribbons come in on Thursday. Blue ones, I hear.",
+      "mood": "excited",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "A good shop is mostly sweeping and smiling.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the roof, and not one customer. Tea time, then.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "sun",
+      "with": "",
+      "text": "Sunny! Let's prop the door and air the place out.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "shop",
+      "when": "any",
+      "with": "",
+      "text": "Mind the step, please!",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "counting",
+      "when": "any",
+      "with": "",
+      "text": "One, two, three jars...",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "pencil",
+      "when": "any",
+      "with": "",
+      "text": "Now where's my pencil?",
+      "mood": "surprised",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "shop",
+      "when": "any",
+      "with": "",
+      "text": "Fresh stock, come and see!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh, how lovely!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Goodness me, whatever was that?",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh dear, that's a shame.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Take care, Pip. Come again soon!",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Off home with you. Mind the dark road.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "Peppermints! You've made my whole week.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "That's thoughtful, thank you, Pip.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Well, I'll find a place for it. Everything has one.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh. Is it muddy? It's a bit muddy.",
+      "mood": "cross",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "How's your Mom? Tell her the flour's in.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Biscuit is welcome here, if he keeps his tail off the jars.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

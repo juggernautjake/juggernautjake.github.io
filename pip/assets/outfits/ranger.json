@@ -1,0 +1,23 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "ranger",
+  "name": "Ranger",
+  "roles": [
+    "ranger",
+    "trapper",
+    "hunter",
+    "guard"
+  ],
+  "notes": "A green felt hat, a moss tunic, breeches, tall riding boots, the archer's glove, a belt with a pouch and a hooded cloak (the Ranger set).",
+  "wear": {
+    "head": "feltHat~green",
+    "body": "tunic~moss",
+    "legs": "breeches~green",
+    "feet": "ridingBoots~brown",
+    "hands": "archerGlove",
+    "waist": "pouch",
+    "back": "cloak"
+  },
+  "wave": "G1"
+}

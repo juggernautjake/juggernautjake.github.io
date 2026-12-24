@@ -1,0 +1,279 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_tent",
+  "name": "Review: a fortune teller's tent",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "New character chosen as no saved fortune teller exists; no keys carried.",
+      "people": [
+        {"name":"Madame Odalys Wren","slot":"fortune_teller_1","age":"adult","catchphrase":"The leaves never lie, dear, but they do ramble.","dislikes":["draughts","rude crows","blown-out candles"],"from":"new","gifts":["honey cakes","blue ribbon"],"hook":"","likes":["honey cakes","chamomile","blue ribbon","candle stubs"],"lines":[{"cat":"greeting","mood":"warm","text":"Ah, Pip. The candles flickered. I knew you were coming.","topic":"greeting","when":"morning"},{"cat":"greeting","mood":"happy","text":"Come in, come in, mind the bead curtain, it gossips.","topic":"greeting","when":"afternoon"},{"cat":"greeting","mood":"thoughtful","text":"Evening, dear. The stars are just clearing their throats.","topic":"greeting","when":"evening"},{"cat":"greeting","mood":"warm","text":"Welcome to the Bell Tent. Sit, the cushions are friendly.","topic":"greeting","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Tea leaves tell me you will have a pleasant day. Also they spelled 'cake'.","topic":"tea leaves","when":"any"},{"cat":"smalltalk","mood":"warm","text":"I walk in by the road each day, and the tent hums when I arrive.","topic":"her tent","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"My cards are older than the road. They are also a little bent.","topic":"cards","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"The stars are lazy tonight. They simply will not hurry.","topic":"the stars","when":"any"},{"cat":"smalltalk","mood":"sly","text":"A lucky charm should be small, shiny and slightly smug.","topic":"lucky charms","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Dim light is kind. Nobody minds their future by candle.","topic":"her tent","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Once I foretold rain for a wedding. It was a happy rain, though.","topic":"fortunes","when":"any"},{"cat":"smalltalk","mood":"sly","text":"The crystal ball is mostly for show. It does make a lovely paperweight.","topic":"crystal ball","when":"any"},{"cat":"weather","mood":"warm","text":"Rain on the canvas. Hear it? The tent is purring.","topic":"weather","when":"rain"},{"cat":"weather","mood":"happy","text":"Bright sun today. Even my shadows look cheerful.","topic":"weather","when":"sun"},{"cat":"weather","mood":"laughing","text":"Snow! I foresaw it. Well, my knees did.","topic":"weather","when":"snow"},{"cat":"weather","mood":"surprised","text":"The wind is nosy today. Hold your hat, dear.","topic":"weather","when":"wind"},{"cat":"bark","mood":"thoughtful","text":"Hmm, the leaves say...","topic":"work","when":"any"},{"cat":"bark","mood":"neutral","text":"Shuffle, shuffle, cut.","topic":"work","when":"any"},{"cat":"bark","mood":"happy","text":"Mind the bead curtain!","topic":"work","when":"any"},{"cat":"bark","mood":"tired","text":"Where did I put my spectacles?","topic":"work","when":"any"},{"cat":"reaction","mood":"happy","text":"Oh, how splendid!","topic":"happy","when":"any"},{"cat":"reaction","mood":"surprised","text":"Goodness! Even the cards jumped.","topic":"surprised","when":"any"},{"cat":"reaction","mood":"sad","text":"Oh dear. I did not foresee that.","topic":"sad","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha! The tent is laughing too.","topic":"laughing","when":"any"},{"cat":"farewell","mood":"warm","text":"Go gently, Pip. The road knows you.","topic":"farewell","when":"any"},{"cat":"farewell","mood":"warm","text":"Good night. Dream something interesting and tell me.","topic":"farewell","when":"evening"},{"cat":"gift","mood":"excited","text":"Honey cakes! I foresaw this. Truly, I did.","topic":"gift","when":"love"},{"cat":"gift","mood":"happy","text":"How lovely. Into my shawl pocket it goes.","topic":"gift","when":"like"},{"cat":"gift","mood":"neutral","text":"Hm. A curious thing. Thank you, dear.","topic":"gift","when":"neutral"},{"cat":"gift","mood":"sad","text":"Oh. The leaves warned me about this one.","topic":"gift","when":"dislike"},{"cat":"family","mood":"laughing","text":"Your GrandPip once asked me for a lucky pocket watch. He found it already.","topic":"grandpip","when":"any"},{"cat":"family","mood":"happy","text":"Biscuit sniffed my tent flap. A fine, honest nose.","topic":"biscuit","when":"any"}],"look":"slim, indigo shawl, jingling bangles, sleepy kind eyes","nickname":"Madame Od","reason":"","relationships":[],"speech":"Soft and sing-song, with long pauses and a twinkle; ends grand pronouncements with a giggle.","summary":"A gentle, theatrical fortune teller who reads tea leaves and cards by candle flame, and is secretly better at guessing snacks than futures.","topics":["tea leaves","her tent","the stars","lucky charms"],"traits":["mysterious","kind","dramatic","fond of tea"],"type":"feminine"}
+      ]
+    },
+    "at": "2026-10-07T14:44:11.300Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_tent_fortune_teller_1","name":"Madame Odalys Wren","slot":"fortune_teller_1","from":"new","role":"fortune_teller","standIn":false}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.035616
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:45.421Z",
+    "conflicts": [],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_tent",
+  "cost": {
+    "usd": 0.035616
+  },
+  "created": "2026-10-07T14:41:59.288Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"1 room on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a small footprint, up to 192 × 144 px","why":"the rooms need about 10% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_earth_packed","label":"Packed earth","key":"floor:earth packed","rooms":["r1"],"standIn":null,"verdict":"strong","what":"floor: earth packed","why":"matches “Packed earth”"},{"id":"fab_burlap","label":"Burlap","key":"wall:canvas","rooms":["r1"],"standIn":"fab_burlap","verdict":"stand-in","what":"wall: canvas","why":"“Burlap” stands in for it"}],"pips":3,"share":0.8,"word":"Mostly"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"fx_magic_orb","label":"Magic glow orb (floating)","must":false,"room":"fortune teller's parlour","verdict":"stand-in","what":"a crystal ball","why":"“Magic glow orb (floating)” stands in for it (Claude: a fair stand-in: Magic glow orb (floating) will do for crystal ball)"},{"id":"table_side_round","label":"Round side table (walnut tripod)","must":false,"room":"fortune teller's parlour","verdict":"strong","what":"round tables","why":"matches “Round side table (walnut tripod)”"},{"id":"sf_floor_cushion","label":"Floor cushion (tufted)","must":false,"room":"fortune teller's parlour","verdict":"strong","what":"cushions","why":"matches “Floor cushion (tufted)”"},{"id":"cur_cafe","label":"Café curtains","must":false,"room":"fortune teller's parlour","verdict":"strong","what":"drapes","why":"matches “Café curtains”"},{"id":"table_card","label":"Card table (walnut, green baize)","must":false,"room":"fortune teller's parlour","verdict":"stand-in","what":"fortune cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for fortune cards)"}],"pips":3,"rooms":[{"id":"r1","label":"fortune teller's parlour","kind":"fortune_space","floor":"ground","n":5,"pips":3,"share":0.8666666666666667,"strong":3}],"share":0.867,"word":"Mostly"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the dim feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_candlestick_pewter","label":"Candlestick (pewter)","room":"fortune teller's parlour","verdict":"strong","what":"candles","why":"matches “Candlestick (pewter)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: latches only","why":"Village.Locks has every kind it needs (latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":null,"kind":"outfit","role":"fortune_teller","verdict":"stand-in","what":"fortune teller: an outfit","why":"no outfit yet; dressed from gear (shawl, earrings, veil)"},{"kind":"act","act":"gaze into the crystal ball","role":"fortune_teller","verdict":"stand-in","what":"fortune teller: gaze into the crystal ball","why":"no such move yet; an idle or a nearby act stands in"}],"pips":2,"share":0.6,"word":"Patchy"}
+    ],
+    "hash": "2g296i",
+    "index": "jbyvb8",
+    "matches": [
+      {"id":"fx_magic_orb","label":"Magic glow orb (floating)","asked":null,"key":"r1:crystal_ball","must":false,"n":1,"need":"crystal_ball","opt":false,"room":"r1","score":0.696,"standIn":"fx_magic_orb","verdict":"stand-in","what":"a crystal ball","why":"“Magic glow orb (floating)” stands in for it (Claude: a fair stand-in: Magic glow orb (floating) will do for crystal ball)"},
+      {"id":"table_side_round","label":"Round side table (walnut tripod)","asked":null,"key":"r1:table_round","must":false,"n":1,"need":"table_round","opt":false,"room":"r1","score":0.98,"standIn":null,"verdict":"strong","what":"round tables","why":"matches “Round side table (walnut tripod)”"},
+      {"id":"sf_floor_cushion","label":"Floor cushion (tufted)","asked":null,"key":"r1:cushion","must":false,"n":2,"need":"cushion","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"cushions","why":"matches “Floor cushion (tufted)”"},
+      {"id":"cur_cafe","label":"Café curtains","asked":null,"key":"r1:drapes","must":false,"n":2,"need":"drapes","opt":false,"room":"r1","score":0.97,"standIn":null,"verdict":"strong","what":"drapes","why":"matches “Café curtains”"},
+      {"id":"lt_candlestick_pewter","label":"Candlestick (pewter)","asked":null,"key":"r1:candle","must":false,"n":3,"need":"candle","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"candles","why":"matches “Candlestick (pewter)”"},
+      {"id":"table_card","label":"Card table (walnut, green baize)","asked":null,"key":"r1:tarot_cards","must":false,"n":1,"need":"tarot_cards","opt":true,"room":"r1","score":0.682,"standIn":"table_card","verdict":"stand-in","what":"fortune cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for fortune cards)"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"fortune teller's parlour","kind":"fortune_space","floor":"ground","n":5,"pips":3,"share":0.8666666666666667,"strong":3}
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_tent_fortune_teller_1",
+      "status": "made",
+      "kind": "character"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144159_6fe3bc",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:59.933Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144159_958494",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:42:00.075Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144347_745459",
+      "kind": "build.cast",
+      "at": "2026-10-07T14:44:11.259Z",
+      "est": 0.03167,
+      "model": "claude-sonnet-5-5",
+      "only": ["fortune_teller_1"],
+      "usd": 0.035616
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Bell Tent",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"crystal_ball","pick":"fx_magic_orb"},{"n":1,"need":"table_round","pick":"tb_pedestal_round"},{"n":2,"need":"cushion","pick":"sf_floor_cushion"},{"n":2,"need":"drapes","pick":"cur_cafe"},{"n":3,"need":"candle","pick":"lt_candlestick_pewter"},{"n":1,"need":"tarot_cards","pick":"table_card"}],"lights":[],"smalls":{"density":"busy","themes":[]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 4,
+        "seconds": 60,
+        "usd": 0.04
+      },
+      "key": "need:crystal_ball",
+      "need": "crystal_ball",
+      "recommended": false,
+      "route": "sprite",
+      "standIn": "fx_magic_orb",
+      "standInLabel": "Magic glow orb (floating)",
+      "ticked": false,
+      "usedBy": ["fortune teller's parlour: a crystal ball"],
+      "what": "a crystal ball (for a table top)",
+      "why": "Magic glow orb (floating) stands in for it now"
+    },
+    {
+      "id": "p2",
+      "kind": "material",
+      "estimate": {
+        "gen": 0,
+        "seconds": 15,
+        "usd": 0.006
+      },
+      "key": "mat:wall:canvas",
+      "recommended": false,
+      "route": "material",
+      "standIn": "fab_burlap",
+      "standInLabel": "Burlap",
+      "ticked": false,
+      "usedBy": ["r1"],
+      "what": "a canvas wall material",
+      "why": "Burlap stands in for it now"
+    },
+    {
+      "id": "p3",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:gaze into the crystal ball",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["fortune teller"],
+      "what": "the fortune teller's move: gaze into the crystal ball",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p4",
+      "kind": "gear",
+      "estimate": {
+        "gen": 0,
+        "seconds": 30,
+        "usd": 0.03
+      },
+      "key": "outfit:fortune_teller",
+      "recommended": false,
+      "route": "gear",
+      "standIn": "dressed from gear",
+      "ticked": false,
+      "usedBy": ["fortune teller"],
+      "what": "an outfit for the fortune teller",
+      "why": "no outfit yet; dressed from gear (shawl, earrings, veil)"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "a fortune teller",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a fortune teller's tent"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {"details":"","n":1,"role":"fortune_teller","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the fortune teller's tent's usual floors"},
+      {"confirmed":false,"field":"size","guess":"small","text":"about the farmhouse's size","why":"nothing said how big, so the fortune teller's tent's usual size"},
+      {"confirmed":false,"field":"lighting","guess":"dim","text":"dim light","why":"the fortune teller's tent's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the fortune teller's tent's usual floors","value":"one floor"},
+      {"field":"size","from":"the fortune teller's tent's usual size","value":"small"},
+      {"field":"mood","from":"the fortune teller's tent preset","value":"mysterious"},
+      {"field":"condition","from":"the fortune teller's tent preset","value":"lived-in"},
+      {"field":"lighting","from":"the fortune teller's tent preset","value":"dim"},
+      {"field":"security","from":"the fortune teller's tent preset","value":"none"},
+      {"field":"era","from":"Highmere's storybook era for a fortune teller's tent","value":"storybook"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Magic glow orb (floating) will do for crystal ball"},
+      {"key":"d2","ok":true,"why":"Card table (walnut, green baize) will do for fortune cards"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"fortune teller's parlour","kind":"fortune_space","area":[2400,8000],"floor":"ground","why":"","zone":"public"}
+    ],
+    "questions": [],
+    "summary": "A mysterious fortune teller's tent of one floor, about the farmhouse's size. A fortune teller's parlour. One person: a fortune teller. Lived-in, dim light, in Highmere's storybook style.",
+    "type": {
+      "id": "tent:fortune",
+      "why": "from “fortune teller's tent”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:01:45.556Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:42:00.093Z",
+      "building": "buildings/review-tent.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 22,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:45.530Z",
+      "building": "buildings/review-tent.json",
+      "cost": 0.035616,
+      "n": 2,
+      "pieces": 22,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

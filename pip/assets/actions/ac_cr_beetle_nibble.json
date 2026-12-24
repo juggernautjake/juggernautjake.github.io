@@ -1,0 +1,107 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_beetle_nibble",
+  "name": "Nibble the grass",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its nibble; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 320,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-30]
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [-4,-34],
+        "root": {"y":-0.3}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [4,-32]
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 300,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-30]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_beetle_nibble",
+    "name": "Nibble the grass",
+    "frames": [
+      {"d":320,"p":{"cr":1,"look":[0,-30]}},
+      {"d":160,"p":{"cr":1,"look":[-4,-34],"root":{"y":-0.3}}},
+      {"d":160,"p":{"cr":1,"look":[4,-32]}},
+      {"d":300,"p":{"cr":1,"look":[0,-30]}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": true,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 940,
+    "who": "cr:cr_beetle"
+  },
+  "iters": [],
+  "loop": true,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "calm",
+  "prompt": "nibble the grass",
+  "track2d": "families",
+  "who": "cr:cr_beetle"
+}

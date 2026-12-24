@@ -1,0 +1,191 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "censer",
+  "name": "Censer",
+  "notes": "A brass censer on a short chain, its pierced ball puffing sweet smoke: a cleric's off hand.",
+  "slot": "offhand",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B2",
+  "classAffinity": ["cleric"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": [],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "let": {
+              "x": "round(hL[0])"
+            }
+          },
+          {
+            "let": {
+              "y": "round(hL[1])"
+            }
+          },
+          {
+            "if": "side",
+            "then": [
+              {
+                "rows": [
+                  ".m.",
+                  ".m.",
+                  ".m.",
+                  "mMm",
+                  "MmM",
+                  ".M."
+                ],
+                "x": "x + -1",
+                "y": "y + 0",
+                "pal": "pal"
+              }
+            ],
+            "else": [
+              {
+                "rows": [
+                  ".m.",
+                  ".m.",
+                  ".m.",
+                  "mMm",
+                  "MmM",
+                  ".M."
+                ],
+                "x": "x + -1",
+                "y": "y + 0",
+                "pal": "pal"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": [],
+  "letters2d": {
+    "m": "metal.1",
+    "M": "metal.2"
+  },
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": [
+        ["Lw","sk.sides.L"],
+        ["fwd","norm(sub(Lw.wr,Lw.el))"],
+        ["h","add(Lw.wr,mulS(fwd,1.0))"],
+        ["oz","norm(mv(T.M,[0,0,1]))"],
+        ["ox","norm(sub(Lw.sh,sk.sides.R.sh))"],
+        ["up","norm(add(mv(T.M,[0,1,0]),add(mulS(ox,0.28),mulS(oz,0.32))))"]
+      ]
+    },
+    {
+      "for": {
+        "v": "j",
+        "from": 0,
+        "to": 4,
+        "lt": true,
+        "do": [
+          {
+            "blob": {
+              "c": "add(add(h, add(mulS(up, -0.6), add(mulS(ox, 0), mulS(oz, 0.4)))), [0, -0.75 * j, 0])",
+              "r": [0.32,0.32,0.32],
+              "M": "I3",
+              "mat": "metal",
+              "g": "gear",
+              "o": {
+                "hi": 0.6,
+                "dbias": 1.2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(h, add(mulS(up, -0.6), add(mulS(ox, 0), mulS(oz, 0.4)))), [0, -4.0, 0])",
+        "r": [1.3,1.2,1.3],
+        "M": "I3",
+        "mat": "=md(round(atan2(u[0], u[2]) * 2.5), 2) === 0 && abs(u[1]) < 0.35 ? 'metal_m' : tone(TX[\"metal\"], u[0] * 6, u[1] * 6, \"metal\")",
+        "g": "gear",
+        "o": {
+          "hi": 0.55,
+          "dbias": 1.2
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(h, add(mulS(up, -0.6), add(mulS(ox, 0), mulS(oz, 0.4)))), [0.5, -2.2, 0.2])",
+        "r": [0.6,0.5,0.6],
+        "M": "I3",
+        "mat": "smoke",
+        "g": "gear",
+        "o": {
+          "hi": -2,
+          "dbias": 1.4
+        }
+      }
+    }
+  ],
+  "presets": {
+    "silver": {
+      "label": "silver",
+      "regions": {
+        "metal": {
+          "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+          "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+          "tex": "met_hammered"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Brass",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    },
+    "smoke": {
+      "label": "Smoke",
+      "ramp": ["#ece8f0","#cfc8d8","#a8a0b4","#787088"],
+      "alt": ["#c2bec5","#aaa4b1","#8a8394","#625c70"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 1,
+    "resist": {
+      "shadow": 1
+    },
+    "speed": 0,
+    "stamina": 1,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 70,
+  "variants": ["colour presets","worn","golden"],
+  "wave": "G4"
+}

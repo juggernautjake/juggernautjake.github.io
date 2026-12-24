@@ -1,0 +1,115 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "neckerchief",
+  "name": "Neckerchief",
+  "notes": "A cotton square folded and knotted at the throat, the point hanging in front (instead of Pip's bandana).",
+  "slot": "neck",
+  "layer": "neck",
+  "regions": {
+    "main": {
+      "label": "Cotton",
+      "alt": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],
+      "ramp": ["#ba605c","#a83a3a","#833039","#592431"],
+      "tex": "fab_paisley"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["farmer","ranger"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {"let":[["mx","tx0 + lean + floor(tW / 2)"]]},
+        {"else":[{"for":{"v":"x","do":[{"set":["x","top","pc(rg.main, x, top, 1)"]}],"from":"tx0 + lean + 1","to":"tx0 + lean + tW - 2"}}],"if":"front","then":[{"for":{"v":"x","do":[{"set":["x","top","pc(rg.main, x, top, 1)"]}],"from":"mx - 3","to":"mx + 2"}},{"set":["mx - 1","top + 1","pc(rg.main, mx - 1, top + 1, 1)"]},{"set":["mx","top + 1","pc(rg.main, mx, top + 1, 2)"]},{"set":["mx - 1","top + 2","pc(rg.main, mx, top + 2, 2)"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black",
+      "regions": {
+        "main": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "blue": {
+      "label": "blue paisley",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":"fab_paisley"}
+      }
+    },
+    "green": {
+      "label": "green check",
+      "regions": {
+        "main": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"fab_gingham"}
+      }
+    },
+    "yellow": {
+      "label": "mustard polka",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#d6b669","#c8a040","#98743d","#654a34"],"tex":"fab_polka"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "from": 9.6,
+      "neck": false,
+      "pad": 0.55,
+      "region": "main",
+      "to": 10.9
+    },
+    {
+      "kind": "blob",
+      "at": [0,8,3.6],
+      "bone": "torso",
+      "r": [2.4,2.2,0.9],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,9.8,3.3],
+      "bone": "torso",
+      "r": [0.9,0.8,0.8],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "rig": {
+    "neck": null
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 2,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

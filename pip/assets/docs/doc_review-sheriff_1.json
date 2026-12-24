@@ -1,0 +1,47 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_review-sheriff_1",
+  "kind": "note",
+  "title": "By order of the Sheriff",
+  "author": "Review: a sheriff's office with a jail",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**PUBLIC NOTICE**"
+        },
+        {
+          "t": "p",
+          "text": "No pie is to be left cooling on a sill unwatched."
+        },
+        {
+          "t": "p",
+          "text": "Loud singing after midnight: one night in the cells."
+        },
+        {
+          "t": "p",
+          "text": "*— the Sheriff*"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:review-sheriff"
+  ],
+  "gen": {
+    "building": "review-sheriff"
+  }
+}

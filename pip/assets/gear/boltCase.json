@@ -1,0 +1,210 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "boltCase",
+  "name": "Bolt case",
+  "notes": "A stiff case of bolts on the belt, the flights sticking up.",
+  "slot": "waist",
+  "layer": "waist",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B1",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["leather"],
+  "letters2d": {
+    "M": "main.1",
+    "m": "main.0",
+    "T": "trim.1",
+    "s": "shaft.1",
+    "f": "fletch.1"
+  },
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "views": ["front","back"],
+      "do": [
+        {
+          "rows": ["f.f","s.s","TTT","MmM","MmM","MMM"],
+          "x": "tx0 + tW - 2 + lean",
+          "y": "hipY - (3)",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "waist",
+      "views": ["side"],
+      "do": [
+        {
+          "rows": ["f.","s.","TT","Mm","Mm","MM"],
+          "x": "tx0 + 2",
+          "y": "hipY - (3)",
+          "pal": "pal"
+        }
+      ]
+    }
+  ],
+  "parts3d": [
+    {
+      "let": [
+        ["hc","add(T.o,mv(T.M,[3.4 * wx,0.4 * ky,1.6 * wz]))"],
+        ["ha","norm(mv(T.M,[0.15,1,0.05]))"]
+      ]
+    },
+    {
+      "capsule": {
+        "a": "add(hc, mulS(ha, -2.2))",
+        "b": "add(hc, mulS(ha, 1.6))",
+        "ra": 0.95,
+        "rb": 1.05,
+        "mat": "=t > 0.88 ? 'trim' : tone(TX['main'], ang * 3, t * 6, 'main')",
+        "g": "gear",
+        "front": [1,0,0],
+        "o": {
+          "hi": 0.45,
+          "dbias": 0.8
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(add(hc, mulS(ha, 1.6)), mv(T.M, [0, 0, -0.45]))",
+        "b": "add(add(hc, mulS(ha, 3.2)), mv(T.M, [0, 0, -0.54]))",
+        "ra": 0.18,
+        "rb": 0.18,
+        "mat": "shaft",
+        "g": "gear",
+        "front": [1,0,0],
+        "o": {
+          "dbias": 0.85
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(add(hc, mulS(ha, 1.6)), mv(T.M, [0, 0, 0]))",
+        "b": "add(add(hc, mulS(ha, 3.2)), mv(T.M, [0, 0, 0]))",
+        "ra": 0.18,
+        "rb": 0.18,
+        "mat": "shaft",
+        "g": "gear",
+        "front": [1,0,0],
+        "o": {
+          "dbias": 0.85
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(add(hc, mulS(ha, 1.6)), mv(T.M, [0, 0, 0.45]))",
+        "b": "add(add(hc, mulS(ha, 3.2)), mv(T.M, [0, 0, 0.54]))",
+        "ra": 0.18,
+        "rb": 0.18,
+        "mat": "shaft",
+        "g": "gear",
+        "front": [1,0,0],
+        "o": {
+          "dbias": 0.85
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(hc, mulS(ha, 3.4)), mv(T.M, [0, 0, -0.5850000000000001]))",
+        "r": [0.25,0.6,0.45],
+        "M": "T.M",
+        "mat": "fletch",
+        "g": "gear",
+        "o": {
+          "hi": 0.5,
+          "dbias": 0.9
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(hc, mulS(ha, 3.4)), mv(T.M, [0, 0, 0]))",
+        "r": [0.25,0.6,0.45],
+        "M": "T.M",
+        "mat": "fletch",
+        "g": "gear",
+        "o": {
+          "hi": 0.5,
+          "dbias": 0.9
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(hc, mulS(ha, 3.4)), mv(T.M, [0, 0, 0.5850000000000001]))",
+        "r": [0.25,0.6,0.45],
+        "M": "T.M",
+        "mat": "fletch",
+        "g": "gear",
+        "o": {
+          "hi": 0.5,
+          "dbias": 0.9
+        }
+      }
+    }
+  ],
+  "quiver": {
+    "ammo": "bolt"
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "main",
+      "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+      "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+      "tex": "wd_walnut"
+    },
+    "trim": {
+      "label": "trim",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "met_iron"
+    },
+    "shaft": {
+      "label": "shaft",
+      "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+      "alt": ["#ad8356","#8d6238","#684325","#422813"],
+      "tex": "wd_oak"
+    },
+    "fletch": {
+      "label": "Fletching",
+      "ramp": ["#fff4f0","#ff9a8a","#d05a5a","#8a3030"],
+      "alt": ["#ffffff","#e8e8f0","#b0b4c8","#70748a"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "twin": {},
+  "value": 16,
+  "variants": ["colour"],
+  "wave": "G3"
+}

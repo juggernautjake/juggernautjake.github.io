@@ -1,0 +1,146 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "pendant",
+  "name": "Emberheart Pendant",
+  "notes": "The Emberheart Pendant (a quest item): a gold chain and an ember-red stone over the chest. New in C9: wearable as data (the game keeps it a quest item until C12).",
+  "slot": "neck",
+  "layer": "neck",
+  "ramps": {
+    "gkEmber": ["#ffe2a0","#ff8a3c","#c8482a","#7a2414"],
+    "gkGold": ["#fff0a8","#f2c14a","#b8862c","#6e4a1c"]
+  },
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["emberWard"],
+  "art2d": "pendant",
+  "band": "B2",
+  "classAffinity": ["mage","cleric"],
+  "covers": [],
+  "held": null,
+  "human2d": {
+    "layer": "neck",
+    "parts": [
+      {"layer":"neck","do":[{"if":"back","then":[{"for":{"v":"x","do":[{"set":["x","top","pal.y"]}],"from":"tx0 + 2 + lean","lt":true,"to":"tx0 + tW - 2 + lean"}},{"return":{}}]},{"if":"side","then":[{"set":["cx + 1 + lean","top + 1","pal.y"]},{"set":["cx + 2 + lean","top + 2","pal.y"]},{"set":["cx + 2 + lean","top + 3","pal.e"]},{"set":["cx + 2 + lean","top + 4","pal.E"]},{"return":{}}]},{"let":{"m":"tx0 + floor(tW / 2) + lean"}},{"c":"pal.y","line":["m - 3","top","m - 1","top + 2"]},{"c":"pal.y","line":["m + 2","top","m","top + 2"]},{"c":"pal.e","rect":["m - 1","top + 3",2,1]},{"c":"pal.E","rect":["m - 1","top + 4",2,1]}]}
+    ]
+  },
+  "kinds": ["metal"],
+  "material": "gold",
+  "materials": ["gold"],
+  "overlay2d": null,
+  "pal2d": {
+    "y": "#f2c14a",
+    "E": "#c8482a",
+    "Y": "#b8862c",
+    "e": "#ff8a3c"
+  },
+  "parts3d": [
+    {
+      "let": {
+        "y": "9.9 * ky"
+      }
+    },
+    {
+      "let": {
+        "n": 14
+      }
+    },
+    {
+      "for": {
+        "v": "i",
+        "do": [
+          {"let":{"a":"-1.5 + i * 3.0 / n"}},
+          {"let":{"q":"[sin(a) * (ringX(y) + 0.45), y + cos(a) * 0.3, -cos(a) * (ringZ(y) + 0.45)]"}},
+          {"blob":{"M":"T.M","c":"add(T.o, mv(T.M, q))","g":"neck","mat":"gkGold","o":{"dbias":0.5,"hi":0.5},"r":[0.42,0.42,0.42]}}
+        ],
+        "from": 0,
+        "to": "n"
+      }
+    },
+    {
+      "let": {
+        "c0": "add(T.o, mv(T.M, [0, 9.4 * ky, ringZ(9.4 * ky) + 0.5]))"
+      }
+    },
+    {
+      "let": {
+        "c1": "add(T.o, mv(T.M, [0, 6.6 * ky, ringZ(6.6 * ky) + 0.55]))"
+      }
+    },
+    {
+      "each": {
+        "v": "sx",
+        "do": [
+          {"capsule":{"a":"add(T.o, mv(T.M, [sx * (ringX(y) + 0.45), y, 0]))","b":"c1","front":[0,0,1],"g":"neck","mat":"gkGold","o":{"dbias":0.6,"hi":0.5},"ra":0.32,"rb":0.3}}
+        ],
+        "in": "[-1, 1]"
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "c1",
+        "g": "neck",
+        "mat": "=u[1] > 0.55 ? 'gkGold' : 'gkEmber'",
+        "o": {"dbias":0.9,"hi":0.55},
+        "r": [0.95,1.15,0.6]
+      }
+    }
+  ],
+  "pip2d": {
+    "pendant": {
+      "slot": "neck",
+      "colours": {
+        "y": "#f2c14a",
+        "E": "#c8482a",
+        "Y": "#b8862c",
+        "e": "#ff8a3c"
+      },
+      "draw": [
+        {"if":"view === 'back'","then":[{"for":{"v":"x","do":[{"set":["x","y0","pal.y"]}],"from":"x0 + 1","lt":true,"to":"x0 + 7"}},{"return":{}}]},
+        {"if":"view === 'side'","then":[{"set":["x0 + 6","y0 + 1","pal.y"]},{"set":["x0 + 7","y0 + 2","pal.y"]},{"set":["x0 + 7","y0 + 3","pal.e"]},{"set":["x0 + 7","y0 + 4","pal.E"]},{"return":{}}]},
+        {"set":["x0 + 1","y0","pal.y"]},
+        {"set":["x0 + 2","y0 + 1","pal.y"]},
+        {"set":["x0 + 3","y0 + 2","pal.Y"]},
+        {"set":["x0 + 6","y0","pal.y"]},
+        {"set":["x0 + 5","y0 + 1","pal.y"]},
+        {"set":["x0 + 4","y0 + 2","pal.Y"]},
+        {"set":["x0 + 3","y0 + 3","pal.e"]},
+        {"set":["x0 + 4","y0 + 3","pal.e"]},
+        {"set":["x0 + 3","y0 + 4","pal.E"]},
+        {"set":["x0 + 4","y0 + 4","pal.E"]}
+      ]
+    }
+  },
+  "quest": true,
+  "rarity": "rare",
+  "recipe": null,
+  "set": null,
+  "src": "story",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 2,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 0,
+  "variants": [],
+  "wardrobe": {
+    "name": "Emberheart Pendant",
+    "slot": "neck",
+    "art2d": "pendant",
+    "key": "pendant",
+    "rig": null
+  }
+}

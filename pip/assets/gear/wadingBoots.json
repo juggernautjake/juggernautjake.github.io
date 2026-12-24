@@ -1,0 +1,149 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "wadingBoots",
+  "name": "Wading boots",
+  "notes": "Oilcloth boots to the thigh for the creek and the duck pond.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Oilcloth",
+      "ramp": ["#626a5f","#3e4a40","#3d3b3d","#302a34"]
+    },
+    "trim": {
+      "label": "Top",
+      "ramp": ["#5d575d","#3a3440","#3a2d3d","#2f2134"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "brown": {
+      "label": "brown",
+      "regions": {
+        "main": {"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":null}
+      }
+    },
+    "olive": {
+      "label": "olive",
+      "regions": {
+        "main": {"ramp":["#89885d","#6a6a3a","#5a5039","#413631"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footL",
+      "r": [1.9,1.35,2.65],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footR",
+      "r": [1.9,1.35,2.65],
+      "region": "main"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.3,
+      "region": "main",
+      "seg": "shin",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.35,
+      "pad": 0.3,
+      "region": "main",
+      "seg": "thigh",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.35,
+      "pad": 0.4,
+      "region": "trim",
+      "seg": "thigh",
+      "to": 0.45
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "L": "main.1",
+      "f": "main.2",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "L": "main.1",
+      "f": "main.2",
+      "l": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "skirt": {
+      "F": "main.1",
+      "Q": "main.1",
+      "f": "main.2",
+      "q": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 2
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "value": 16,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

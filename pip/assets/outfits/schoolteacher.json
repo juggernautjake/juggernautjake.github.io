@@ -1,0 +1,30 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "schoolteacher",
+  "name": "Schoolteacher",
+  "roles": [
+    "teacher",
+    "postmaster",
+    "seamstress",
+    "doctor"
+  ],
+  "notes": "A pinstriped blouse, a grey skirt, a belt, a heather shawl and Sunday shoes: neat and sensible.",
+  "wear": {
+    "body": "blouse~stripe",
+    "legs": "skirt~grey",
+    "waist": "belt~black",
+    "neck": "shawl",
+    "feet": "shoes"
+  },
+  "alt": {
+    "label": "with a shirt, waistcoat and trousers",
+    "wear": {
+      "body": "shirt~ticking",
+      "legs": "trousers~slate",
+      "neck": "neckerchief~black",
+      "armor": "waistcoat~tweed"
+    }
+  },
+  "wave": "G1"
+}

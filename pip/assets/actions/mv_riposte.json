@@ -1,0 +1,287 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "mv_riposte",
+  "name": "Riposte",
+  "status": "approved",
+  "notes": ["Creator C117: designed (Riposte) from atk_thrust_1's poses."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 110,
+      "ease": "out",
+      "ev": [
+        {"name":"swish","kind":"sound","role":"whoosh"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-23.13,-8.31,9.85]},
+        "armR": {"elbow":0.7,"fist":1,"hand":[1.6,-2.8,-1.8]},
+        "lean": -0.04,
+        "legL": {"foot":[0.6,0,2.6],"knee":0,"toe":0},
+        "legR": {"foot":[0.7,0,-2.2],"knee":0,"toe":0},
+        "twist": 0.25,
+        "weapon": {"kind":"club","at":"hand","dir":[0.05,0.1,1]}
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 88,
+      "box": {
+        "hit": [
+          {"id":"d1","tags":["melee","riposte"],"size":[24,8],"at":[12,0,20],"band":[8,32],"damage":1.2,"hitstop":60,"hitstun":360,"knockback":{"dir":"away","px":10},"onHit":{"fx":[{"kind":"sparks","n":8}],"word":"Riposte!"},"shape":"box","types":["pierce"]}
+        ]
+      },
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1.3,
+        "face": "shout",
+        "hair": [-1.14,0.225,-0.76],
+        "armL": {"elbow":0,"fist":1,"hand":[-17.535,-7.605,19.413]},
+        "armR": {"elbow":0.55,"fist":1,"hand":[0.925,-2.35,3.3]},
+        "hem": [-1.14,-0.912],
+        "lean": 0.215,
+        "legL": {"foot":[0.6,0,3.35],"knee":0,"toe":0},
+        "legR": {"foot":[0.7,0,-2.2],"knee":0,"toe":0},
+        "smear": [
+          [[5.839,18.115,-3.809],[5.695,17.536,4.738],2.6]
+        ],
+        "smearArm": "R",
+        "tail": [-1.368,0.25,-0.912],
+        "twist": -0.05,
+        "weapon": {"kind":"club","at":"hand","dir":[0.012,0.055,1]}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 45,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1.4,
+        "face": "shout",
+        "hair": [-0.37,0.133,-0.247],
+        "armL": {"elbow":0,"fist":1,"hand":[-15.67,-7.37,22.6]},
+        "armR": {"elbow":0.5,"fist":1,"hand":[0.7,-2.2,5]},
+        "hem": [-0.37,-0.296],
+        "lean": 0.3,
+        "legL": {"foot":[0.6,0,3.6],"knee":0,"toe":0},
+        "legR": {"foot":[0.7,0,-2.2],"knee":0,"toe":0},
+        "smear": [
+          [[5.695,17.536,4.738],[4.65,16.678,7.373],2.6]
+        ],
+        "smearArm": "R",
+        "tail": [-0.444,0.147,-0.296],
+        "twist": -0.15,
+        "weapon": {"kind":"club","at":"hand","dir":[0,0.04,1]}
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 120,
+      "box": null,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1.45,
+        "face": "shout",
+        "hair": [-0.086,0.047,-0.057],
+        "armL": {"elbow":0,"fist":1,"hand":[-15.49,-7.37,22.76]},
+        "armR": {"elbow":0.5,"fist":1,"hand":[0.7,-2.2,5.2]},
+        "hem": [-0.086,-0.069],
+        "lean": 0.32,
+        "legL": {"foot":[0.6,0,3.7],"knee":0,"toe":0},
+        "legR": {"foot":[0.7,0,-2.2],"knee":0,"toe":0},
+        "tail": [-0.103,0.052,-0.069],
+        "twist": -0.17,
+        "weapon": {"kind":"club","at":"hand","dir":[0,0.04,1]}
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1,
+        "face": "grit",
+        "hair": [0.877,-0.379,0.585],
+        "armL": {"elbow":0,"fist":1,"hand":[-20.46,-6.97,17.21]},
+        "armR": {"elbow":0.5,"fist":1,"hand":[1,-3.2,2]},
+        "hem": [0.877,0.701],
+        "lean": 0.12,
+        "legL": {"foot":[0.6,0,2.6],"knee":0,"toe":0},
+        "legR": {"foot":[0.7,0,-2.2],"knee":0,"toe":0},
+        "tail": [1.052,-0.421,0.701],
+        "weapon": {"kind":"club","at":"hand","dir":[0.08,0.14,1]}
+      }
+    },
+    {
+      "v": [],
+      "id": "f6",
+      "notes": [],
+      "d": 88,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-20.84,-7.335,16.395]},
+        "armR": {"elbow":0.5,"fist":1,"hand":[1,-3.3,1.5]},
+        "lean": 0.12,
+        "legL": {"foot":[0.6,0,2.6],"knee":0,"toe":0},
+        "legR": {"foot":[0.7,0,-2.2],"knee":0,"toe":0},
+        "weapon": {"kind":"club","at":"hand","dir":[0.08,0.14,1]}
+      }
+    },
+    {
+      "v": [],
+      "id": "f7",
+      "notes": [],
+      "d": 130,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-21.22,-7.7,15.58]},
+        "armR": {"elbow":0.5,"fist":1,"hand":[1,-3.4,1]},
+        "lean": 0.12,
+        "legL": {"foot":[0.6,0,2.6],"knee":0,"toe":0},
+        "legR": {"foot":[0.7,0,-2.2],"knee":0,"toe":0},
+        "weapon": {"kind":"club","at":"hand","dir":[0.08,0.14,1]}
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["melee","riposte"],
+    "kind": "riposte",
+    "role": "special",
+    "types": ["pierce"]
+  },
+  "design": {
+    "v": 1,
+    "kind": "riposte",
+    "cost": null,
+    "counter": null,
+    "defence": null,
+    "fx": [],
+    "group": "counter",
+    "guard": {
+      "armour": null,
+      "iframes": null,
+      "superArmour": null
+    },
+    "hit": {
+      "status": [],
+      "tags": ["melee","riposte"],
+      "arc": 100,
+      "damage": 1.2,
+      "height": [8,32],
+      "hits": 1,
+      "hitstop": 60,
+      "hitstun": 360,
+      "impact": [
+        {"kind":"sparks","n":8}
+      ],
+      "knockback": {
+        "dir": "away",
+        "px": 10
+      },
+      "on": "body",
+      "reach": 24,
+      "shape": "box",
+      "sound": null,
+      "types": ["pierce"],
+      "width": 8,
+      "word": "Riposte!"
+    },
+    "miss": null,
+    "move": null,
+    "proj": null,
+    "role": "special",
+    "sfx": [
+      {"name":"swish","f":0,"role":"whoosh"}
+    ],
+    "timing": {
+      "active": 2,
+      "ms": null,
+      "recovery": 4,
+      "startup": 1
+    }
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "mv_riposte",
+    "name": "Riposte",
+    "frames": [
+      {"d":110,"ev":"sfx:swish","p":{"y":-1,"face":"grit","armL":{"fist":1,"hand":[-23.13,-8.31,9.85]},"armR":{"elbow":0.7,"fist":1,"hand":[1.6,-2.8,-1.8]},"lean":-0.04,"legL":{"foot":[0.6,0,2.6]},"legR":{"foot":[0.7,0,-2.2]},"twist":0.25,"weapon":{"kind":"club","at":"hand","dir":[0.05,0.1,1]}}},
+      {"d":88,"box":{"hit":[{"id":"d1","tags":["melee","riposte"],"size":[24,8],"at":[12,0,20],"band":[8,32],"damage":1.2,"hitstop":60,"hitstun":360,"knockback":{"dir":"away","px":10},"onHit":{"fx":[{"kind":"sparks","n":8}],"word":"Riposte!"},"shape":"box","types":["pierce"]}]},"p":{"y":-1.3,"face":"shout","hair":[-1.14,0.225,-0.76],"armL":{"fist":1,"hand":[-17.535,-7.605,19.413]},"armR":{"elbow":0.55,"fist":1,"hand":[0.925,-2.35,3.3]},"hem":[-1.14,-0.912],"lean":0.215,"legL":{"foot":[0.6,0,3.35]},"legR":{"foot":[0.7,0,-2.2]},"smear":[[[5.839,18.115,-3.809],[5.695,17.536,4.738],2.6]],"smearArm":"R","tail":[-1.368,0.25,-0.912],"twist":-0.05,"weapon":{"kind":"club","at":"hand","dir":[0.012,0.055,1]}}},
+      {"d":45,"p":{"y":-1.4,"face":"shout","hair":[-0.37,0.133,-0.247],"armL":{"fist":1,"hand":[-15.67,-7.37,22.6]},"armR":{"elbow":0.5,"fist":1,"hand":[0.7,-2.2,5]},"hem":[-0.37,-0.296],"lean":0.3,"legL":{"foot":[0.6,0,3.6]},"legR":{"foot":[0.7,0,-2.2]},"smear":[[[5.695,17.536,4.738],[4.65,16.678,7.373],2.6]],"smearArm":"R","tail":[-0.444,0.147,-0.296],"twist":-0.15,"weapon":{"kind":"club","at":"hand","dir":[0,0.04,1]}}},
+      {"d":120,"box":null,"p":{"y":-1.45,"face":"shout","hair":[-0.086,0.047,-0.057],"armL":{"fist":1,"hand":[-15.49,-7.37,22.76]},"armR":{"elbow":0.5,"fist":1,"hand":[0.7,-2.2,5.2]},"hem":[-0.086,-0.069],"lean":0.32,"legL":{"foot":[0.6,0,3.7]},"legR":{"foot":[0.7,0,-2.2]},"tail":[-0.103,0.052,-0.069],"twist":-0.17,"weapon":{"kind":"club","at":"hand","dir":[0,0.04,1]}}},
+      {"d":110,"p":{"y":-1,"face":"grit","hair":[0.877,-0.379,0.585],"armL":{"fist":1,"hand":[-20.46,-6.97,17.21]},"armR":{"elbow":0.5,"fist":1,"hand":[1,-3.2,2]},"hem":[0.877,0.701],"lean":0.12,"legL":{"foot":[0.6,0,2.6]},"legR":{"foot":[0.7,0,-2.2]},"tail":[1.052,-0.421,0.701],"weapon":{"kind":"club","at":"hand","dir":[0.08,0.14,1]}}},
+      {"d":88,"p":{"y":-1,"face":"grit","armL":{"fist":1,"hand":[-20.84,-7.335,16.395]},"armR":{"elbow":0.5,"fist":1,"hand":[1,-3.3,1.5]},"lean":0.12,"legL":{"foot":[0.6,0,2.6]},"legR":{"foot":[0.7,0,-2.2]},"weapon":{"kind":"club","at":"hand","dir":[0.08,0.14,1]}}},
+      {"d":130,"p":{"y":-1,"face":"grit","armL":{"fist":1,"hand":[-21.22,-7.7,15.58]},"armR":{"elbow":0.5,"fist":1,"hand":[1,-3.4,1]},"lean":0.12,"legL":{"foot":[0.6,0,2.6]},"legR":{"foot":[0.7,0,-2.2]},"weapon":{"kind":"club","at":"hand","dir":[0.08,0.14,1]}}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["melee","riposte"],
+      "kind": "riposte",
+      "role": "special",
+      "types": ["pierce"]
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "stand",
+      "pip": "atkThrust"
+    },
+    "ms": 691,
+    "who": "pip"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "stand",
+    "pip": "atkThrust"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "wave": "C117",
+  "who": "pip"
+}

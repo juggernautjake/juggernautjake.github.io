@@ -1,0 +1,22 @@
+{
+  "format": "pip-projectile",
+  "v": 1,
+  "id": "pj_pebble",
+  "name": "A tossed pebble",
+  "notes": ["Creator C39: bow.js flies these (its looks and landings kept); a v2 frame's spawn uses them."],
+  "tags": ["throw","pebble"],
+  "band": [4,30],
+  "damage": 0.3,
+  "fx": null,
+  "gravity": 220,
+  "look": "stone",
+  "onHit": "drop",
+  "onMiss": "drop",
+  "pierce": 0,
+  "radius": 4,
+  "range": 90,
+  "sound": "tick",
+  "speed": 140,
+  "types": ["blunt"],
+  "words": ["Tik!","Plink!"]
+}

@@ -1,0 +1,397 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "kettleHat",
+  "name": "Kettle hat",
+  "notes": "An iron cap with a wide brim all round, a raised comb over the crown and a leather chin strap: rain and blows run off it. The town guard's helm.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Helm",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "rusted": {"alt":["#d08a58","#a8582e","#7a3e2c","#4e2a24"],"ramp":["#a69a92","#7e7470","#5c4c52","#40323c"],"tex":"met_iron_rust"},
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"met_hammered"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "met_iron"
+    },
+    "strap": {
+      "label": "Chin strap",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    },
+    "trim": {
+      "label": "Rim and comb",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "rusted": {"alt":["#d08a58","#a8582e","#7a3e2c","#4e2a24"],"ramp":["#a69a92","#7e7470","#5c4c52","#40323c"],"tex":"met_iron_rust"},
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"met_hammered"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "met_iron"
+    }
+  },
+  "hair": "short",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "held": null,
+  "kinds": ["metal"],
+  "material": "iron",
+  "materials": ["iron","rusted","steel"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "h": "main.0",
+      "t": "trim.1",
+      "d": "main.3",
+      "M": "main.2",
+      "T": "trim.2",
+      "m": "main.1"
+    },
+    "views": {
+      "back": {
+        "x": -3,
+        "y": -4,
+        "rows": [
+          "......htt.......",
+          ".....hmtmM......",
+          "....hmmtmmM.....",
+          "....mmmtmmM.....",
+          "....tttttttT....",
+          "hmmmmmmmmmmmmmmM",
+          ".dMMMMMMMMMMMMd."
+        ]
+      },
+      "front": {
+        "x": -3,
+        "y": -4,
+        "rows": [
+          "......htt.......",
+          ".....hmtmM......",
+          "....hmmtmmM.....",
+          "....mmmtmmM.....",
+          "....tttttttT....",
+          "hmmmmmmmmmmmmmmM",
+          ".dMMMMMMMMMMMMd."
+        ]
+      },
+      "side": {
+        "x": -3,
+        "y": -4,
+        "rows": [
+          "......htt......",
+          ".....hmtmmM....",
+          "....hmmmtmmM...",
+          "....mmmmmtmM...",
+          "....ttttttttT..",
+          "hmmmmmmmmmmmmmM",
+          ".dMMMMMMMMMMMd."
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "brass": {
+      "label": "brass-trimmed",
+      "regions": {
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    },
+    "painted": {
+      "label": "painted blue",
+      "regions": {
+        "main": {"alt":["#636d8d","#3e4c78","#3d3c62","#302b49"],"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":"met_iron"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",0],
+          ["R0","r[0] + 3.2"],
+          ["Y0","r[1] * 0.48 - 1.2"],
+          ["R1","r[0] + 3.4"],
+          ["Y1","r[1] * 0.48 - 0.5"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"neck","mat":"='trim'","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",1],
+          ["R0","r[0] + 3.4"],
+          ["Y0","r[1] * 0.48 - 0.5"],
+          ["R1","r[0] * 0.9 + 0.8"],
+          ["Y1","r[1] * 0.52"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"neck","mat":"=tt < 0.12 ? 'trim' : TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",2],
+          ["R0","r[0] * 0.9 + 0.8"],
+          ["Y0","r[1] * 0.52"],
+          ["R1","r[0] * 0.92 + 0.9"],
+          ["Y1","r[1] * 0.7"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=tt < 0.25 ? 'trim' : TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",3],
+          ["R0","r[0] * 0.92 + 0.9"],
+          ["Y0","r[1] * 0.7"],
+          ["R1","r[0] * 0.75 + 0.8"],
+          ["Y1","r[1] + 1.0"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",4],
+          ["R0","r[0] * 0.75 + 0.8"],
+          ["Y0","r[1] + 1.0"],
+          ["R1","r[0] * 0.4"],
+          ["Y1","r[1] + 2.4"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",5],
+          ["R0","r[0] * 0.4"],
+          ["Y0","r[1] + 2.4"],
+          ["R1","0"],
+          ["Y1","r[1] + 2.7"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + (0))"],["y2","yy + (0)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "capsule",
+      "a": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.5000","-0.3 + (r[2] * 0.75 + 1.2) * -0.8660"],
+      "b": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.9063","-0.3 + (r[2] * 0.75 + 1.2) * -0.4226"],
+      "bone": "head",
+      "g": "neck",
+      "hi": 0.6,
+      "r": [0.6,0.6],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.9063","-0.3 + (r[2] * 0.75 + 1.2) * -0.4226"],
+      "b": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.9848","-0.3 + (r[2] * 0.75 + 1.2) * 0.1736"],
+      "bone": "head",
+      "g": "neck",
+      "hi": 0.6,
+      "r": [0.6,0.6],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.9848","-0.3 + (r[2] * 0.75 + 1.2) * 0.1736"],
+      "b": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.7071","-0.3 + (r[2] * 0.75 + 1.2) * 0.7071"],
+      "bone": "head",
+      "g": "neck",
+      "hi": 0.6,
+      "r": [0.6,0.6],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.7071","-0.3 + (r[2] * 0.75 + 1.2) * 0.7071"],
+      "b": [0,"r[1] * 0.42 + (r[1] * 0.58 + 3.0) * 0.2588","-0.3 + (r[2] * 0.75 + 1.2) * 0.9659"],
+      "bone": "head",
+      "g": "neck",
+      "hi": 0.6,
+      "r": [0.6,0.6],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": ["r[0] * 0.92","r[1] * 0.4",0],
+      "b": ["r[0] * 0.55","-(r[1] * 0.9)","r[2] * 0.4"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [0.4,0.4],
+      "region": "strap"
+    },
+    {
+      "kind": "capsule",
+      "a": ["-(r[0] * 0.92)","r[1] * 0.4",0],
+      "b": ["-(r[0] * 0.55)","-(r[1] * 0.9)","r[2] * 0.4"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [0.4,0.4],
+      "region": "strap"
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 35
+    },
+    "rusted": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 12
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 110
+    }
+  },
+  "value": 35,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

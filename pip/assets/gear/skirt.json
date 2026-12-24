@@ -1,0 +1,163 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "skirt",
+  "name": "Skirt",
+  "notes": "A gathered skirt to the ankle with a waistband and a hem band, over stockings.",
+  "slot": "legs",
+  "layer": "legs",
+  "regions": {
+    "main": {
+      "label": "Wool",
+      "ramp": ["#636d8d","#3e4c78","#3d3c62","#302b49"]
+    },
+    "stock": {
+      "label": "Stockings",
+      "ramp": ["#f4e9d0","#efe4c8","#b1a196","#746467"]
+    },
+    "trim": {
+      "label": "Bands",
+      "ramp": ["#5d575d","#3a3440","#3a2d3d","#2f2134"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": ["legs"],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["cloth","wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {"let":[["n","FY - hipY - 1"],["bw","side ? 8 : tW"]]},
+        {"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 2)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.trim, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "calico": {
+      "label": "rose calico",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#d5989c","#c87a86","#985b6b","#653c4e"],"tex":"fab_calico_rose"},
+        "trim": {"ramp":["#945964","#7a3446","#642d41","#472136"],"tex":null}
+      }
+    },
+    "gingham": {
+      "label": "blue gingham",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":"fab_gingham"},
+        "trim": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    },
+    "grey": {
+      "label": "dove grey",
+      "regions": {
+        "main": {"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":null},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    },
+    "plaid": {
+      "label": "plaid",
+      "regions": {
+        "main": {"alt":["#a45f55","#8e3a32","#713033","#4f242e"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"fab_plaid"},
+        "trim": {"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":null}
+      }
+    },
+    "russet": {
+      "label": "russet",
+      "regions": {
+        "main": {"ramp":["#b07b5e","#9a5a3a","#794639","#533031"],"tex":null},
+        "trim": {"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":-11,"region":"trim","to":-10.4},
+        {"from":0.4,"region":"trim","to":1.2}
+      ],
+      "flare": "fit.skirt ? 0.03 : 0.3",
+      "from": -11,
+      "neck": false,
+      "pad": 0.4,
+      "region": "main",
+      "to": 1.2
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "stock.1",
+      "l": "stock.2"
+    },
+    "grandpip": {
+      "L": "stock.1",
+      "l": "stock.2"
+    },
+    "mom": {},
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "repaint2d": {
+    "any": {
+      "K": "trim.1",
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "cuff": "=stock",
+      "patch": "=stock",
+      "trousers": "=stock"
+    }
+  },
+  "set": null,
+  "skirt": true,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "oldTrousers": "=stock"
+    },
+    "humanoid": {
+      "huBottom": "=stock",
+      "huBottomDk": "=stock"
+    }
+  },
+  "value": 5,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

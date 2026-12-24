@@ -1,0 +1,194 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-store",
+  "name": "Pennywhistle's General Store",
+  "kind": "shop",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:55:08.356Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 168
+  },
+  "exterior": {
+    "type": "shop",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [168,0],
+      [168,144],
+      [0,144]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 168,
+      "D": 144,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.05},"pal":{"wood":"#cc9f6c"}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[168,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":88,"u1":168}]}}},
+        {"id":"wFront","a":[0,144],"b":[168,144],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":88,"u1":168}]}}},
+        {"id":"wLeft","b":[0,144],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wRight","a":[168,0],"b":[168,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":80},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":80,"u1":144}]}}},
+        {"id":"wv1","a":[88,0],"b":[88,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":80},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":80,"u1":144}]}}},
+        {"id":"wh2","kind":"knee","a":[88,80],"b":[168,80],"faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]},"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","label":"the door to stockroom","w":32,"u":88,"wall":"wv1","asset":"dr_panel","rooms":["r1","r2"],"lock":{"id":"lock_d1","type":"pin","combo":null,"difficulty":5,"fail":{"line":"Stockroom is locked."},"force":false,"key":{"items":["key_review-store_ground_d1"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":5},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"swing":"out"},
+        {"id":"d2","label":"the door to office","w":32,"u":14,"wall":"wv1","asset":"dr_panel","rooms":["r1","r3"],"hinge":"right","lock":{"id":"lock_d2","type":"pin","combo":null,"difficulty":5,"fail":{"line":"Office is locked."},"force":false,"key":{"items":["key_review-store_ground_d2"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":5},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"swing":"out"},
+        {"id":"frontDoor","label":"the front door","w":32,"u":28,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":24,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":108,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"shop floor","kind":"shop_floor","area":{"rects":[[0,0,88,144]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.86,0.84,0.8],"night":[0.26,0.24,0.34]},"dog":true},
+        {"id":"r3","label":"office","kind":"office","area":{"rects":[[88,0,168,80]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true},
+        {"id":"r2","label":"stockroom","kind":"stockroom","area":{"rects":[[88,80,168,144]]},"acoustics":{"muffle":1,"space":"room","wet":0.04},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r1_counter1","a":"ck_base","x":16,"y":52.5,"params":{"w":24,"top":"none"},"run":{"id":"run_r1","leg":0},"tags":["def:shop_counter","gen:review-store","room:r1"]},
+        {"id":"r1_counter2","a":"ck_base","x":40,"y":52.5,"interact":{"actions":[],"npc":{"as":"shopkeeper","use":true,"who":["ch_review_store_shopkeeper_1"]}},"params":{"w":24,"top":"none"},"run":{"id":"run_r1","leg":0},"tags":["def:shop_counter","gen:review-store","room:r1"]},
+        {"id":"r1_countertop3","a":"ck_counter_top","x":28,"y":52.5,"overlap":true,"params":{"w":48,"top":"oak"},"run":{"id":"run_r1","leg":0},"tags":["def:shop_counter","gen:review-store","room:r1"]},
+        {"id":"r1_shelving4","a":"mc_secret_shelf","x":21,"y":62,"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_shelving5","a":"mc_secret_shelf","x":21,"y":82,"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_shelving6","a":"mc_secret_shelf","x":21,"y":102,"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_water_barrel7","a":"water_barrel","x":13,"y":128,"rot":"E","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r1_water_barrel7","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_cx_lockbox8","a":"cx_lockbox","x":null,"layer":"small-object","on":{"id":"r1_countertop3","dx":10,"dy":-3},"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_lt_lamp_studen9","a":"lt_lamp_student","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_countertop3","dx":-14,"dy":-5},"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_light10","a":"lt_sconce_oil","x":74,"z":28,"wall":{"u":74,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_lt_candlestick11","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_countertop3","dx":-1.5,"dy":-4},"tags":["gen:review-store","room:r1"]},
+        {"id":"r1_rug12","a":"rug_hooked","x":44,"y":85,"layer":"floor-decal","tags":["gen:review-store","room:r1"]},
+        {"id":"r3_table_writing_1","a":"table_writing_desk","x":156,"y":46,"rot":"W","tags":["def:desk","gen:review-store","room:r3"]},
+        {"id":"r3_deskchair2","a":"ch_captain","x":139.5,"y":37,"rot":"E","tags":["gen:review-store","room:r3"]},
+        {"id":"r3_cx_strongbox3","a":"cx_strongbox","x":133,"y":12,"container":{"id":"c_r3_cx_strongbox3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"strongbox"}},"filter":null,"lock":{"id":"lock_r3_cx_strongbox3","type":"padlock","combo":null,"difficulty":4,"fail":{"line":"Locked tight."},"force":false,"key":{"items":["key_review-store_ground_c_r3_cx_strongbox3"]},"locked":true,"noise":"normal","owner":null,"pick":{"difficulty":4},"picking":true,"relock":"never","seen":"word","story":null,"who":["pip"]},"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the strongbox"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-store","room:r3"]},
+        {"id":"r3_mc_secret_shel4","a":"mc_secret_shelf","x":96,"y":76,"rot":"E","tags":["gen:review-store","room:r3"]},
+        {"id":"r3_lt_candle_hurr5","a":"lt_candle_hurricane","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r3_table_writing_1","dx":-1,"dy":-17},"tags":["gen:review-store","room:r3"]},
+        {"id":"r3_rug6","a":"rug_doormat","x":128,"y":45.5,"layer":"floor-decal","tags":["gen:review-store","room:r3"]},
+        {"id":"r2_preserve_shelf1","a":"preserve_shelf","x":159,"y":127,"rot":"W","tags":["def:shelf_store","gen:review-store","room:r2"]},
+        {"id":"r2_crates2","a":"crates","x":135,"y":101,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r2_crates2","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-store","room:r2"]},
+        {"id":"r2_crates3","a":"crates","x":127,"y":140,"rot":"N","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r2_crates3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-store","room:r2"]},
+        {"id":"r2_crates4","a":"crates","x":103,"y":140,"rot":"N","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r2_crates4","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-store","room:r2"]},
+        {"id":"r2_pn_flour_sack5","a":"pn_flour_sack","x":158,"y":140,"rot":"N","breakable":{"on":true,"respawn":"daily"},"tags":["gen:review-store","room:r2"]},
+        {"id":"r2_rug6","a":"rug_hooked","x":128,"y":125.5,"layer":"floor-decal","tags":["gen:review-store","room:r2"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": []
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"seat_r3_deskchair2","label":"Sit at the desk","kind":"seat","x":139.5,"y":37,"attach":{"obj":"r3_deskchair2","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"work_shopkeeper_1","label":"Shopkeeper's work","x":28,"y":18,"tags":["gen","reserve:work","role:shopkeeper","behind"]},
+        {"id":"start_door","label":"Just inside the front door","x":44,"y":116,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_shopkeeper_1_work","label":"Marigold Pennywhistle's work","kind":"cast","x":28,"y":18,"tags":["work","gen","gen:cast","obj:r1_counter2"],"who":["ch_review_store_shopkeeper_1"]},
+        {"id":"cast_shopkeeper_1_start","label":"Where Marigold Pennywhistle comes in","kind":"cast","x":44,"y":116,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_store_shopkeeper_1"]},
+        {"id":"cast_child_1_start","label":"Where Tilly Pennywhistle comes in","kind":"cast","x":44,"y":116,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_store_child_1"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [
+    {
+      "id": "key_review-store_ground_d2",
+      "name": "The key to office",
+      "lock": "lock_d2",
+      "look": {
+        "bit": [2,2,1],
+        "bow": "heart",
+        "len": 13,
+        "metal": "iron"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r1_water_barrel7"
+      }
+    },
+    {
+      "id": "key_review-store_ground_c_r3_cx_strongbox3",
+      "name": "The key to the strongbox",
+      "lock": "lock_r3_cx_strongbox3",
+      "look": {
+        "bit": [3,1,1,2],
+        "bow": "round",
+        "len": 13,
+        "metal": "brass"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r1_water_barrel7"
+      }
+    },
+    {
+      "id": "key_review-store_ground_d1",
+      "name": "The key to stockroom",
+      "lock": "lock_d1",
+      "look": {
+        "bit": [3,3,3,3],
+        "bow": "trefoil",
+        "len": 12,
+        "metal": "iron"
+      },
+      "start": {
+        "kind": "container",
+        "container": "c_r1_water_barrel7"
+      }
+    }
+  ],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 3,
+      "kind": null,
+      "type": "shop",
+      "size": "small",
+      "cast": [
+        {"name":"Marigold Pennywhistle","from":"new","role":"shopkeeper","bed":null,"carries":[],"cell":null,"character":"ch_review_store_shopkeeper_1","day":[{"from":"06:30","to":"08:00","act":"","doing":"up and about","where":"the town","with":""},{"from":"08:00","to":"12:00","act":"","acts":["dust","reach","wipe"],"at":"r1_counter2","doing":"at work","where":"work","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"shop floor","with":""},{"from":"13:00","to":"18:00","act":"","acts":["dust","reach","wipe"],"at":"r1_counter2","doing":"at work","where":"work","with":""},{"from":"18:00","to":"21:30","act":"","doing":"supper and the evening","where":"the town","with":""},{"from":"21:30","to":"06:30","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:shopkeeper#1","work":{"floor":"ground","obj":"r1_counter2","seat":null,"spot":"work_shopkeeper_1"}},
+        {"name":"Tilly Pennywhistle","from":"ch_sample_child","role":"child","bed":null,"carries":[],"cell":null,"character":"ch_review_store_child_1","day":[{"from":"08:00","to":"12:00","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"12:00","to":"13:00","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"dinner from a lunch pail","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"13:00","to":"15:30","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"15:30","to":"08:00","act":"","bld":null,"doing":"home for chores and supper","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"ownDay":[{"from":"09:00","to":"12:00","act":"sit","doing":"helping out","where":"shop floor","with":""},{"from":"12:00","to":"13:00","act":"","doing":"home for dinner","where":"the town","with":""},{"from":"13:00","to":"16:00","act":"sit","doing":"helping and playing","where":"shop floor","with":""},{"from":"16:00","to":"09:00","act":"","doing":"home till morning","where":"the town","with":""}],"seat":null,"shared":["review-store","review-school","review-cottage"],"standIn":true,"who":"role:child#1","work":null}
+      ],
+      "castMade": 2,
+      "doc": "bg_review_store",
+      "index": "1286n0l",
+      "seed": 11,
+      "tries": {
+        "layout": 0,
+        "strategy": "columns"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_store. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-store","shop"]
+  }
+}

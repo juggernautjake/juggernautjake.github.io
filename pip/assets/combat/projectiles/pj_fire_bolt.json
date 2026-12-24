@@ -1,0 +1,22 @@
+{
+  "format": "pip-projectile",
+  "v": 1,
+  "id": "pj_fire_bolt",
+  "name": "A fire bolt",
+  "notes": ["Creator C43: ab_fire_bolt's bolt (it lights a cold crystal, a candle, a hearth)."],
+  "tags": ["spell","fire","bolt"],
+  "band": [10,30],
+  "damage": 1.2,
+  "fx": null,
+  "gravity": 0,
+  "look": "spark",
+  "onHit": "pop",
+  "onMiss": "pop",
+  "pierce": 0,
+  "radius": 5,
+  "range": 140,
+  "sound": "whiff",
+  "speed": 170,
+  "types": ["fire","magic"],
+  "words": ["Fwoosh!","Sizzle!"]
+}

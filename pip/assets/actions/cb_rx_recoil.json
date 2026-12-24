@@ -1,0 +1,103 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "cb_rx_recoil",
+  "name": "Recoil (parried)",
+  "status": "approved",
+  "notes": ["Creator C39: a starter for the combat runtime (shared/village-combat.js); hand-written frame data."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "o",
+        "armL": {"elbow":0,"fist":0,"hand":[3.6,-1.6,-1.2]},
+        "armR": {"elbow":0,"fist":0,"hand":[3.6,-1.2,-1.4]},
+        "head": [-0.18,0,0],
+        "lean": -0.3
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 200,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.4,
+        "face": "o",
+        "armL": {"elbow":0.3,"fist":0,"hand":[2.6,-4.6,0.2]},
+        "armR": {"elbow":0.3,"fist":0,"hand":[2.8,-4.2,0]},
+        "lean": -0.16
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["recoil"],
+    "role": "reaction"
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "cb_rx_recoil",
+    "name": "Recoil (parried)",
+    "frames": [
+      {"d":110,"p":{"y":-0.6,"face":"o","armL":{"hand":[3.6,-1.6,-1.2]},"armR":{"hand":[3.6,-1.2,-1.4]},"head":[-0.18,0,0],"lean":-0.3}},
+      {"d":200,"p":{"y":-0.4,"face":"o","armL":{"elbow":0.3,"hand":[2.6,-4.6,0.2]},"armR":{"elbow":0.3,"hand":[2.8,-4.2,0]},"lean":-0.16}},
+      {"d":160,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["recoil"],
+      "role": "reaction"
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "startle",
+      "pip": "huff"
+    },
+    "ms": 470,
+    "who": "any"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "startle",
+    "pip": "huff"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "who": "any"
+}

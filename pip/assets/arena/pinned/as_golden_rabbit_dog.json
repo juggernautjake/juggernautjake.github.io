@@ -1,0 +1,688 @@
+{
+ "format": "pip-arena-session",
+ "v": 1,
+ "id": "as_golden_rabbit_dog",
+ "name": "Rabbit vs dog",
+ "notes": [],
+ "tags": [],
+ "cast": [
+  {
+   "label": "Biscuit",
+   "kind": "npc",
+   "x": -300,
+   "y": 70,
+   "ai": "idle",
+   "control": "puppet",
+   "dir": "S",
+   "key": "c1_biscuit",
+   "ref": "biscuit"
+  },
+  {
+   "label": "Rabbit",
+   "kind": "creature",
+   "x": -40,
+   "y": 60,
+   "ai": "rules",
+   "control": "ai",
+   "dir": "W",
+   "key": "k2_crrabbit",
+   "ref": "cr_rabbit"
+  }
+ ],
+ "tracks": {
+  "c1_biscuit": [
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -300,
+    70
+   ],
+   [
+    -298.2,
+    69.9
+   ],
+   [
+    -296,
+    69.9
+   ],
+   [
+    -293.8,
+    69.8
+   ],
+   [
+    -291.6,
+    69.7
+   ],
+   [
+    -289.4,
+    69.7
+   ],
+   [
+    -287.2,
+    69.6
+   ],
+   [
+    -285,
+    69.6
+   ],
+   [
+    -282.8,
+    69.5
+   ],
+   [
+    -280.6,
+    69.4
+   ],
+   [
+    -278.4,
+    69.4
+   ],
+   [
+    -276.2,
+    69.3
+   ],
+   [
+    -274,
+    69.2
+   ],
+   [
+    -271.8,
+    69.2
+   ],
+   [
+    -269.6,
+    69.1
+   ],
+   [
+    -267.4,
+    69
+   ],
+   [
+    -265.2,
+    69
+   ],
+   [
+    -263,
+    68.9
+   ],
+   [
+    -260.8,
+    68.8
+   ],
+   [
+    -258.6,
+    68.8
+   ],
+   [
+    -256.4,
+    68.7
+   ],
+   [
+    -254.2,
+    68.6
+   ],
+   [
+    -252,
+    68.6
+   ],
+   [
+    -249.8,
+    68.5
+   ],
+   [
+    -247.6,
+    68.4
+   ],
+   [
+    -245.4,
+    68.3
+   ],
+   [
+    -243.2,
+    68.3
+   ],
+   [
+    -241,
+    68.2
+   ],
+   [
+    -238.8,
+    68.1
+   ],
+   [
+    -236.6,
+    68.1
+   ],
+   [
+    -234.4,
+    68
+   ],
+   [
+    -232.2,
+    67.9
+   ],
+   [
+    -230,
+    67.9
+   ],
+   [
+    -227.8,
+    67.8
+   ],
+   [
+    -225.6,
+    67.7
+   ],
+   [
+    -223.4,
+    67.7
+   ],
+   [
+    -221.2,
+    67.6
+   ],
+   [
+    -219,
+    67.5
+   ],
+   [
+    -216.8,
+    67.4
+   ],
+   [
+    -214.6,
+    67.4
+   ],
+   [
+    -212.4,
+    67.3
+   ],
+   [
+    -210.2,
+    67.2
+   ],
+   [
+    -208,
+    67.2
+   ],
+   [
+    -205.8,
+    67.1
+   ],
+   [
+    -203.6,
+    67
+   ],
+   [
+    -201.4,
+    67
+   ],
+   [
+    -199.2,
+    66.9
+   ],
+   [
+    -197,
+    66.8
+   ],
+   [
+    -194.8,
+    66.7
+   ],
+   [
+    -192.6,
+    66.7
+   ],
+   [
+    -190.4,
+    66.6
+   ],
+   [
+    -188.3,
+    66.5
+   ],
+   [
+    -186.1,
+    66.5
+   ],
+   [
+    -183.9,
+    66.4
+   ],
+   [
+    -181.7,
+    66.3
+   ],
+   [
+    -179.5,
+    66.2
+   ],
+   [
+    -177.3,
+    66.2
+   ],
+   [
+    -175.1,
+    66.1
+   ],
+   [
+    -172.9,
+    66
+   ],
+   [
+    -170.7,
+    65.9
+   ],
+   [
+    -168.5,
+    65.9
+   ],
+   [
+    -166.3,
+    65.8
+   ],
+   [
+    -164.1,
+    65.7
+   ],
+   [
+    -161.9,
+    65.6
+   ],
+   [
+    -159.7,
+    65.6
+   ],
+   [
+    -157.5,
+    65.5
+   ],
+   [
+    -155.3,
+    65.4
+   ],
+   [
+    -153.1,
+    65.3
+   ],
+   [
+    -150.9,
+    65.3
+   ],
+   [
+    -148.7,
+    65.2
+   ],
+   [
+    -146.5,
+    65.1
+   ],
+   [
+    -144.3,
+    65
+   ],
+   [
+    -142.1,
+    65
+   ],
+   [
+    -139.9,
+    64.9
+   ],
+   [
+    -137.7,
+    64.8
+   ],
+   [
+    -135.5,
+    64.7
+   ],
+   [
+    -133.3,
+    64.6
+   ],
+   [
+    -131.1,
+    64.6
+   ],
+   [
+    -128.9,
+    64.5
+   ],
+   [
+    -126.7,
+    64.4
+   ],
+   [
+    -124.5,
+    64.3
+   ],
+   [
+    -122.3,
+    64.2
+   ],
+   [
+    -120.1,
+    64.2
+   ],
+   [
+    -117.9,
+    64.1
+   ],
+   [
+    -115.7,
+    64
+   ],
+   [
+    -113.5,
+    63.9
+   ],
+   [
+    -111.3,
+    63.8
+   ],
+   [
+    -109.1,
+    63.7
+   ],
+   [
+    -106.9,
+    63.7
+   ],
+   [
+    -104.7,
+    63.6
+   ],
+   [
+    -102.5,
+    63.5
+   ]
+  ],
+  "k2_crrabbit": []
+ },
+ "base": "farmhouse",
+ "created": "2026-10-09T00:31:02.352Z",
+ "golden": {
+  "id": "as_golden_rabbit_dog",
+  "expect": [
+   {
+    "kind": "never",
+    "agent": "k2_crrabbit",
+    "by": 128,
+    "rule": "bt_prey_flees_predators",
+    "state": "flee",
+    "words": "It grazes while Biscuit is far off: no running before he comes"
+   },
+   {
+    "kind": "rule",
+    "after": 128,
+    "agent": "k2_crrabbit",
+    "rule": "bt_prey_flees_predators",
+    "state": "flee",
+    "words": "As Biscuit trots round to it, it bolts (prey flees predators)"
+   }
+  ],
+  "title": "Rabbit vs dog"
+ },
+ "iters": null,
+ "metrics": {
+  "frames": 668,
+  "acts": {},
+  "broken": 0,
+  "damage": 0,
+  "dps": 0,
+  "errors": 0,
+  "fired": 0,
+  "hitRate": 0,
+  "hits": 0,
+  "kills": 0,
+  "misses": 0,
+  "seconds": 11.13,
+  "specials": 0,
+  "stamina": 0,
+  "swings": 0,
+  "ttk": {},
+  "warnings": 0
+ },
+ "pinned": true,
+ "player": "pip",
+ "rec": {
+  "frames": 668,
+  "cast": [],
+  "events": [
+   [
+    3,
+    "bl",
+    {}
+   ],
+   [
+    3,
+    "fo",
+    {}
+   ],
+   [
+    4,
+    "arena",
+    {
+     "c": {
+      "label": "Biscuit",
+      "kind": "npc",
+      "x": -300,
+      "y": 70,
+      "ai": "idle",
+      "control": "puppet",
+      "dir": "S",
+      "key": "c1_biscuit",
+      "ref": "biscuit"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    6,
+    "arena",
+    {
+     "c": {
+      "label": "Rabbit",
+      "kind": "creature",
+      "x": -40,
+      "y": 60,
+      "ai": "rules",
+      "control": "ai",
+      "dir": "W",
+      "key": "k2_crrabbit",
+      "ref": "cr_rabbit"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    128,
+    "arena",
+    {
+     "x": -30,
+     "y": 60,
+     "key": "c1_biscuit",
+     "op": "goto"
+    }
+   ]
+  ],
+  "dt": 0.016666666666666666,
+  "trace": [
+   "85023d54",
+   "0f8b6403",
+   "f37e6a6f",
+   "2cdb3ebc",
+   "6a4ea000",
+   "df09c95a",
+   "209591dd",
+   "b591112e",
+   "3432c471",
+   "d0718fb1",
+   "8e98760f",
+   "b2cc55fc"
+  ]
+ },
+ "seed": 7,
+ "sky": "day",
+ "subjects": [
+  {
+   "id": "move:jab",
+   "label": "Pip's jab",
+   "kind": "move",
+   "data": {
+    "pow": 1,
+    "rad": 9,
+    "reach": 13
+   }
+  },
+  {
+   "id": "rule:k2_crrabbit/bt_prey_flees_predators:predators:0",
+   "label": "Rabbit: Runs from predator",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives predator within 178 px, it runs away from it."
+   },
+   "data": {
+    "commit": 0.6,
+    "cooldown": 0,
+    "priority": 94,
+    "urgency": 1,
+    "within": 178
+   }
+  },
+  {
+   "id": "rule:k2_crrabbit/bt_prey_flees_predators:startle",
+   "label": "Rabbit: Startled by a loud noise",
+   "kind": "rule",
+   "meta": {
+    "words": "When it hears a sound within 120 px and it isn't fleeing, it runs away from it."
+   },
+   "data": {
+    "commit": 0.3,
+    "cooldown": 3,
+    "priority": 45,
+    "urgency": 1,
+    "within": 120
+   }
+  },
+  {
+   "id": "rule:k2_crrabbit/bt_prey_flees_predators:thump",
+   "label": "Rabbit: Thumps a warning, then bolts",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives predator within 260 px and it's new to it and its distance is over 110 and it isn't fleeing, it does, in order: plays the quickscene qs_rabbit_thump, then runs away from it."
+   },
+   "data": {
+    "commit": 0.6,
+    "cooldown": 10,
+    "priority": 98,
+    "urgency": 1,
+    "within": 260
+   }
+  },
+  {
+   "id": "rule:k2_crrabbit/bt_grazer:food:0",
+   "label": "Rabbit: Eats grass or vegetable",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives grass or vegetable and its hunger is over 40, it eats it."
+   },
+   "data": {
+    "commit": 0.4,
+    "cooldown": 4,
+    "priority": 40,
+    "urgency": 0.4,
+    "within": 0
+   }
+  }
+ ],
+ "template": "at_open_field",
+ "text": "A rabbit grazes; Biscuit (a dog: a predator) trots round to it; it bolts (§30.10, 1).",
+ "updated": "2026-10-09T00:31:14.878Z",
+ "versions": {
+  "move:jab": "e8322b55",
+  "rule:k2_crrabbit/bt_grazer:food:0": "d8a59967",
+  "rule:k2_crrabbit/bt_prey_flees_predators:predators:0": "26b85489",
+  "rule:k2_crrabbit/bt_prey_flees_predators:startle": "d64f8e4c",
+  "rule:k2_crrabbit/bt_prey_flees_predators:thump": "6554cc24"
+ }
+}

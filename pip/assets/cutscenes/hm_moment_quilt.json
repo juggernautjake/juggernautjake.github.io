@@ -1,0 +1,57 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_quilt",
+  "name": "Quilt for GrandPip (hand-made)",
+  "about": "GrandPip dozes off in his rocker; Mom tiptoes out with a quilt, tucks it over his lap and pats his shoulder (“Sleep tight, Pa.”). Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"GrandPip dozing on a fine day, now and then","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"quilt\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":20,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:quilt","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "data": "mg_quilt",
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "GrandPip dozing on a fine day, now and then"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": ["Written as data too (mg_quilt): the dev switch pip-dev-scenes picks which one plays (code by default)."],
+    "scene": "moment:quilt",
+    "tune": {}
+  }
+}

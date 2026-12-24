@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-dungeon_1",
+  "kind": "note",
+  "title": "A scrawled note",
+  "author": "A dungeon",
+  "hand": "script",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "aged",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "*Whoever finds this:*"
+        },
+        {
+          "t": "p",
+          "text": "the key is NOT under the third stone."
+        },
+        {
+          "t": "p",
+          "text": "(It is under the fourth.)"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-dungeon"
+  ],
+  "gen": {
+    "building": "c29-dungeon"
+  }
+}

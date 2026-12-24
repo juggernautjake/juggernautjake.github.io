@@ -1,0 +1,54 @@
+{
+  "format": "pip-ability",
+  "v": 1,
+  "id": "ab_dawn_strike",
+  "name": "Dawn strike",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "skill",
+  "slot": "special",
+  "cast": {
+    "act": null,
+    "channel": 0,
+    "interruptible": true,
+    "move": "slowed",
+    "time": 260
+  },
+  "cooldown": 6,
+  "cost": {
+    "stamina": 18
+  },
+  "desc": "Dawnbringer's sweep of light: a wide cut and a dazzle.",
+  "effects": [
+    {
+      "tags": ["holy","dawn"],
+      "kind": "damage",
+      "power": 4,
+      "types": ["sharp","light"]
+    },
+    {
+      "status": "dazzle",
+      "kind": "status",
+      "s": 0.6
+    }
+  ],
+  "group": "strike",
+  "icon": "sun",
+  "legacy": "dawnStrike",
+  "projectile": null,
+  "range": 10,
+  "requires": {
+    "item": "holy"
+  },
+  "sfx": {
+    "cast": "swish",
+    "impact": "hitH"
+  },
+  "shape": {
+    "kind": "cone",
+    "angle": 120,
+    "r": 30
+  },
+  "targeting": "direction",
+  "vfx": {},
+  "words": ["For the dawn!"]
+}

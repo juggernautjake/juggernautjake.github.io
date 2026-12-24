@@ -1,0 +1,47 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_sheet_music",
+  "kind": "music",
+  "title": "Homestead Hoedown (sheet music)",
+  "author": "GrandPip, from memory",
+  "hand": "grandpip",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "aged",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Homestead Hoedown"
+        },
+        {
+          "t": "center",
+          "text": "for banjo, fiddle, or whistling"
+        },
+        {
+          "t": "p",
+          "text": "*In GrandPip's spidery hand, the notes marching up and down five pencilled lines, with \"FAST!\" written over the top twice.*"
+        },
+        {
+          "t": "p",
+          "text": "Play it twice through, then once more for the dancers, then once more because nobody wants to stop."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  },
+  "music": {
+    "tune": "theme"
+  }
+}

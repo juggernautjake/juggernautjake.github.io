@@ -1,0 +1,112 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "ropeBelt",
+  "name": "Rope belt",
+  "notes": "A length of rope tied round the waist in a knot, the ends hanging (Pip's own kind).",
+  "slot": "waist",
+  "layer": "waist",
+  "regions": {
+    "main": {
+      "label": "Rope",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "ramp": ["#eacf90","#e2c070","#a9895c","#6f5746"],
+      "tex": "fab_twill"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {"let":[["found",0],["by","dress ? top + tH - 1 : hipY - 2"]]},
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"]]},{"for":{"v":"i","do":[{"if":"tr[i] === 'K'","then":[{"let":[["found",1],["by","top + j"]]},{"set":["tx0 + i + sh","top + j","pc(rg.main, tx0 + i, top + j, i === tr.length - 1 ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH"}},
+        {"if":"!found","then":[{"for":{"v":"x","do":[{"set":["x","by","pc(rg.main, x, by, 1)"]}],"from":"tx0 + lean","lt":true,"to":"tx0 + lean + tW"}}]},
+        {"if":"front","then":[{"set":["tx0 + lean + floor(tW / 2)","by","pc(rg.main, 0, 0, 1)"]},{"set":["tx0 + lean + floor(tW / 2) - 1","by","pc(rg.main, 0, 0, 2)"]}]},
+        {"if":"front","then":[{"set":["tx0 + lean + floor(tW / 2) + 1","by + 1","pc(rg.main, 0, 0, 1)"]},{"set":["tx0 + lean + floor(tW / 2) + 1","by + 2","pc(rg.main, 0, 0, 2)"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "tarred",
+      "regions": {
+        "main": {"alt":["#986d51","#7e4a2c","#673b2f","#492a2c"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_twill"}
+      }
+    },
+    "red": {
+      "label": "red cord",
+      "regions": {
+        "main": {"alt":["#a45f55","#8e3a32","#713033","#4f242e"],"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":"fab_twill"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "from": 0,
+      "neck": false,
+      "pad": 0.42,
+      "region": "main",
+      "to": 0.7
+    },
+    {
+      "kind": "blob",
+      "at": [1.6,0.4,4.2],
+      "bone": "torso",
+      "r": [0.9,0.8,0.7],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "a": [1.6,0.2,4.4],
+      "b": [2,-2.8,4.6],
+      "bone": "torso",
+      "r": [0.32,0.25],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "a": [1.4,0.2,4.4],
+      "b": [1,-2.4,4.7],
+      "bone": "torso",
+      "r": [0.32,0.25],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 1,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

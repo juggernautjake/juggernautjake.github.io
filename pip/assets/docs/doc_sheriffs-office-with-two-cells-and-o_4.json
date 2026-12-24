@@ -1,0 +1,39 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_sheriffs-office-with-two-cells-and-o_4",
+  "kind": "note",
+  "title": "Scrawled on the Wall",
+  "author": "A sheriff's office with two cells and one sleepy prisoner",
+  "hand": "script",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Tally of naps taken: 14."
+        },
+        {
+          "t": "p",
+          "text": "Tally of naps still to take: plenty."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:sheriffs-office-with-two-cells-and-o"
+  ],
+  "gen": {
+    "building": "sheriffs-office-with-two-cells-and-o"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "hollowBaneHood",
+  "name": "Hollow-Bane Hood",
+  "notes": "A deep hood of dawnthread, its edge glowing faintly gold: the Hollow King's shades can't see him in it.",
+  "slot": "head",
+  "layer": "head",
+  "abilities": ["unseenByShades"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B5",
+  "classAffinity": [],
+  "covers": ["hair","ears"],
+  "gate": "highmere",
+  "hair": "hidden",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "h": "main.1",
+      "t": "trim.1",
+      "H": "main.2"
+    },
+    "views": {
+      "back": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...hhhhhh...",
+          ".hhhhhhhhhh.",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh"
+        ]
+      },
+      "front": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...hhhhhh...",
+          ".hhhhhhhhhh.",
+          "hhhhhhhhhhhh",
+          "hhHHHHHHHHhh",
+          "hH........Hh",
+          "hH........Hh",
+          "hH........Hh",
+          "hH........Hh",
+          "hH........Hh",
+          "hh........hh",
+          "hhh......hhh",
+          "hhhh....hhhh"
+        ]
+      },
+      "side": {
+        "x": -2,
+        "y": -2,
+        "rows": [
+          "...hhhhhh....",
+          ".hhhhhhhhhh..",
+          "hhhhhhhhhhhH.",
+          "hhhhhhhhhH...",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhh.....",
+          "hhhhhhhhh....",
+          "hhhhhhhhhh..."
+        ]
+      }
+    }
+  },
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["tr","trows[j]"],
+                  ["sh","j < tH / 2 ? lean : round(lean / 2)"],
+                  ["mx","(tr.length - 1) / 2"],
+                  ["ow","0"],
+                  ["so","0"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "let": [
+                        ["ch","tr[i]"],
+                        ["X","tx0 + i + sh"],
+                        ["Y","top + j"]
+                      ]
+                    },
+                    {
+                      "if": "(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)",
+                      "then": [
+                        {
+                          "set": [
+                            "X",
+                            "Y",
+                            "pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "tr.length"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "tH - tH - 2"
+          }
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "shell",
+      "face": [0.68,0.55],
+      "at": [0,0.8,-0.5],
+      "cut": -0.6,
+      "nape": -0.95,
+      "pad": [1,0.85,1.1],
+      "region": "main"
+    },
+    {
+      "kind": "sweep",
+      "bands": [
+        {
+          "from": 7.6,
+          "region": "trim",
+          "to": 8.1
+        }
+      ],
+      "from": 7.6,
+      "neck": false,
+      "pad": 1.2,
+      "region": "main",
+      "to": 10.9
+    },
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [0, 0.4, r[2] * 0.62]))",
+          "r": "[r[0] * 0.78, r[1] * 0.78, 0.6]",
+          "M": "Hd.M",
+          "mat": "=sqrt(u[0] * u[0] + u[1] * u[1]) > 0.86 ? 'trim' : null",
+          "g": "neck",
+          "o": {
+            "hi": -2,
+            "dbias": 1
+          }
+        }
+      }
+    }
+  ],
+  "rarity": "legendary",
+  "recipe": {
+    "knit": {
+      "dawnthread": 1,
+      "silverYarn": 1,
+      "pages": 3,
+      "needles": 4
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Dawnthread",
+      "ramp": ["#8a6aa8","#5c4280","#432e60","#2c1e42"],
+      "alt": ["#71578a","#4b3669","#37264f","#241936"],
+      "tex": "fab_velvet"
+    },
+    "trim": {
+      "label": "Glowing edge",
+      "ramp": ["#ffffff","#fff4c0","#ffd870","#e0a040"],
+      "alt": ["#d1d1d1","#d1c89d","#d1b15c","#b88334"],
+      "tex": null
+    }
+  },
+  "set": "dawn",
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 3,
+    "resist": {
+      "shadow": 3
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 0,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

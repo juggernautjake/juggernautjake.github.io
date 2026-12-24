@@ -1,0 +1,40 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_curious",
+  "name": "A curious one",
+  "tags": ["template"],
+  "about": "Goes up to new things, sniffs, and backs off.",
+  "actions": [],
+  "lists": {},
+  "params": {
+    "idle": "wander"
+  },
+  "rules": [
+    {
+      "id": "poke",
+      "name": "Sniffs new things",
+      "commit": 0.2,
+      "cooldown": 15,
+      "if": [
+        {"fresh":true}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 20,
+      "then": {
+        "after": {"do":"sequence","steps":[{"do":"emote","emote":"?"},{"do":"avoid","from":"$target"}]},
+        "do": "approach",
+        "to": "$target"
+      },
+      "urgency": 0.4,
+      "when": {
+        "event": "perceives",
+        "target": "kind:thing OR creature",
+        "within": null
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

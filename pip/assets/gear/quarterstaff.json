@@ -1,0 +1,93 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "quarterstaff",
+  "name": "Quarterstaff",
+  "notes": "An oak quarterstaff with leather grips (W4 keepsake): through the hand, long both ways.",
+  "slot": "weapon",
+  "layer": "held",
+  "ramps": {
+    "gkAsh": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+    "gkBrass": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+    "gkIron": ["#a6a8b6","#7e8090","#5a5c6a","#3c3d48"],
+    "gkLeather": ["#c08458","#9a6038","#704024","#4a2816"],
+    "gkMoon": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+    "gkOak": ["#d8a46c","#b07a46","#82542e","#523218"],
+    "gkYew": ["#e8a070","#c0703e","#8e4c28","#5e2e18"]
+  },
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "band": "B0",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "gate": null,
+  "held": {
+    "attacks": ["thrust","bash"],
+    "grip": 0,
+    "grip2": 4,
+    "slung": "back",
+    "tip": 14
+  },
+  "held2d": {
+    "angle": -80,
+    "at": "t < -9 || t > len ? null : ak > 0.6 ? null : abs(t - 3) < 0.6 || abs(t + 4) < 0.6 ? pal.l : kk < 0 ? pal.a : pal.A",
+    "len": 16,
+    "pal": {
+      "A": "#ac7e4c",
+      "a": "#d4a670",
+      "l": "#9a6038"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","do":[{"held2d":"quarterstaff"}]}
+    ]
+  },
+  "kinds": ["wood"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "loot",
+  "stats": {
+    "armor": 0,
+    "crit": 0.03,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.8,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 12,
+    "warmth": 0
+  },
+  "twoHanded": true,
+  "value": 4,
+  "variants": [],
+  "weapon3d": {
+    "kind": "quarterstaff",
+    "draw": [
+      {"let":{"T":"sk.T"}},
+      {"let":{"back":"w.at === 'back'"}},
+      {"else":[{"let":{"sR":"sk.sides.R"}},{"let":{"fwd":"norm(sub(sR.wr, sR.el))"}},{"let":{"grip":"add(sR.wr, mulS(fwd, 1.0))"}},{"let":{"d":"w.dir ?? [0.12, 1, 0.22]"}},{"let":{"axis":"norm(mv(T.M, [d[0], d[1], d[2]]))"}}],"if":"back","then":[{"let":{"grip":"add(T.o, mv(T.M, [-2.6 * kx, 3.6 * ky, -3.9 * kz]))"}},{"let":{"axis":"norm(mv(T.M, [0.55, 1, -0.12]))"}}]},
+      {"let":{"g":"back ? 'torso' : 'gear'"}},
+      {"let":{"held":"back ? 0 : -1.2"}},
+      {"capsule":{"a":"add(grip, mulS(axis, -9.5))","b":"add(grip, mulS(axis, 14))","front":[0,0,1],"g":"=g","mat":"=abs(t - 0.36) < 0.05 || abs(t - 0.58) < 0.05 ? 'gkLeather' : 'gkAsh'","o":{"dbias":"held","hi":0.45},"ra":0.62,"rb":0.62}},
+      {"return":{"grip":"grip","tip":"add(grip, mulS(axis, 14))"}}
+    ]
+  }
+}

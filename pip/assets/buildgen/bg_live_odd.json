@@ -1,0 +1,227 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_live_odd",
+  "name": "Live check: a mushroom wizard's tower",
+  "status": "read",
+  "tags": [],
+  "approved": null,
+  "building": "live_odd",
+  "cost": {
+    "usd": 0.032938
+  },
+  "created": "2026-10-07T03:03:33.543Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"4 rooms on 2 floors (ground, upper)","why":"the game's three floor slots"},{"verdict":"strong","what":"a medium footprint, up to 320 × 208 px","why":"the rooms need about 16% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone","rooms":["r1","r2","r3"],"standIn":null,"verdict":"strong","what":"floor: flagstone","why":"matches “Flagstone (random)”"},{"id":"wl_fieldstone","label":"Fieldstone","key":"wall:fieldstone","rooms":["r1","r2","r3"],"standIn":null,"verdict":"strong","what":"wall: fieldstone","why":"matches “Fieldstone”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r4"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_paper_ivy","label":"Wallpaper: ivy","key":"wall:wallpaper","rooms":["r4"],"standIn":null,"verdict":"strong","what":"wall: wallpaper","why":"matches “Wallpaper: ivy”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"rug_runner_l","label":"Rag runner, long","must":false,"room":"stair landing","verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},{"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","must":false,"room":"study","verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"study","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"bookshelf_tall","label":"Bookshelf, tall (oak)","must":false,"room":"study","verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf, tall (oak)”"},{"id":"globe","label":"Globe","must":false,"room":"study","verdict":"strong","what":"a globe","why":"matches “Globe”"},{"id":"kw_dutch_oven","label":"Dutch oven (legs, bail, coal lid)","must":false,"room":"workroom (potions and experiments)","verdict":"stand-in","what":"a cauldron","why":"“Dutch oven (legs, bail, coal lid)” stands in for it (Claude: a fair stand-in: A squat iron pot on legs reads well as a bubbling cauldron.)"},{"id":"pantry_shelves","label":"Pantry shelves (preserves)","must":false,"room":"workroom (potions and experiments)","verdict":"stand-in","what":"shelves of potions","why":"“Pantry shelves (preserves)” stands in for it (Claude: a fair stand-in: Shelves of jars work as potion shelves in a cosy storybook workroom.)"},{"id":"wk_workbench","label":"Carpenter's workbench (with vise)","must":false,"room":"workroom (potions and experiments)","verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},{"id":"st_book_stack","label":"Stack of books","must":false,"room":"workroom (potions and experiments)","verdict":"strong","what":"piles of books","why":"matches “Stack of books”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"bedroom","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","must":false,"room":"bedroom","verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"bedroom","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","must":false,"room":"bedroom","verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"bedroom","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"bedroom","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":null,"label":null,"must":true,"room":"stair landing","verdict":"missing","what":"mushroom","why":"nothing like it in the library"},{"id":"fd_gourds","label":"Heap of gourds","must":false,"room":"workroom (potions and experiments)","verdict":"stand-in","what":"small mushroom baskets","why":"“Heap of gourds” stands in for it"}],"pips":3,"rooms":[{"id":"r1","label":"stair landing","kind":"stair_tower","floor":"ground","n":2,"pips":1,"share":0.3333333333333333,"strong":1},{"id":"r2","label":"study","kind":"study","floor":"ground","n":4,"pips":4,"share":1,"strong":4},{"id":"r3","label":"workroom (potions and experiments)","kind":"laboratory","floor":"ground","n":5,"pips":3,"share":0.7333333333333334,"strong":2},{"id":"r4","label":"bedroom","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6}],"share":0.807,"word":"Mostly"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the dim feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_sconce_candle","label":"Candle sconce (tin)","room":"stair landing","verdict":"strong","what":"sconces","why":"matches “Candle sconce (tin)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"study","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_candlestick_pewter","label":"Candlestick (pewter)","room":"workroom (potions and experiments)","verdict":"strong","what":"candles","why":"matches “Candlestick (pewter)”"},{"id":"fx_magic_orb","label":"Magic glow orb (floating)","room":"workroom (potions and experiments)","verdict":"strong","what":"a magical glow","why":"matches “Magic glow orb (floating)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bedroom","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for bedroom","why":"assets/loot/drawer_odds.json"},{"code":false,"verdict":"strong","what":"a spellbook to read","why":"Claude writes it during the build"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":null,"kind":"outfit","role":"wizard","verdict":"stand-in","what":"wizard: an outfit","why":"no outfit yet; dressed from gear (wizardHat, robe, staffOak, spellbook)"},{"kind":"act","act":"stir the cauldron","role":"wizard","verdict":"strong","what":"wizard: stir the cauldron","why":"an act the rig or the action library has"},{"kind":"act","act":"cast a spell","role":"wizard","verdict":"stand-in","what":"wizard: cast a spell","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"read a spellbook","role":"wizard","verdict":"strong","what":"wizard: read a spellbook","why":"an act the rig or the action library has"}],"pips":3,"share":0.8,"word":"Mostly"}
+    ],
+    "hash": "1hijan6",
+    "index": "1pp4h7h",
+    "matches": [
+      {"id":"lt_sconce_candle","label":"Candle sconce (tin)","asked":null,"key":"r1:sconce","must":false,"n":2,"need":"sconce","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"sconces","why":"matches “Candle sconce (tin)”"},
+      {"id":"rug_runner_l","label":"Rag runner, long","asked":null,"key":"r1:rug_runner","must":false,"n":1,"need":"rug_runner","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},
+      {"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","asked":null,"key":"r2:desk","must":false,"n":1,"need":"desk","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r2:chair","must":false,"n":1,"need":"chair","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"bookshelf_tall","label":"Bookshelf, tall (oak)","asked":null,"key":"r2:bookshelf","must":false,"n":2,"need":"bookshelf","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf, tall (oak)”"},
+      {"id":"globe","label":"Globe","asked":null,"key":"r2:globe","must":false,"n":1,"need":"globe","opt":true,"room":"r2","score":0.9,"standIn":null,"verdict":"strong","what":"a globe","why":"matches “Globe”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r2:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"kw_dutch_oven","label":"Dutch oven (legs, bail, coal lid)","asked":null,"key":"r3:cauldron","must":false,"n":1,"need":"cauldron","opt":false,"room":"r3","score":0.72,"standIn":"kw_dutch_oven","verdict":"stand-in","what":"a cauldron","why":"“Dutch oven (legs, bail, coal lid)” stands in for it (Claude: a fair stand-in: A squat iron pot on legs reads well as a bubbling cauldron.)"},
+      {"id":"pantry_shelves","label":"Pantry shelves (preserves)","asked":null,"key":"r3:potion_shelves","must":false,"n":2,"need":"potion_shelves","opt":false,"room":"r3","score":0.72,"standIn":"pantry_shelves","verdict":"stand-in","what":"shelves of potions","why":"“Pantry shelves (preserves)” stands in for it (Claude: a fair stand-in: Shelves of jars work as potion shelves in a cosy storybook workroom.)"},
+      {"id":"wk_workbench","label":"Carpenter's workbench (with vise)","asked":null,"key":"r3:workbench","must":false,"n":1,"need":"workbench","opt":false,"room":"r3","score":0.97,"standIn":null,"verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},
+      {"id":"st_book_stack","label":"Stack of books","asked":null,"key":"r3:books_pile","must":false,"n":2,"need":"books_pile","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"piles of books","why":"matches “Stack of books”"},
+      {"id":"lt_candlestick_pewter","label":"Candlestick (pewter)","asked":null,"key":"r3:candle","must":false,"n":3,"need":"candle","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"candles","why":"matches “Candlestick (pewter)”"},
+      {"id":"fx_magic_orb","label":"Magic glow orb (floating)","asked":null,"key":"r3:magic_glow","must":false,"n":1,"need":"magic_glow","opt":true,"room":"r3","score":0.892,"standIn":null,"verdict":"strong","what":"a magical glow","why":"matches “Magic glow orb (floating)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r4:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","asked":null,"key":"r4:nightstand","must":false,"n":1,"need":"nightstand","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r4:wardrobe","must":false,"n":1,"need":"wardrobe","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","asked":null,"key":"r4:dresser","must":false,"n":1,"need":"dresser","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r4:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r4:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r4:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":null,"label":null,"asked":"mushroom","key":"r1:mushroom","must":true,"n":1,"need":"mushroom","opt":false,"room":"r1","score":0,"standIn":null,"verdict":"missing","what":"giant mushrooms","why":"nothing like it in the library"},
+      {"id":"fd_gourds","label":"Heap of gourds","asked":null,"key":"r3:x_small_mushroom_baskets","must":false,"n":1,"need":"x_small_mushroom_baskets","opt":false,"room":"r3","score":0.692,"standIn":"fd_gourds","verdict":"stand-in","what":"small mushroom baskets","why":"“Heap of gourds” stands in for it"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"stair landing","kind":"stair_tower","floor":"ground","n":2,"pips":1,"share":0.3333333333333333,"strong":1},
+      {"id":"r2","label":"study","kind":"study","floor":"ground","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r3","label":"workroom (potions and experiments)","kind":"laboratory","floor":"ground","n":5,"pips":3,"share":0.7333333333333334,"strong":2},
+      {"id":"r4","label":"bedroom","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6}
+    ]
+  },
+  "generated": [],
+  "jobs": [
+    {
+      "id": "j_20261007030318_75f4ed",
+      "kind": "build.understand",
+      "at": "2026-10-07T03:03:33.543Z",
+      "model": "claude-sonnet-5-5",
+      "tries": 2,
+      "usd": 0.032938
+    }
+  ],
+  "locks": [],
+  "plan": null,
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 4,
+        "seconds": 60,
+        "usd": 0.04
+      },
+      "key": "need:mushroom",
+      "need": "mushroom",
+      "recommended": true,
+      "route": "sprite",
+      "standIn": null,
+      "standInLabel": null,
+      "ticked": false,
+      "usedBy": ["stair landing: mushroom"],
+      "what": "a mushroom",
+      "why": "you asked for it; nothing like it in the library"
+    },
+    {
+      "id": "p2",
+      "kind": "asset",
+      "estimate": {
+        "gen": 4,
+        "seconds": 60,
+        "usd": 0.04
+      },
+      "key": "need:x:small mushroom baskets",
+      "need": "x_small_mushroom_baskets",
+      "recommended": false,
+      "route": "sprite",
+      "standIn": "fd_gourds",
+      "standInLabel": "Heap of gourds",
+      "ticked": false,
+      "usedBy": ["workroom (potions and experiments): small mushroom baskets"],
+      "what": "small mushroom baskets",
+      "why": "Heap of gourds stands in for it now"
+    },
+    {
+      "id": "p3",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:cast a spell",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["wizard"],
+      "what": "the wizard's move: cast a spell",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p4",
+      "kind": "gear",
+      "estimate": {
+        "gen": 0,
+        "seconds": 30,
+        "usd": 0.03
+      },
+      "key": "outfit:wizard",
+      "recommended": false,
+      "route": "gear",
+      "standIn": "dressed from gear",
+      "ticked": false,
+      "usedBy": ["wizard"],
+      "what": "an outfit for the wizard",
+      "why": "no outfit yet; dressed from gear (wizardHat, robe, staffOak, spellbook)"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a mushroom wizard's tower"
+  },
+  "understood": {
+    "notes": "The giant mushrooms are not in the library yet, so they would need to be made new.",
+    "size": "medium",
+    "cast": [
+      {"details":"a kindly mushroom wizard, surprise me","n":1,"role":"wizard","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"details","guess":"mushrooms as decor on the landing and around the tower","text":"giant mushrooms","why":"The owner said mushroom but not how."},
+      {"confirmed":false,"field":"cast","guess":"a single wizard","text":"One person lives here","why":"A tower wizard usually lives alone."},
+      {"confirmed":false,"field":"mood","guess":"mysterious, dim, lived-in","text":"dim and mysterious but lived-in","why":"The tower preset fits a wizard."},
+      {"confirmed":false,"field":"size","guess":"medium","text":"medium size","why":"The rooms need the space."}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the tower preset","value":"two floors"},
+      {"field":"size","from":"what the rooms need","value":"medium"},
+      {"field":"mood","from":"the tower preset","value":"mysterious"},
+      {"field":"condition","from":"the tower preset","value":"lived-in"},
+      {"field":"lighting","from":"the tower preset","value":"dim"},
+      {"field":"security","from":"the tower preset","value":"some"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": true
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"A squat iron pot on legs reads well as a bubbling cauldron."},
+      {"key":"d2","ok":true,"why":"Shelves of jars work as potion shelves in a cosy storybook workroom."}
+    ],
+    "needs": [
+      {"mount":"floor","room":"stair landing","what":"giant glowing mushrooms","why":"The owner asked for mushrooms and the library has none."},
+      {"mount":"table","room":"workroom (potions and experiments)","what":"small mushroom baskets","why":"Fits the theme and the potion making."}
+    ],
+    "program": [
+      {"id":"r1","label":"stair landing","kind":"stair_tower","area":[1600,6400],"floor":"ground","why":"The entry and the stairs up, where the giant mushrooms grow.","zone":"public"},
+      {"id":"r2","label":"study","kind":"study","area":[3200,9000],"floor":"ground","why":"Where a wizard reads and writes.","zone":"private"},
+      {"id":"r3","label":"workroom (potions and experiments)","kind":"laboratory","area":[4000,12000],"floor":"ground","why":"Potions and experiments.","zone":"service"},
+      {"id":"r4","label":"bedroom","kind":"bedroom","area":[4800,10000],"floor":"upper","why":"Somewhere to sleep, tucked up high.","zone":"private"}
+    ],
+    "questions": [
+      {"answer":null,"field":"style","options":["Just full of mushrooms inside","Shaped like a giant mushroom outside"],"pick":0,"q":"Is the tower built like a mushroom, or just full of mushrooms?"}
+    ],
+    "summary": "A cosy mushroom wizard's tower of medium size, round, with two floors folded from a tall tower: a stair landing grown about with giant mushrooms, a study with a desk, a globe and two bookshelves, and a workroom for potions with a bubbling cauldron. Upstairs is a small bedroom with a patchwork bed. One person lives here, a kindly wizard I'll make up, and the light is dim and mysterious but lived-in.",
+    "type": {
+      "id": "tower",
+      "why": "A wizard's tower is a tower; the mushroom part is treated as decor and character."
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T03:05:48.011Z",
+  "versions": []
+}

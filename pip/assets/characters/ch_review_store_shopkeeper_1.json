@@ -1,0 +1,244 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_store_shopkeeper_1",
+  "name": "Marigold Pennywhistle",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_store",
+    "role:shopkeeper"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.05,
+    "build": "average",
+    "type": "feminine",
+    "skin": "skinBrown",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "round",
+    "eyeColour": "#4a7aa8",
+    "brows": "stern",
+    "nose": "button",
+    "mouth": "smirk",
+    "ears": "small",
+    "freckles": 0.5,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": true,
+    "accessories": []
+  },
+  "hair": {
+    "style": "highBun",
+    "colour": "#b8402a",
+    "mode": null
+  },
+  "palette": {
+    "top": "moss",
+    "bottom": "moss",
+    "under": "shift",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "tidy",
+        "kind",
+        "quick-witted",
+        "a little weary"
+      ],
+      "sliders": {
+        "kind": 0.63,
+        "bold": 0.58,
+        "funny": 0.32,
+        "busy": 0.47,
+        "tidy": 0.51,
+        "cheerful": 0.6,
+        "brave": 0.72,
+        "curious": 0.65
+      },
+      "summary": "A widowed shopkeeper who keeps every shelf tidy and every customer cheerful, with a pencil always behind her ear."
+    },
+    "location": "Pennywhistle's General Store",
+    "home": "a cottage down the road",
+    "role": "shopkeeper",
+    "purpose": "the shopkeeper at Pennywhistle's General Store",
+    "interests": [
+      "birdsong",
+      "quilting"
+    ],
+    "topics": [
+      "the shop",
+      "new stock",
+      "her kid",
+      "the weather"
+    ],
+    "speech": {
+      "style": "Brisk and friendly, counting things aloud as she talks.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Everything has its place, and so do you."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Tilly Pennywhistle",
+        "kind": "family",
+        "level": 5,
+        "note": "her own kid, her pride and helper"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "up and about",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "acts": [
+            "dust",
+            "reach",
+            "wipe"
+          ],
+          "at": "r1_counter2"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "shop floor",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "acts": [
+            "dust",
+            "reach",
+            "wipe"
+          ],
+          "at": "r1_counter2"
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "the town",
+          "doing": "supper and the evening",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "21:30",
+          "to": "06:30",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "peppermint sticks",
+      "ribbon",
+      "fresh bread",
+      "pressed flowers"
+    ],
+    "dislikes": [
+      "muddy boots",
+      "dusty shelves"
+    ],
+    "gifts": [
+      "peppermint sticks",
+      "pressed flowers"
+    ],
+    "backstory": "Came to the inn years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Goldie",
+    "pronouns": "she / her",
+    "years": "55",
+    "look": "a shopkeeper with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "pFZP5JQG7iQjIQuC4Bku",
+    "name": "Lily",
+    "labels": {
+      "description": "gentle and British",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "body": "blouse",
+    "armor": "waistcoat~brocade",
+    "waist": "apron",
+    "legs": "skirt~russet",
+    "feet": "shoes~brown"
+  },
+  "gen": {
+    "building": "review-store",
+    "slot": "shopkeeper_1",
+    "role": "shopkeeper",
+    "from": "new",
+    "made": "claude"
+  }
+}

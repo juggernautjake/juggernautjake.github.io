@@ -1,0 +1,1859 @@
+{
+ "format": "pip-sound",
+ "v": 1,
+ "about": "The game's sound events by name (shared/village-sfx.js plays them): what each sounds like (synth patches, recorded slots, library files), how it plays, how loud it is to the hearing model, its caption. Made by tools/creator/waves/c72-sounds.mjs 2026-10-08; edit them in Production → Sounds.",
+ "events": {
+  "hit.glass": {
+   "about": "glass: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:glass",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "glass_tink",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.glass": {
+   "about": "glass: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:glass",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "glass_tick",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.glass": {
+   "about": "glass: it breaks",
+   "tags": [
+    "breakable",
+    "material:glass",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[glass shatters]",
+   "vars": [
+    {
+     "patch": "glass_shatter",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.ceramic": {
+   "about": "ceramic: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:ceramic",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "china_clink",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.ceramic": {
+   "about": "ceramic: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:ceramic",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "china_tick",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.ceramic": {
+   "about": "ceramic: it breaks",
+   "tags": [
+    "breakable",
+    "material:ceramic",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[china smashes]",
+   "vars": [
+    {
+     "patch": "china_smash",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.stoneware": {
+   "about": "stoneware: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:stoneware",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "crock_clonk",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.stoneware": {
+   "about": "stoneware: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:stoneware",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "crock_knock",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.stoneware": {
+   "about": "stoneware: it breaks",
+   "tags": [
+    "breakable",
+    "material:stoneware",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[a crock cracks apart]",
+   "vars": [
+    {
+     "patch": "crock_crack",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.lightwood": {
+   "about": "lightwood: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:lightwood",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    1.2,
+    1.3
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "wood_knock",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.lightwood": {
+   "about": "lightwood: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:lightwood",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    1.2,
+    1.3
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "wood_thock",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.lightwood": {
+   "about": "lightwood: it breaks",
+   "tags": [
+    "breakable",
+    "material:lightwood",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    1.2,
+    1.3
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[wood breaks]",
+   "vars": [
+    {
+     "patch": "wood_crash",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.wood": {
+   "about": "wood: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:wood",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "wood_knock",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.wood": {
+   "about": "wood: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:wood",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "wood_thock",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.wood": {
+   "about": "wood: it breaks",
+   "tags": [
+    "breakable",
+    "material:wood",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[wood splinters]",
+   "vars": [
+    {
+     "patch": "wood_crash",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.heavywood": {
+   "about": "heavywood: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:heavywood",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.72,
+    0.78
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "wood_knock",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.heavywood": {
+   "about": "heavywood: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:heavywood",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.72,
+    0.78
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "wood_thock",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.heavywood": {
+   "about": "heavywood: it breaks",
+   "tags": [
+    "breakable",
+    "material:heavywood",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.72,
+    0.78
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[heavy wood cracks apart]",
+   "vars": [
+    {
+     "patch": "wood_crash",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.wicker": {
+   "about": "wicker: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:wicker",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "straw_swish",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.wicker": {
+   "about": "wicker: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:wicker",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "straw_swish",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.wicker": {
+   "about": "wicker: it breaks",
+   "tags": [
+    "breakable",
+    "material:wicker",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[wicker bursts]",
+   "vars": [
+    {
+     "patch": "straw_burst",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.cloth": {
+   "about": "cloth: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:cloth",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "cloth_thup",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.cloth": {
+   "about": "cloth: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:cloth",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "cloth_thup",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.cloth": {
+   "about": "cloth: it breaks",
+   "tags": [
+    "breakable",
+    "material:cloth",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[cloth rips]",
+   "vars": [
+    {
+     "patch": "cloth_rip",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.paper": {
+   "about": "paper: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:paper",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "paper_rustle",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.paper": {
+   "about": "paper: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:paper",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "paper_rustle",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.paper": {
+   "about": "paper: it breaks",
+   "tags": [
+    "breakable",
+    "material:paper",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[paper tears]",
+   "vars": [
+    {
+     "patch": "paper_tear",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.plaster": {
+   "about": "plaster: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:plaster",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "plaster_thud",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.plaster": {
+   "about": "plaster: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:plaster",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.672,
+    0.728
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "stone_tick",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.plaster": {
+   "about": "plaster: it breaks",
+   "tags": [
+    "breakable",
+    "material:plaster",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[plaster crumbles]",
+   "vars": [
+    {
+     "patch": "plaster_crumble",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.stone": {
+   "about": "stone: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:stone",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "stone_clack",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.stone": {
+   "about": "stone: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:stone",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "stone_tick",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.stone": {
+   "about": "stone: it breaks",
+   "tags": [
+    "breakable",
+    "material:stone",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[stone crumbles]",
+   "vars": [
+    {
+     "patch": "stone_crumble",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.tin": {
+   "about": "tin: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:tin",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "tin_ding",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.tin": {
+   "about": "tin: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:tin",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    1.248,
+    1.352
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "tin_ding",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.tin": {
+   "about": "tin: it breaks",
+   "tags": [
+    "breakable",
+    "material:tin",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[tin clangs]",
+   "vars": [
+    {
+     "patch": "tin_clang",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.iron": {
+   "about": "iron: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:iron",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "iron_clang",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.iron": {
+   "about": "iron: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:iron",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "iron_tink",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.iron": {
+   "about": "iron: it breaks",
+   "tags": [
+    "breakable",
+    "material:iron",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[iron crashes]",
+   "vars": [
+    {
+     "patch": "iron_crash",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.food": {
+   "about": "food: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:food",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "food_squish",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.food": {
+   "about": "food: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:food",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "food_squish",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.food": {
+   "about": "food: it breaks",
+   "tags": [
+    "breakable",
+    "material:food",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[food splats]",
+   "vars": [
+    {
+     "patch": "food_splat",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.plant": {
+   "about": "plant: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:plant",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "plant_rustle",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.plant": {
+   "about": "plant: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:plant",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "plant_rustle",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.plant": {
+   "about": "plant: it breaks",
+   "tags": [
+    "breakable",
+    "material:plant",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[a plant snaps]",
+   "vars": [
+    {
+     "patch": "plant_snap",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.bone": {
+   "about": "bone: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:bone",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    1.344,
+    1.456
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "crock_clonk",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.bone": {
+   "about": "bone: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:bone",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    1.344,
+    1.456
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "crock_knock",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.bone": {
+   "about": "bone: it breaks",
+   "tags": [
+    "breakable",
+    "material:bone",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[bone cracks]",
+   "vars": [
+    {
+     "patch": "china_smash",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.ice": {
+   "about": "ice: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:ice",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "glass_tink",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.ice": {
+   "about": "ice: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:ice",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    0.768,
+    0.832
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "glass_tick",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.ice": {
+   "about": "ice: it breaks",
+   "tags": [
+    "breakable",
+    "material:ice",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    0.72,
+    0.78
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[ice shatters]",
+   "vars": [
+    {
+     "patch": "glass_shatter",
+     "seeds": 3
+    }
+   ]
+  },
+  "hit.crystal": {
+   "about": "crystal: a hit that counts",
+   "tags": [
+    "breakable",
+    "material:crystal",
+    "hit"
+   ],
+   "tier": "middle",
+   "gap": 0.06,
+   "voices": 3,
+   "pitch": [
+    1.152,
+    1.248
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 55,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "glass_tink",
+     "seeds": 3
+    }
+   ]
+  },
+  "deflect.crystal": {
+   "about": "crystal: a hit that does nothing (deflected)",
+   "tags": [
+    "breakable",
+    "material:crystal",
+    "deflect"
+   ],
+   "tier": "middle",
+   "gap": 0.08,
+   "voices": 2,
+   "pitch": [
+    1.152,
+    1.248
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 45,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "glass_tick",
+     "seeds": 2
+    }
+   ]
+  },
+  "break.crystal": {
+   "about": "crystal: it breaks",
+   "tags": [
+    "breakable",
+    "material:crystal",
+    "break"
+   ],
+   "tier": "front",
+   "gap": 0.15,
+   "voices": 2,
+   "pitch": [
+    1.104,
+    1.196
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 70,
+   "caption": "[crystal shatters]",
+   "vars": [
+    {
+     "patch": "glass_shatter",
+     "seeds": 3
+    }
+   ]
+  },
+  "step.grass": {
+   "about": "a footstep on grass",
+   "tags": [
+    "footstep",
+    "surface:grass"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "slot": "stepGrass"
+    },
+    {
+     "patch": "step_grass",
+     "seeds": 3
+    }
+   ]
+  },
+  "step.wood": {
+   "about": "a footstep on wooden boards",
+   "tags": [
+    "footstep",
+    "surface:wood"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "slot": "stepWood"
+    },
+    {
+     "patch": "step_wood",
+     "seeds": 3
+    }
+   ]
+  },
+  "step.dirt": {
+   "about": "a footstep on packed earth",
+   "tags": [
+    "footstep",
+    "surface:dirt"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_dirt",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.stone": {
+   "about": "a footstep on stone",
+   "tags": [
+    "footstep",
+    "surface:stone"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 35,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_stone",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.rug": {
+   "about": "a footstep on a rug",
+   "tags": [
+    "footstep",
+    "surface:rug"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 20,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_rug",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.straw": {
+   "about": "a footstep on straw",
+   "tags": [
+    "footstep",
+    "surface:straw"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_straw",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.snow": {
+   "about": "a footstep on snow",
+   "tags": [
+    "footstep",
+    "surface:snow"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_snow",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.water": {
+   "about": "a footstep on a puddle",
+   "tags": [
+    "footstep",
+    "surface:water"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_water",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.mud": {
+   "about": "a footstep on mud",
+   "tags": [
+    "footstep",
+    "surface:mud"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_mud",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.metal": {
+   "about": "a footstep on a metal grate",
+   "tags": [
+    "footstep",
+    "surface:metal"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 35,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_metal",
+     "seeds": 4
+    }
+   ]
+  },
+  "step.gravel": {
+   "about": "a footstep on gravel",
+   "tags": [
+    "footstep",
+    "surface:gravel"
+   ],
+   "tier": "detail",
+   "gap": 0.09,
+   "voices": 3,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vol": [
+    0.8,
+    1
+   ],
+   "db": 28,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "step_gravel",
+     "seeds": 4
+    }
+   ]
+  },
+  "tick": {
+   "about": "a small tick (an action's events track names it)",
+   "tags": [
+    "action"
+   ],
+   "tier": "detail",
+   "gap": 0.05,
+   "voices": 2,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "vol": [
+    0.85,
+    1
+   ],
+   "db": 20,
+   "caption": null,
+   "vars": [
+    {
+     "patch": "tick_click",
+     "seeds": 3
+    }
+   ]
+  }
+ },
+ "surfaces": {
+  "about": "Which surface a floor or the ground is, for footsteps (O109): a floor material by its id, then its family, then the kit's tiles; rugs and mats laid on the floor; outdoors grass (the porch boards are wood), snow and puddles by the weather",
+  "outside": "grass",
+  "inside": "wood",
+  "porch": "wood",
+  "tiles": {
+   "tile:floor_ground": "wood",
+   "tile:floor_upstairs": "wood",
+   "tile:floor_cellar": "stone"
+  },
+  "families": {
+   "Planks": "wood",
+   "Parquet": "wood",
+   "Stone flags": "stone",
+   "Brick": "stone",
+   "Tile": "stone",
+   "Carpet": "rug",
+   "Floorcloth": "rug",
+   "Earth": "dirt"
+  },
+  "ids": {
+   "fl_earth_straw": "straw",
+   "fl_hay_barn": "straw",
+   "fl_gravel": "gravel",
+   "fl_mud": "mud",
+   "fl_sawdust": "dirt",
+   "fl_sand": "dirt"
+  },
+  "decals": [
+   {
+    "match": "^rug_|carpet|^mat_|doormat",
+    "surface": "rug",
+    "r": 14
+   }
+  ],
+  "weather": {
+   "snow": 0.35,
+   "rain": 0.35,
+   "puddle": 0.3
+  }
+ },
+ "footwear": {
+  "about": "Footwear changes a step's voice: boots clomp, bare feet patter, paws tick",
+  "who": {
+   "pip": "shoes",
+   "mom": "shoes",
+   "grandpip": "boots",
+   "biscuit": "paws",
+   "dog": "paws",
+   "cat": "paws"
+  },
+  "kinds": {
+   "shoes": {
+    "rate": 1,
+    "k": 1
+   },
+   "boots": {
+    "rate": 0.84,
+    "k": 1.25
+   },
+   "bare": {
+    "rate": 1.12,
+    "k": 0.7,
+    "lp": 2600
+   },
+   "paws": {
+    "rate": 1.45,
+    "k": 0.45
+   }
+  },
+  "run": {
+   "rate": 1.06,
+   "k": 1.3
+  }
+ },
+ "locks": [],
+ "prov": {}
+}

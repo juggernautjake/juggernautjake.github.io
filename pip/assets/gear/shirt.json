@@ -1,0 +1,187 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "shirt",
+  "name": "Work shirt",
+  "notes": "A plain-cut work shirt with a collar, buttons down the front and the sleeves rolled to the elbow. Tucks under a belt.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {
+    "button": {
+      "label": "Buttons",
+      "ramp": ["#f7f1e3","#f4efe4","#b5a8a9","#766872"]
+    },
+    "main": {
+      "label": "Cloth",
+      "ramp": ["#eadebe","#e2d4b0","#a99687","#6f5e5e"]
+    },
+    "trim": {
+      "label": "Collar and cuffs",
+      "ramp": ["#eadebe","#e2d4b0","#a99687","#6f5e5e"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["farmer"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "b": "button.1",
+    "c": "trim.a1"
+  },
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "body",
+      "views": ["front"],
+      "do": [
+        {"for":{"v":"y","do":[{"set":["tx0 + lean + floor(tW / 2)","y","pal.b"]}],"from":"top + 2","step":2,"to":"top + tH - 3"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "chambray": {
+      "label": "chambray blue",
+      "regions": {
+        "main": {"ramp":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"tex":null},
+        "trim": {"ramp":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"tex":null}
+      }
+    },
+    "flannel": {
+      "label": "red flannel check",
+      "regions": {
+        "main": {"alt":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":"fab_buffalo"},
+        "trim": {"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":null}
+      }
+    },
+    "gingham": {
+      "label": "blue gingham",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":"fab_gingham"},
+        "trim": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null}
+      }
+    },
+    "oatmeal": {
+      "label": "oatmeal",
+      "regions": {
+        "main": {"ramp":["#dbc9a9","#cdb894","#9b8474","#675454"],"tex":null},
+        "trim": {"ramp":["#dbc9a9","#cdb894","#9b8474","#675454"],"tex":null}
+      }
+    },
+    "ticking": {
+      "label": "ticking stripe",
+      "regions": {
+        "main": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_ticking"},
+        "trim": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":9.7,"region":"trim","to":10.5}
+      ],
+      "buttons": "button",
+      "from": -3,
+      "fromSkirt": 0.3,
+      "neck": true,
+      "pad": 0.3,
+      "region": "main",
+      "to": 10.5
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.27,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.2,
+      "from": 0,
+      "pad": 0.36,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.42
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {}
+  },
+  "repaint2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "c": "main.a1",
+      "o": "main.1"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "=main",
+      "burlapDk": "=main",
+      "roll": "=trim"
+    }
+  },
+  "set": "farmhand",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "shirt": "=main"
+    },
+    "humanoid": {
+      "huTop": "=main",
+      "huTopDk": "=trim"
+    }
+  },
+  "value": 4,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

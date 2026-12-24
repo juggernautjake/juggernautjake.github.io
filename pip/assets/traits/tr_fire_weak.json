@@ -1,0 +1,28 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_fire_weak",
+  "name": "Fire-weak",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "debuff",
+  "anims": {},
+  "auras": [],
+  "desc": "Fire catches them badly: it burns faster.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "flame",
+  "immune": [],
+  "locomotion": null,
+  "resist": {},
+  "stats": {
+    "add": {},
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {
+    "fire": 1
+  },
+  "when": "always"
+}

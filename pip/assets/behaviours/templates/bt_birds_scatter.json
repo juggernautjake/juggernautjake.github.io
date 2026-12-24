@@ -1,0 +1,42 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_birds_scatter",
+  "name": "Birds scatter",
+  "tags": ["template"],
+  "about": "Birds fly off from any creature that isn't a bird or a bug, and from loud sounds, as the yard's birds do today.",
+  "actions": [],
+  "lists": {
+    "fears": [
+      {"match":"creature AND NOT (bird OR bug)","strength":85}
+    ]
+  },
+  "params": {
+    "calm": 3,
+    "idle": "graze"
+  },
+  "rules": [
+    {
+      "id": "noise",
+      "name": "Scatters at a noise",
+      "commit": 0.5,
+      "cooldown": 2,
+      "if": [],
+      "interruptible": true,
+      "needs": [],
+      "priority": 60,
+      "then": {
+        "do": "flee",
+        "from": "$target"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "hears",
+        "target": "",
+        "within": 140
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

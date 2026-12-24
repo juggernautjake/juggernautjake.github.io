@@ -1,0 +1,184 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "gambeson",
+  "name": "Padded gambeson",
+  "notes": "A quilted cloth jacket stuffed with wool, to the hips, with a standing collar and long sleeves: the cheapest real armour, and warm. Worn alone or under mail.",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "main": {
+      "label": "Quilting",
+      "alt": ["#dbc9a9","#cdb894","#9b8474","#675454"],
+      "materials": {
+        "wool": {"alt":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"ramp":["#beb9ac","#a8a49a","#837678","#594c56"],"tex":"arm_quilt"}
+      },
+      "ramp": ["#eadebe","#e2d4b0","#a99687","#6f5e5e"],
+      "tex": "arm_quilt"
+    },
+    "trim": {
+      "label": "Collar and edges",
+      "ramp": ["#967b65","#7a5a44","#64463f","#473035"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["warrior","farmer"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth","wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","(front && abs(i - mx) < ow + 1) || (side && i === tr.length - so - 1) ? pc(rg.trim, X, Y, 1) : pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","2"],["pw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","pw + floor(j / 9)"],["xl","side ? tx0 + lean - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"if":"!(j === n - 1 && md(i, 2) === 1)","then":[{"set":["xl + i","yy","j === n - 1 && 1 ? pc(rg.trim, xl + i, yy, 2) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black",
+      "regions": {
+        "main": {"alt":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":"arm_quilt"},
+        "trim": {"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":null}
+      }
+    },
+    "blue": {
+      "label": "guard blue",
+      "regions": {
+        "main": {"alt":["#636d8d","#3e4c78","#3d3c62","#302b49"],"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":"arm_quilt"},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "green": {
+      "label": "moss",
+      "regions": {
+        "main": {"alt":["#728765","#4e6a44","#47503f","#363635"],"ramp":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"tex":"arm_quilt"},
+        "trim": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "madder red",
+      "regions": {
+        "main": {"alt":["#a45f55","#8e3a32","#713033","#4f242e"],"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":"arm_quilt"},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":10,"region":"trim","to":10.8},
+        {"from":-3.6,"region":"trim","to":-3}
+      ],
+      "edge": "trim",
+      "from": -3.6,
+      "fromSkirt": 0.2,
+      "neck": false,
+      "open": [0.02,0.02],
+      "pad": 0.8,
+      "region": "main",
+      "to": 10.8
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.6,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.15,
+      "from": 0,
+      "pad": 0.55,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.9
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {},
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "tiers": {
+    "cloth": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 2
+      },
+      "value": 14
+    },
+    "wool": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":1,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 3
+      },
+      "value": 18
+    }
+  },
+  "value": 14,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

@@ -1,0 +1,237 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_school_teacher_1",
+  "name": "Miss Hollis",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_school",
+    "role:teacher"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.96,
+    "build": "slim",
+    "type": "feminine",
+    "skin": "skinRose"
+  },
+  "face": {
+    "head": "heart",
+    "eyes": "round",
+    "eyeColour": "#6a4a8a",
+    "brows": "arched",
+    "nose": "upturned",
+    "mouth": "smile",
+    "accessories": [
+      "specs"
+    ]
+  },
+  "hair": {
+    "style": "highBun",
+    "colour": "#5a3420"
+  },
+  "palette": {
+    "top": "indigo",
+    "sleeves": "long",
+    "under": "shift",
+    "bottom": "slate",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "strict",
+        "kind",
+        "tidy",
+        "fair"
+      ],
+      "sliders": {
+        "kind": 0.37,
+        "bold": 0.51,
+        "funny": 0.55,
+        "busy": 0.6,
+        "tidy": 0.59,
+        "cheerful": 0.6,
+        "brave": 0.47,
+        "curious": 0.79
+      },
+      "summary": "A strict but kind schoolmistress who keeps a tidy room and a soft spot for every pupil."
+    },
+    "location": "Prairie Schoolhouse",
+    "home": "a cottage down the road",
+    "role": "teacher",
+    "purpose": "the teacher at Prairie Schoolhouse",
+    "interests": [
+      "books",
+      "spelling bees"
+    ],
+    "topics": [
+      "lessons",
+      "reading",
+      "the school bell",
+      "pressed flowers"
+    ],
+    "speech": {
+      "style": "Clear and crisp, like a bell, with a twinkle behind the firm words.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Slates up, hearts open."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Tilly Pennywhistle",
+        "kind": "mentor",
+        "level": 4,
+        "note": "Tilly is her best sweeper and a careful reader"
+      },
+      {
+        "who": "Jem Cooper",
+        "kind": "mentor",
+        "level": 3,
+        "note": "Jem is a handful but means well"
+      },
+      {
+        "who": "Wren Alder",
+        "kind": "mentor",
+        "level": 4,
+        "note": "Wren asks the best questions"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "up and about",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "classroom",
+          "doing": "at work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "classroom",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "classroom",
+          "doing": "at work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "the town",
+          "doing": "supper and the evening",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "21:30",
+          "to": "06:30",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "wildflowers",
+      "fresh chalk",
+      "honey cakes",
+      "neat handwriting"
+    ],
+    "dislikes": [
+      "muddy boots on the floor",
+      "fibbing"
+    ],
+    "gifts": [
+      "wildflowers",
+      "honey cakes"
+    ],
+    "backstory": "Came to the schoolhouse years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Teacher",
+    "pronouns": "she / her",
+    "years": "47",
+    "look": "a teacher with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "name": "Jessica",
+    "labels": {
+      "description": "bright and expressive",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "body": "shirt~ticking",
+    "legs": "trousers~slate",
+    "waist": "belt~black",
+    "neck": "neckerchief~black",
+    "feet": "shoes",
+    "armor": "waistcoat~tweed"
+  },
+  "gen": {
+    "building": "review-school",
+    "slot": "teacher_1",
+    "role": "teacher",
+    "from": "ch_sample_teacher",
+    "made": "claude"
+  }
+}

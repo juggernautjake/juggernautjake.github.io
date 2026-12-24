@@ -1,0 +1,167 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "cb_spar_jab",
+  "name": "Sparring jab",
+  "status": "approved",
+  "notes": ["Creator C39: a starter for the combat runtime (shared/village-combat.js); hand-written frame data."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [
+        {"name":"swish","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0.4,"fist":1,"hand":[0.6,-3.4,-1.2]},
+        "lean": -0.06,
+        "twist": -0.25
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 70,
+      "box": {
+        "hit": [
+          {"id":"fist","tags":["punch","spar"],"at":[13,1,24],"band":[12,36],"damage":0.5,"group":"a","hitstop":60,"hitstun":180,"knockback":{"dir":"away","px":6},"onHit":{"sound":"hitL","word":"Bop!"},"r":7,"shape":"circle","types":["blunt"]}
+        ]
+      },
+      "ease": "io",
+      "ev": [
+        {"kind":"hit"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "shout",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.6,0.2,9]},
+        "lean": 0.14,
+        "twist": 0.12
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "shout",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.6,0.2,9]},
+        "lean": 0.14,
+        "twist": 0.12
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 200,
+      "box": null,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 160,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["punch","spar"],
+    "cancels": [
+      {"from":3,"into":["light"],"to":4,"when":"onHit"}
+    ],
+    "cost": {
+      "stamina": 4
+    },
+    "role": "light",
+    "types": ["blunt"]
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "cb_spar_jab",
+    "name": "Sparring jab",
+    "frames": [
+      {"d":160,"ev":"sfx:swish","p":{"y":-0.8,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"elbow":0.4,"fist":1,"hand":[0.6,-3.4,-1.2]},"lean":-0.06,"twist":-0.25}},
+      {"d":70,"box":{"hit":[{"id":"fist","tags":["punch","spar"],"at":[13,1,24],"band":[12,36],"damage":0.5,"group":"a","hitstop":60,"hitstun":180,"knockback":{"dir":"away","px":6},"onHit":{"sound":"hitL","word":"Bop!"},"r":7,"shape":"circle","types":["blunt"]}]},"ev":"hit","p":{"y":-0.8,"face":"shout","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-1.6,0.2,9]},"lean":0.14,"twist":0.12}},
+      {"d":80,"p":{"y":-0.8,"face":"shout","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-1.6,0.2,9]},"lean":0.14,"twist":0.12}},
+      {"d":200,"box":null,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}},
+      {"d":160,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["punch","spar"],
+      "cancels": [
+        {"from":3,"into":["light"],"to":4,"when":"onHit"}
+      ],
+      "cost": {
+        "stamina": 4
+      },
+      "role": "light",
+      "types": ["blunt"]
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "poke",
+      "pip": "jab"
+    },
+    "ms": 670,
+    "who": "any"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "poke",
+    "pip": "jab"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "who": "any"
+}

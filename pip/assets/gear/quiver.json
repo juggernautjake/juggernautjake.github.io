@@ -1,0 +1,285 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "quiver",
+  "name": "Quiver",
+  "notes": "A leather quiver on the back, a dozen fletchings over his shoulder.",
+  "slot": "back",
+  "layer": "back",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B0",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["leather"],
+  "letters2d": {
+    "M": "main.1",
+    "m": "main.0",
+    "T": "trim.1",
+    "s": "shaft.1",
+    "f": "fletch.1"
+  },
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "backCloth",
+      "views": ["front"],
+      "under": true,
+      "do": [
+        {
+          "rows": ["f.f.f","sssss",".MMM.",".MmM."],
+          "x": "tx0 + tW - 2 + lean",
+          "y": "top - 3",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {
+          "rows": [
+            "f.f.f",
+            "s.s.s",
+            "TMMMT",
+            "MmMmM",
+            "MmMmM",
+            "MmMmM",
+            "MmMmM",
+            "MmMmM",
+            "TMMMT"
+          ],
+          "x": "tx0 + 1 + lean",
+          "y": "top - 3",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["side"],
+      "do": [
+        {
+          "rows": [
+            "f.f",
+            "s.s",
+            "TMT",
+            "MmM",
+            "MmM",
+            "MmM",
+            "MmM",
+            "TMT"
+          ],
+          "x": "tx0 - 2",
+          "y": "top - 2",
+          "pal": "pal"
+        }
+      ]
+    }
+  ],
+  "parts3d": [
+    {
+      "let": [
+        ["qc","add(T.o,mv(T.M,[-1.6 * kx,5.6 * ky,-4.3 * kz]))"],
+        ["qa","norm(mv(T.M,[0.45,1,-0.15]))"],
+        ["qs","norm(cross(qa,mv(T.M,[0,0,1])))"]
+      ]
+    },
+    {
+      "capsule": {
+        "a": "add(qc, mulS(qa, -4.6))",
+        "b": "add(qc, mulS(qa, 3.0))",
+        "ra": 1.25,
+        "rb": 1.45,
+        "mat": "=t > 0.92 || t < 0.06 ? 'trim' : tone(TX['main'], ang * 3, t * 9, 'main')",
+        "g": "torso",
+        "front": [0,0,-1],
+        "o": {
+          "hi": 0.4,
+          "dbias": 0.3
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(T.o, mv(T.M, [3.6 * kx, 8.6 * ky, 2.6 * kz]))",
+        "b": "add(T.o, mv(T.M, [-3.4 * kx, 1.2 * ky, 2.9 * kz]))",
+        "ra": 0.42,
+        "rb": 0.42,
+        "mat": "trim",
+        "g": "torso",
+        "front": [0,0,1],
+        "o": {
+          "hi": 0.4,
+          "dbias": 0.5
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(add(qc, mulS(qa, 3.0)), mulS(qs, -1.1))",
+        "b": "add(add(qc, mulS(qa, 4.6)), mulS(qs, -1.32))",
+        "ra": 0.2,
+        "rb": 0.2,
+        "mat": "shaft",
+        "g": "torso",
+        "front": [0,0,1],
+        "o": {
+          "dbias": 0.35
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(add(qc, mulS(qa, 3.0)), mulS(qs, -0.4))",
+        "b": "add(add(qc, mulS(qa, 4.6)), mulS(qs, -0.48))",
+        "ra": 0.2,
+        "rb": 0.2,
+        "mat": "shaft",
+        "g": "torso",
+        "front": [0,0,1],
+        "o": {
+          "dbias": 0.35
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(add(qc, mulS(qa, 3.0)), mulS(qs, 0.3))",
+        "b": "add(add(qc, mulS(qa, 4.6)), mulS(qs, 0.36))",
+        "ra": 0.2,
+        "rb": 0.2,
+        "mat": "shaft",
+        "g": "torso",
+        "front": [0,0,1],
+        "o": {
+          "dbias": 0.35
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(add(qc, mulS(qa, 3.0)), mulS(qs, 1))",
+        "b": "add(add(qc, mulS(qa, 4.6)), mulS(qs, 1.2))",
+        "ra": 0.2,
+        "rb": 0.2,
+        "mat": "shaft",
+        "g": "torso",
+        "front": [0,0,1],
+        "o": {
+          "dbias": 0.35
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(qc, mulS(qa, 4.9)), mulS(qs, -1.375))",
+        "r": [0.5,0.75,0.25],
+        "M": "T.M",
+        "mat": "fletch",
+        "g": "torso",
+        "o": {
+          "hi": 0.5,
+          "dbias": 0.4
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(qc, mulS(qa, 4.9)), mulS(qs, -0.5))",
+        "r": [0.5,0.75,0.25],
+        "M": "T.M",
+        "mat": "fletch",
+        "g": "torso",
+        "o": {
+          "hi": 0.5,
+          "dbias": 0.4
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(qc, mulS(qa, 4.9)), mulS(qs, 0.375))",
+        "r": [0.5,0.75,0.25],
+        "M": "T.M",
+        "mat": "fletch",
+        "g": "torso",
+        "o": {
+          "hi": 0.5,
+          "dbias": 0.4
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(add(qc, mulS(qa, 4.9)), mulS(qs, 1.25))",
+        "r": [0.5,0.75,0.25],
+        "M": "T.M",
+        "mat": "fletch",
+        "g": "torso",
+        "o": {
+          "hi": 0.5,
+          "dbias": 0.4
+        }
+      }
+    }
+  ],
+  "quiver": {
+    "ammo": "arrow"
+  },
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "main",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "trim": {
+      "label": "trim",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    },
+    "shaft": {
+      "label": "shaft",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    },
+    "fletch": {
+      "label": "Fletching",
+      "ramp": ["#fff4f0","#ff9a8a","#d05a5a","#8a3030"],
+      "alt": ["#ffffff","#e8e8f0","#b0b4c8","#70748a"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "twin": {},
+  "value": 6,
+  "variants": ["colour"],
+  "wave": "G3"
+}

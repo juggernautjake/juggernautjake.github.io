@@ -1,0 +1,52 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "The birds",
+  "size": "tiny",
+  "about": "Small birds on the yard and the fences; they scatter when Pip runs at them. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 5,
+    "mana": 0,
+    "perception": 12,
+    "resist": {},
+    "speed": 120,
+    "stamina": 60,
+    "strength": 1
+  },
+  "danger": 0,
+  "diet": "seeds",
+  "loot": {
+    "beaten": "flees"
+  },
+  "nature": "bird",
+  "sentience": "animal",
+  "spawn": {
+    "cap": 6,
+    "chance": 1,
+    "group": [1,4],
+    "season": [],
+    "time": ["dawn","day"],
+    "weather": ["clear","cloud"],
+    "where": ["yard","fence","garden"]
+  },
+  "temperament": {
+    "aggression": 5,
+    "bravery": 15,
+    "curiosity": 40,
+    "friendly": 40,
+    "greedy": 30,
+    "loyalty": 30,
+    "pack": 75,
+    "sneaky": 30,
+    "tameable": 20,
+    "territoriality": 20
+  },
+  "weapons": [],
+  "who": "bird"
+}

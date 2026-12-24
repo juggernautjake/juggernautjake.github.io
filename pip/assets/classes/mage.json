@@ -1,0 +1,52 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "mage",
+  "name": "Mage",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes.","Creator C45: a staff in hand swings the staves' own sweep, and the idle is a staff stance (the golden example mage + knight: K1, K9)."],
+  "abilities": ["ab_fire_bolt","ab_ward"],
+  "affinity": ["mage"],
+  "anims": {
+    "idle": "atk_sweep_idle"
+  },
+  "behaviour": "caster",
+  "desc": "Reads the old books; casts.",
+  "equipment": {
+    "allow": ["cloth","staff","wand","dagger"],
+    "deny": ["armor:heavy"],
+    "proficient": ["staff","wand"],
+    "require": []
+  },
+  "faction": null,
+  "icon": "staff",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {
+    "special": "ab_fire_bolt"
+  },
+  "movesets": [
+    {
+      "set": "ms_sweep",
+      "when": "type:sweep"
+    }
+  ],
+  "resist": {
+    "magic": 1
+  },
+  "speech": {
+    "style": "learned"
+  },
+  "stats": {
+    "add": {
+      "mana": 30
+    },
+    "max": {},
+    "min": {},
+    "mult": {
+      "stamina": 0.9
+    }
+  },
+  "traits": ["tr_bookish"],
+  "weak": {}
+}

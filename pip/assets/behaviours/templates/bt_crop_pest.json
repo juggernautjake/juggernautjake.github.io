@@ -1,0 +1,143 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_crop_pest",
+  "name": "A crop pest (crows)",
+  "tags": ["template"],
+  "about": "Sits about, sneaks down to peck at the garden's crops when nobody's looking, acts casual when it's caught at it, caws, and flaps off when Pip shoos it (never hurt). Bold: it lets Pip come quite close, but not a dog.",
+  "actions": [
+    {
+      "id": "shoo",
+      "name": "Shoo it off",
+      "anim": "",
+      "cooldown": 3,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 70,
+      "prompt": "Shoo!",
+      "qte": null,
+      "result": {
+        "effect": "shoo",
+        "line": "",
+        "seconds": 8
+      },
+      "stand": "celebrate",
+      "while": {
+        "holding": null,
+        "rule": null,
+        "state": ["sneak","approach","eat","graze","idle","wander","rush"]
+      }
+    }
+  ],
+  "lists": {
+    "fears": [
+      {"match":"biscuit OR role:predator","strength":60}
+    ]
+  },
+  "params": {
+    "calm": 3,
+    "idle": "graze",
+    "spotted": {
+      "do": "casual",
+      "ears": 0.5,
+      "retry": 3,
+      "wary": 1
+    }
+  },
+  "rules": [
+    {
+      "id": "noise",
+      "name": "Flaps off at a loud noise",
+      "commit": 0.5,
+      "cooldown": 3,
+      "if": [
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 60,
+      "then": {
+        "do": "flee",
+        "from": "$target"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "hears",
+        "target": "",
+        "within": 100
+      }
+    },
+    {
+      "id": "raid",
+      "name": "Pecks at the crops when nobody's looking",
+      "commit": 0.4,
+      "cooldown": 15,
+      "if": [
+        {"not":"watched-by:pip"},
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 45,
+      "then": {
+        "style": "sneak",
+        "after": {"act":"eat","do":"anim"},
+        "do": "approach",
+        "to": "$target"
+      },
+      "urgency": 0.5,
+      "when": {
+        "event": "perceives",
+        "target": "edible:vegetable OR crop OR kind:seedling",
+        "within": 200
+      }
+    },
+    {
+      "id": "caw",
+      "name": "Caws at Pip",
+      "commit": 0.3,
+      "cooldown": 12,
+      "if": [
+        {"fresh":true},
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 30,
+      "then": {
+        "act": "caw",
+        "do": "anim"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "perceives",
+        "target": "@char:pip",
+        "within": 110
+      }
+    },
+    {
+      "id": "wary",
+      "name": "Flaps off when Pip comes close",
+      "commit": 0.8,
+      "cooldown": 4,
+      "if": [],
+      "interruptible": true,
+      "needs": [],
+      "priority": 80,
+      "then": {
+        "after": {"do":"emote","emote":"!"},
+        "do": "flee",
+        "from": "$target"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "perceives",
+        "target": "@char:pip",
+        "within": 45
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

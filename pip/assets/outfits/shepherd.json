@@ -1,0 +1,18 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "shepherd",
+  "name": "Shepherd",
+  "roles": [
+    "shepherd",
+    "farmhand",
+    "traveller"
+  ],
+  "notes": "A shepherd's sling, a pouch of stones and a straw hat against the sun.",
+  "wear": {
+    "weapon": "sling",
+    "waist": "slingPouch",
+    "head": "strawHat"
+  },
+  "wave": "G3"
+}

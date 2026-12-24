@@ -1,0 +1,64 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "mg_quilt",
+  "name": "Quilt for GrandPip (as data)",
+  "about": "Mom's quilt written as steps instead of code: once GrandPip's dozing in his rocker she tiptoes out with the quilt, tucks it over his lap, a heart, “Sleep tight, Pa.”, and back in. Played as her own job on the family's kit, step for step the code's. The dev switch pip-dev-scenes picks it (code by default).",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "never",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"doze","do":"waitUntil","until":"cond","if":{"doing":{"who":"gp","act":"doze","seated":true}},"timeout":4},
+    {
+      "id": "still",
+      "do": "branch",
+      "if": {"doing":{"who":"gp","act":"doze","seated":true}},
+      "else": [
+        {"id":"never","do":"end","outcome":"awake"}
+      ],
+      "then": []
+    },
+    {"id":"out","do":"comeOut","who":"mom"},
+    {"id":"quilt","do":"pickUp","who":"mom","item":"quilt"},
+    {"id":"tiptoe","do":"walk","who":"mom","to":{"spot":"gpChair","offset":[19,4]},"act":"tiptoe","speed":14},
+    {"id":"faceW","do":"turn","who":"mom","dir":"W"},
+    {"id":"tuck","do":"act","who":"mom","act":"tuck","dur":2,"wait":false},
+    {"id":"w1","do":"wait","dur":1},
+    {"id":"letGo","do":"putDown","who":"mom"},
+    {"id":"lap","do":"prop","action":"on","prop":"quilt"},
+    {"id":"w2","do":"wait","dur":1},
+    {"id":"heart","do":"emote","who":"mom","emote":"heart1","wait":false},
+    {"id":"glad","do":"expression","who":"mom","face":"happy"},
+    {"id":"sleepTight","do":"say","who":"mom","text":"Sleep tight, Pa.","dur":2,"mood":"happy","pick":["Sleep tight, Pa.","There you go.","Sweet dreams, old man."]},
+    {"id":"in","do":"goIn","who":"mom"}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "log": "Mom tucks a quilt over GrandPip",
+  "migrates": "quilt"
+}

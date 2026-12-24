@@ -1,0 +1,225 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "spectacles",
+  "name": "Wire-rim spectacles",
+  "notes": "Little round spectacles on a wire bridge: GrandPip's spare pair. Everything's sharper (and a bit bigger).",
+  "slot": "face",
+  "layer": "face",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": "wire",
+  "materials": ["wire","gold"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "o": "main.2",
+      "g": "glass.0"
+    },
+    "views": {
+      "front": {
+        "rows": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ".oooooooo.",
+          ".ogoooggo.",
+          ".oooooooo."
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "side": {
+        "rows": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "....ooo..",
+          "....ogo..",
+          "....ooo.."
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "back": {
+        "rows": [""],
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "tint": {
+      "label": "smoked lenses",
+      "regions": {
+        "glass": {
+          "ramp": ["#c8c0d0","#9a90a8","#6e6480","#4a425a"],
+          "alt": ["#a49dab","#7e768a","#5a5269","#3d364a"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "capsule",
+      "bone": "head",
+      "a": ["-1 * r[0] * 0.37","-(r[1] * 0.1)","r[2] * 0.93 + 0.55"],
+      "b": ["1 * r[0] * 0.37","-(r[1] * 0.1)","r[2] * 0.93 + 0.55"],
+      "r": [0.18,0.18],
+      "region": "main",
+      "hi": 0.55,
+      "dbias": 1.6
+    },
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [-1 * r[0] * 0.37, -(r[1] * 0.1), r[2] * 0.93 + 0.7]))",
+          "r": [1.5,1.5,0.25],
+          "M": "Hd.M",
+          "mat": "=sqrt(u[0] * u[0] + u[1] * u[1]) > 0.72 ? 'main' : 'glass'",
+          "g": "gear",
+          "o": {
+            "hi": 0.2,
+            "dbias": 1.8
+          }
+        }
+      }
+    },
+    {
+      "kind": "capsule",
+      "bone": "head",
+      "a": ["-1 * r[0] * 0.55","-(r[1] * 0.08)","r[2] * 0.85"],
+      "b": ["-1 * (r[0] + 0.2)","-(r[1] * 0.05)","0"],
+      "r": [0.16,0.16],
+      "region": "main",
+      "hi": 0.55,
+      "dbias": 1.6
+    },
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [1 * r[0] * 0.37, -(r[1] * 0.1), r[2] * 0.93 + 0.7]))",
+          "r": [1.5,1.5,0.25],
+          "M": "Hd.M",
+          "mat": "=sqrt(u[0] * u[0] + u[1] * u[1]) > 0.72 ? 'main' : 'glass'",
+          "g": "gear",
+          "o": {
+            "hi": 0.2,
+            "dbias": 1.8
+          }
+        }
+      }
+    },
+    {
+      "kind": "capsule",
+      "bone": "head",
+      "a": ["1 * r[0] * 0.55","-(r[1] * 0.08)","r[2] * 0.85"],
+      "b": ["1 * (r[0] + 0.2)","-(r[1] * 0.05)","0"],
+      "r": [0.16,0.16],
+      "region": "main",
+      "hi": 0.55,
+      "dbias": 1.6
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Wire",
+      "ramp": ["#f0e0b0","#c8a868","#8e7044","#5a4430"],
+      "alt": ["#c5b890","#a48a55","#745c38","#4a3827"],
+      "tex": null,
+      "materials": {
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    },
+    "glass": {
+      "label": "Lenses",
+      "ramp": ["#fffbe8","#fff0b8","#ffd878","#e8a848"],
+      "alt": ["#d1cebe","#d1c597","#d1b162","#be8a3b"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "wire": {
+      "band": "B0",
+      "rarity": "common",
+      "value": 8,
+      "stats": {
+        "armor": 0,
+        "luck": 0,
+        "magic": 0,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "gold": {
+      "band": "B0",
+      "rarity": "uncommon",
+      "value": 10,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 0,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 8,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

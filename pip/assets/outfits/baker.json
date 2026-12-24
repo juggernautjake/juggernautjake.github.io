@@ -1,0 +1,27 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "baker",
+  "name": "Baker",
+  "roles": [
+    "baker",
+    "cook",
+    "miller"
+  ],
+  "notes": "A white kerchief, rolled sleeves, a white bib apron, grey trousers and clogs: flour to the elbows.",
+  "wear": {
+    "head": "kerchief~plain",
+    "body": "shirt~oatmeal",
+    "waist": "apron",
+    "legs": "trousers~slate",
+    "feet": "clogs~pale"
+  },
+  "alt": {
+    "label": "with a blouse and skirt",
+    "wear": {
+      "body": "blouse~cream",
+      "legs": "skirt~grey"
+    }
+  },
+  "wave": "G1"
+}

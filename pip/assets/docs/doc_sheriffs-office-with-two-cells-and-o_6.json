@@ -1,0 +1,39 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_sheriffs-office-with-two-cells-and-o_6",
+  "kind": "note",
+  "title": "Armoury",
+  "author": "A sheriff's office with two cells and one sleepy prisoner",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Everything here is empty and polished."
+        },
+        {
+          "t": "p",
+          "text": "Please do not juggle the powder horns."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:sheriffs-office-with-two-cells-and-o"
+  ],
+  "gen": {
+    "building": "sheriffs-office-with-two-cells-and-o"
+  }
+}

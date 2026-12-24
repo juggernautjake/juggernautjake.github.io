@@ -1,0 +1,112 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_pressure_door",
+ "name": "Pressure-plate door",
+ "about": "Stand on the plate and the portcullis lifts while you're on it; step off and it drops. A crate left on the plate holds it open.",
+ "difficulty": 1,
+ "size": {
+  "w": 100,
+  "d": 70
+ },
+ "tags": [
+  "plate",
+  "gate",
+  "momentary"
+ ],
+ "resets": "by itself: the gate drops when nobody (and nothing heavy) is on the plate",
+ "hint": {
+  "text": "Stand on the plate and the gate lifts. Step off and it drops. Something heavy might hold it down…",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "plate",
+   "a": "mc_plate_floor",
+   "dx": -30,
+   "dy": 12,
+   "trigger": {
+    "inputs": [
+     {
+      "kind": "step",
+      "who": "anyone"
+     },
+     {
+      "kind": "weight",
+      "min": 20
+     }
+    ]
+   }
+  },
+  {
+   "key": "gate",
+   "a": "mc_portcullis",
+   "dx": 24,
+   "dy": -18,
+   "label": "the portcullis"
+  },
+  {
+   "key": "crate",
+   "a": "hh_crate",
+   "dx": -64,
+   "dy": 24,
+   "movable": {
+    "mass": 45
+   },
+   "weight": 45,
+   "label": "a pine crate"
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -6,
+   "dy": -34,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "plate",
+   "when": "on",
+   "to": "gate",
+   "do": "open"
+  },
+  {
+   "from": "plate",
+   "when": "off",
+   "to": "gate",
+   "do": "close"
+  }
+ ],
+ "solve": [
+  {
+   "step": "plate"
+  },
+  {
+   "expect": {
+    "gate": "open"
+   }
+  },
+  {
+   "step": "plate",
+   "on": false
+  },
+  {
+   "expect": {
+    "gate": "closed"
+   }
+  },
+  {
+   "weight": "plate",
+   "wt": 45
+  },
+  {
+   "expect": {
+    "gate": "open"
+   }
+  }
+ ],
+ "fails": []
+}

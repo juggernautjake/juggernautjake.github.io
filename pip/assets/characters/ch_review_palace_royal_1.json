@@ -1,0 +1,260 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_palace_royal_1",
+  "name": "King Bertram Goldenbrook",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_palace",
+    "role:royal"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.02,
+    "build": "broad",
+    "type": "masculine",
+    "skin": "skinUmber",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "round",
+    "eyes": "kind",
+    "eyeColour": "#7a5a2a",
+    "brows": "arched",
+    "nose": "upturned",
+    "mouth": "neutral",
+    "ears": "small",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": "beard",
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "braid",
+    "colour": "#b8582a",
+    "mode": null
+  },
+  "palette": {
+    "top": "russet",
+    "bottom": "moss",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "jolly",
+        "generous",
+        "forgetful"
+      ],
+      "sliders": {
+        "kind": 0.68,
+        "bold": 0.41,
+        "funny": 0.62,
+        "busy": 0.36,
+        "tidy": 0.76,
+        "cheerful": 0.6,
+        "brave": 0.51,
+        "curious": 0.33
+      },
+      "summary": "A jolly king who would rather host a feast than sign a decree."
+    },
+    "location": "The Little Palace of Highmere",
+    "home": "The Little Palace of Highmere",
+    "role": "royal",
+    "purpose": "the royal at The Little Palace of Highmere",
+    "interests": [
+      "the fiddle",
+      "fishing"
+    ],
+    "topics": [
+      "feasts",
+      "the throne room",
+      "his crown",
+      "jokes"
+    ],
+    "speech": {
+      "style": "Booming and cheerful, laughs mid-sentence, calls everyone 'friend'.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Another fine day to be king!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Queen Rosalind Goldenbrook",
+        "kind": "family",
+        "level": 5,
+        "note": "adores his queen and fears her wit"
+      },
+      {
+        "who": "Princess Posy Larkmantle",
+        "kind": "family",
+        "level": 5,
+        "note": "his pride and joy"
+      },
+      {
+        "who": "Cedric Pennyfeather",
+        "kind": "friend",
+        "level": 3,
+        "note": "sighs at Cedric's schedules but obeys"
+      },
+      {
+        "who": "Dilly Tumblewick",
+        "kind": "friend",
+        "level": 4,
+        "note": "Dilly laughs at all his jokes"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "07:00",
+          "to": "08:30",
+          "where": "home",
+          "doing": "up and dressed",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:30",
+          "to": "09:30",
+          "where": "great hall",
+          "doing": "breakfast",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "09:30",
+          "to": "12:00",
+          "where": "work",
+          "doing": "holding court",
+          "with": "",
+          "act": "",
+          "at": "r1_chair_armchair1"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "great hall",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "17:00",
+          "where": "work",
+          "doing": "receiving visitors",
+          "with": "",
+          "act": "",
+          "at": "r1_chair_armchair1"
+        },
+        {
+          "from": "17:00",
+          "to": "18:30",
+          "where": "great hall",
+          "doing": "supper",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "18:30",
+          "to": "21:30",
+          "where": "home",
+          "doing": "an evening by the fire",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "07:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "apple pie",
+      "honey cakes",
+      "riddles",
+      "warm cider"
+    ],
+    "dislikes": [
+      "long speeches",
+      "cold porridge"
+    ],
+    "gifts": [
+      "honey cake",
+      "shiny button"
+    ],
+    "backstory": "Came to Highmere years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Old Bert",
+    "pronouns": "he / him",
+    "years": "27",
+    "look": "a royal with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "onwK4e9ZLuTAKqWW03F9",
+    "name": "Daniel",
+    "labels": {
+      "description": "British and steady",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-palace",
+    "slot": "royal_1",
+    "role": "royal",
+    "from": "new",
+    "made": "mock"
+  }
+}

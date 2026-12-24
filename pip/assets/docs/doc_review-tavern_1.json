@@ -1,0 +1,51 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_review-tavern_1",
+  "kind": "note",
+  "title": "Today at Review: a cosy tavern",
+  "author": "Review: a cosy tavern",
+  "hand": "script",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Today's board**"
+        },
+        {
+          "t": "p",
+          "text": "Rabbit stew with a heel of bread"
+        },
+        {
+          "t": "p",
+          "text": "Cider, sweet or dry, from our own kegs"
+        },
+        {
+          "t": "p",
+          "text": "Apple pie (while it lasts)"
+        },
+        {
+          "t": "p",
+          "text": "*No singing after midnight. We mean it, Tobias.*"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:review-tavern"
+  ],
+  "gen": {
+    "building": "review-tavern"
+  }
+}

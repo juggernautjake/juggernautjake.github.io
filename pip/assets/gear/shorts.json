@@ -1,0 +1,149 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "shorts",
+  "name": "Summer shorts",
+  "notes": "Canvas shorts to above the knee, with knee socks: for hot days and wading in the creek.",
+  "slot": "legs",
+  "layer": "legs",
+  "regions": {
+    "main": {
+      "label": "Canvas",
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"]
+    },
+    "stock": {
+      "label": "Socks",
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "check": {
+      "label": "brown check",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_gingham_large"}
+      }
+    },
+    "denim": {
+      "label": "denim",
+      "regions": {
+        "main": {"alt":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"ramp":["#7483a4","#4f6494","#484c74","#373454"],"tex":"fab_twill"}
+      }
+    },
+    "moss": {
+      "label": "moss",
+      "regions": {
+        "main": {"ramp":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"tex":null},
+        "stock": {"ramp":["#dbc9a9","#cdb894","#9b8474","#675454"],"tex":null}
+      }
+    },
+    "navy": {
+      "label": "navy",
+      "regions": {
+        "main": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.24,
+      "region": "main",
+      "seg": "thigh",
+      "to": 0.6
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.6,
+      "pad": 0.06,
+      "region": "skin",
+      "seg": "thigh",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.06,
+      "region": "skin",
+      "seg": "shin",
+      "to": 0.38
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.38,
+      "pad": 0.1,
+      "region": "stock",
+      "seg": "shin",
+      "to": 0.9
+    },
+    {
+      "kind": "sweep",
+      "from": -1.8,
+      "neck": false,
+      "pad": 0.3,
+      "region": "main",
+      "to": 0.4
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "mom": {},
+    "skirt": {
+      "Q": "stock.1",
+      "q": "stock.2"
+    }
+  },
+  "repaint2d": {
+    "any": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 1,
+    "stamina": 0,
+    "warmth": -1
+  },
+  "value": 4,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

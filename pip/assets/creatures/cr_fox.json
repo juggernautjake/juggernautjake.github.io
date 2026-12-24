@@ -1,0 +1,148 @@
+{
+  "format": "pip-creature",
+  "v": 3,
+  "id": "cr_fox",
+  "name": "Fox",
+  "tags": ["creature","animal","mammal","type:fox","canine","role:predator"],
+  "registry": 14010,
+  "about": "A sly russet fox with a white-tipped brush: at dusk it creeps up on the hens (it never catches one: they flap off squawking), slinks off if Pip keeps an eye on it, and trots away when he says Shoo!",
+  "actions": ["ac_cr_fox_idle","ac_cr_fox_startle","ac_cr_fox_sniff","ac_cr_fox_pounce"],
+  "behaviours": [
+    {
+      "template": "bt_sneaky_raider"
+    }
+  ],
+  "from": "cp_quadruped",
+  "origin": {
+    "by": "hand"
+  },
+  "profile": {
+    "format": "pip-profile",
+    "v": 2,
+    "combat": {
+      "behaviour": null,
+      "hurt": null,
+      "moveset": null
+    },
+    "core": {
+      "armour": 0,
+      "hp": 10,
+      "mana": 50,
+      "perception": 20,
+      "resist": {},
+      "speed": 150,
+      "stamina": 100,
+      "strength": 3
+    },
+    "danger": 1,
+    "diet": "anything",
+    "loot": {
+      "beaten": "sparkles"
+    },
+    "nature": "beast",
+    "senses": {
+      "night": true
+    },
+    "sentience": "clever",
+    "spawn": {
+      "cap": 1,
+      "chance": 0.35,
+      "group": [1,1],
+      "season": [],
+      "time": ["dusk","night"],
+      "weather": ["clear","cloud","fog"],
+      "where": ["meadow","road"]
+    },
+    "temperament": {
+      "aggression": 10,
+      "bravery": 35,
+      "curiosity": 70,
+      "friendly": 25,
+      "greedy": 60,
+      "loyalty": 50,
+      "pack": 50,
+      "sneaky": 85,
+      "tameable": 30,
+      "territoriality": 20
+    },
+    "weapons": []
+  },
+  "rig": {
+    "format": "pip-creature-rig",
+    "v": 1,
+    "id": "cr_fox",
+    "name": "Fox",
+    "tags": ["animal","mammal"],
+    "size": {
+      "class": "small"
+    },
+    "face": {
+      "blush": false,
+      "mouth": "smile"
+    },
+    "about": "Four legs: a fox, a dog, a deer, a wolf. Walks, trots and gallops with its feet planted; ears and tail on springs.",
+    "chains": [
+      {"kind":"tail","amp":16,"axis":"y","hz":1.3,"parts":["tail1","tail2","tail3"]}
+    ],
+    "gait": {
+      "style": "walk",
+      "kind": "legs",
+      "bob": 0.5,
+      "lift": 2,
+      "speed": {
+        "run": "sprint",
+        "walk": "walk"
+      }
+    },
+    "legs": [
+      {"id":"legFL","bend":"back","foot":"legFL_ft","lower":"legFL_lo","phase":0.25,"side":"L","upper":"legFL_up"},
+      {"id":"legFR","bend":"back","foot":"legFR_ft","lower":"legFR_lo","phase":0.75,"side":"R","upper":"legFR_up"},
+      {"id":"legBL","bend":"front","foot":"legBL_ft","lower":"legBL_lo","phase":0,"side":"L","upper":"legBL_up"},
+      {"id":"legBR","bend":"front","foot":"legBR_ft","lower":"legBR_lo","phase":0.5,"side":"R","upper":"legBR_up"}
+    ],
+    "look": {
+      "part": "head",
+      "pitch": 25,
+      "yaw": 45
+    },
+    "mats": {
+      "belly": ["#ffffff","#f6efe2","#e2cbaa","#ca9e75"],
+      "fur": ["#efab79","#d8743a","#a14c25","#602719"],
+      "sock": ["#8d5552","#4e3a3a","#211b1b","#000000"],
+      "tip": ["#ffffff","#fbf6ee","#ead2b2","#d7a379"]
+    },
+    "parts": [
+      {"id":"body","tags":["body","back"],"at":[0,11.4,0],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":null,"shape":{"kind":"ellipsoid","size":[7.6,7.8,16],"mat":"fur","mat2":"belly","split":-0.45}},
+      {"id":"chest","at":[0,0.2,5.2],"blend":true,"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"body","shape":{"kind":"ellipsoid","size":[7.6,8.6,7],"mat":"fur","mat2":"belly","split":-0.2}},
+      {"id":"neck","at":[0,2.6,1.6],"blend":true,"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"chest","shape":{"kind":"capsule","size":[4.4,1,1],"mat":"fur","r2":3.6,"to":[0,3.6,1.8]}},
+      {"id":"head","tags":["head"],"at":[0,5,2.6],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"neck","shape":{"kind":"ellipsoid","size":[10.4,9,9],"mat":"fur"}},
+      {"id":"snout","tags":["mouth"],"at":[0,-1.8,3.6],"blend":true,"joint":{"kind":"hinge","axis":"x","max":[25,0,0],"min":[-10,0,0]},"parent":"head","shape":{"kind":"ellipsoid","size":[3.2,2.6,5.8],"mat":"belly","off":[0,0,1.8]}},
+      {"id":"nose","at":[0,0.6,4.4],"joint":{"kind":"fixed"},"parent":"snout","shape":{"kind":"sphere","size":[1.9,1.5,1.3],"mat":"nose"}},
+      {"id":"eyeL","at":[2,0.9,3.4],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.4,2.4,2.4]}},
+      {"id":"eyeR","at":[-2,0.9,3.4],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.4,2.4,2.4]}},
+      {"id":"earL","at":[3.2,3.4,-0.6],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"spring","amp":5,"axis":"z","drive":"idle","hz":1.1},"parent":"head","rest":[0,0,-20],"shape":{"kind":"cone","size":[5.4,7,2],"mat":"fur","off":[0,2.8,0]}},
+      {"id":"earR","at":[-3.2,3.4,-0.6],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"spring","amp":5,"axis":"z","drive":"idle","hz":1.1,"phase":0.5},"parent":"head","rest":[0,0,20],"shape":{"kind":"cone","size":[5.4,7,2],"mat":"fur","off":[0,2.8,0]}},
+      {"id":"tail1","tags":["tail"],"at":[0,2,-7.4],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"body","rest":[-28,0,0],"shape":{"kind":"capsule","size":[4.4,1,1],"mat":"fur","r2":5.4,"to":[0,1.2,-3]}},
+      {"id":"tail2","at":[0,1.2,-3],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"tail1","shape":{"kind":"capsule","size":[5.6,1,1],"mat":"fur","r2":5.6,"to":[0,0.4,-3]}},
+      {"id":"tail3","at":[0,0.4,-3],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"tail2","shape":{"kind":"capsule","size":[5,1,1],"mat":"tip","r2":3,"to":[0,-0.2,-2.8]}},
+      {"id":"legFL_up","at":[2.5,-2.2,0.6],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"chest","shape":{"kind":"capsule","size":[2.4,2.4,2.4],"mat":"fur","r2":2,"to":[0,-4.8,0]}},
+      {"id":"legFL_lo","at":[0,-4.8,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legFL_up","shape":{"kind":"capsule","size":[2,1,1],"mat":"sock","r2":1.6,"to":[0,-4.6,0]}},
+      {"id":"legFL_ft","at":[0,-4.6,0],"joint":{"kind":"fixed"},"parent":"legFL_lo","shape":{"kind":"ellipsoid","size":[2.16,1.44,2.88],"mat":"sock","off":[0,0.65,0.72]}},
+      {"id":"legFR_up","at":[-2.5,-2.2,0.6],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"chest","shape":{"kind":"capsule","size":[2.4,2.4,2.4],"mat":"fur","r2":2,"to":[0,-4.8,0]}},
+      {"id":"legFR_lo","at":[0,-4.8,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legFR_up","shape":{"kind":"capsule","size":[2,1,1],"mat":"sock","r2":1.6,"to":[0,-4.6,0]}},
+      {"id":"legFR_ft","at":[0,-4.6,0],"joint":{"kind":"fixed"},"parent":"legFR_lo","shape":{"kind":"ellipsoid","size":[2.16,1.44,2.88],"mat":"sock","off":[0,0.65,0.72]}},
+      {"id":"legBL_up","at":[2.6,-1.4,-5],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"body","shape":{"kind":"capsule","size":[3.2,3.2,3.2],"mat":"fur","r2":2.4,"to":[0,-5,0]}},
+      {"id":"legBL_lo","at":[0,-5,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legBL_up","shape":{"kind":"capsule","size":[2.4,1,1],"mat":"sock","r2":1.6,"to":[0,-4.9,0]}},
+      {"id":"legBL_ft","at":[0,-4.9,0],"joint":{"kind":"fixed"},"parent":"legBL_lo","shape":{"kind":"ellipsoid","size":[2.88,1.92,3.84],"mat":"sock","off":[0,0.86,0.96]}},
+      {"id":"legBR_up","at":[-2.6,-1.4,-5],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"body","shape":{"kind":"capsule","size":[3.2,3.2,3.2],"mat":"fur","r2":2.4,"to":[0,-5,0]}},
+      {"id":"legBR_lo","at":[0,-5,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legBR_up","shape":{"kind":"capsule","size":[2.4,1,1],"mat":"sock","r2":1.6,"to":[0,-4.9,0]}},
+      {"id":"legBR_ft","at":[0,-4.9,0],"joint":{"kind":"fixed"},"parent":"legBR_lo","shape":{"kind":"ellipsoid","size":[2.88,1.92,3.84],"mat":"sock","off":[0,0.86,0.96]}},
+      {"id":"earTipL","at":[0,4,0],"joint":{"kind":"fixed"},"parent":"earL","shape":{"kind":"cone","size":[2.2,2.4,1.6],"mat":"sock","off":[0,1.2,0]}},
+      {"id":"earTipR","at":[0,4,0],"joint":{"kind":"fixed"},"parent":"earR","shape":{"kind":"cone","size":[2.2,2.4,1.6],"mat":"sock","off":[0,1.2,0]}},
+      {"id":"chin","at":[0,-2.2,1.6],"blend":true,"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"ellipsoid","size":[5.6,3,4],"mat":"belly"}}
+    ],
+    "plan": "quadruped",
+    "scale": 0.95
+  },
+  "version": 1
+}

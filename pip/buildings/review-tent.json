@@ -1,0 +1,141 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-tent",
+  "name": "The Bell Tent",
+  "kind": "custom",
+  "era": "storybook",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:01:45.579Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 160
+  },
+  "exterior": {
+    "type": "tent:fortune",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [160,0],
+      [160,112],
+      [0,112]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 160,
+      "D": 112,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_earth_packed","p":{},"pal":{}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[160,0],"role":"back","faces":{"s":{"bands":[{"mat":"fab_burlap","z1":null}]}}},
+        {"id":"wFront","a":[0,112],"b":[160,112],"role":"front","faces":{"n":{"bands":[{"mat":"fab_burlap","z1":null}]}}},
+        {"id":"wLeft","b":[0,112],"t":8,"faces":{"e":{"bands":[{"mat":"fab_burlap","z1":null}]}}},
+        {"id":"wRight","a":[160,0],"b":[160,112],"t":8,"faces":{"w":{"bands":[{"mat":"fab_burlap","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"frontDoor","label":"the front door","w":32,"u":64,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":20,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":100,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"fortune teller's parlour","kind":"fortune_space","area":{"rects":[[0,0,160,112]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r1_table1","a":"tb_pedestal_round","x":80,"y":64,"tags":["gen:table","def:table_round","gen:review-tent","room:r1"]},
+        {"id":"r1_drapes2","a":"cur_cafe","x":80,"z":38,"wall":{"u":80,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_lt_candlestick3","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table1","dx":-3.5,"dy":-12},"tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_lt_candlestick4","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table1","dx":4.5,"dy":-14},"tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_lt_candlestick5","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table1","dx":-3.5,"dy":-4},"tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_sf_floor_cushi6","a":"sf_floor_cushion","x":13,"y":100,"tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_sf_floor_cushi7","a":"sf_floor_cushion","x":141,"y":104,"tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_bookshelf_tall8","a":"bookshelf_tall","x":80,"y":13,"tags":["gen:cluster","cl:r1_16","gen:review-tent","room:r1"]},
+        {"id":"r1_chair_armchair9","a":"chair_armchair","x":108,"y":20,"tags":["gen:cluster","cl:r1_16","gen:review-tent","room:r1"]},
+        {"id":"r1_table_side_rou10","a":"table_side_round","x":127,"y":16,"tags":["gen:cluster","cl:r1_16","gen:review-tent","room:r1"]},
+        {"id":"r1_chair_armchair22","a":"chair_armchair","x":13,"y":38,"rot":"E","tags":["gen:cluster","cl:r1_33","gen:review-tent","room:r1"]},
+        {"id":"r1_table_side_rou23","a":"table_side_round","x":11,"y":54,"rot":"E","tags":["gen:cluster","cl:r1_33","gen:review-tent","room:r1"]},
+        {"id":"r1_lt_candlestick24","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table_side_rou23","dx":-0.5,"dy":-2},"tags":["cl:r1_33","gen:review-tent","room:r1"]},
+        {"id":"r1_plant_fern25","a":"plant_fern","x":11,"y":70,"rot":"E","tags":["gen:cluster","cl:r1_33","gen:review-tent","room:r1"]},
+        {"id":"r1_table26","a":"table_low","x":133,"y":65,"tags":["gen:table","gen:review-tent","room:r1"]},
+        {"id":"r1_chair27","a":"chair_armchair","x":133,"y":50,"tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_chair28","a":"chair_armchair","x":133,"y":84,"rot":"N","tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_plant_fern29","a":"plant_fern","x":15,"y":16,"tags":["gen:cluster","cl:r1_34","gen:review-tent","room:r1"]},
+        {"id":"r1_rug30","a":"rug_hooked","x":80,"y":70,"layer":"floor-decal","tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_wear31","a":"wear_scuffs","x":126,"y":60,"layer":"floor-decal","tags":["gen:review-tent","room:r1"]},
+        {"id":"r1_wear32","a":"wear_nail_holes","x":72,"z":10,"wall":{"u":72,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tent","room:r1"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":40,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:review-tent"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":160,"h":112,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AFkCAQCgAgEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wC+AgEAAwIBAJwCAgCfAgEAAQIBAJ0CAQD/AEACAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AqAEBAP8A/wD/AL8BAgD/ADsBAQD/AE4BAQD/AM8BAQD/AOoBAQABAQEAmwECAAIBAQCcAQMAjQEBABEBAgCZAQEAnAEBAP8A/wD/AP8A/wD/AJU="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.7,0.66,0.62],"night":[0.18,0.16,0.24]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"seat_r1_chair_armchair9","label":"Sit down","kind":"seat","x":108,"y":20,"attach":{"obj":"r1_chair_armchair9","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair_armchair22","label":"Sit down","kind":"seat","x":13,"y":38,"attach":{"obj":"r1_chair_armchair22","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair27","label":"Sit at the table","kind":"seat","x":133,"y":50,"attach":{"obj":"r1_chair27","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair28","label":"Sit at the table","kind":"seat","x":133,"y":84,"attach":{"obj":"r1_chair28","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"start_door","label":"Just inside the front door","x":80,"y":84,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_fortune_teller_1_start","label":"Where Madame Odalys Wren comes in","kind":"cast","x":80,"y":84,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_tent_fortune_teller_1"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 2,
+      "kind": "fortune",
+      "type": "tent",
+      "size": "small",
+      "cast": [
+        {"name":"Madame Odalys Wren","from":"new","role":"fortune_teller","bed":null,"carries":[],"cell":null,"character":"ch_review_tent_fortune_teller_1","day":[{"from":"06:30","to":"08:00","act":"","doing":"up and about","where":"the town","with":""},{"from":"08:00","to":"12:00","act":"","doing":"at work","where":"fortune teller's parlour","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"fortune teller's parlour","with":""},{"from":"13:00","to":"18:00","act":"","doing":"at work","where":"fortune teller's parlour","with":""},{"from":"18:00","to":"21:30","act":"","doing":"supper and the evening","where":"the town","with":""},{"from":"21:30","to":"06:30","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:fortune_teller#1","work":null}
+      ],
+      "castMade": 1,
+      "doc": "bg_review_tent",
+      "index": "1286n0l",
+      "seed": 11,
+      "tries": {
+        "layout": 0,
+        "strategy": "single"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_tent. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-tent","tent"]
+  }
+}

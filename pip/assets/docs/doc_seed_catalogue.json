@@ -1,0 +1,88 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_seed_catalogue",
+  "kind": "book",
+  "title": "Burpee's Farm Annual (Seeds)",
+  "author": "W. Atlee Burpee & Co.",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#86c056",
+    "emblem": "leaf",
+    "size": "octavo",
+    "paper": "cream",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**FARM ANNUAL**"
+        },
+        {
+          "t": "center",
+          "text": "Seeds that Grow!"
+        },
+        {
+          "t": "center",
+          "text": "Philadelphia"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Tomatoes"
+        },
+        {
+          "t": "p",
+          "text": "*Livingston's Beauty:* smooth, round, a glossy pink-red. Ten cents the packet."
+        },
+        {
+          "t": "p",
+          "text": "*Yellow Pear:* little and sweet, for preserves."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Pumpkins"
+        },
+        {
+          "t": "p",
+          "text": "*Connecticut Field:* the big orange kind, for pies and for jack-o'-lanterns."
+        },
+        {
+          "t": "p",
+          "text": "*Mammoth:* \"may reach 200 lbs.\" (Pip has circled this one three times.)"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Beans and Radishes"
+        },
+        {
+          "t": "p",
+          "text": "*Kentucky Wonder* pole beans. *French Breakfast* radishes, ready in three weeks."
+        },
+        {
+          "t": "p",
+          "text": "Order early! Seeds sent post-paid to any farm in the Union."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "winterBoots",
+  "name": "Fur-lined boots",
+  "notes": "Warm boots to mid-shin with a thick fur cuff. For snow days.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "tex": "fab_leather"
+    },
+    "trim": {
+      "label": "Fur",
+      "alt": ["#f7f1e3","#f4efe4","#b5a8a9","#766872"],
+      "ramp": ["#d7c6ad","#c8b49a","#988178","#655256"],
+      "tex": "fab_sheepskin"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["hide","leather"],
+  "material": "hide",
+  "materials": ["hide"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black",
+      "regions": {
+        "main": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "grey": {
+      "label": "grey felt",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_wool_felt"},
+        "trim": {"alt":["#d7c6ad","#c8b49a","#988178","#655256"],"ramp":["#f7f1e3","#f4efe4","#b5a8a9","#766872"],"tex":"fab_sheepskin"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footL",
+      "r": [1.95,1.4,2.7],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footR",
+      "r": [1.95,1.4,2.7],
+      "region": "main"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.42,
+      "pad": 0.38,
+      "region": "main",
+      "seg": "shin",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.38,
+      "pad": 0.62,
+      "region": "trim",
+      "seg": "shin",
+      "to": 0.56
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": -1,
+    "stamina": 0,
+    "warmth": 3
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "value": 16,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

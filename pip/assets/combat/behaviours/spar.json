@@ -1,0 +1,31 @@
+{
+  "format": "pip-combat-behaviour",
+  "v": 1,
+  "id": "spar",
+  "name": "Spar (training)",
+  "notes": ["Creator C39: a light behaviour; §30's rules (C52) replace it, kept as a template."],
+  "calm": 4,
+  "keep": 15,
+  "leash": 220,
+  "lines": {
+    "down": ["Oof… I'm seeing stars!"],
+    "hit": ["Ha! Got you!","Keep your guard up!"],
+    "notice": ["Let's see what you've got, sprout!","Fists up!"],
+    "parried": ["Whoa! Nice block!","Ho ho, quick hands!"],
+    "retreat": ["Phew, give an old man a breather."],
+    "up": ["Back on my feet!","Again!"]
+  },
+  "mode": "spar",
+  "moves": [
+    {
+      "act": "cb_spar_jab",
+      "cooldown": 1.4,
+      "range": [0,20],
+      "weight": 3
+    }
+  ],
+  "notice": 140,
+  "recover": 0.7,
+  "retreatAt": 0.3,
+  "speed": 0.8
+}

@@ -1,0 +1,214 @@
+{
+ "format": "pip-arena-session",
+ "v": 1,
+ "id": "as_golden_gremlin_rush",
+ "name": "The shiny gremlin, rush",
+ "notes": [],
+ "tags": [],
+ "cast": [
+  {
+   "label": "Gremlin (rush)",
+   "kind": "creature",
+   "x": -20,
+   "y": -20,
+   "ai": "rules",
+   "control": "ai",
+   "dir": "W",
+   "key": "k1_crgremlinr",
+   "ref": "cr_gremlin_rush"
+  },
+  {
+   "label": "a silver spoon (shiny)",
+   "kind": "item",
+   "x": -60,
+   "y": -40,
+   "ai": "defensive",
+   "control": "puppet",
+   "dir": "S",
+   "key": "i2_spoon",
+   "ref": "spoon"
+  }
+ ],
+ "tracks": {
+  "i2_spoon": [],
+  "k1_crgremlinr": []
+ },
+ "base": "farmhouse",
+ "created": "2026-10-09T00:33:28.881Z",
+ "golden": {
+  "id": "as_golden_gremlin_rush",
+  "expect": [
+   {
+    "kind": "rule",
+    "agent": "k1_crgremlinr",
+    "by": 600,
+    "rule": "grab_shiny",
+    "words": "Pip is watching, and it goes for the spoon anyway, in a rush"
+   },
+   {
+    "kind": "event",
+    "agent": "k1_crgremlinr",
+    "type": "take",
+    "what": "spoon",
+    "words": "it takes the spoon in front of him"
+   },
+   {
+    "kind": "event",
+    "agent": "k1_crgremlinr",
+    "type": "stash",
+    "words": "and stashes it"
+   }
+  ],
+  "title": "The shiny gremlin, rush"
+ },
+ "iters": null,
+ "metrics": {
+  "frames": 730,
+  "acts": {},
+  "broken": 0,
+  "damage": 0,
+  "dps": 0,
+  "errors": 0,
+  "fired": 0,
+  "hitRate": 0,
+  "hits": 0,
+  "kills": 0,
+  "misses": 0,
+  "seconds": 12.17,
+  "specials": 0,
+  "stamina": 0,
+  "swings": 0,
+  "ttk": {},
+  "warnings": 0
+ },
+ "pinned": true,
+ "player": "pip",
+ "rec": {
+  "frames": 730,
+  "cast": [],
+  "events": [
+   [
+    2,
+    "bl",
+    {}
+   ],
+   [
+    2,
+    "fo",
+    {}
+   ],
+   [
+    5,
+    "arena",
+    {
+     "c": {
+      "label": "Gremlin (rush)",
+      "kind": "creature",
+      "x": -20,
+      "y": -20,
+      "ai": "rules",
+      "control": "ai",
+      "dir": "W",
+      "key": "k1_crgremlinr",
+      "ref": "cr_gremlin_rush"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    7,
+    "arena",
+    {
+     "c": {
+      "label": "a silver spoon (shiny)",
+      "kind": "item",
+      "x": -60,
+      "y": -40,
+      "ai": "defensive",
+      "control": "puppet",
+      "dir": "S",
+      "key": "i2_spoon",
+      "ref": "spoon"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    9,
+    "arena",
+    {
+     "dir": "SE",
+     "op": "face"
+    }
+   ]
+  ],
+  "dt": 0.016666666666666666,
+  "trace": [
+   "30cf1c9a",
+   "afb6f8fd",
+   "6a4d84d6",
+   "3fc5fe21",
+   "f97d384d",
+   "72504fee",
+   "67b17542",
+   "8918b1e7",
+   "3d37f859",
+   "c9041af9",
+   "561bb4d2",
+   "886c3e85",
+   "30556be0"
+  ]
+ },
+ "seed": 7,
+ "sky": "day",
+ "subjects": [
+  {
+   "id": "move:jab",
+   "label": "Pip's jab",
+   "kind": "move",
+   "data": {
+    "pow": 1,
+    "rad": 9,
+    "reach": 13
+   }
+  },
+  {
+   "id": "rule:k1_crgremlinr/bh_gremlin_rush:fears:0",
+   "label": "Gremlin (rush): Runs from predator",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives predator within 100 px, it runs away from it."
+   },
+   "data": {
+    "commit": 0.6,
+    "cooldown": 0,
+    "priority": 70,
+    "urgency": 1,
+    "within": 100
+   }
+  },
+  {
+   "id": "rule:k1_crgremlinr/grab_shiny",
+   "label": "Gremlin (rush): Rush for shiny things",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives shiny but not held by Pip and its mouth or hands are empty, it takes it in a rush, then stashes it at its hoard, then plays the quickscene qs_hoard_cackle."
+   },
+   "data": {
+    "commit": 0.8,
+    "cooldown": 20,
+    "priority": 70,
+    "urgency": 0.9,
+    "within": 0
+   }
+  }
+ ],
+ "template": "at_open_field",
+ "text": "The same gremlin with the rush variant: it dashes straight for the spoon even with Pip watching (§30.10, 4).",
+ "updated": "2026-10-09T00:33:41.328Z",
+ "versions": {
+  "move:jab": "e8322b55",
+  "rule:k1_crgremlinr/bh_gremlin_rush:fears:0": "d4dee392",
+  "rule:k1_crgremlinr/grab_shiny": "cf36c989"
+ }
+}

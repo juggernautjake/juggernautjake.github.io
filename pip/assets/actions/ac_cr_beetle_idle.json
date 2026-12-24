@@ -1,0 +1,122 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_beetle_idle",
+  "name": "Idle (looks about)",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its idle; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 500,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,0]
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 450,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [28,6]
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 350,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [28,6]
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 500,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [-24,2]
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 300,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [-24,2]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_beetle_idle",
+    "name": "Idle (looks about)",
+    "frames": [
+      {"d":500,"p":{"cr":1}},
+      {"d":450,"p":{"cr":1,"look":[28,6]}},
+      {"d":350,"p":{"cr":1,"look":[28,6]}},
+      {"d":500,"p":{"cr":1,"look":[-24,2]}},
+      {"d":300,"p":{"cr":1,"look":[-24,2]}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": true,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 2100,
+    "who": "cr:cr_beetle"
+  },
+  "iters": [],
+  "loop": true,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "calm",
+  "prompt": "idle (looks about)",
+  "track2d": "families",
+  "who": "cr:cr_beetle"
+}

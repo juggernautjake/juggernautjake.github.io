@@ -1,0 +1,190 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "bracers",
+  "name": "Bracers",
+  "notes": "Stiff leather bracers laced along the forearms, two straps each: they turn a glancing blow and a bowstring.",
+  "slot": "hands",
+  "layer": "hands",
+  "regions": {
+    "bare": {
+      "label": "Bare hand (2D)",
+      "ramp": ["#fbe0c4","#f4c49c","#d9966f","#b97b58"]
+    },
+    "main": {
+      "label": "Bracer",
+      "alt": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "materials": {
+        "bronze": {"alt":["#f0cc96","#d09a5c","#9e6c3e","#684630"],"ramp":["#e4b07c","#b87c44","#8a5636","#5a382c"],"tex":"met_brass"}
+      },
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"],
+      "tex": "fab_leather_tooled"
+    },
+    "trim": {
+      "label": "Straps",
+      "ramp": ["#e3cc9e","#d8bc84","#a28669","#6b554d"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["ranger","warrior"],
+  "covers": [],
+  "hands2d": {
+    "S": "bare.1",
+    "cuff": "main.1",
+    "s": "bare.2"
+  },
+  "held": null,
+  "kinds": ["leather","metal"],
+  "material": "leather",
+  "materials": ["leather","bronze"],
+  "overlay2d": {
+    "anchor": "hand",
+    "letters": {
+      "t": "trim.1",
+      "b": "main.1"
+    },
+    "views": {
+      "back": {
+        "y": -3,
+        "rows": [
+          "tt",
+          "bb"
+        ]
+      },
+      "front": {
+        "y": -3,
+        "rows": [
+          "tt",
+          "bb"
+        ]
+      },
+      "side": {
+        "y": -3,
+        "rows": [
+          "tt",
+          "bb"
+        ]
+      }
+    },
+    "more": [
+      {
+        "anchor": "handL",
+        "views": {
+          "back": {
+            "y": -3,
+            "rows": [
+              "tt",
+              "bb"
+            ]
+          },
+          "front": {
+            "y": -3,
+            "rows": [
+              "tt",
+              "bb"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "dark",
+      "regions": {
+        "main": {"alt":["#986d51","#7e4a2c","#673b2f","#492a2c"],"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":"fab_leather_tooled"},
+        "trim": {"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":null}
+      }
+    },
+    "green": {
+      "label": "green-dyed",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":"fab_leather_tooled"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sleeve",
+      "from": 0.3,
+      "pad": 0.75,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.9
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.42,
+      "pad": 0.86,
+      "region": "trim",
+      "seg": "fore",
+      "to": 0.48
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.72,
+      "pad": 0.86,
+      "region": "trim",
+      "seg": "fore",
+      "to": 0.78
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "bronze": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 35
+    },
+    "leather": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 10
+    }
+  },
+  "value": 10,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

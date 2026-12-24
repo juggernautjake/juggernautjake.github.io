@@ -1,0 +1,143 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "earrings",
+  "name": "Earrings",
+  "notes": "A pair of little drops for the ears: they catch the light when he turns his head.",
+  "slot": "trinket",
+  "layer": "face",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": null,
+  "materials": [],
+  "overlay2d": {
+    "anchor": "head",
+    "layer": "face",
+    "letters": {
+      "g": "gem.0"
+    },
+    "views": {
+      "front": {
+        "rows": ["g..........g"],
+        "x": -1,
+        "y": 7
+      },
+      "side": {
+        "rows": ["g"],
+        "x": 4,
+        "y": 7
+      },
+      "back": {
+        "rows": ["g..........g"],
+        "x": -1,
+        "y": 7
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "silver": {
+      "label": "silver",
+      "regions": {
+        "main": {
+          "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+          "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+          "tex": "met_hammered"
+        }
+      }
+    },
+    "ruby": {
+      "label": "ruby drops",
+      "regions": {
+        "gem": {
+          "ramp": ["#ffc0c0","#e85060","#a83040","#6a1e2c"],
+          "alt": ["#d19d9d","#be424f","#8a2734","#571924"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "bone": "head",
+      "at": ["-1 * (r[0] + 0.2)","-(r[1] * 0.3)","-0.4"],
+      "r": [0.35,0.5,0.35],
+      "region": "main",
+      "hi": 0.55,
+      "dbias": 0.6
+    },
+    {
+      "kind": "blob",
+      "bone": "head",
+      "at": ["-1 * (r[0] + 0.25)","-(r[1] * 0.3) - 1.0","-0.4"],
+      "r": [0.5,0.5,0.5],
+      "region": "gem",
+      "hi": 0.3,
+      "dbias": 0.6
+    },
+    {
+      "kind": "blob",
+      "bone": "head",
+      "at": ["1 * (r[0] + 0.2)","-(r[1] * 0.3)","-0.4"],
+      "r": [0.35,0.5,0.35],
+      "region": "main",
+      "hi": 0.55,
+      "dbias": 0.6
+    },
+    {
+      "kind": "blob",
+      "bone": "head",
+      "at": ["1 * (r[0] + 0.25)","-(r[1] * 0.3) - 1.0","-0.4"],
+      "r": [0.5,0.5,0.5],
+      "region": "gem",
+      "hi": 0.3,
+      "dbias": 0.6
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Drops",
+      "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+      "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+      "tex": "met_brass"
+    },
+    "gem": {
+      "label": "Pearls",
+      "ramp": ["#ffffff","#f6f0e8","#dcd0c4","#a89a8e"],
+      "alt": ["#d1d1d1","#cac5be","#b4aba1","#8a7e74"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 8,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

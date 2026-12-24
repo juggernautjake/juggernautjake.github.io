@@ -1,0 +1,164 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "cs_demo_biscuit_hat",
+  "name": "Demo: Biscuit and the hat",
+  "about": "A test scene with quick-time events (never triggered in play): Biscuit runs off with Pip's hat. Mash to catch him, timed taps to leap the fence, then follow his dodges. Every miss ends somewhere funny (Pip tumbles into the hay, laughs, and carries on).",
+  "test": true,
+  "where": {
+    "map": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"},
+    {"role":"dog","who":"biscuit"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [],
+  "rules": {
+    "input": "locked",
+    "interruptible": false,
+    "letterbox": true,
+    "music": "duck",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": true,
+    "skip": "toEnd",
+    "world": "hush"
+  },
+  "steps": [
+    {"id":"s1","do":"teleport","who":"pip","to":{"x":-110,"y":-92},"face":"W"},
+    {"id":"s2","do":"teleport","who":"dog","to":{"x":-132,"y":-90},"face":"E"},
+    {"id":"s3","do":"pickUp","who":"dog","item":"hat"},
+    {"id":"s4","do":"say","who":"pip","text":"Biscuit! That's my hat!","mood":"surprised"},
+    {"id":"s5","do":"emote","who":"dog","emote":"!"},
+    {
+      "id": "s6",
+      "do": "together",
+      "join": "all",
+      "steps": [
+        {"id":"s7","do":"run","who":"dog","to":{"x":-200,"y":-62},"face":"W","timeout":6},
+        {"id":"s8","do":"shout","who":"pip","text":"Come back here!"}
+      ]
+    },
+    {
+      "id": "q1",
+      "do": "qte",
+      "kind": "mash",
+      "label": "Catch Biscuit!",
+      "action": "interact",
+      "goal": 12,
+      "partial": 8,
+      "window": 3.5,
+      "arms": {
+        "success": [
+          {"id":"q1s1","do":"run","who":"pip","to":{"actor":"dog","offset":[14,0]},"timeout":4},
+          {"id":"q1s2","do":"say","who":"pip","text":"Almost had you!","mood":"excited"},
+          {"id":"q1s3","do":"act","who":"dog","act":"hop","dur":0.5}
+        ],
+        "partial": [
+          {"id":"q1p1","do":"run","who":"pip","to":{"x":-170,"y":-66},"timeout":4},
+          {"id":"q1p2","do":"act","who":"pip","act":"huff"},
+          {"id":"q1p3","do":"say","who":"pip","text":"Huff... puff... slow down!","mood":"tired"}
+        ],
+        "fail": [
+          {"id":"q1fa","do":"teleport","who":"pip","to":{"spot":"pipBed","floor":"yard"},"face":"S","fade":true},
+          {"id":"q1fb","do":"act","who":"pip","act":"lieDown"},
+          {"id":"q1fc","do":"emote","who":"pip","emote":"sweat"},
+          {"id":"q1fd","do":"act","who":"pip","act":"laugh"},
+          {"id":"q1fe","do":"say","who":"pip","text":"Hee hee! Hay everywhere!","mood":"happy"},
+          {"id":"q1ff","do":"teleport","who":"pip","to":{"x":-180,"y":-66},"face":"W","fade":true}
+        ]
+      }
+    },
+    {"id":"s9","do":"run","who":"dog","to":{"x":-262,"y":-27},"face":"W","timeout":6},
+    {
+      "id": "s10",
+      "do": "together",
+      "join": "all",
+      "steps": [
+        {"id":"s11","do":"run","who":"pip","to":{"x":-238,"y":-26},"face":"W","timeout":6},
+        {"id":"s12","do":"jump","who":"dog","times":1,"after":0.6}
+      ]
+    },
+    {"id":"s13","do":"teleport","who":"dog","to":{"x":-286,"y":-56},"face":"E"},
+    {"id":"s14","do":"say","who":"pip","text":"Over the fence?!","mood":"surprised"},
+    {
+      "id": "q2",
+      "do": "qte",
+      "kind": "sequence",
+      "label": "Leap the fence!",
+      "beat": 0.6,
+      "beats": ["interact","interact","jump"],
+      "arms": {
+        "success": [
+          {"id":"q2s1","do":"jump","who":"pip","times":1},
+          {"id":"q2s2","do":"teleport","who":"pip","to":{"x":-268,"y":-50},"face":"W"},
+          {"id":"q2s3","do":"say","who":"pip","text":"Whee! Over I go!","mood":"excited"}
+        ],
+        "partial": [
+          {"id":"q2p1","do":"jump","who":"pip","times":1},
+          {"id":"q2p2","do":"teleport","who":"pip","to":{"x":-268,"y":-50},"face":"W"},
+          {"id":"q2p3","do":"emote","who":"pip","emote":"sweat"},
+          {"id":"q2p4","do":"say","who":"pip","text":"Made it... barely!"}
+        ],
+        "fail": [
+          {"id":"q2fa","do":"teleport","who":"pip","to":{"spot":"pipBed","floor":"yard"},"face":"S","fade":true},
+          {"id":"q2fb","do":"act","who":"pip","act":"lieDown"},
+          {"id":"q2fc","do":"emote","who":"pip","emote":"sweat"},
+          {"id":"q2fd","do":"act","who":"pip","act":"laugh"},
+          {"id":"q2fe","do":"say","who":"pip","text":"Oof! Soft landing!","mood":"happy"},
+          {"id":"q2ff","do":"teleport","who":"pip","to":{"x":-268,"y":-50},"face":"W","fade":true}
+        ]
+      }
+    },
+    {"id":"s15","do":"act","who":"dog","act":"tilt","dur":0.8},
+    {"id":"s16","do":"say","who":"pip","text":"Which way, you rascal?"},
+    {
+      "id": "q3",
+      "do": "qte",
+      "kind": "direction",
+      "label": "Follow his dodges!",
+      "dirs": ["left","up","right"],
+      "arms": {
+        "success": [
+          {"id":"q3s1","do":"run","who":"pip","to":{"actor":"dog","offset":[12,2]},"timeout":4},
+          {"id":"q3s2","do":"putDown","who":"dog"},
+          {"id":"q3s3","do":"outfit","who":"pip","item":"hat"},
+          {"id":"q3s4","do":"say","who":"pip","text":"Got it! Good boy!","mood":"happy"},
+          {"id":"q3s5","do":"emote","who":"dog","emote":"heart"}
+        ],
+        "partial": [
+          {"id":"q3p1","do":"act","who":"dog","act":"shake","dur":0.8},
+          {"id":"q3p2","do":"putDown","who":"dog"},
+          {"id":"q3p3","do":"outfit","who":"pip","item":"hat"},
+          {"id":"q3p4","do":"say","who":"pip","text":"He dropped it! Close enough!"}
+        ],
+        "fail": [
+          {"id":"q3fa","do":"teleport","who":"pip","to":{"spot":"pipBed","floor":"yard"},"face":"S","fade":true},
+          {"id":"q3fb","do":"act","who":"pip","act":"lieDown"},
+          {"id":"q3fc","do":"emote","who":"pip","emote":"sweat"},
+          {"id":"q3fd","do":"act","who":"pip","act":"laugh"},
+          {"id":"q3fe","do":"say","who":"pip","text":"Whoa, dizzy! Hee hee!","mood":"happy"},
+          {"id":"q3ff","do":"teleport","who":"pip","to":{"x":-268,"y":-50},"face":"W","fade":true},
+          {"id":"q3f7","do":"trot","who":"dog","to":{"actor":"pip","offset":[-14,2]},"timeout":5},
+          {"id":"q3f8","do":"putDown","who":"dog"},
+          {"id":"q3f9","do":"outfit","who":"pip","item":"hat"},
+          {"id":"q3f10","do":"say","who":"pip","text":"Aw, you brought it back!","mood":"happy"}
+        ]
+      }
+    },
+    {"id":"s17","do":"act","who":"dog","act":"hop","dur":0.5},
+    {"id":"s18","do":"say","who":"pip","text":"Silly Biscuit.","mood":"happy"},
+    {"id":"s19","do":"camera","mode":"pip","dur":1}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": []
+}

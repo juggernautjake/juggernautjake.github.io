@@ -1,0 +1,539 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "vb_peek_under",
+ "name": "Peek out from under",
+ "status": "approved",
+ "notes": [
+  "Wave A1 (creator C40.4): a core verb's animation made rig first (tools/creator/waves/a1-verbs.mjs); keyframes as data, 2D derived from the rig."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 600,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -7.8,
+    "x": 0.5,
+    "lean": 1,
+    "side": -0.04,
+    "head": [
+     -0.75,
+     0.15,
+     0
+    ],
+    "armL": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "legR": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "eyes": "peek",
+    "mouth": "closed"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    0
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 450,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -7.8,
+    "x": 0.5,
+    "lean": 1,
+    "side": -0.04,
+    "head": [
+     -0.75,
+     -0.025,
+     0
+    ],
+    "armL": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "legR": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "eyes": "peek",
+    "mouth": "closed"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 600,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -7.8,
+    "x": 0.5,
+    "lean": 1,
+    "side": -0.04,
+    "head": [
+     -0.75,
+     -0.2,
+     0
+    ],
+    "armL": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "legR": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "eyes": "peek",
+    "mouth": "closed"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 450,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -7.8,
+    "x": 0.5,
+    "lean": 1,
+    "side": -0.04,
+    "head": [
+     -0.75,
+     -0.025,
+     0
+    ],
+    "armL": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.8,
+      -2.6,
+      4.6
+     ],
+     "fist": 0,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "legR": {
+     "foot": [
+      0.8,
+      0.6,
+      -2.4
+     ],
+     "toe": 0,
+     "knee": 0.6
+    },
+    "eyes": "peek",
+    "mouth": "closed"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "dive",
+    0
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "vb_peek_under",
+  "name": "Peek out from under",
+  "who": "any",
+  "loop": true,
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "map2d": {
+   "pip": "dive",
+   "npc": "stand"
+  },
+  "ms": 2100,
+  "track2d": "derived",
+  "frames": [
+   {
+    "p": {
+     "y": -7.8,
+     "x": 0.5,
+     "lean": 1,
+     "side": -0.04,
+     "head": [
+      -0.75,
+      0.15,
+      0
+     ],
+     "armL": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "legR": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "eyes": "peek",
+     "mouth": "closed"
+    },
+    "d": 600,
+    "m2d": [
+     "dive",
+     0
+    ]
+   },
+   {
+    "p": {
+     "y": -7.8,
+     "x": 0.5,
+     "lean": 1,
+     "side": -0.04,
+     "head": [
+      -0.75,
+      -0.025,
+      0
+     ],
+     "armL": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "legR": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "eyes": "peek",
+     "mouth": "closed"
+    },
+    "d": 450,
+    "m2d": [
+     "dive",
+     0
+    ]
+   },
+   {
+    "p": {
+     "y": -7.8,
+     "x": 0.5,
+     "lean": 1,
+     "side": -0.04,
+     "head": [
+      -0.75,
+      -0.2,
+      0
+     ],
+     "armL": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "legR": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "eyes": "peek",
+     "mouth": "closed"
+    },
+    "d": 600,
+    "m2d": [
+     "dive",
+     0
+    ]
+   },
+   {
+    "p": {
+     "y": -7.8,
+     "x": 0.5,
+     "lean": 1,
+     "side": -0.04,
+     "head": [
+      -0.75,
+      -0.025,
+      0
+     ],
+     "armL": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.8,
+       -2.6,
+       4.6
+      ],
+      "fist": 0,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "legR": {
+      "foot": [
+       0.8,
+       0.6,
+       -2.4
+      ],
+      "toe": 0,
+      "knee": 0.6
+     },
+     "eyes": "peek",
+     "mouth": "closed"
+    },
+    "d": 450,
+    "m2d": [
+     "dive",
+     0
+    ]
+   }
+  ]
+ },
+ "iters": [],
+ "loop": true,
+ "map2d": {
+  "pip": "dive",
+  "npc": "stand"
+ },
+ "mood": "",
+ "prompt": "",
+ "who": "any",
+ "track2d": "derived",
+ "wave": "A1"
+}

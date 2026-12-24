@@ -1,0 +1,52 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "The worms",
+  "size": "tiny",
+  "about": "Worms in the garden soil. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 1,
+    "mana": 0,
+    "perception": 2,
+    "resist": {},
+    "speed": 10,
+    "stamina": 20,
+    "strength": 1
+  },
+  "danger": 0,
+  "diet": "plants",
+  "loot": {
+    "beaten": "flees"
+  },
+  "nature": "bug",
+  "sentience": "instinct",
+  "spawn": {
+    "cap": 4,
+    "chance": 1,
+    "group": [1,2],
+    "season": ["spring","summer","autumn"],
+    "time": [],
+    "weather": [],
+    "where": ["garden"]
+  },
+  "temperament": {
+    "aggression": 0,
+    "bravery": 10,
+    "curiosity": 10,
+    "friendly": 50,
+    "greedy": 0,
+    "loyalty": 0,
+    "pack": 30,
+    "sneaky": 40,
+    "tameable": 0,
+    "territoriality": 0
+  },
+  "weapons": [],
+  "who": "worm"
+}

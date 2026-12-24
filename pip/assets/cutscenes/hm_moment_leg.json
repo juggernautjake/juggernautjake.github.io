@@ -1,0 +1,57 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_leg",
+  "name": "GrandPip's chicken leg (hand-made)",
+  "about": "Mom brings GrandPip a chicken leg; he eats it and tosses the bone to Biscuit, who gnaws it. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"},
+    {"role":"dog","who":"biscuit"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"the director's second meal beat","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"leg\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":30,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:leg","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "the director's second meal beat"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:leg",
+    "tune": {}
+  }
+}

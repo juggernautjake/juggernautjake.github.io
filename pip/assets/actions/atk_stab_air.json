@@ -1,0 +1,529 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "atk_stab_air",
+ "name": "Dagger: Air hit",
+ "status": "approved",
+ "notes": [
+  "Gear wave G3: the dagger attack set (tools/creator/gear-waves/g3-attacks.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 51,
+   "ease": "out",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "windup"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": 0.1,
+    "twist": 0.2,
+    "armL": {
+     "hand": [
+      0.8,
+      -5.6,
+      2.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.6,
+      -3.2,
+      0.4
+     ],
+     "fist": 1,
+     "elbow": 0.7
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0.1,
+      0.1,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 30,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "active"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": 0.24,
+    "twist": -0.15,
+    "armL": {
+     "hand": [
+      0.8,
+      -5.6,
+      2.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.6,
+      -2,
+      6.2
+     ],
+     "fist": 1,
+     "elbow": 0.4
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "hair": [
+     -0.62,
+     0.096,
+     -0.414
+    ],
+    "hem": [
+     -0.62,
+     -0.496
+    ],
+    "tail": [
+     -0.744,
+     0.106,
+     -0.496
+    ],
+    "face": "shout",
+    "smear": [
+     [
+      [
+       6.623,
+       18.751,
+       -0.549
+      ],
+      [
+       4.418,
+       18.373,
+       8.245
+      ],
+      2.6
+     ]
+    ],
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0.04,
+      0.04,
+      1
+     ]
+    },
+    "smearArm": "R"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    1
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 60,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": 0.2,
+    "twist": -0.12,
+    "armL": {
+     "hand": [
+      0.8,
+      -5.6,
+      2.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.7,
+      -2.2,
+      5.6
+     ],
+     "fist": 1,
+     "elbow": 0.4
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "hair": [
+     0.176,
+     -0.035,
+     0.117
+    ],
+    "hem": [
+     0.176,
+     0.141
+    ],
+    "tail": [
+     0.211,
+     -0.039,
+     0.141
+    ],
+    "face": "shout",
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0.06,
+      0.02,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    2
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "atk_stab_air",
+  "name": "Dagger: Air hit",
+  "frames": [
+   {
+    "d": 51,
+    "ev": "windup",
+    "p": {
+     "lean": 0.1,
+     "twist": 0.2,
+     "armL": {
+      "hand": [
+       0.8,
+       -5.6,
+       2.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.6,
+       -3.2,
+       0.4
+      ],
+      "fist": 1,
+      "elbow": 0.7
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0.1,
+       0.1,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "airClub",
+     0
+    ]
+   },
+   {
+    "d": 30,
+    "ev": "active",
+    "p": {
+     "lean": 0.24,
+     "twist": -0.15,
+     "armL": {
+      "hand": [
+       0.8,
+       -5.6,
+       2.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.6,
+       -2,
+       6.2
+      ],
+      "fist": 1,
+      "elbow": 0.4
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "hair": [
+      -0.62,
+      0.096,
+      -0.414
+     ],
+     "hem": [
+      -0.62,
+      -0.496
+     ],
+     "tail": [
+      -0.744,
+      0.106,
+      -0.496
+     ],
+     "face": "shout",
+     "smear": [
+      [
+       [
+        6.623,
+        18.751,
+        -0.549
+       ],
+       [
+        4.418,
+        18.373,
+        8.245
+       ],
+       2.6
+      ]
+     ],
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0.04,
+       0.04,
+       1
+      ]
+     },
+     "smearArm": "R"
+    },
+    "m2d": [
+     "airClub",
+     1
+    ]
+   },
+   {
+    "d": 60,
+    "p": {
+     "lean": 0.2,
+     "twist": -0.12,
+     "armL": {
+      "hand": [
+       0.8,
+       -5.6,
+       2.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.7,
+       -2.2,
+       5.6
+      ],
+      "fist": 1,
+      "elbow": 0.4
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "hair": [
+      0.176,
+      -0.035,
+      0.117
+     ],
+     "hem": [
+      0.176,
+      0.141
+     ],
+     "tail": [
+      0.211,
+      -0.039,
+      0.141
+     ],
+     "face": "shout",
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0.06,
+       0.02,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "airClub",
+     2
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": false,
+  "map2d": {
+   "pip": "airClub",
+   "npc": "stand"
+  },
+  "ms": 141,
+  "who": "pip",
+  "set": "stab",
+  "move": "air"
+ },
+ "iters": [],
+ "loop": false,
+ "map2d": {
+  "pip": "airClub",
+  "npc": "stand"
+ },
+ "mood": "excited",
+ "prompt": "",
+ "who": "pip",
+ "wave": "G3",
+ "attack": {
+  "set": "stab",
+  "move": "air"
+ }
+}

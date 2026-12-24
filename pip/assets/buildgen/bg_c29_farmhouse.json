@@ -1,0 +1,232 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_c29_farmhouse",
+  "name": "A farmhouse",
+  "status": "built",
+  "tags": [],
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T11:36:20.341Z",
+    "conflicts": [],
+    "index": "1ik2ni7",
+    "seed": 5,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "c29_farmhouse",
+  "cost": {
+    "usd": 0
+  },
+  "created": "2026-10-07T11:36:19.939Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"8 rooms on 2 floors (ground, upper)","why":"the game's three floor slots"},{"verdict":"strong","what":"a medium footprint, up to 320 × 208 px","why":"the rooms need about 30% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards scrubbed pine","rooms":["r1"],"standIn":null,"verdict":"strong","what":"floor: boards scrubbed pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r1","r3"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"},{"id":"fl_oak","label":"Oak boards","key":"floor:boards oak","rooms":["r2"],"standIn":null,"verdict":"strong","what":"floor: boards oak","why":"matches “Oak boards”"},{"id":"wl_paper_ivy","label":"Wallpaper: ivy","key":"wall:wallpaper","rooms":["r2","r4","r5","r6"],"standIn":null,"verdict":"strong","what":"wall: wallpaper","why":"matches “Wallpaper: ivy”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r3","r4","r5","r6"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"fl_ash","label":"Ash boards","key":"floor:boards","rooms":["r7"],"standIn":null,"verdict":"strong","what":"floor: boards","why":"matches “Ash boards”"},{"id":"wl_whitewash","label":"Whitewash (brushed)","key":"wall:whitewash","rooms":["r7"],"standIn":null,"verdict":"strong","what":"wall: whitewash","why":"matches “Whitewash (brushed)”"},{"id":"fl_painted","label":"Painted boards","key":"floor:boards painted","rooms":["r8"],"standIn":null,"verdict":"strong","what":"floor: boards painted","why":"matches “Painted boards”"},{"id":"wl_beadboard","label":"Beadboard","key":"wall:beadboard","rooms":["r8"],"standIn":null,"verdict":"strong","what":"wall: beadboard","why":"matches “Beadboard”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"st_cookstove","label":"Cookstove (range, small, step-top)","must":false,"room":"kitchen","verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},{"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","must":false,"room":"kitchen","verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},{"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","must":false,"room":"kitchen","verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"kitchen","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"kitchen","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"pantry_shelves","label":"Pantry shelves (preserves)","must":false,"room":"kitchen","verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},{"id":"kw_frying_pan","label":"Frying pan (sheet iron)","must":false,"room":"kitchen","verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"kitchen","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"parlour","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"seat_settee","label":"Settee (camel back, recolourable)","must":false,"room":"parlour","verdict":"strong","what":"a settee","why":"matches “Settee (camel back, recolourable)”"},{"id":"tb_tea","label":"Tea table (with a tray rim)","must":false,"room":"parlour","verdict":"strong","what":"a side table","why":"matches “Tea table (with a tray rim)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"parlour","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"picture_landscape_farm","label":"Picture: the farm","must":false,"room":"parlour","verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},{"id":"wd_clock_cuckoo","label":"Cuckoo clock","must":false,"room":"parlour","verdict":"strong","what":"a clock","why":"matches “Cuckoo clock”"},{"id":"mc_secret_shelf","label":"Bookshelf (secret)","must":false,"room":"parlour","verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf (secret)”"},{"id":"coat_rack","label":"Coat rack (turned pole, pegs)","must":false,"room":"hall","verdict":"strong","what":"a coat rack","why":"matches “Coat rack (turned pole, pegs)”"},{"id":"seat_bench","label":"Bench (pine, backless)","must":false,"room":"hall","verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},{"id":"rug_runner_l","label":"Rag runner, long","must":false,"room":"hall","verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"bedroom 1","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","must":false,"room":"bedroom 1","verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"bedroom 1","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","must":false,"room":"bedroom 1","verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"bedroom 1","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"bedroom 1","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"bedroom 2","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","must":false,"room":"bedroom 2","verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"bedroom 2","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","must":false,"room":"bedroom 2","verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"bedroom 2","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"bedroom 2","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"bedroom 3","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","must":false,"room":"bedroom 3","verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"bedroom 3","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","must":false,"room":"bedroom 3","verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"bedroom 3","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"bedroom 3","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"pantry_shelves","label":"Pantry shelves (preserves)","must":false,"room":"pantry","verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"pantry","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"pn_flour_sack","label":"Flour sack","must":false,"room":"pantry","verdict":"strong","what":"sacks","why":"matches “Flour sack”"},{"id":"pickle_crock","label":"Pickle crock","must":false,"room":"pantry","verdict":"strong","what":"crocks","why":"matches “Pickle crock”"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"washroom","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"tub_clawfoot","label":"Clawfoot tub","must":false,"room":"washroom","verdict":"strong","what":"a bathtub","why":"matches “Clawfoot tub”"},{"id":"chamber_pot","label":"Chamber pot","must":false,"room":"washroom","verdict":"strong","what":"a chamber pot","why":"matches “Chamber pot”"},{"id":"towel_rail","label":"Towel rail (towel horse)","must":false,"room":"washroom","verdict":"strong","what":"a towel rail","why":"matches “Towel rail (towel horse)”"}],"pips":4,"rooms":[{"id":"r1","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},{"id":"r2","label":"parlour","kind":"parlour","floor":"ground","n":7,"pips":4,"share":1,"strong":7},{"id":"r3","label":"hall","kind":"hall","floor":"ground","n":3,"pips":4,"share":1,"strong":3},{"id":"r4","label":"bedroom 1","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6},{"id":"r5","label":"bedroom 2","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6},{"id":"r6","label":"bedroom 3","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6},{"id":"r7","label":"pantry","kind":"pantry","floor":"ground","n":4,"pips":4,"share":1,"strong":4},{"id":"r8","label":"washroom","kind":"washroom","floor":"ground","n":4,"pips":4,"share":1,"strong":4}],"share":1,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the warm feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"kitchen","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","room":"parlour","verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"parlour","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"hall","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bedroom 1","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bedroom 2","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bedroom 3","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for kitchen and pantry","why":"assets/loot/pantry_common.json"},{"verdict":"strong","what":"a loot table for bedroom 1 and bedroom 2","why":"assets/loot/drawer_odds.json"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"farmhand","kind":"outfit","role":"farmer","verdict":"strong","what":"2 farmers: an outfit","why":"the farmhand outfit"},{"kind":"act","act":"pitch hay","role":"farmer","verdict":"strong","what":"farmer: pitch hay","why":"an act the rig or the action library has"},{"kind":"act","act":"till the soil","role":"farmer","verdict":"strong","what":"farmer: till the soil","why":"an act the rig or the action library has"},{"role":"child","verdict":"strong","what":"child","why":"stand-in people (C18's base humanoid) unless you ask for real ones (O46)"}],"pips":4,"share":1,"word":"Confident"}
+    ],
+    "hash": "r0ygna",
+    "index": "1ik2ni7",
+    "matches": [
+      {"id":"st_cookstove","label":"Cookstove (range, small, step-top)","asked":null,"key":"r1:cookstove","must":false,"n":1,"need":"cookstove","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},
+      {"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","asked":null,"key":"r1:counter","must":false,"n":1,"need":"counter","opt":false,"room":"r1","score":0.9,"standIn":null,"verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},
+      {"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","asked":null,"key":"r1:sink","must":false,"n":1,"need":"sink","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r1:table","must":false,"n":1,"need":"table","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r1:chair","must":false,"n":2,"need":"chair","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"pantry_shelves","label":"Pantry shelves (preserves)","asked":null,"key":"r1:pantry_shelves","must":false,"n":1,"need":"pantry_shelves","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},
+      {"id":"kw_frying_pan","label":"Frying pan (sheet iron)","asked":null,"key":"r1:pots","must":false,"n":2,"need":"pots","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r1:barrel","must":false,"n":1,"need":"barrel","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r1:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","asked":null,"key":"r2:hearth","must":false,"n":1,"need":"hearth","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r2:armchair","must":false,"n":2,"need":"armchair","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"seat_settee","label":"Settee (camel back, recolourable)","asked":null,"key":"r2:settee","must":false,"n":1,"need":"settee","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a settee","why":"matches “Settee (camel back, recolourable)”"},
+      {"id":"tb_tea","label":"Tea table (with a tray rim)","asked":null,"key":"r2:side_table","must":false,"n":1,"need":"side_table","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a side table","why":"matches “Tea table (with a tray rim)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r2:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"picture_landscape_farm","label":"Picture: the farm","asked":null,"key":"r2:picture","must":false,"n":2,"need":"picture","opt":false,"room":"r2","score":0.98,"standIn":null,"verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},
+      {"id":"wd_clock_cuckoo","label":"Cuckoo clock","asked":null,"key":"r2:clock","must":false,"n":1,"need":"clock","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a clock","why":"matches “Cuckoo clock”"},
+      {"id":"mc_secret_shelf","label":"Bookshelf (secret)","asked":null,"key":"r2:bookshelf","must":false,"n":1,"need":"bookshelf","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a bookshelf","why":"matches “Bookshelf (secret)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r2:lamp","must":false,"n":2,"need":"lamp","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"coat_rack","label":"Coat rack (turned pole, pegs)","asked":null,"key":"r3:coat_rack","must":false,"n":1,"need":"coat_rack","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a coat rack","why":"matches “Coat rack (turned pole, pegs)”"},
+      {"id":"seat_bench","label":"Bench (pine, backless)","asked":null,"key":"r3:bench","must":false,"n":1,"need":"bench","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},
+      {"id":"rug_runner_l","label":"Rag runner, long","asked":null,"key":"r3:rug_runner","must":false,"n":1,"need":"rug_runner","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a runner rug","why":"matches “Rag runner, long”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r3:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r4:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","asked":null,"key":"r4:nightstand","must":false,"n":1,"need":"nightstand","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r4:wardrobe","must":false,"n":1,"need":"wardrobe","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","asked":null,"key":"r4:dresser","must":false,"n":1,"need":"dresser","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r4:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r4:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r4:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r5:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","asked":null,"key":"r5:nightstand","must":false,"n":1,"need":"nightstand","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r5:wardrobe","must":false,"n":1,"need":"wardrobe","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","asked":null,"key":"r5:dresser","must":false,"n":1,"need":"dresser","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r5:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r5:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r5:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r6:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","asked":null,"key":"r6:nightstand","must":false,"n":1,"need":"nightstand","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r6:wardrobe","must":false,"n":1,"need":"wardrobe","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","asked":null,"key":"r6:dresser","must":false,"n":1,"need":"dresser","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r6:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r6:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r6:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"pantry_shelves","label":"Pantry shelves (preserves)","asked":null,"key":"r7:pantry_shelves","must":false,"n":1,"need":"pantry_shelves","opt":false,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r7:barrel","must":false,"n":1,"need":"barrel","opt":true,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"pn_flour_sack","label":"Flour sack","asked":null,"key":"r7:sacks","must":false,"n":1,"need":"sacks","opt":true,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"sacks","why":"matches “Flour sack”"},
+      {"id":"pickle_crock","label":"Pickle crock","asked":null,"key":"r7:crock","must":false,"n":1,"need":"crock","opt":true,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"crocks","why":"matches “Pickle crock”"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r8:washstand","must":false,"n":1,"need":"washstand","opt":false,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"tub_clawfoot","label":"Clawfoot tub","asked":null,"key":"r8:tub","must":false,"n":1,"need":"tub","opt":true,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a bathtub","why":"matches “Clawfoot tub”"},
+      {"id":"chamber_pot","label":"Chamber pot","asked":null,"key":"r8:chamber_pot","must":false,"n":1,"need":"chamber_pot","opt":true,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a chamber pot","why":"matches “Chamber pot”"},
+      {"id":"towel_rail","label":"Towel rail (towel horse)","asked":null,"key":"r8:towel_rail","must":false,"n":1,"need":"towel_rail","opt":true,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a towel rail","why":"matches “Towel rail (towel horse)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},
+      {"id":"r2","label":"parlour","kind":"parlour","floor":"ground","n":7,"pips":4,"share":1,"strong":7},
+      {"id":"r3","label":"hall","kind":"hall","floor":"ground","n":3,"pips":4,"share":1,"strong":3},
+      {"id":"r4","label":"bedroom 1","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6},
+      {"id":"r5","label":"bedroom 2","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6},
+      {"id":"r6","label":"bedroom 3","kind":"bedroom","floor":"upper","n":6,"pips":4,"share":1,"strong":6},
+      {"id":"r7","label":"pantry","kind":"pantry","floor":"ground","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r8","label":"washroom","kind":"washroom","floor":"ground","n":4,"pips":4,"share":1,"strong":4}
+    ]
+  },
+  "generated": [],
+  "jobs": [
+    {
+      "id": "j_20261007113620_c6131d",
+      "kind": "build.understand",
+      "at": "2026-10-07T11:36:20.262Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007100723_f25624",
+      "kind": "build.plan",
+      "at": "2026-10-07T11:36:20.902Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "Willow Creek Farmhouse",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"cookstove","pick":"st_cookstove"},{"n":1,"need":"counter","pick":"ck_base"},{"n":1,"need":"sink","pick":"ck_dry_sink"},{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":2,"need":"chair","pick":"ch_captain"},{"n":1,"need":"pantry_shelves","pick":"pantry_shelves"},{"n":2,"need":"pots","pick":"kw_frying_pan"},{"n":1,"need":"barrel","pick":"water_barrel"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["tw_honey_pot","st_herb_pots","tw_bowl","kw_bowl","pn_basket_bread","fd_loaf"]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"hearth","pick":"fp_stone"},{"n":2,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"settee","pick":"seat_settee"},{"n":1,"need":"side_table","pick":"tb_tea"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":2,"need":"picture","pick":"picture_landscape_farm"},{"n":1,"need":"clock","pick":"wd_clock_cuckoo"},{"n":1,"need":"bookshelf","pick":"mc_secret_shelf"},{"n":2,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["st_book_open","st_book","tw_teapot","st_bud_vase","st_vase_flowers","clock_mantel"]}},
+      {"id":"r3","label":null,"decor":{"rugs":1,"walls":"few"},"items":[{"n":1,"need":"coat_rack","pick":"coat_rack"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r4","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"nightstand","pick":"table_nightstand"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"dresser","pick":"dresser_bureau"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["st_book_open","st_book","ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r5","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"nightstand","pick":"table_nightstand"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"dresser","pick":"dresser_bureau"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["st_book_open","st_book","ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r6","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"nightstand","pick":"table_nightstand"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"dresser","pick":"dresser_bureau"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["st_book_open","st_book","ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r7","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"pantry_shelves","pick":"pantry_shelves"},{"n":1,"need":"barrel","pick":"water_barrel"},{"n":1,"need":"sacks","pick":"pn_flour_sack"},{"n":1,"need":"crock","pick":"pickle_crock"}],"lights":[],"smalls":{"density":"busy","themes":["pn_cookie_jar","lt_firefly_jar","pn_salt_crock","crock_butter","pn_cheese","fd_cheese_board"]}},
+      {"id":"r8","label":null,"decor":{"rugs":1,"walls":"few"},"items":[{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"tub","pick":"tub_clawfoot"}],"lights":[],"smalls":{"density":"sparse","themes":[]}}
+    ]
+  },
+  "proposals": [],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a farmhouse"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "medium",
+    "cast": [
+      {"details":"","n":2,"role":"farmer","standIn":false},
+      {"details":"","n":1,"role":"child","standIn":true}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of two floors","text":"of two floors","why":"the farmhouse's usual floors"},
+      {"confirmed":false,"field":"size","guess":"medium","text":"about the farmhouse's size","why":"nothing said how big, so the farmhouse's usual size"},
+      {"confirmed":false,"field":"cast","guess":"2 farmer, 1 child","text":"Three people","why":"the farmhouse's usual people for its size"},
+      {"confirmed":false,"field":"lighting","guess":"warm","text":"warm light","why":"the farmhouse's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the farmhouse's usual floors","value":"two floors"},
+      {"field":"size","from":"the farmhouse's usual size","value":"medium"},
+      {"field":"cast","from":"the farmhouse's usual people","value":"two farmers, one child"},
+      {"field":"mood","from":"the farmhouse preset","value":"cosy"},
+      {"field":"condition","from":"the farmhouse preset","value":"lived-in"},
+      {"field":"lighting","from":"the farmhouse preset","value":"warm"},
+      {"field":"security","from":"the farmhouse preset","value":"some"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": true
+    },
+    "judged": [],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"kitchen","kind":"kitchen","area":[4800,12000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r2","label":"parlour","kind":"parlour","area":[6400,14000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r3","label":"hall","kind":"hall","area":[2400,8000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r4","label":"bedroom 1","kind":"bedroom","area":[4800,10000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r5","label":"bedroom 2","kind":"bedroom","area":[4800,10000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r6","label":"bedroom 3","kind":"bedroom","area":[4800,10000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r7","label":"pantry","kind":"pantry","area":[1600,4800],"floor":"ground","why":"","zone":"service"},
+      {"id":"r8","label":"washroom","kind":"washroom","area":[1600,4800],"floor":"ground","why":"","zone":"private"}
+    ],
+    "questions": [],
+    "summary": "A cosy farmhouse of two floors, about the farmhouse's size. A kitchen, a parlour, a hall, a pantry and a washroom, with three bedrooms upstairs. Three people: two farmers and a child (stand-ins who come and go). Lived-in, warm light.",
+    "type": {
+      "id": "farmhouse",
+      "why": "from “farm house”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T11:36:21.128Z",
+  "versions": [
+    {
+      "at": "2026-10-07T11:36:21.104Z",
+      "building": "buildings/c29-farmhouse.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 73,
+      "seed": 5,
+      "what": "generate"
+    }
+  ]
+}

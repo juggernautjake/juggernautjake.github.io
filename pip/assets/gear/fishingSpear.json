@@ -1,0 +1,255 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "fishingSpear",
+  "name": "Fishing spear",
+  "notes": "A trident for the creek: three barbed iron tines on a long ash shaft.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "thrust",
+  "band": "B1",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["thrust","thrust","lunge"],
+    "grip": 0,
+    "grip2": 5,
+    "slung": "back",
+    "tip": 19.6
+  },
+  "held2d": {
+    "at": "t < -5.88 || t > 16.79 ? null : (t >= 12.64 && t <= 15.29 && (abs(kk - -0.9) < 0.5 || abs(kk - 0) < 0.5 || abs(kk - 0.9) < 0.5)) || (abs(t - 12.64) < 0.5 && kk >= -0.78 && kk <= 0.78) ? (pal.M) : t >= -4.68 && t <= 12.79 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 17,
+    "fore": true,
+    "pal": {
+      "m": "#b7b8c2",
+      "M": "#8a8c98",
+      "D": "#5f5868",
+      "w": "#ecc894",
+      "W": "#d4a670",
+      "V": "#ac7e4c",
+      "e": "#dfdfe4"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "fishingSpear"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "iron",
+  "materials": ["iron"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "uncommon",
+  "recipe": {
+    "craft": {
+      "stick": 3,
+      "pebble": 1
+    }
+  },
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "met_iron"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#dfdfe4","#b3b4bc","#97929d","#857f8b"],
+      "alt": ["#c5c6ce","#a1a3ad","#7f7986","#696170"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.04,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 2,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 13,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 14,
+      "stats": {
+        "armor": 0,
+        "crit": 0.04,
+        "damage": 2,
+        "luck": 0,
+        "magic": 0,
+        "reach": 2,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 13,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 14,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "fishingSpear",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,0.8))"],
+              ["d","w.dir ?? [0.2,-0.35,1]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 16.2)), mulS(side, -1))",
+          "b": "add(add(grip, mulS(axis, 16.2)), mulS(side, 1))",
+          "ra": 0.36,
+          "rb": 0.36,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 16.2)), mulS(side, -1))",
+          "b": "add(add(grip, mulS(axis, 19.6)), mulS(side, -1.15))",
+          "ra": 0.3,
+          "rb": 0.1,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 16.2)), mulS(side, 0))",
+          "b": "add(add(grip, mulS(axis, 19.6)), mulS(side, 0))",
+          "ra": 0.3,
+          "rb": 0.1,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 16.2)), mulS(side, 1))",
+          "b": "add(add(grip, mulS(axis, 19.6)), mulS(side, 1.15))",
+          "ra": 0.3,
+          "rb": 0.1,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -6))",
+          "b": "add(grip, mulS(axis, 16.4))",
+          "ra": 0.5,
+          "rb": 0.5,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 53.76, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 20))"
+        }
+      }
+    ]
+  }
+}

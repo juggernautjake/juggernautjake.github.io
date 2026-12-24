@@ -1,0 +1,128 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_plate_big",
+ "name": "Pressure plate (heavy)",
+ "label": "Pressure plate (heavy)",
+ "era": "1890s",
+ "cat": "Mechanisms/Buttons and plates",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "flat",
+ "foot": {
+  "w": 22,
+  "d": 16
+ },
+ "meta": {
+  "h": 2
+ },
+ "regions": {
+  "frame": {
+   "label": "Frame",
+   "mat": "iron"
+  },
+  "top": {
+   "label": "Boards",
+   "mat": "oak"
+  }
+ },
+ "parts": [
+  {
+   "id": "frame",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -8,
+    0.6
+   ],
+   "size": [
+    22,
+    16,
+    1.2
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "frame",
+   "bevel": 0.3
+  },
+  {
+   "id": "top",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -8,
+    1.7
+   ],
+   "size": [
+    19,
+    13,
+    1.2
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "top",
+   "pattern": "boards",
+   "grain": "x"
+  },
+  {
+   "id": "bolt",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -8.5,
+    -1.8,
+    2.1
+   ],
+   "size": [
+    1.2,
+    1.2,
+    0.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "frame",
+   "mirror": "x"
+  }
+ ],
+ "states": [
+  "up",
+  "down"
+ ],
+ "stateDefs": {
+  "down": {
+   "parts": {
+    "top": {
+     "pos": [
+      0,
+      -8,
+      1.05
+     ]
+    },
+    "bolt": {
+     "pos": [
+      -8.5,
+      -1.8,
+      1.5
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

@@ -1,0 +1,94 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "mittens",
+  "name": "Mittens",
+  "notes": "A mitten over each hand with a cuff, following the hand everywhere.",
+  "slot": "hands",
+  "layer": "hands",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "mittens",
+  "band": "B0",
+  "classAffinity": [],
+  "code3d": {
+    "hands/mittens": {
+      "draw": [
+        {"let":{"f":"norm(sub(P.wr, P.el))"}},
+        {"let":{"c":"add(P.wr, mulS(f, 1.25))"}},
+        {"blob":{"M":"I3","c":"c","g":"=cfront ? 'armF' : 'armB'","mat":"mittMain","o":{"dbias":0.3,"hi":0.45},"r":[2,1.9,2]}},
+        {"capsule":{"a":"add(P.wr, mulS(f, -0.3))","b":"add(P.wr, mulS(f, 0.4))","front":[0,0,1],"g":"armF","mat":"mittTrim","o":{"dbias":0.3},"ra":1.6,"rb":1.6}}
+      ]
+    }
+  },
+  "covers": [],
+  "from": "Mom",
+  "held": null,
+  "human2d": {
+    "layer": "hands",
+    "parts": [
+      {"layer":"hands","do":[{"each":{"v":"hp","do":[{"let":{"x":"round(hp[0])"}},{"let":{"y":"round(hp[1])"}},{"set":["x","y","pal.S"]},{"set":["x + 1","y","pal.S"]},{"set":["x","y + 1","pal.s"]},{"set":["x + 1","y + 1","pal.s"]},{"set":["x - 1","y","pal.S"]},{"set":["x","y - 1","pal.C"]},{"set":["x + 1","y - 1","pal.C"]}],"in":"side ? [hR] : [hR, hL]"}}]}
+    ]
+  },
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "pal2d": {
+    "C": "#f2f0e6",
+    "S": "#6ab060",
+    "s": "#4a8a48"
+  },
+  "palFromLook": {
+    "C": "trimR.1",
+    "S": "mainR.1",
+    "s": "mainR.2"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "mittens": {
+      "slot": "hands",
+      "hands": {
+        "S": "#6ab060",
+        "cuff": "#f2f0e6",
+        "s": "#4a8a48"
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "rig": {
+    "hands": "mittens"
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 5,
+  "variants": ["knit colours (shared/knit-colors.js)"],
+  "wardrobe": {
+    "name": "Mittens",
+    "slot": "hands",
+    "art2d": "mittens",
+    "from": "Mom",
+    "rig": {
+      "hands": "mittens"
+    }
+  }
+}

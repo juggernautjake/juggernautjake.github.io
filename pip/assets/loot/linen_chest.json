@@ -1,0 +1,46 @@
+{
+  "format": "pip-loot",
+  "version": 1,
+  "id": "linen_chest",
+  "name": "The linen chest",
+  "band": "plain",
+  "rolls": [
+    1,
+    2
+  ],
+  "entries": [
+    {
+      "kind": "clothScraps",
+      "w": 4,
+      "n": 1
+    },
+    {
+      "kind": "quiltBlock",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "linenThread",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "yarn",
+      "w": 3,
+      "n": [
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "dishCloth",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "potHolder",
+      "w": 2,
+      "n": 1
+    }
+  ]
+}

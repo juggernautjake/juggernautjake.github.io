@@ -1,0 +1,123 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "hat",
+  "name": "Knitted hat",
+  "notes": "Mom's knit cap (tailoring.js). The plain one is the gold beanie with a stem; colour variants swap hatMain / hatTrim / hatPom; the pom-pom style is beaniePom.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {},
+  "hair": "tucked",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "beanie",
+  "band": "B0",
+  "classAffinity": [],
+  "code3d": {
+    "hat/beanie": {
+      "draw": [
+        {"blob":{"M":"Hd.M","c":"add(Hd.c, mv(Hd.M, [0, 1.4, -0.4]))","g":"gear","mat":"=u[1] < 0.05 ? null : u[1] < 0.2 ? 'hatTrim' : u[1] > 0.38 && u[1] < 0.47 ? 'hatTrim' : 'hatMain'","o":{"hi":0.2},"r":"[r[0] + 1.0, r[1] * 0.74, r[2] + 1.0]"}},
+        {"let":{"top":"add(add(Hd.c, mv(Hd.M, [0, 1.4 + r[1] * 0.74 - 0.2, -0.4])), mulS(p.hair, 0.25))"}},
+        {"let":{"mid":"add(top, mv(Hd.M, [0.8, 1.4, 0]))"}},
+        {"let":{"tip":"add(mid, mv(Hd.M, [1.5, 0.3, 0]))"}},
+        {"capsule":{"a":"top","b":"mid","front":[0,0,1],"g":"gear","mat":"hatMain","o":{"dbias":2,"hi":0.2},"ra":1.05,"rb":0.9}},
+        {"capsule":{"a":"mid","b":"tip","front":[0,0,1],"g":"gear","mat":"hatMain","o":{"dbias":2.2,"hi":0.2},"ra":0.9,"rb":0.7}}
+      ]
+    },
+    "hat/beaniePom": {
+      "draw": [
+        {"blob":{"M":"Hd.M","c":"add(Hd.c, mv(Hd.M, [0, 1.4, -0.4]))","g":"gear","mat":"=u[1] < 0.05 ? null : u[1] < 0.2 ? 'hatTrim' : 'hatMain'","o":{"hi":0.2},"r":"[r[0] + 1.0, r[1] * 0.74, r[2] + 1.0]"}},
+        {"let":{"top":"add(add(Hd.c, mv(Hd.M, [0, 1.4 + r[1] * 0.74 + 0.9, -0.4])), mulS(p.hair, 0.35))"}},
+        {"blob":{"M":"Hd.M","c":"top","g":"gear","mat":"=round(u[0] * 5 + u[1] * 4 + u[2] * 3) % 3 ? 'hatPom' : 'hatTrim'","o":{"dbias":2.2,"hi":0.5},"r":[2,1.8,2]}}
+      ]
+    }
+  },
+  "covers": ["hair"],
+  "from": "Mom",
+  "held": null,
+  "human2d": {
+    "layer": "head",
+    "parts": [
+      {"layer":"head","do":[{"else":[{"x":"hx","y":"hy - 3","rows":{"back":["..gggggg..",".Gggggggg.","cccccccccc","GggGggGggG","WwWwWwWwWw"],"front":["..gggggg..",".Gggggggg.","cccccccccc","GggGggGggG","WwWwWwWwWw"],"side":["..gggggg...",".Gggggggg..","cccccccccc.","GggGggGggG.","WwWwWwWwWw."]}},{"let":{"px":"hx + (view === 'back' ? 3 : 5) + sway"}},{"let":{"d":"view === 'back' ? -1 : 1"}},{"set":["px","hy - 4","pal.g"]},{"set":["px + d","hy - 5","pal.g"]},{"set":["px + 2 * d","hy - 5","pal.G"]}],"if":"style === 'pompom'","then":[{"x":"hx","y":"hy - 3","rows":{"back":["..gggggg..",".Gggggggg.","cccccccccc","GggGggGggG","WwWwWwWwWw"],"front":["..gggggg..",".Gggggggg.","cccccccccc","GggGggGggG","WwWwWwWwWw"],"side":["..gggggg...",".Gggggggg..","cccccccccc.","GggGggGggG.","WwWwWwWwWw."]}},{"let":{"px":"hx + (view === 'side' ? 4 : 4) + sway"}},{"set":["px","hy - 4","pal.P"]},{"set":["px + 1","hy - 4","pal.P"]},{"set":["px","hy - 5","pal.P"]},{"set":["px + 1","hy - 5","pal.p"]},{"set":["px + 2","hy - 4","pal.p"]}]}]}
+    ]
+  },
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "pal2d": {
+    "w": "#e0d4b8",
+    "G": "#c48a26",
+    "P": "#fff6e2",
+    "W": "#fff8f0",
+    "c": "#fff6e2",
+    "g": "#f0b840",
+    "p": "#e0d4b8"
+  },
+  "palFromLook": {
+    "w": "trimR.2",
+    "G": "mainR.2",
+    "P": "pomR.1",
+    "W": "trimR.1",
+    "c": "trimR.1",
+    "g": "mainR.1",
+    "p": "pomR.2"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "beanie": {
+      "slot": "head",
+      "colours": {
+        "w": "#e0d4b8",
+        "G": "#c48a26",
+        "W": "#fff8f0",
+        "c": "#fff6e2",
+        "g": "#f0b840"
+      },
+      "draw": [
+        {"x":"hx","y":"hy - 3","rows":{"back":["..gggggg..",".Gggggggg.","cccccccccc","GggGggGggG","WwWwWwWwWw"],"front":["..gggggg..",".Gggggggg.","cccccccccc","GggGggGggG","WwWwWwWwWw"],"side":["..gggggg...",".Gggggggg..","cccccccccc.","GggGggGggG.","WwWwWwWwWw."]}},
+        {"let":{"px":"hx + (view === 'back' ? 3 : 5) + sway"}},
+        {"let":{"d":"view === 'back' ? -1 : 1"}},
+        {"set":["px","hy - 4","pal.g"]},
+        {"set":["px + d","hy - 5","pal.g"]},
+        {"set":["px + 2 * d","hy - 5","pal.G"]}
+      ]
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "rig": {
+    "hair": "tucked",
+    "hat": "beanie"
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 6,
+  "variants": ["knit colours (shared/knit-colors.js)"],
+  "wardrobe": {
+    "name": "Knitted hat",
+    "slot": "head",
+    "art2d": "beanie",
+    "from": "Mom",
+    "rig": {
+      "hair": "tucked",
+      "hat": "beanie"
+    }
+  }
+}

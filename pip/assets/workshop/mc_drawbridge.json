@@ -1,0 +1,185 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_drawbridge",
+ "name": "Drawbridge",
+ "label": "Drawbridge",
+ "era": "1890s",
+ "cat": "Mechanisms/Gates",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "floor",
+ "foot": {
+  "w": 24,
+  "d": 22
+ },
+ "meta": {
+  "h": 26
+ },
+ "regions": {
+  "deck": {
+   "label": "Deck",
+   "mat": "oak"
+  },
+  "iron": {
+   "label": "Iron",
+   "mat": "iron"
+  }
+ },
+ "parts": [
+  {
+   "id": "deck",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -11,
+    0.8
+   ],
+   "size": [
+    24,
+    22,
+    1.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "deck",
+   "pattern": "boards",
+   "grain": "y",
+   "hidden": true
+  },
+  {
+   "id": "band",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -11,
+    -11,
+    1.8
+   ],
+   "size": [
+    1.2,
+    22,
+    0.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "iron",
+   "mirror": "x",
+   "hidden": true
+  },
+  {
+   "id": "up",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -21,
+    12
+   ],
+   "size": [
+    24,
+    1.8,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "deck",
+   "pattern": "boards",
+   "grain": "x"
+  },
+  {
+   "id": "upBand",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -11,
+    -20,
+    12
+   ],
+   "size": [
+    1.2,
+    0.6,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "iron",
+   "mirror": "x"
+  },
+  {
+   "id": "chain",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    -12.4,
+    -21,
+    24
+   ],
+   "size": [
+    1.2,
+    1.2,
+    4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "iron",
+   "mirror": "x"
+  }
+ ],
+ "states": [
+  "raised",
+  "lowered"
+ ],
+ "stateDefs": {
+  "lowered": {
+   "parts": {
+    "deck": {
+     "hidden": false
+    },
+    "band": {
+     "hidden": false
+    },
+    "up": {
+     "hidden": true
+    },
+    "upBand": {
+     "hidden": true
+    },
+    "chain": {
+     "pos": [
+      -12.4,
+      -21,
+      3
+     ],
+     "rot": [
+      -60,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

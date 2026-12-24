@@ -1,0 +1,201 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "robeArmored",
+  "name": "Battle robe",
+  "notes": "A long robe for clerics and mages who walk into trouble: wool to the ankle over a mail lining that shows at the hem and cuffs, with a sash.",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "mail": {
+      "label": "Mail",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "arm_mail"
+    },
+    "main": {
+      "label": "Wool",
+      "alt": ["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],
+      "ramp": ["#956d83","#7a4a6a","#643b58","#472a44"],
+      "tex": "fab_wool_felt"
+    },
+    "sash": {
+      "label": "Sash",
+      "ramp": ["#eacf90","#e2c070","#a9895c","#6f5746"]
+    },
+    "trim": {
+      "label": "Collar",
+      "ramp": ["#eacf90","#e2c070","#a9895c","#6f5746"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["cleric","mage"],
+  "covers": ["legs"],
+  "held": null,
+  "kinds": ["cloth","metal"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"let":[["n","FY - hipY - 1"],["bw","side ? 8 : tW"]]},
+        {"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 3)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.mail, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","hipY - 1","pc(rg.sash, 0, 0, 1)"]}],"from":0,"lt":true,"to":"tW"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "star blue",
+      "regions": {
+        "main": {"alt":["#eacf90","#e2c070","#a9895c","#6f5746"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_polka"},
+        "sash": {"ramp":["#eacf90","#e2c070","#a9895c","#6f5746"],"tex":null}
+      }
+    },
+    "grey": {
+      "label": "pilgrim grey",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_wool_felt"},
+        "sash": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null},
+        "trim": {"ramp":["#f7f1e3","#f4efe4","#b5a8a9","#766872"],"tex":null}
+      }
+    },
+    "white": {
+      "label": "chapel white",
+      "regions": {
+        "main": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_wool_felt"},
+        "sash": {"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":null},
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":-11.6,"region":"mail","to":-10.2},
+        {"from":9.9,"region":"trim","to":10.7}
+      ],
+      "flare": "fit.skirt ? 0.03 : 0.24",
+      "from": -11.6,
+      "neck": 1,
+      "pad": 0.75,
+      "region": "main",
+      "to": 10.7
+    },
+    {
+      "kind": "sweep",
+      "from": 0.1,
+      "neck": false,
+      "pad": 0.95,
+      "region": "sash",
+      "to": 0.9
+    },
+    {
+      "kind": "capsule",
+      "a": [1.2,0.4,5],
+      "b": [1.5,-4,5.4],
+      "bone": "torso",
+      "r": [0.45,0.35],
+      "region": "sash"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.5,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "mail",
+      "cuffW": 0.2,
+      "from": 0,
+      "pad": 0.8,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.95
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "K": "sash.1",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "o": "main.1"
+    },
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "set": null,
+  "skirt": true,
+  "src": "shop",
+  "stats": {
+    "armor": 3,
+    "luck": 0,
+    "magic": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "cloth": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 1,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 60
+    }
+  },
+  "value": 60,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

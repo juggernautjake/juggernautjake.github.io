@@ -1,0 +1,314 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_forge",
+  "name": "Review: a blacksmith's forge",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "Bram is the starter smith look; he walks in from home each day and keeps no keys.",
+      "people": [
+        {"name":"Bram Ironwood","slot":"smith_1","age":"adult","catchphrase":"Strike while the iron's warm!","dislikes":["rust","being rushed","cold stew"],"from":"ch_sample_smith","gifts":["honey cakes","apple pie"],"hook":"","likes":["apple pie","fresh cider","honey cakes","good iron nails"],"lines":[{"cat":"greeting","mood":"happy","text":"Morning, Pip! Mind the sparks, there's a good lad.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon! The forge is at its best about now.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Evening, Pip. Come warm your hands a while.","topic":"","when":"evening"},{"cat":"greeting","mood":"happy","text":"Well now, a visitor! Come in, come in.","topic":"","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Iron's like folk. Heat it gently and it'll bend without breaking.","topic":"forge","when":"any"},{"cat":"smalltalk","mood":"warm","text":"I walk the road in every dawn. The larks and I keep each other company.","topic":"road","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"That hammer was my father's. The handle's been replaced three times, the head twice.","topic":"hammer","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"Horseshoes are simple, but a good one takes a lifetime to learn.","topic":"horseshoes","when":"any"},{"cat":"smalltalk","mood":"happy","text":"The store's full of nails, hinges and hooks. Ask, and I'll find you one.","topic":"store","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"A plough blade came in this week with a dent like a dinner plate!","topic":"mending tools","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Nothing smells finer than coal smoke and fresh bread on a cold morning.","topic":"smells","when":"any"},{"cat":"weather","mood":"happy","text":"Rain on the roof and the forge roaring. Grand.","topic":"","when":"rain"},{"cat":"weather","mood":"tired","text":"Hot sun and a hot forge. I'll be glowing like an ember!","topic":"","when":"sun"},{"cat":"weather","mood":"warm","text":"Snow outside, so everyone comes in to stand by my fire.","topic":"","when":"snow"},{"cat":"weather","mood":"thoughtful","text":"Wind's up. Hear the shutters rattle?","topic":"","when":"wind"},{"cat":"bark","mood":"neutral","text":"Clang, clang, clang!","topic":"","when":"any"},{"cat":"bark","mood":"excited","text":"Hot iron coming through!","topic":"","when":"any"},{"cat":"bark","mood":"thoughtful","text":"Just a bit more heat.","topic":"","when":"any"},{"cat":"bark","mood":"neutral","text":"Hmm, nearly there.","topic":"","when":"any"},{"cat":"reaction","mood":"happy","text":"Ha! Splendid!","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Well, bless my bellows!","topic":"","when":"any"},{"cat":"reaction","mood":"sad","text":"Ah, that's a shame, that is.","topic":"","when":"any"},{"cat":"reaction","mood":"cross","text":"Hmph. Mind my anvil.","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ho ho, that's a good one!","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Off you go, Pip. Mind the road.","topic":"","when":"any"},{"cat":"farewell","mood":"tired","text":"Goodnight, lad. The fire and I will bank down.","topic":"","when":"evening"},{"cat":"gift","mood":"excited","text":"Honey cakes! You've made an old smith very happy.","topic":"","when":"love"},{"cat":"gift","mood":"happy","text":"That's kind of you, Pip. Thank you.","topic":"","when":"like"},{"cat":"gift","mood":"neutral","text":"Hm, well, I'll find a place for it.","topic":"","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Ah, not quite for me, but I know you meant well.","topic":"","when":"dislike"},{"cat":"family","mood":"warm","text":"Give your Mom my best. Her kettle spout is fixed, tell her.","topic":"mom","when":"any"},{"cat":"family","mood":"laughing","text":"GrandPip and I once argued a whole afternoon over a gate latch.","topic":"grandpip","when":"any"}],"look":"broad, soot-smudged, leather apron, rolled sleeves","nickname":"Old Bram","reason":"","relationships":[],"speech":"Slow and steady, with a rumbling chuckle and a few forge sayings.","summary":"A broad, patient blacksmith who hums over the forge and mends every farm tool in the valley.","topics":["the forge","horseshoes","mending tools","the road into town"],"traits":["patient","hardworking","dryly funny","generous"],"type":"masculine"}
+      ]
+    },
+    "at": "2026-10-07T14:43:11.478Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_forge_smith_1","name":"Bram Ironwood","slot":"smith_1","from":"ch_sample_smith","role":"smith","standIn":false}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.033883
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:42.405Z",
+    "conflicts": [],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_forge",
+  "cost": {
+    "usd": 0.033883
+  },
+  "created": "2026-10-07T14:41:49.063Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"3 rooms on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a small footprint, up to 192 × 144 px","why":"the rooms need about 49% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_earth_packed","label":"Packed earth","key":"floor:earth packed","rooms":["r1","r3"],"standIn":null,"verdict":"strong","what":"floor: earth packed","why":"matches “Packed earth”"},{"id":"wl_brick_soot","label":"Soot-blackened brick","key":"wall:brick soot","rooms":["r1"],"standIn":null,"verdict":"strong","what":"wall: brick soot","why":"matches “Soot-blackened brick”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r2"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r2"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"},{"id":"wl_hewn_planks","label":"Hewn planks","key":"wall:hewn planks","rooms":["r3"],"standIn":null,"verdict":"strong","what":"wall: hewn planks","why":"matches “Hewn planks”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"fp_iron","label":"Fireplace (cast-iron surround, carved mantel)","must":false,"room":"forge","verdict":"stand-in","what":"a forge","why":"“Fireplace (cast-iron surround, carved mantel)” stands in for it (Claude: a fair stand-in: Fireplace (cast-iron surround, carved mantel) will do for forge)"},{"id":null,"label":null,"must":false,"room":"forge","verdict":"missing","what":"an anvil","why":"nothing like it in the library"},{"id":"hh_tub_half","label":"Half-barrel tub","must":false,"room":"forge","verdict":"stand-in","what":"a quench tub","why":"“Half-barrel tub” stands in for it (Claude: a fair stand-in: Half-barrel tub will do for quench tub)"},{"id":"old_tools","label":"Old tools on a rack","must":false,"room":"forge","verdict":"strong","what":"a tool rack","why":"matches “Old tools on a rack”"},{"id":"wk_workbench","label":"Carpenter's workbench (with vise)","must":false,"room":"forge","verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},{"id":"bucket","label":"Bucket","must":false,"room":"forge","verdict":"strong","what":"a bucket","why":"matches “Bucket”"},{"id":"wk_workbench","label":"Carpenter's workbench (with vise)","must":false,"room":"workshop","verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},{"id":"old_tools","label":"Old tools on a rack","must":false,"room":"workshop","verdict":"strong","what":"a tool rack","why":"matches “Old tools on a rack”"},{"id":"ch_milking_stool","label":"Milking stool (three legs)","must":false,"room":"workshop","verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},{"id":"crates","label":"Old crates","must":false,"room":"workshop","verdict":"strong","what":"crates","why":"matches “Old crates”"},{"id":"pn_flour_sack","label":"Flour sack","must":false,"room":"store","verdict":"strong","what":"sacks","why":"matches “Flour sack”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"store","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"crates","label":"Old crates","must":false,"room":"store","verdict":"strong","what":"crates","why":"matches “Old crates”"},{"id":"preserve_shelf","label":"Shelves of preserves","must":false,"room":"store","verdict":"strong","what":"storage shelves","why":"matches “Shelves of preserves”"}],"pips":3,"rooms":[{"id":"r1","label":"forge","kind":"forge","floor":"ground","n":6,"pips":2,"share":0.64,"strong":3},{"id":"r2","label":"workshop","kind":"workshop","floor":"ground","n":4,"pips":4,"share":1,"strong":4},{"id":"r3","label":"store","kind":"store","floor":"ground","n":4,"pips":4,"share":1,"strong":4}],"share":0.85,"word":"Mostly"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the firelit feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"workshop","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"code":true,"verdict":"missing","what":"forging at the anvil","why":"needs a helper (O50): crafting needs a helper; the smith's hammering is a move"}],"pips":4,"share":0.9,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"blacksmith","kind":"outfit","role":"smith","verdict":"strong","what":"blacksmith: an outfit","why":"the blacksmith outfit"},{"kind":"act","act":"hammer at the anvil","role":"smith","verdict":"strong","what":"blacksmith: hammer at the anvil","why":"an act the rig or the action library has"},{"kind":"act","act":"work the bellows","role":"smith","verdict":"stand-in","what":"blacksmith: work the bellows","why":"no such move yet; an idle or a nearby act stands in"}],"pips":3,"share":0.867,"word":"Mostly"}
+    ],
+    "hash": "weyerd",
+    "index": "jbyvb8",
+    "matches": [
+      {"id":"fp_iron","label":"Fireplace (cast-iron surround, carved mantel)","asked":null,"key":"r1:forge_hearth","must":false,"n":1,"need":"forge_hearth","opt":false,"room":"r1","score":0.72,"standIn":"fp_iron","verdict":"stand-in","what":"a forge","why":"“Fireplace (cast-iron surround, carved mantel)” stands in for it (Claude: a fair stand-in: Fireplace (cast-iron surround, carved mantel) will do for forge)"},
+      {"id":null,"label":null,"asked":null,"key":"r1:anvil","must":false,"n":1,"need":"anvil","opt":false,"room":"r1","score":0,"standIn":null,"verdict":"missing","what":"an anvil","why":"nothing like it in the library"},
+      {"id":"hh_tub_half","label":"Half-barrel tub","asked":null,"key":"r1:quench_tub","must":false,"n":1,"need":"quench_tub","opt":false,"room":"r1","score":0.713,"standIn":"hh_tub_half","verdict":"stand-in","what":"a quench tub","why":"“Half-barrel tub” stands in for it (Claude: a fair stand-in: Half-barrel tub will do for quench tub)"},
+      {"id":"old_tools","label":"Old tools on a rack","asked":null,"key":"r1:tool_rack","must":false,"n":1,"need":"tool_rack","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a tool rack","why":"matches “Old tools on a rack”"},
+      {"id":"wk_workbench","label":"Carpenter's workbench (with vise)","asked":null,"key":"r1:workbench","must":false,"n":1,"need":"workbench","opt":true,"room":"r1","score":0.97,"standIn":null,"verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},
+      {"id":"bucket","label":"Bucket","asked":null,"key":"r1:bucket","must":false,"n":1,"need":"bucket","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a bucket","why":"matches “Bucket”"},
+      {"id":"wk_workbench","label":"Carpenter's workbench (with vise)","asked":null,"key":"r2:workbench","must":false,"n":1,"need":"workbench","opt":false,"room":"r2","score":0.97,"standIn":null,"verdict":"strong","what":"a workbench","why":"matches “Carpenter's workbench (with vise)”"},
+      {"id":"old_tools","label":"Old tools on a rack","asked":null,"key":"r2:tool_rack","must":false,"n":1,"need":"tool_rack","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a tool rack","why":"matches “Old tools on a rack”"},
+      {"id":"ch_milking_stool","label":"Milking stool (three legs)","asked":null,"key":"r2:stool","must":false,"n":1,"need":"stool","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},
+      {"id":"crates","label":"Old crates","asked":null,"key":"r2:crate","must":false,"n":2,"need":"crate","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"crates","why":"matches “Old crates”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r2:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"pn_flour_sack","label":"Flour sack","asked":null,"key":"r3:sacks","must":false,"n":4,"need":"sacks","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"sacks","why":"matches “Flour sack”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r3:barrel","must":false,"n":3,"need":"barrel","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"crates","label":"Old crates","asked":null,"key":"r3:crate","must":false,"n":3,"need":"crate","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"crates","why":"matches “Old crates”"},
+      {"id":"preserve_shelf","label":"Shelves of preserves","asked":null,"key":"r3:shelf_store","must":false,"n":1,"need":"shelf_store","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"storage shelves","why":"matches “Shelves of preserves”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"forge","kind":"forge","floor":"ground","n":6,"pips":2,"share":0.64,"strong":3},
+      {"id":"r2","label":"workshop","kind":"workshop","floor":"ground","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r3","label":"store","kind":"store","floor":"ground","n":4,"pips":4,"share":1,"strong":4}
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_forge_smith_1",
+      "status": "made",
+      "kind": "character"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144149_8e9953",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:49.675Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144149_1554f9",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:41:49.846Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144247_2260a4",
+      "kind": "build.cast",
+      "at": "2026-10-07T14:43:11.424Z",
+      "est": 0.031241,
+      "model": "claude-sonnet-5-5",
+      "only": ["smith_1"],
+      "usd": 0.033883
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Ringing Anvil",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"forge_hearth","pick":"fp_iron"},{"n":1,"need":"quench_tub","pick":"hh_tub_half"},{"n":1,"need":"tool_rack","pick":"old_tools"},{"n":1,"need":"workbench","pick":"wk_workbench"},{"n":1,"need":"bucket","pick":"bucket"}],"lights":[],"smalls":{"density":"busy","themes":[]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"workbench","pick":"wk_workbench"},{"n":1,"need":"tool_rack","pick":"old_tools"},{"n":1,"need":"stool","pick":"ch_milking_stool"},{"n":2,"need":"crate","pick":"crates"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["wb_mallet","wb_pliers","pn_cookie_jar","lt_firefly_jar"]}},
+      {"id":"r3","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":4,"need":"sacks","pick":"pn_flour_sack"},{"n":3,"need":"barrel","pick":"water_barrel"},{"n":3,"need":"crate","pick":"crates"},{"n":1,"need":"shelf_store","pick":"preserve_shelf"}],"lights":[],"smalls":{"density":"busy","themes":[]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:anvil",
+      "need": "anvil",
+      "recommended": true,
+      "route": "model",
+      "standIn": null,
+      "standInLabel": null,
+      "ticked": false,
+      "usedBy": ["forge: an anvil"],
+      "what": "an anvil",
+      "why": "a smithy is known by it; nothing like it in the library"
+    },
+    {
+      "id": "p2",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:forge_hearth",
+      "need": "forge_hearth",
+      "recommended": false,
+      "route": "model",
+      "standIn": "fp_iron",
+      "standInLabel": "Fireplace (cast-iron surround, carved mantel)",
+      "ticked": false,
+      "usedBy": ["forge: a forge"],
+      "what": "a forge",
+      "why": "Fireplace (cast-iron surround, carved mantel) stands in for it now"
+    },
+    {
+      "id": "p3",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:quench_tub",
+      "need": "quench_tub",
+      "recommended": false,
+      "route": "model",
+      "standIn": "hh_tub_half",
+      "standInLabel": "Half-barrel tub",
+      "ticked": false,
+      "usedBy": ["forge: a quench tub"],
+      "what": "a quench tub",
+      "why": "Half-barrel tub stands in for it now"
+    },
+    {
+      "id": "p4",
+      "kind": "mechanic",
+      "estimate": {
+        "gen": 0,
+        "seconds": 0,
+        "usd": 0
+      },
+      "key": "mech:forging at the anvil",
+      "recommended": false,
+      "route": "code",
+      "standIn": null,
+      "ticked": false,
+      "usedBy": ["Smithy"],
+      "what": "forging at the anvil",
+      "why": "crafting needs a helper; the smith's hammering is a move"
+    },
+    {
+      "id": "p5",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:work the bellows",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["blacksmith"],
+      "what": "the blacksmith's move: work the bellows",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "a blacksmith",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a blacksmith's forge"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {"details":"","n":1,"role":"smith","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the smithy's usual floors"},
+      {"confirmed":false,"field":"size","guess":"small","text":"about the farmhouse's size","why":"nothing said how big, so the smithy's usual size"},
+      {"confirmed":false,"field":"lighting","guess":"firelit","text":"firelit light","why":"the smithy's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the smithy's usual floors","value":"one floor"},
+      {"field":"size","from":"the smithy's usual size","value":"small"},
+      {"field":"mood","from":"the smithy preset","value":"busy"},
+      {"field":"condition","from":"the smithy preset","value":"worn"},
+      {"field":"lighting","from":"the smithy preset","value":"firelit"},
+      {"field":"security","from":"the smithy preset","value":"some"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Half-barrel tub will do for quench tub"},
+      {"key":"d2","ok":true,"why":"Fireplace (cast-iron surround, carved mantel) will do for forge"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"forge","kind":"forge","area":[4800,12000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"workshop","kind":"workshop","area":[4000,12000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r3","label":"store","kind":"store","area":[2400,9600],"floor":"ground","why":"","zone":"service"}
+    ],
+    "questions": [],
+    "summary": "A busy smithy of one floor, about the farmhouse's size. A forge, a workshop and a store. One person: a blacksmith. Worn, firelit light.",
+    "type": {
+      "id": "smithy",
+      "why": "from “blacksmith's”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:01:42.946Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:41:49.972Z",
+      "building": "buildings/review-forge.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 28,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:42.650Z",
+      "building": "buildings/review-forge.json",
+      "cost": 0.033883,
+      "n": 2,
+      "pieces": 28,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

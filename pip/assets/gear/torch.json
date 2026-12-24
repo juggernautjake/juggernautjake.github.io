@@ -1,0 +1,258 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "torch",
+  "name": "Torch",
+  "notes": "A pitch-soaked torch: it lights the dark around him while he holds it (and keeps the night's shadows back a step).",
+  "slot": "offhand",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": [],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "let": {
+              "x": "round(hL[0])"
+            }
+          },
+          {
+            "let": {
+              "y": "round(hL[1])"
+            }
+          },
+          {
+            "if": "side",
+            "then": [
+              {
+                "rows": [
+                  "F..",
+                  "fF.",
+                  "YYf",
+                  "fY.",
+                  "r..",
+                  "w..",
+                  "w..",
+                  "W.."
+                ],
+                "x": "x + -1",
+                "y": "y + -6",
+                "pal": "pal"
+              }
+            ],
+            "else": [
+              {
+                "rows": [
+                  "..F..",
+                  ".fFf.",
+                  "fYYYf",
+                  ".fYf.",
+                  "..r..",
+                  "..w..",
+                  "..w..",
+                  "..W.."
+                ],
+                "x": "x + -2",
+                "y": "y + -6",
+                "pal": "pal"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": [],
+  "letters2d": {
+    "F": "flame.0",
+    "f": "flame.2",
+    "Y": "core.0",
+    "r": "wrap.1",
+    "w": "wood.1",
+    "W": "wood.2"
+  },
+  "light": {
+    "reach": 64,
+    "color": [1.35,0.92,0.55],
+    "k": 0.95,
+    "flicker": "flame",
+    "z": 26,
+    "squash": 0.6
+  },
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": [
+        ["Lw","sk.sides.L"],
+        ["fwd","norm(sub(Lw.wr,Lw.el))"],
+        ["h","add(Lw.wr,mulS(fwd,1.0))"],
+        ["oz","norm(mv(T.M,[0,0,1]))"],
+        ["ox","norm(sub(Lw.sh,sk.sides.R.sh))"],
+        ["up","norm(add(mv(T.M,[0,1,0]),add(mulS(ox,0.28),mulS(oz,0.32))))"]
+      ]
+    },
+    {
+      "capsule": {
+        "a": "add(h, add(mulS(up, -2), add(mulS(ox, 0), mulS(oz, 0))))",
+        "b": "add(h, add(mulS(up, 4.6), add(mulS(ox, 0), mulS(oz, 0))))",
+        "ra": 0.6,
+        "rb": 0.72,
+        "mat": "=tone(TX[\"wood\"], ang * 2, t * 8, \"wood\")",
+        "g": "gear",
+        "front": "oz",
+        "o": {
+          "hi": 0.45,
+          "dbias": 1
+        }
+      }
+    },
+    {
+      "capsule": {
+        "a": "add(h, add(mulS(up, 3.8), add(mulS(ox, 0), mulS(oz, 0))))",
+        "b": "add(h, add(mulS(up, 5.2), add(mulS(ox, 0), mulS(oz, 0))))",
+        "ra": 0.95,
+        "rb": 1,
+        "mat": "=tone(TX[\"wrap\"], ang * 2, t * 3, \"wrap\")",
+        "g": "gear",
+        "front": "oz",
+        "o": {
+          "hi": 0.45,
+          "dbias": 1.1
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(h, add(mulS(up, 6.9), add(mulS(ox, 0), mulS(oz, 0))))",
+        "r": [1.75,2.5,1.75],
+        "M": "T.M",
+        "mat": "=abs(u[0]) < 0.42 && u[1] > -0.6 && u[1] < 0.25 && u[2] > 0 ? 'core' : u[1] > 0.45 ? 'flame' : 'flame_m'",
+        "g": "gear",
+        "o": {
+          "hi": -2,
+          "dbias": 1.4
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(h, add(mulS(up, 9.5), add(mulS(ox, -0.3), mulS(oz, 0))))",
+        "r": [0.85,1.5,0.85],
+        "M": "T.M",
+        "mat": "flame",
+        "g": "gear",
+        "o": {
+          "hi": -2,
+          "dbias": 1.4
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(h, add(mulS(up, 8.2), add(mulS(ox, 0.7), mulS(oz, 0.2))))",
+        "r": [0.45,0.8,0.45],
+        "M": "T.M",
+        "mat": "flame",
+        "g": "gear",
+        "o": {
+          "hi": -2,
+          "dbias": 1.4
+        }
+      }
+    }
+  ],
+  "presets": {
+    "blue": {
+      "label": "witch-light (blue flame)",
+      "regions": {
+        "flame": {
+          "ramp": ["#f0fbff","#b8e8ff","#70b8f0","#3a78c0"],
+          "alt": ["#c5ced1","#97bed1","#5c97c5","#30629d"],
+          "tex": null
+        },
+        "core": {
+          "ramp": ["#ffffff","#c8f0ff","#80c8f0","#4a8ac0"],
+          "alt": ["#d1d1d1","#a4c5d1","#69a4c5","#3d719d"],
+          "tex": null
+        }
+      }
+    },
+    "birch": {
+      "label": "birch handle",
+      "regions": {
+        "wood": {
+          "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+          "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+          "tex": "wd_ash"
+        }
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "wood": {
+      "label": "Handle",
+      "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+      "alt": ["#ad8356","#8d6238","#684325","#422813"],
+      "tex": "wd_oak"
+    },
+    "wrap": {
+      "label": "Pitch wrap",
+      "ramp": ["#6a5a52","#4a3c38","#342a2a","#221a1c"],
+      "alt": ["#574a43","#3d312e","#2b2222","#1c1517"],
+      "tex": "fab_burlap"
+    },
+    "flame": {
+      "label": "Flame",
+      "ramp": ["#ffe890","#ffc040","#f08a30","#c84a20"],
+      "alt": ["#ff9a40","#f07028","#d04a1c","#9a2e14"],
+      "tex": null
+    },
+    "core": {
+      "label": "Heart of the flame",
+      "ramp": ["#ffffff","#fffbe8","#fff0b0","#ffd870"],
+      "alt": ["#d1d1d1","#d1cebe","#d1c590","#d1b15c"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 3,
+  "variants": ["colour presets","worn","golden"],
+  "wave": "G4"
+}

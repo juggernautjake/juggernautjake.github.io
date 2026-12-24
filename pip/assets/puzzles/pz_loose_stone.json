@@ -1,0 +1,59 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_loose_stone",
+ "name": "Loose-stone escape",
+ "about": "A cell wall with one loose stone: E pries it out and the gap behind is a crawl-way out (the prison's escape).",
+ "difficulty": 2,
+ "size": {
+  "w": 60,
+  "d": 40
+ },
+ "tags": [
+  "prison",
+  "stone",
+  "secret"
+ ],
+ "resets": "it stays out (a way out, never a way in that shuts)",
+ "hint": {
+  "text": "One stone in the wall rocks when you lean on it…",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "stone",
+   "a": "mc_stone_loose",
+   "dx": 0,
+   "dy": -16,
+   "label": "the loose stone"
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -30,
+   "dy": -24,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "stone",
+   "when": "on",
+   "to": "stone",
+   "do": "open"
+  }
+ ],
+ "solve": [
+  {
+   "use": "stone"
+  },
+  {
+   "expect": {
+    "stone": "open"
+   }
+  }
+ ],
+ "fails": []
+}

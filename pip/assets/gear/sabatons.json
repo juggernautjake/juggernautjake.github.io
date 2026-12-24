@@ -1,0 +1,177 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sabatons",
+  "name": "Sabatons",
+  "notes": "Steel shoes of overlapping lames over the boot, a pointed toe and a strap under the sole.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Lames",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "rusted": {"alt":["#d08a58","#a8582e","#7a3e2c","#4e2a24"],"ramp":["#a69a92","#7e7470","#5c4c52","#40323c"],"tex":"met_iron_rust"},
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"arm_lames"},
+        "sunsteel": {"alt":["#ffffff","#fff0b8","#e0bc70","#a8824a"],"ramp":["#fff6d6","#f0d890","#c8a058","#8a6a3c"],"tex":"arm_lames"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "arm_lames"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B3",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "gate": "highmere",
+  "held": null,
+  "kinds": ["metal"],
+  "material": "iron",
+  "materials": ["iron","rusted","steel","sunsteel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.25,1.3],
+      "bone": "footL",
+      "hi": 0.65,
+      "r": [2,1.45,3],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.25,1.3],
+      "bone": "footR",
+      "hi": 0.65,
+      "r": [2,1.45,3],
+      "region": "main"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.85,
+      "hi": 0.65,
+      "pad": 0.6,
+      "region": "main",
+      "seg": "shin",
+      "to": 1
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 3,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "tiers": {
+    "iron": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 110
+    },
+    "rusted": {
+      "band": "B2",
+      "rarity": "common",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 40
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 4,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 160
+    },
+    "sunsteel": {
+      "band": "B4",
+      "gate": "highmere",
+      "rarity": "epic",
+      "stats": {
+        "armor": 5,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 400
+    }
+  },
+  "value": 110,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

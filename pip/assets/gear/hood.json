@@ -1,0 +1,180 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "hood",
+  "name": "Hood",
+  "notes": "A wool hood with a short shoulder cape, pulled up over the head: rain, snow and the Thistlewood at dusk.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Wool",
+      "alt": ["#b8c2a1","#9fb08a","#7d7e6d","#555150"],
+      "ramp": ["#8e996c","#6e7e4a","#5c5d43","#433e37"],
+      "tex": "fab_wool_felt"
+    },
+    "trim": {
+      "label": "Lining",
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"]
+    }
+  },
+  "hair": "hidden",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["ranger"],
+  "covers": ["hair","ears"],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "h": "main.1",
+      "t": "trim.1",
+      "H": "main.2"
+    },
+    "views": {
+      "back": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...hhhhhh...",
+          ".hhhhhhhhhh.",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh",
+          "hhhhhhhhhhhh"
+        ]
+      },
+      "front": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...hhhhhh...",
+          ".hhhhhhhhhh.",
+          "hhhhhhhhhhhh",
+          "hhHHHHHHHHhh",
+          "hH........Hh",
+          "hH........Hh",
+          "hH........Hh",
+          "hH........Hh",
+          "hH........Hh",
+          "hh........hh",
+          "hhh......hhh",
+          "hhhh....hhhh"
+        ]
+      },
+      "side": {
+        "x": -2,
+        "y": -2,
+        "rows": [
+          "...hhhhhh....",
+          ".hhhhhhhhhh..",
+          "hhhhhhhhhhhH.",
+          "hhhhhhhhhH...",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhH.....",
+          "hhhhhhhh.....",
+          "hhhhhhhhh....",
+          "hhhhhhhhhh..."
+        ]
+      }
+    }
+  },
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - tH - 2"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "night blue",
+      "regions": {
+        "main": {"alt":["#7a86a9","#56689a","#4c4f78","#393556"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"tex":null}
+      }
+    },
+    "brown": {
+      "label": "brown homespun",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_burlap"},
+        "trim": {"ramp":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"tex":null}
+      }
+    },
+    "grey": {
+      "label": "grey",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "red riding",
+      "regions": {
+        "main": {"alt":["#c8786b","#b8554a","#8d4243","#5f2e37"],"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "shell",
+      "face": [0.68,0.55],
+      "at": [0,0.8,-0.5],
+      "cut": -0.6,
+      "nape": -0.95,
+      "pad": [1,0.85,1.1],
+      "region": "main"
+    },
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":7.6,"region":"trim","to":8.1}
+      ],
+      "from": 7.6,
+      "neck": false,
+      "pad": 1.2,
+      "region": "main",
+      "to": 10.9
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": "ranger",
+  "src": "knit",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 1
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 10,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

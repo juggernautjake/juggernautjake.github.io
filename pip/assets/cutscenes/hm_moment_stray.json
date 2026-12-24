@@ -1,0 +1,56 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_stray",
+  "name": "The stray in the bush (hand-made)",
+  "about": "A stray cat in the bush: Patches and Soot have a standoff. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"patches","who":"patches"},
+    {"role":"soot","who":"soot"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"now and then","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"stray\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":20,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:stray","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "now and then"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:stray",
+    "tune": {}
+  }
+}

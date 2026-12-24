@@ -1,0 +1,65 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_hoarder_rush",
+  "name": "Hoarder (rush)",
+  "tags": ["template"],
+  "about": "Rushes straight at any shiny thing nobody's holding, grabs it and runs home to its hoard.",
+  "actions": [
+    {
+      "id": "offer",
+      "name": "Offer it something shinier",
+      "anim": "",
+      "cooldown": 4,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 50,
+      "prompt": "Offer the shiny",
+      "qte": null,
+      "result": {
+        "effect": "distract",
+        "line": "Ooh! Shinier!",
+        "seconds": 10
+      },
+      "stand": "throwAway",
+      "while": {
+        "holding": "shiny",
+        "rule": null,
+        "state": ["sneak","steal"]
+      }
+    }
+  ],
+  "lists": {},
+  "params": {
+    "idle": "wander"
+  },
+  "rules": [
+    {
+      "id": "steal",
+      "name": "Grab shiny things (in a rush)",
+      "commit": 0.7,
+      "cooldown": 8,
+      "if": [
+        {"has":"nothing"}
+      ],
+      "interruptible": true,
+      "needs": ["vb_steal_grab","vb_stash"],
+      "priority": 60,
+      "then": {
+        "style": "rush",
+        "after": {"after":{"id":"qs_hoard_cackle","do":"quickscene"},"at":"spot:hoard","do":"hoard"},
+        "do": "steal",
+        "to": "$target"
+      },
+      "urgency": 0.9,
+      "when": {
+        "event": "perceives",
+        "target": "shiny AND NOT held-by:pip",
+        "within": null
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

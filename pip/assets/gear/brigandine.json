@@ -1,0 +1,168 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "brigandine",
+  "name": "Studded brigandine",
+  "notes": "A cloth-covered coat lined with small plates, the rivet heads in rows on the outside, belted at the waist. The rivets are the plates' nails.",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "buckle": {
+      "label": "Buckle",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Cover and studs",
+      "alt": ["#a6a5aa","#8a8c98","#6f6777","#4d4355"],
+      "materials": {
+        "bronze": {"alt":["#e4b07c","#b87c44","#8a5636","#5a382c"],"ramp":["#945964","#7a3446","#642d41","#472136"],"tex":"arm_studs"}
+      },
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"],
+      "tex": "arm_studs"
+    },
+    "trim": {
+      "label": "Belt",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["warrior","rogue"],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather","metal"],
+  "letters2d": {
+    "b": "buckle.1",
+    "k": "trim.1"
+  },
+  "material": "studded",
+  "materials": ["studded","bronze"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","2"],["pw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","pw + floor(j / 9)"],["xl","side ? tx0 + lean - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"if":"!(j === n - 1 && md(i, 2) === 1)","then":[{"set":["xl + i","yy","j === n - 1 && 0 ? pc(rg.main, xl + i, yy, 2) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","top + tH - 3","pal.k"]}],"from":0,"lt":true,"to":"tW"}},
+        {"if":"front","then":[{"set":["tx0 + lean + floor(tW / 2) - 1","top + tH - 3","pal.b"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "blue velvet",
+      "regions": {
+        "main": {"alt":["#bfbfc0","#a8acb4","#837c89","#594f60"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"arm_studs"}
+      }
+    },
+    "green": {
+      "label": "green",
+      "regions": {
+        "main": {"alt":["#bfbfc0","#a8acb4","#837c89","#594f60"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"arm_studs"}
+      }
+    },
+    "red": {
+      "label": "red",
+      "regions": {
+        "main": {"alt":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":"arm_studs"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":0.2,"region":"trim","to":1}
+      ],
+      "from": -3.8,
+      "fromSkirt": 0.2,
+      "neck": true,
+      "pad": 0.85,
+      "region": "main",
+      "to": 10.4
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.7,
+      "region": "main",
+      "seg": "upper",
+      "to": 0.45
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.6,4.95],
+      "bone": "torso",
+      "r": [0.85,0.7,0.45],
+      "region": "buckle"
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 3,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "bronze": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 4,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": -1,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 70
+    },
+    "studded": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 45
+    }
+  },
+  "value": 45,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

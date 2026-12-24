@@ -1,0 +1,25 @@
+{
+ "format": "pip-arena-template",
+ "v": 1,
+ "id": "at_dungeon_corridor",
+ "name": "The dungeon corridor",
+ "about": "The cellar as a corridor: crates and a pot to smash, a cracked floor a ground pound breaks, a stone plate only a pound presses, and a target to hit (the mechanisms need C38's pieces).",
+ "icon": "crate",
+ "base": "farmhouse",
+ "start": { "floor": "cellar", "x": 150, "y": 110, "dir": "E" },
+ "sky": "night",
+ "dummy": false,
+ "clear": [],
+ "add": [
+  { "floor": "cellar", "obj": { "id": "arCrateA", "a": "hh_crate", "x": 180, "y": 60, "rot": "S", "layer": "furniture", "label": "a crate", "breakable": { "on": true, "by": "anyone", "onBreak": { "loot": "crate_small" } } } },
+  { "floor": "cellar", "obj": { "id": "arCrateB", "a": "hh_crate", "x": 196, "y": 76, "rot": "S", "layer": "furniture", "label": "another crate", "breakable": { "on": true, "by": "anyone" } } },
+  { "floor": "cellar", "obj": { "id": "arPot", "a": "crock_large", "x": 120, "y": 64, "rot": "S", "layer": "furniture", "label": "a clay pot", "breakable": { "on": true, "by": "anyone" } } },
+  { "floor": "cellar", "obj": { "id": "arCrack", "a": "mc_floor_cracked", "x": 236, "y": 96, "rot": "S", "layer": "floor-decal", "label": "the cracked floor" }, "requires": ["assets/workshop/mc_floor_cracked.json"], "why": "C38's mechanisms" },
+  { "floor": "cellar", "obj": { "id": "arPlate", "a": "mc_plate_pound", "x": 220, "y": 120, "rot": "S", "layer": "floor-decal", "label": "the pound plate" }, "requires": ["assets/workshop/mc_plate_pound.json"], "why": "C38's mechanisms" },
+  { "floor": "cellar", "obj": { "id": "arTarget", "a": "mc_target_swing", "x": 290, "y": 40, "rot": "S", "layer": "furniture", "label": "the swinging target" }, "requires": ["assets/workshop/mc_target_swing.json"], "why": "C38's mechanisms" }
+ ],
+ "wires": [],
+ "puzzle": null,
+ "cast": [],
+ "tags": ["indoors", "breakables", "mechanisms"]
+}

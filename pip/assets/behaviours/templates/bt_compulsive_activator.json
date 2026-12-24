@@ -1,0 +1,76 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_compulsive_activator",
+  "name": "The compulsive activator",
+  "tags": ["template"],
+  "about": "Pulls every lever and presses every button it perceives, and will do everything to get there (commitment 1): only a higher-priority rule or Pip stops it.",
+  "actions": [
+    {
+      "id": "grab",
+      "name": "Grab the lever-puller",
+      "anim": "gs_grab_struggle",
+      "cooldown": 1,
+      "fail": {
+        "line": "Ha! Too slow!",
+        "seconds": 3,
+        "state": "rush"
+      },
+      "hold": true,
+      "key": "interact",
+      "near": 30,
+      "prompt": "Grab him!",
+      "qte": {
+        "kind": "mash",
+        "goal": 8,
+        "partial": 5,
+        "window": 2.2
+      },
+      "result": {
+        "effect": "interrupt",
+        "line": "Not the lever!",
+        "seconds": 4
+      },
+      "stand": "pocket",
+      "while": {
+        "holding": null,
+        "rule": "use",
+        "state": "use"
+      }
+    }
+  ],
+  "lists": {},
+  "params": {
+    "idle": "wander",
+    "spotted": {
+      "do": "casual",
+      "retry": 2.5,
+      "wary": 1.2
+    }
+  },
+  "rules": [
+    {
+      "id": "use",
+      "name": "Pull every lever, press every button",
+      "commit": 1,
+      "cooldown": 6,
+      "if": [],
+      "interruptible": true,
+      "needs": ["vb_pull_lever","vb_press_button"],
+      "priority": 70,
+      "then": {
+        "after": {"id":"qs_lever_dance","do":"quickscene"},
+        "do": "use",
+        "to": "$target"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "perceives",
+        "target": "lever OR button",
+        "within": null
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

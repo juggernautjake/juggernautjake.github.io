@@ -1,0 +1,295 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-tower",
+  "name": "The Mushroom Wizard's Tower",
+  "kind": "custom",
+  "era": "storybook",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:01:35.010Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 256
+  },
+  "exterior": {
+    "type": "tower",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [256,0],
+      [256,184],
+      [0,184]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_flagstone","p":{},"pal":{}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_fieldstone","z1":null}],"runs":[{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":0,"u1":104},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":104,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_fieldstone","z1":null}],"runs":[{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":0,"u1":104},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":104,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_fieldstone","z1":null}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_fieldstone","z1":null}],"runs":[{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":88,"u1":184}]}}},
+        {"id":"wv1","a":[104,0],"b":[104,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_fieldstone","z1":null}]},"e":{"bands":[{"mat":"wl_fieldstone","z1":null}],"runs":[{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":88,"u1":184}]}}},
+        {"id":"wh2","kind":"knee","a":[104,88],"b":[256,88],"faces":{"n":{"bands":[{"mat":"wl_fieldstone","z1":null}]},"s":{"bands":[{"mat":"wl_fieldstone","z1":null}]}}},
+        {"id":"wsb1","kind":"invisible","a":[229,91],"b":[229,135.5],"t":2},
+        {"id":"wsb2","kind":"invisible","a":[251,91],"b":[251,135.5],"t":2},
+        {"id":"wsb3","kind":"invisible","a":[229,91],"b":[251,91],"t":2}
+      ],
+      "openings": [
+        {"id":"d1","label":"the door to study","w":32,"u":60,"wall":"wh2","asset":"dr_panel","rooms":["r2","r1"],"hinge":"right","swing":"out"},
+        {"id":"d2","label":"the door to study","w":32,"u":46,"wall":"wv1","asset":"dr_panel","rooms":["r3","r2"],"swing":"out"},
+        {"id":"frontDoor","label":"the front door","w":32,"u":164,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":32,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":32,"z0":22,"wall":"wFront","asset":"win_gable","view":"front"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":122,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"},
+        {"id":"win4","type":"window","w":40,"h":30,"u":198,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r3","label":"workroom (potions and experiments)","kind":"laboratory","area":{"rects":[[0,0,104,184]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true},
+        {"id":"r2","label":"study","kind":"study","area":{"rects":[[104,0,256,88]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true},
+        {"id":"r1","label":"stair landing","kind":"stair_tower","area":{"rects":[[104,88,256,184]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r3_kw_dutch_oven1","a":"kw_dutch_oven","x":48,"y":97,"interact":{"actions":[],"npc":{"as":"wizard","use":true,"who":["ch_review_tower_wizard_1"]}},"tags":["def:cauldron","gen:review-tower","room:r3"]},
+        {"id":"r3_pantry_shelves2","a":"pantry_shelves","x":9.5,"y":166,"rot":"E","tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_pantry_shelves3","a":"pantry_shelves","x":9.5,"y":66,"rot":"E","tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_wk_workbench4","a":"wk_workbench","x":28,"y":18,"tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_lt_candlestick5","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r3_wk_workbench4","dx":-17.5,"dy":-4},"tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_lt_candlestick6","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r3_wk_workbench4","dx":6.5,"dy":-4},"tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_lt_candlestick7","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r3_wk_workbench4","dx":-7.5,"dy":-2},"tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_water_barrel8","a":"water_barrel","x":89,"y":20,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_water_barrel8","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_1","gen:review-tower","room:r3"]},
+        {"id":"r3_crates9","a":"crates","x":67,"y":20,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_crates9","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_1","gen:review-tower","room:r3"]},
+        {"id":"r3_preserve_shelf10","a":"preserve_shelf","x":9,"y":118,"rot":"E","tags":["gen:cluster","cl:r3_8","gen:review-tower","room:r3"]},
+        {"id":"r3_water_barrel11","a":"water_barrel","x":91,"y":176,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_water_barrel11","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_16","gen:review-tower","room:r3"]},
+        {"id":"r3_crates12","a":"crates","x":91,"y":156,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_crates12","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r3_16","gen:review-tower","room:r3"]},
+        {"id":"r3_br_bottle15","a":"br_bottle","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r3_wk_workbench4","dx":17,"dy":-5},"tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_decor16","a":"wd_frame_walnut","x":20,"z":38,"wall":{"u":20,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_wear17","a":"wear_water_rings","x":64,"y":90,"layer":"floor-decal","tags":["gen:review-tower","room:r3"]},
+        {"id":"r3_wear18","a":"wear_nail_holes","x":52,"z":13,"wall":{"u":52,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tower","room:r3"]},
+        {"id":"r2_table_writing_1","a":"table_writing_desk","x":178,"y":18,"tags":["def:desk","gen:review-tower","room:r2"]},
+        {"id":"r2_deskchair2","a":"ch_captain","x":178,"y":34,"rot":"N","tags":["gen:review-tower","room:r2"]},
+        {"id":"r2_mc_secret_shel3","a":"mc_secret_shelf","x":248,"y":80,"rot":"W","tags":["gen:review-tower","room:r2"]},
+        {"id":"r2_mc_secret_shel4","a":"mc_secret_shelf","x":248,"y":48,"rot":"W","tags":["gen:review-tower","room:r2"]},
+        {"id":"r2_chair_armchair5","a":"chair_armchair","x":134,"y":20,"tags":["gen:cluster","cl:r2_49","gen:review-tower","room:r2"]},
+        {"id":"r2_table_side_rou6","a":"table_side_round","x":115,"y":16,"tags":["gen:cluster","cl:r2_49","gen:review-tower","room:r2"]},
+        {"id":"r2_lt_candlestick7","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r2_table_side_rou6","dx":-0.5,"dy":-4},"tags":["cl:r2_49","gen:review-tower","room:r2"]},
+        {"id":"r2_cx_blanket8","a":"cx_blanket","x":222,"y":18,"container":{"id":"c_r2_cx_blanket8","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r2_57","gen:review-tower","room:r2"]},
+        {"id":"r2_light12","a":"ln_carriage","x":185,"z":28,"wall":{"u":185,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tower","room:r2"]},
+        {"id":"r2_st_book_open13","a":"st_book_open","x":null,"layer":"small-object","on":{"id":"r2_cx_blanket8","dx":4.5,"dy":-3},"tags":["gen:review-tower","room:r2"]},
+        {"id":"r2_rug14","a":"rug_hooked","x":180,"y":57.5,"layer":"floor-decal","tags":["gen:review-tower","room:r2"]},
+        {"id":"r2_decor15","a":"wd_map_county","x":178,"z":44,"wall":{"u":178,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tower","room:r2"]},
+        {"id":"r2_wear16","a":"wear_mud_tracks","x":151,"y":46,"layer":"floor-decal","tags":["gen:review-tower","room:r2"]},
+        {"id":"r1_table1","a":"table_low","x":145,"y":146,"tags":["gen:table","gen:review-tower","room:r1"]},
+        {"id":"r1_chair2","a":"chair_armchair","x":145,"y":131,"tags":["gen:review-tower","room:r1"]},
+        {"id":"r1_chair3","a":"chair_armchair","x":145,"y":165,"rot":"N","tags":["gen:review-tower","room:r1"]},
+        {"id":"r1_rug4","a":"rug_hooked","x":145,"y":157,"layer":"floor-decal","tags":["gen:review-tower","room:r1"]},
+        {"id":"r1_chair_armchair13","a":"chair_armchair","x":122,"y":109,"tags":["gen:cluster","cl:r1_14","gen:review-tower","room:r1"]},
+        {"id":"r1_table_side_rou14","a":"table_side_round","x":141,"y":105,"tags":["gen:cluster","cl:r1_14","gen:review-tower","room:r1"]},
+        {"id":"r1_lt_candlestick15","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table_side_rou14","dx":-0.5,"dy":-4},"tags":["cl:r1_14","gen:review-tower","room:r1"]},
+        {"id":"r1_bookshelf_tall16","a":"bookshelf_tall","x":113.5,"y":167,"rot":"E","tags":["gen:cluster","cl:r1_16","gen:review-tower","room:r1"]},
+        {"id":"r1_chair_armchair17","a":"chair_armchair","x":117,"y":133,"rot":"E","tags":["gen:cluster","cl:r1_16","gen:review-tower","room:r1"]},
+        {"id":"r1_plant_fern20","a":"plant_fern","x":211,"y":105,"tags":["gen:cluster","cl:r1_80","gen:review-tower","room:r1"]},
+        {"id":"r1_light21","a":"lt_chandelier_brass","x":180,"y":154,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:review-tower","room:r1"]},
+        {"id":"r1_wear22","a":"wear_water_rings","x":120,"y":123,"layer":"floor-decal","tags":["gen:review-tower","room:r1"]},
+        {"id":"r1_docp1","label":"A spellbook page","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read the spellbook page","type":"document","doc":"doc_review-tower_1"}]},"layer":"small-object","on":{"id":"r1_table1","dx":0,"dy":-2},"tags":["gen:review-tower","room:r1","doc:doc_review-tower_1"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":52,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:review-tower"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8AoAIBAP8AAQIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD5AQEA/QECAP8BAQD/AP8AUgEBAOUBAQD/AP8A/wD/AP8ADgEBAPwBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AEQBAQD/AQEA0gIBAAMCAQAmAQIA1AICACkBAgDUAgEAAQIBAP0CAQD/AP8AAQIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AcgEBAP8A/wD/AP8A/wDZAQEAOgECAP8A/wD/ANEBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AFM="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.7,0.66,0.62],"night":[0.18,0.16,0.24]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"seat_r2_deskchair2","label":"Sit at the desk","kind":"seat","x":178,"y":34,"attach":{"obj":"r2_deskchair2","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r2_chair_armchair5","label":"Sit down","kind":"seat","x":134,"y":20,"attach":{"obj":"r2_chair_armchair5","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair2","label":"Sit at the table","kind":"seat","x":145,"y":131,"attach":{"obj":"r1_chair2","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair3","label":"Sit at the table","kind":"seat","x":145,"y":165,"attach":{"obj":"r1_chair3","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair_armchair13","label":"Sit down","kind":"seat","x":122,"y":109,"attach":{"obj":"r1_chair_armchair13","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair_armchair17","label":"Sit down","kind":"seat","x":117,"y":133,"attach":{"obj":"r1_chair_armchair17","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"work_wizard_1","label":"Wizard's work","x":48,"y":107,"tags":["gen","reserve:work","role:wizard"]},
+        {"id":"start_door","label":"Just inside the front door","x":180,"y":156,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_wizard_1_work","label":"Orlo Mossgrove's work","kind":"cast","x":48,"y":107,"tags":["work","gen","gen:cast","obj:r3_kw_dutch_oven1"],"who":["ch_review_tower_wizard_1"]}
+      ]
+    },
+    {
+      "id": "upper",
+      "name": "Upstairs",
+      "kind": "upper",
+      "level": 1,
+      "gameIndex": 1,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.18},"pal":{"wood":"#cc9f6c"}},
+        "layers": [
+          {"id":"fl_hall_upper","area":[[0,23,31],[1,23,31],[2,23,31],[3,23,31],[4,23,31],[5,23,31],[6,23,31],[7,23,31],[8,23,31],[9,23,31],[10,23,31],[11,23,31],[12,23,31],[13,23,31],[14,23,31],[15,23,31],[16,23,31],[17,23,31],[18,23,31],[19,23,31],[20,23,31],[21,23,31],[22,23,31]],"mat":"fl_flagstone","p":{},"pal":{}}
+        ],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_paper_ivy","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_paper_ivy","z1":null}],"u0":0,"u1":184},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":184,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_paper_ivy","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_paper_ivy","z1":null}],"u0":0,"u1":184},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":184,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_paper_ivy","z1":null}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_fieldstone","z1":null}]}}},
+        {"id":"wv1","a":[184,0],"b":[184,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_paper_ivy","z1":null}]},"e":{"bands":[{"mat":"wl_fieldstone","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","label":"the door to bedroom","w":32,"u":138,"wall":"wv1","asset":"dr_panel","rooms":["r4","hall_upper"]},
+        {"id":"win1","type":"window","w":40,"h":30,"u":26,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":118,"z0":34,"wall":"wBack","asset":"win_casement","view":"back"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":26,"z0":22,"wall":"wFront","asset":"win_gable","view":"front"},
+        {"id":"win4","type":"window","w":40,"h":30,"u":118,"z0":22,"wall":"wFront","asset":"win_gable","view":"front"}
+      ],
+      "rooms": [
+        {"id":"r4","label":"bedroom","kind":"bedroom","area":{"rects":[[0,0,184,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"sleep":[{"bed":"r4_bed_single1","who":"ch_review_tower_wizard_1"},{"bed":"r4_bed_single2","who":"ch_review_tower_apprentice_1"}]},
+        {"id":"hall_upper","label":"the landing","kind":"hall","area":{"rects":[[184,0,256,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r4_bed_single1","a":"bed_single","x":168,"y":52,"tags":["def:bed","gen:review-tower","room:r4"]},
+        {"id":"r4_bed_single2","a":"bed_single","x":16,"y":52,"tags":["def:bed","gen:review-tower","room:r4"]},
+        {"id":"r4_armoire3","a":"armoire","x":92,"y":20,"container":{"id":"c_r4_armoire3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the armoire"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_dresser_bureau4","a":"dresser_bureau","x":12,"y":176,"rot":"E","container":{"id":"c_r4_dresser_bureau4","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the dresser"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_table_nightsta5","a":"table_nightstand","x":28,"y":176,"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_cx_small_chest6","a":"cx_small_chest","x":16,"y":63,"container":{"id":"c_r4_cx_small_chest6","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_lt_lamp_banque7","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r4_armoire3","dx":-7,"dy":-3},"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_rug8","a":"rug_hooked_m","x":92,"y":104,"layer":"floor-decal","tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_chair_armchair20","a":"chair_armchair","x":13,"y":126,"rot":"E","tags":["gen:cluster","cl:r4_87","gen:review-tower","room:r4"]},
+        {"id":"r4_table_side_rou21","a":"table_side_round","x":11,"y":104,"rot":"E","tags":["gen:cluster","cl:r4_87","gen:review-tower","room:r4"]},
+        {"id":"r4_lt_candlestick22","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r4_table_side_rou21","dx":-0.5,"dy":-4},"tags":["cl:r4_87","gen:review-tower","room:r4"]},
+        {"id":"r4_plant_fern23","a":"plant_fern","x":11,"y":88,"rot":"E","tags":["gen:cluster","cl:r4_87","gen:review-tower","room:r4"]},
+        {"id":"r4_light24","a":"lt_lamp_hall","x":92,"y":105,"z":40,"layer":"overhead","light":{"rule":"dusk"},"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_light25","a":"lt_sconce_candle","x":16.5,"z":28,"wall":{"u":16.5,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_light26","a":"lt_sconce_oil","x":170,"z":28,"wall":{"u":170,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_wear27","a":"wear_scuffs","x":158,"y":100,"layer":"floor-decal","tags":["gen:review-tower","room:r4"]},
+        {"id":"r4_wear28","a":"wear_nail_holes","x":96,"z":16,"wall":{"u":96,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tower","room:r4"]},
+        {"id":"hall_upper_cx_blanket1","a":"cx_blanket","x":244,"y":170,"rot":"W","container":{"id":"c_hall_upper_cx_blanket1","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the landing's blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tower","room:hall_upper"]},
+        {"id":"hall_upper_lt_moonsteel_l2","a":"lt_moonsteel_lamp","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"hall_upper_cx_blanket1","dx":1,"dy":-19},"tags":["gen:review-tower","room:hall_upper"]},
+        {"id":"hall_upper_light3","a":"lt_betty_lamp","x":200,"z":28,"wall":{"u":200,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tower","room:hall_upper"]},
+        {"id":"hall_upper_decor4","a":"mirror_wall","x":215,"z":44,"wall":{"u":215,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tower","room:hall_upper"]},
+        {"id":"hall_upper_wear5","a":"wear_scuffs","x":206,"y":120,"layer":"floor-decal","tags":["gen:review-tower","room:hall_upper"]},
+        {"id":"hall_upper_wear6","a":"wear_nail_holes","x":220,"z":18,"wall":{"u":220,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tower","room:hall_upper"]},
+        {"id":"fx_motes_upper","a":"editor:effect","x":46,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:review-tower"]},
+        {"id":"c1","a":"mc_crystal","x":88,"y":87,"tags":["puzzle:pz_crystal_light","gen:puzzle"]},
+        {"id":"c2","a":"mc_crystal","x":148,"y":87,"tags":["puzzle:pz_crystal_light","gen:puzzle"]},
+        {"id":"and","a":"editor:logic","x":118,"y":111,"collide":"off","logic":{"op":"and"},"overlap":true,"tags":["puzzle:pz_crystal_light","gen:puzzle"]},
+        {"id":"gate","label":"the vault gate","a":"mc_portcullis","x":118,"y":57,"tags":["puzzle:pz_crystal_light","gen:puzzle"]},
+        {"id":"notice","label":"the notice","a":"mc_notice","x":68,"z":24,"wall":{"u":68,"wall":"wBack","face":"s"},"interact":{"actions":[{"label":"Read the notice","type":"lore","lines":["Cold stones that remember the sun. A flame might wake them."]}]},"tags":["puzzle:pz_crystal_light","gen:puzzle"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/APwBAQD/AP8A/wD/AP8A/wD/AP8A/wAJAQIA/wD/AP8A0gEBAP8BAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AC4BAQD/AAEBAQD/AQEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/ADcBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AJUCAQD/AgIA/wD/AgEA/wD/AP8A7AIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wBoAQEA/wABAQEA/gEBAP8ABAEBAP8AAQEBAP4BAQD/AP8A/wD/AP8A/wD/AP8ABwEBANgCAgD8AgIA/wD/AB4BAQDhAgEAAgIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AI8="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.7,0.66,0.62],"night":[0.18,0.16,0.24]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"bed_r4_bed_single1","label":"Beside the bed","x":147,"y":44,"face":"N","tags":["gen","reserve:bed","bed:r4_bed_single1"]},
+        {"id":"bed_r4_bed_single2","label":"Beside the bed","x":37,"y":44,"face":"N","tags":["gen","reserve:bed","bed:r4_bed_single2"]},
+        {"id":"seat_r4_chair_armchair20","label":"Sit down","kind":"seat","x":13,"y":126,"attach":{"obj":"r4_chair_armchair20","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"cast_wizard_1_home","label":"Orlo Mossgrove's bed","kind":"cast","x":147,"y":44,"attach":{"obj":"r4_bed_single1"},"tags":["home","gen","gen:cast","bed:r4_bed_single1"],"who":["ch_review_tower_wizard_1"]},
+        {"id":"cast_apprentice_1_home","label":"Tam Hollowell's bed","kind":"cast","x":37,"y":44,"attach":{"obj":"r4_bed_single2"},"tags":["home","gen","gen:cast","bed:r4_bed_single2"],"who":["ch_review_tower_apprentice_1"]}
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "stairsUp",
+      "from": "ground",
+      "to": "upper",
+      "foot": {
+        "x": 240,
+        "y": 141.5
+      },
+      "rise": 6.4,
+      "sides": {
+        "left": "banister",
+        "right": "wall"
+      },
+      "steps": 11,
+      "tread": 4.5,
+      "width": 20
+    }
+  ],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 2,
+      "kind": null,
+      "type": "tower",
+      "size": "medium",
+      "cast": [
+        {"name":"Orlo Mossgrove","from":"new","role":"wizard","bed":{"floor":"upper","obj":"r4_bed_single1","room":"r4"},"carries":[],"cell":null,"character":"ch_review_tower_wizard_1","day":[{"from":"06:30","to":"08:00","act":"idle","doing":"up and about","where":"home","with":""},{"from":"08:00","to":"12:00","act":"","at":"r3_kw_dutch_oven1","doing":"at work","where":"work","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"workroom (potions and experiments)","with":""},{"from":"13:00","to":"18:00","act":"","at":"r3_kw_dutch_oven1","doing":"at work","where":"work","with":""},{"from":"18:00","to":"21:30","act":"sit","doing":"supper and the evening","where":"home","with":""},{"from":"21:30","to":"06:30","act":"sleep","doing":"asleep","where":"home","with":""}],"guard":null,"home":"here","n":1,"seat":null,"standIn":false,"who":"role:wizard#1","work":{"floor":"ground","obj":"r3_kw_dutch_oven1","seat":null,"spot":"work_wizard_1"}},
+        {"name":"Tam Hollowell","from":"ch_sample_teen","role":"apprentice","bed":{"floor":"upper","obj":"r4_bed_single2","room":"r4"},"carries":[],"cell":null,"character":"ch_review_tower_apprentice_1","day":[{"from":"06:30","to":"08:00","act":"idle","doing":"up and about","where":"home","with":""},{"from":"08:00","to":"12:00","act":"","doing":"at work","where":"workroom (potions and experiments)","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"workroom (potions and experiments)","with":""},{"from":"13:00","to":"18:00","act":"","doing":"at work","where":"workroom (potions and experiments)","with":""},{"from":"18:00","to":"21:30","act":"sit","doing":"supper and the evening","where":"home","with":""},{"from":"21:30","to":"06:30","act":"sleep","doing":"asleep","where":"home","with":""}],"guard":null,"home":"here","n":1,"seat":null,"standIn":false,"who":"role:apprentice#1","work":null}
+      ],
+      "castMade": 2,
+      "doc": "bg_review_tower",
+      "index": "1286n0l",
+      "seed": 11,
+      "tries": {
+        "layout": 0,
+        "strategy": "columns"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_tower. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-tower","tower"]
+  },
+  "mech": {
+    "wires": [
+      {"id":"w1","from":"upper/c1","to":"upper/and","when":"on"},
+      {"id":"w2","from":"upper/c2","to":"upper/and","when":"on"},
+      {"id":"w3","from":"upper/and","to":"upper/gate","do":"open","when":"on"}
+    ]
+  }
+}

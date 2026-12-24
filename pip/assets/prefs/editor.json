@@ -1,0 +1,102 @@
+{
+  "format": "pip-prefs",
+  "version": 1,
+  "settings": {
+    "style": "3d",
+    "view": "game",
+    "grid": 8,
+    "gridOn": true,
+    "snap": true,
+    "collide": true,
+    "night": false,
+    "underlay": true,
+    "rulers": true,
+    "animate": false,
+    "layers": {
+      "structure": {
+        "show": true,
+        "lock": false
+      },
+      "floor-decal": {
+        "show": true,
+        "lock": false
+      },
+      "furniture": {
+        "show": true,
+        "lock": false
+      },
+      "small-object": {
+        "show": true,
+        "lock": false
+      },
+      "wall-mount": {
+        "show": true,
+        "lock": false
+      },
+      "overhead": {
+        "show": true,
+        "lock": false
+      },
+      "lights": {
+        "show": true,
+        "lock": false
+      },
+      "spots": {
+        "show": true,
+        "lock": false
+      },
+      "paint": {
+        "show": true,
+        "lock": false
+      },
+      "shapes": {
+        "show": true,
+        "lock": false
+      },
+      "rooms": {
+        "show": true,
+        "lock": false
+      }
+    },
+    "panels": {
+      "assets": true,
+      "side": true,
+      "tools": true
+    },
+    "favs": [],
+    "recent": [],
+    "sideTab": "registry",
+    "assetTab": "default",
+    "pipRoom": null,
+    "tool": "place",
+    "snapWalls": true,
+    "snapContact": true,
+    "angleStep": 0,
+    "units": "px",
+    "wallT": 6,
+    "wallKind": "full",
+    "doorW": 32,
+    "winW": 40,
+    "autosave": 30,
+    "undoDepth": 300,
+    "guardClose": true,
+    "theme": "lamplight",
+    "font": "mixed",
+    "motion": "auto",
+    "uiScale": 1,
+    "wheel": "zoom",
+    "zoomMin": 1,
+    "zoomMax": 8,
+    "rightPan": false,
+    "invertPan": false,
+    "showCollision": false,
+    "showRooms": true,
+    "showLights": false,
+    "showIds": false,
+    "showSpots": false,
+    "markers": true,
+    "minimap": true,
+    "keys": {},
+    "toured": true
+  }
+}

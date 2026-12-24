@@ -1,0 +1,265 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_palace_steward_1",
+  "who": "ch_review_palace_steward_1",
+  "name": "Cedric Pennyfeather",
+  "made": "2026-10-07T14:52:00.124Z",
+  "by": "claude",
+  "job": "j_20261007145049_1a9ff4",
+  "style": "Polite and formal, with numbered points and the occasional sigh.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Good morning. You are four minutes early. How refreshing.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, young sir. Do wipe your feet; the rug has feelings.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, Pip. The candles are trimmed, and so, I hope, are your manners.",
+      "mood": "sly",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ah, Pip. Do come in, I have you pencilled in.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "bertram",
+      "when": "any",
+      "with": "",
+      "text": "His Majesty has sixteen naps on the schedule. He claims it is fifteen.",
+      "mood": "tired",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "posy",
+      "when": "any",
+      "with": "",
+      "text": "Princess Posy has hidden something in the great hall again. I count the candlesticks to be sure.",
+      "mood": "cross",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "dilly",
+      "when": "any",
+      "with": "",
+      "text": "Dilly sweeps faster than I write. It is quite unfair.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "treasury",
+      "when": "any",
+      "with": "",
+      "text": "The treasury holds a hundred coins, a golden spoon and a very odd teapot.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "A steward's work is nothing grand. It is simply making sure everything is exactly where it ought to be.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain, I see. I shall move the buckets under the east leak. It drips in B-flat.",
+      "mood": "neutral",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Fine light today. The gallery frames practically gleam.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Straighten that, please.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Four, five, six. Good.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Who moved my inkpot?",
+      "mood": "cross",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Almost teatime.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Why, that is rather wonderful. I shall note it down.",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Dear me. That was not on the schedule.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hee! Pardon me. I snorted. Most unofficial.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Do mind the step. And the other step.",
+      "mood": "neutral",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Goodnight, Pip. Tomorrow is a fresh page.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "A new quill! The nib is perfect. I may weep a little, discreetly.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "How thoughtful. It shall have its own labelled hook.",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hm. I will find it a shelf, eventually.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "It is sticky, Pip. Rather very sticky.",
+      "mood": "cross",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Your Mom must keep splendid accounts. A farm is no small enterprise.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

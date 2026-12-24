@@ -1,0 +1,124 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_hen_cluck",
+  "name": "Cluck (a head bob)",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its cluck; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 120,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,0]
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 100,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-8],
+        "root": {"pitch":5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 100,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,6]
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 100,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,-8],
+        "root": {"pitch":5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 260,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [12,0]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_hen_cluck",
+    "name": "Cluck (a head bob)",
+    "frames": [
+      {"d":120,"p":{"cr":1}},
+      {"d":100,"p":{"cr":1,"look":[0,-8],"root":{"pitch":5}}},
+      {"d":100,"p":{"cr":1,"look":[0,6]}},
+      {"d":100,"p":{"cr":1,"look":[0,-8],"root":{"pitch":5}}},
+      {"d":260,"p":{"cr":1,"look":[12,0]}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 680,
+    "who": "cr:cr_hen"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "calm",
+  "prompt": "cluck (a head bob)",
+  "track2d": "families",
+  "who": "cr:cr_hen"
+}

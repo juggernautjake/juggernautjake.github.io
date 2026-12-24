@@ -1,0 +1,4872 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_palace",
+  "name": "Review: a small Highmere palace",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "",
+      "people": [
+        {
+          "name": "King Bertram Goldenbrook",
+          "slot": "royal_1",
+          "age": "adult",
+          "catchphrase": "Another fine day to be king!",
+          "dislikes": [
+            "long speeches",
+            "cold porridge"
+          ],
+          "from": "new",
+          "gifts": [
+            "honey cake",
+            "shiny button"
+          ],
+          "hook": "",
+          "likes": [
+            "apple pie",
+            "honey cakes",
+            "riddles",
+            "warm cider"
+          ],
+          "lines": [
+            {
+              "cat": "greeting",
+              "mood": "happy",
+              "text": "Good morning, young Pip! Have you had breakfast? Have two!",
+              "topic": "",
+              "when": "morning"
+            },
+            {
+              "cat": "greeting",
+              "mood": "excited",
+              "text": "Ha! A visitor after lunch, the best kind.",
+              "topic": "",
+              "when": "afternoon"
+            },
+            {
+              "cat": "greeting",
+              "mood": "warm",
+              "text": "Evening, friend. The candles make my crown look grand, do they not?",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "greeting",
+              "mood": "happy",
+              "text": "Pip! Come in, come in, mind the rug.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "laughing",
+              "text": "Isolde beat me at chess again. Three moves! I blame the draught.",
+              "topic": "isolde",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "happy",
+              "text": "Posy tried my crown on and it fell past her nose. Dear me, it was funny.",
+              "topic": "posy",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "thoughtful",
+              "text": "Cedric has written my whole day on a scroll. I am only allowed to nap at three.",
+              "topic": "cedric",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "thoughtful",
+              "text": "Dilly dusts my crown every morning. I have never once seen her do it.",
+              "topic": "dilly",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "neutral",
+              "text": "The throne is rather hard. I have three cushions on it and still it grumbles.",
+              "topic": "throne room",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "sly",
+              "text": "Being king is mostly nodding and tasting soup. I am very good at both.",
+              "topic": "work",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "laughing",
+              "text": "Once I hid a pie in the gallery. Nobody has found it. It may be a statue by now.",
+              "topic": "gallery",
+              "when": "any"
+            },
+            {
+              "cat": "weather",
+              "mood": "happy",
+              "text": "Rain on the roof! Perfect for hot soup and a long story.",
+              "topic": "",
+              "when": "rain"
+            },
+            {
+              "cat": "weather",
+              "mood": "warm",
+              "text": "Sunshine on the terrace. I shall take my tea out there and wave at sparrows.",
+              "topic": "",
+              "when": "sun"
+            },
+            {
+              "cat": "bark",
+              "mood": "thoughtful",
+              "text": "Hmm, where did my sceptre go?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "happy",
+              "text": "Fine, fine, very fine!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "excited",
+              "text": "Is that cake I smell?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "neutral",
+              "text": "Ho ho, off I go.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "happy",
+              "text": "Hurrah! The whole hall shall hear of this!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "surprised",
+              "text": "Well, bless my beard, I did not see that coming.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "laughing",
+              "text": "Ha ha ha! Oh, my crown is slipping!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "warm",
+              "text": "Off with you, then, and come back hungry!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "warm",
+              "text": "Sleep well, friend. The moon looks lovely from the terrace.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "gift",
+              "mood": "excited",
+              "text": "For me? I shall put it right beside my favourite spoon!",
+              "topic": "",
+              "when": "love"
+            },
+            {
+              "cat": "gift",
+              "mood": "happy",
+              "text": "Now that is a handsome thing. Thank you, friend.",
+              "topic": "",
+              "when": "like"
+            },
+            {
+              "cat": "gift",
+              "mood": "thoughtful",
+              "text": "Ah. Interesting. Very, er, round.",
+              "topic": "",
+              "when": "neutral"
+            },
+            {
+              "cat": "gift",
+              "mood": "sad",
+              "text": "Hm, not quite for a king, but I appreciate the thought.",
+              "topic": "",
+              "when": "dislike"
+            },
+            {
+              "cat": "family",
+              "mood": "warm",
+              "text": "Your GrandPip sounds a fine fellow. I should like to swap tall tales with him.",
+              "topic": "grandpip",
+              "when": "any"
+            }
+          ],
+          "look": "round, rosy, bushy ginger beard, lopsided gold crown",
+          "nickname": "Old Bert",
+          "reason": "",
+          "relationships": [
+            {
+              "kind": "family",
+              "slot": "royal_2",
+              "level": 5,
+              "note": "adores his queen and fears her wit"
+            },
+            {
+              "kind": "family",
+              "slot": "royal_3",
+              "level": 5,
+              "note": "his pride and joy"
+            },
+            {
+              "kind": "friend",
+              "slot": "steward_1",
+              "level": 3,
+              "note": "sighs at Cedric's schedules but obeys"
+            },
+            {
+              "kind": "friend",
+              "slot": "maid_1",
+              "level": 4,
+              "note": "Dilly laughs at all his jokes"
+            }
+          ],
+          "speech": "Booming and cheerful, laughs mid-sentence, calls everyone 'friend'.",
+          "summary": "A jolly king who would rather host a feast than sign a decree.",
+          "topics": [
+            "feasts",
+            "the throne room",
+            "his crown",
+            "jokes"
+          ],
+          "traits": [
+            "jolly",
+            "generous",
+            "forgetful"
+          ],
+          "type": "masculine"
+        },
+        {
+          "name": "Princess Posy Larkmantle",
+          "slot": "royal_3",
+          "age": "child",
+          "catchphrase": "What if we tried it?",
+          "dislikes": [
+            "sitting still",
+            "itchy collars"
+          ],
+          "from": "new",
+          "gifts": [
+            "pretty pebble",
+            "pressed flower"
+          ],
+          "hook": "",
+          "likes": [
+            "pressed flowers",
+            "pebbles",
+            "sweet buns",
+            "secret passages"
+          ],
+          "lines": [
+            {
+              "cat": "greeting",
+              "mood": "excited",
+              "text": "Pip! Pip! I found a new corner this morning!",
+              "topic": "",
+              "when": "morning"
+            },
+            {
+              "cat": "greeting",
+              "mood": "happy",
+              "text": "You came! Want to see my pebble collection? It has grown.",
+              "topic": "",
+              "when": "afternoon"
+            },
+            {
+              "cat": "greeting",
+              "mood": "sly",
+              "text": "Shh, it is nearly bedtime, but hello anyway.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "greeting",
+              "mood": "surprised",
+              "text": "Oh, a friend! Quick, before Cedric finds me.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "laughing",
+              "text": "Papa laughs so loud the chandeliers jingle. I count how many jingle.",
+              "topic": "bertram",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "thoughtful",
+              "text": "Mama knows what I did before I do it. Is she a wizard? I have asked.",
+              "topic": "isolde",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "cross",
+              "text": "Cedric labelled my pebbles. Now they all have names like 'Grey One'.",
+              "topic": "cedric",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "sly",
+              "text": "Dilly showed me a loose stair that squeaks a tune. Do not tell!",
+              "topic": "dilly",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "happy",
+              "text": "The great hall is so big my voice goes round and comes back wearing a hat.",
+              "topic": "great hall",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "neutral",
+              "text": "A princess's job is to ask what everyone is doing, and then help. Mostly.",
+              "topic": "work",
+              "when": "any"
+            },
+            {
+              "cat": "weather",
+              "mood": "excited",
+              "text": "Rain! The terrace puddles are the best for jumping in.",
+              "topic": "",
+              "when": "rain"
+            },
+            {
+              "cat": "weather",
+              "mood": "happy",
+              "text": "The sun makes the gallery paintings wink. Look, that one just did!",
+              "topic": "",
+              "when": "sun"
+            },
+            {
+              "cat": "bark",
+              "mood": "excited",
+              "text": "Ooh, what is behind there?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "sly",
+              "text": "Tiptoe, tiptoe, tiptoe.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "happy",
+              "text": "Bun, anyone?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "neutral",
+              "text": "Wait for me!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "happy",
+              "text": "Yippee! That is the best thing all week!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "surprised",
+              "text": "Wait, what? How did you do that?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "laughing",
+              "text": "Tee-hee! My tiara fell in the soup!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "happy",
+              "text": "Bye, Pip! Come again soon, I have so much to show you.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "tired",
+              "text": "Night night. I will dream of dragons that like buns.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "gift",
+              "mood": "excited",
+              "text": "A pebble that sparkles?! I will sleep with it under my pillow.",
+              "topic": "",
+              "when": "love"
+            },
+            {
+              "cat": "gift",
+              "mood": "happy",
+              "text": "Ooh, thank you. I will show it to everyone.",
+              "topic": "",
+              "when": "like"
+            },
+            {
+              "cat": "gift",
+              "mood": "thoughtful",
+              "text": "Hmm, what does it do?",
+              "topic": "",
+              "when": "neutral"
+            },
+            {
+              "cat": "gift",
+              "mood": "sad",
+              "text": "Oh. It is a bit scratchy. But thank you, Pip.",
+              "topic": "",
+              "when": "dislike"
+            },
+            {
+              "cat": "family",
+              "mood": "excited",
+              "text": "Does Biscuit like stairs? Can he visit? I would share my bun.",
+              "topic": "biscuit",
+              "when": "any"
+            }
+          ],
+          "look": "small, freckled, two messy plaits, tilted tin tiara",
+          "nickname": "Posy",
+          "reason": "",
+          "relationships": [
+            {
+              "kind": "family",
+              "slot": "royal_1",
+              "level": 5,
+              "note": "Papa lets her wear his crown"
+            },
+            {
+              "kind": "family",
+              "slot": "royal_2",
+              "level": 5,
+              "note": "Mama answers questions with questions"
+            },
+            {
+              "kind": "friend",
+              "slot": "steward_1",
+              "level": 2,
+              "note": "he keeps tidying her treasures"
+            },
+            {
+              "kind": "friend",
+              "slot": "maid_1",
+              "level": 5,
+              "note": "Dilly is her best accomplice"
+            }
+          ],
+          "speech": "Quick and breathless, with lots of 'why' and 'what if'.",
+          "summary": "A young princess full of questions who would rather explore the palace than sit up straight.",
+          "topics": [
+            "secret nooks",
+            "dragons",
+            "the terrace",
+            "questions"
+          ],
+          "traits": [
+            "curious",
+            "bouncy",
+            "kind-hearted"
+          ],
+          "type": "feminine"
+        },
+        {
+          "name": "Cedric Pennyfeather",
+          "slot": "steward_1",
+          "age": "adult",
+          "catchphrase": "Item the first, tea.",
+          "dislikes": [
+            "spills",
+            "late arrivals",
+            "crooked picture frames"
+          ],
+          "from": "new",
+          "gifts": [
+            "fresh quill",
+            "shortbread"
+          ],
+          "hook": "",
+          "likes": [
+            "tidy ledgers",
+            "sharp quills",
+            "shortbread",
+            "clocks"
+          ],
+          "lines": [
+            {
+              "cat": "greeting",
+              "mood": "happy",
+              "text": "Good morning. You are four minutes early. How refreshing.",
+              "topic": "",
+              "when": "morning"
+            },
+            {
+              "cat": "greeting",
+              "mood": "neutral",
+              "text": "Afternoon, young sir. Do wipe your feet; the rug has feelings.",
+              "topic": "",
+              "when": "afternoon"
+            },
+            {
+              "cat": "greeting",
+              "mood": "sly",
+              "text": "Evening, Pip. The candles are trimmed, and so, I hope, are your manners.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "greeting",
+              "mood": "warm",
+              "text": "Ah, Pip. Do come in, I have you pencilled in.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "tired",
+              "text": "His Majesty has sixteen naps on the schedule. He claims it is fifteen.",
+              "topic": "bertram",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "warm",
+              "text": "Queen Isolde reads my lists and corrects them kindly. I frame the corrections.",
+              "topic": "isolde",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "cross",
+              "text": "Princess Posy has hidden something in the great hall again. I count the candlesticks to be sure.",
+              "topic": "posy",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "thoughtful",
+              "text": "Dilly sweeps faster than I write. It is quite unfair.",
+              "topic": "dilly",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "neutral",
+              "text": "The treasury holds a hundred coins, a golden spoon and a very odd teapot.",
+              "topic": "treasury",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "thoughtful",
+              "text": "A steward's work is nothing grand. It is simply making sure everything is exactly where it ought to be.",
+              "topic": "work",
+              "when": "any"
+            },
+            {
+              "cat": "weather",
+              "mood": "neutral",
+              "text": "Rain, I see. I shall move the buckets under the east leak. It drips in B-flat.",
+              "topic": "",
+              "when": "rain"
+            },
+            {
+              "cat": "weather",
+              "mood": "happy",
+              "text": "Fine light today. The gallery frames practically gleam.",
+              "topic": "",
+              "when": "sun"
+            },
+            {
+              "cat": "bark",
+              "mood": "neutral",
+              "text": "Straighten that, please.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "neutral",
+              "text": "Four, five, six. Good.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "cross",
+              "text": "Who moved my inkpot?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "happy",
+              "text": "Almost teatime.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "happy",
+              "text": "Why, that is rather wonderful. I shall note it down.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "surprised",
+              "text": "Dear me. That was not on the schedule.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "laughing",
+              "text": "Hee! Pardon me. I snorted. Most unofficial.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "neutral",
+              "text": "Do mind the step. And the other step.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "warm",
+              "text": "Goodnight, Pip. Tomorrow is a fresh page.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "gift",
+              "mood": "excited",
+              "text": "A new quill! The nib is perfect. I may weep a little, discreetly.",
+              "topic": "",
+              "when": "love"
+            },
+            {
+              "cat": "gift",
+              "mood": "warm",
+              "text": "How thoughtful. It shall have its own labelled hook.",
+              "topic": "",
+              "when": "like"
+            },
+            {
+              "cat": "gift",
+              "mood": "thoughtful",
+              "text": "Hm. I will find it a shelf, eventually.",
+              "topic": "",
+              "when": "neutral"
+            },
+            {
+              "cat": "gift",
+              "mood": "cross",
+              "text": "It is sticky, Pip. Rather very sticky.",
+              "topic": "",
+              "when": "dislike"
+            },
+            {
+              "cat": "family",
+              "mood": "warm",
+              "text": "Your Mom must keep splendid accounts. A farm is no small enterprise.",
+              "topic": "mom",
+              "when": "any"
+            }
+          ],
+          "look": "lean, neat grey tunic, spectacles on a chain, ink-stained cuffs",
+          "nickname": "Master Cedric",
+          "reason": "",
+          "relationships": [
+            {
+              "kind": "friend",
+              "slot": "royal_1",
+              "level": 3,
+              "note": "loyal, though the king is often late"
+            },
+            {
+              "kind": "friend",
+              "slot": "royal_2",
+              "level": 4,
+              "note": "admires her cleverness"
+            },
+            {
+              "kind": "friend",
+              "slot": "royal_3",
+              "level": 3,
+              "note": "worries over her wanderings"
+            },
+            {
+              "kind": "friend",
+              "slot": "maid_1",
+              "level": 4,
+              "note": "they share a pot of tea nightly"
+            }
+          ],
+          "speech": "Polite and formal, with numbered points and the occasional sigh.",
+          "summary": "A fussy but devoted steward who keeps the palace running to the minute with scrolls and lists.",
+          "topics": [
+            "schedules",
+            "the treasury",
+            "the great hall",
+            "tea"
+          ],
+          "traits": [
+            "precise",
+            "devoted",
+            "secretly softhearted"
+          ],
+          "type": "masculine"
+        },
+        {
+          "name": "Dilly Tumblewick",
+          "slot": "maid_1",
+          "age": "teen",
+          "catchphrase": "Oh, you will never guess!",
+          "dislikes": [
+            "muddy footprints",
+            "cobwebs"
+          ],
+          "from": "new",
+          "gifts": [
+            "lavender sprig",
+            "warm bun"
+          ],
+          "hook": "",
+          "likes": [
+            "lavender polish",
+            "gossip",
+            "warm buns",
+            "songs"
+          ],
+          "lines": [
+            {
+              "cat": "greeting",
+              "mood": "excited",
+              "text": "Morning, Pip! I have already swept three rooms and heard two secrets.",
+              "topic": "",
+              "when": "morning"
+            },
+            {
+              "cat": "greeting",
+              "mood": "happy",
+              "text": "Hello hello! Mind the wet floor, I just did the hall.",
+              "topic": "",
+              "when": "afternoon"
+            },
+            {
+              "cat": "greeting",
+              "mood": "tired",
+              "text": "Evening already? The day flew by on my duster.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "greeting",
+              "mood": "sly",
+              "text": "Pip, is that you? Come, come, I have news.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "laughing",
+              "text": "The king hums while he eats. It sounds like a happy kettle.",
+              "topic": "bertram",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "surprised",
+              "text": "The queen once found a crumb under a rug from across the room. I am convinced she has magic eyes.",
+              "topic": "isolde",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "sly",
+              "text": "Posy and I found a secret cupboard behind the tapestry. It has a spider named Gerald.",
+              "topic": "posy",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "warm",
+              "text": "Master Cedric pours his tea in a particular way. I copy it and it tastes better.",
+              "topic": "cedric",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "happy",
+              "text": "The kitchen smells of bread at dawn. That is the best part of any day.",
+              "topic": "kitchen",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "neutral",
+              "text": "Dusting a palace takes forever. I sing to keep my arms moving.",
+              "topic": "work",
+              "when": "any"
+            },
+            {
+              "cat": "weather",
+              "mood": "warm",
+              "text": "Rain, how cosy! I shall light the hall candles and dust slowly.",
+              "topic": "",
+              "when": "rain"
+            },
+            {
+              "cat": "weather",
+              "mood": "happy",
+              "text": "Sun on the terrace, so I hung the rugs to air. They look quite pleased.",
+              "topic": "",
+              "when": "sun"
+            },
+            {
+              "cat": "bark",
+              "mood": "happy",
+              "text": "Shine, shine, shine!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "surprised",
+              "text": "Whoops, nearly dropped it.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "happy",
+              "text": "La la, la la lah.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "cross",
+              "text": "Who left this here?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "happy",
+              "text": "Eee! That is the nicest thing since warm bread!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "surprised",
+              "text": "Oh my stars, I did not see you there.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "laughing",
+              "text": "Hee hee hee! My cap flew off!",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "happy",
+              "text": "See you, Pip! Come back and tell me everything.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "tired",
+              "text": "Night-night. I am off to bed with my feet up.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "gift",
+              "mood": "excited",
+              "text": "Lavender! It is my very favourite smell. I could hug you.",
+              "topic": "",
+              "when": "love"
+            },
+            {
+              "cat": "gift",
+              "mood": "happy",
+              "text": "For me? Ooh, my pocket has room.",
+              "topic": "",
+              "when": "like"
+            },
+            {
+              "cat": "gift",
+              "mood": "thoughtful",
+              "text": "Hmm, I will see if it fits somewhere.",
+              "topic": "",
+              "when": "neutral"
+            },
+            {
+              "cat": "gift",
+              "mood": "sad",
+              "text": "Ah, that is a bit dusty, is it not? I would know.",
+              "topic": "",
+              "when": "dislike"
+            },
+            {
+              "cat": "family",
+              "mood": "warm",
+              "text": "Does Patches really sit on the roof? I have always wanted a cat on my windowsill.",
+              "topic": "pip",
+              "when": "any"
+            }
+          ],
+          "look": "short, rosy cheeks, mob cap askew, apron with many pockets",
+          "nickname": "Dil",
+          "reason": "",
+          "relationships": [
+            {
+              "kind": "friend",
+              "slot": "royal_1",
+              "level": 4,
+              "note": "laughs at every joke, even the old ones"
+            },
+            {
+              "kind": "friend",
+              "slot": "royal_2",
+              "level": 3,
+              "note": "a little in awe of her"
+            },
+            {
+              "kind": "friend",
+              "slot": "royal_3",
+              "level": 5,
+              "note": "partners in mischief"
+            },
+            {
+              "kind": "friend",
+              "slot": "steward_1",
+              "level": 4,
+              "note": "evening tea together"
+            }
+          ],
+          "speech": "Chatty and quick, with giggles and half-finished thoughts.",
+          "summary": "A cheerful, quick-footed maid who knows every nook of the palace and every bit of its gossip.",
+          "topics": [
+            "gossip",
+            "the kitchen",
+            "dusting",
+            "songs"
+          ],
+          "traits": [
+            "cheerful",
+            "nimble",
+            "nosy"
+          ],
+          "type": "feminine"
+        },
+        {
+          "name": "Queen Rosalind Goldenbrook",
+          "slot": "royal_2",
+          "age": "adult",
+          "catchphrase": "Mark my words, and then mark them again.",
+          "dislikes": [
+            "muddled sums",
+            "dawdling",
+            "burnt toast"
+          ],
+          "from": "new",
+          "gifts": [
+            "a pot of blue ink",
+            "a honey cake"
+          ],
+          "hook": "",
+          "likes": [
+            "riddles",
+            "honey cake",
+            "fresh ink",
+            "lavender"
+          ],
+          "lines": [
+            {
+              "cat": "greeting",
+              "mood": "sly",
+              "text": "Up with the lark, Pip? Then you have beaten the king.",
+              "topic": "",
+              "when": "morning"
+            },
+            {
+              "cat": "greeting",
+              "mood": "neutral",
+              "text": "Good afternoon. Your boots tell me you have been in the garden.",
+              "topic": "",
+              "when": "afternoon"
+            },
+            {
+              "cat": "greeting",
+              "mood": "warm",
+              "text": "Evening already. Come, sit, and tell me something I don't know.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "greeting",
+              "mood": "happy",
+              "text": "Ah, a visitor with bright eyes. That means a question is coming.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "laughing",
+              "text": "Bertram thinks a decree is a very long invitation. I let him believe it.",
+              "topic": "Bertram",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "warm",
+              "text": "Posy asked me why the moon follows us. I said it was shy. She did not believe me.",
+              "topic": "Posy",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "sly",
+              "text": "Cedric counts the spoons twice. Once for the palace, once for his peace of mind.",
+              "topic": "Cedric",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "thoughtful",
+              "text": "Dilly hears every whisper in these halls. I only ask her to tell me the true ones.",
+              "topic": "Dilly",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "neutral",
+              "text": "A palace is only a farmhouse with more stairs and louder echoes.",
+              "topic": "the palace",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "sly",
+              "text": "The throne room has a draught, so I sit where the king's chair blocks it.",
+              "topic": "the throne room",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "thoughtful",
+              "text": "Ruling is mostly listening, Pip. The talking is for after.",
+              "topic": "ruling",
+              "when": "any"
+            },
+            {
+              "cat": "smalltalk",
+              "mood": "happy",
+              "text": "Here is a riddle: what grows bigger the more you share it? Take your time.",
+              "topic": "riddles",
+              "when": "any"
+            },
+            {
+              "cat": "weather",
+              "mood": "neutral",
+              "text": "Rain on the terrace means a day for ledgers and a pot of tea.",
+              "topic": "",
+              "when": "rain"
+            },
+            {
+              "cat": "weather",
+              "mood": "happy",
+              "text": "Sunshine. Bertram will want a picnic, and for once I shall agree.",
+              "topic": "",
+              "when": "sun"
+            },
+            {
+              "cat": "bark",
+              "mood": "thoughtful",
+              "text": "Hmm. That sum is crooked.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "neutral",
+              "text": "Now, where did I leave my quill?",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "sly",
+              "text": "Clever. Very clever indeed.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "bark",
+              "mood": "cross",
+              "text": "Someone has moved my spectacles.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "happy",
+              "text": "Well! You have outwitted me, and I am delighted.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "surprised",
+              "text": "Is that so? Say it again, slowly.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "reaction",
+              "mood": "sad",
+              "text": "Dear me, that stings a little. But thank you for telling me.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "warm",
+              "text": "Go on, then. Mind the third stair, it squeaks.",
+              "topic": "",
+              "when": "any"
+            },
+            {
+              "cat": "farewell",
+              "mood": "warm",
+              "text": "Sleep well, Pip. The riddles will keep till morning.",
+              "topic": "",
+              "when": "evening"
+            },
+            {
+              "cat": "gift",
+              "mood": "excited",
+              "text": "Honey cake, and still warm. You have found my one weakness.",
+              "topic": "",
+              "when": "love"
+            },
+            {
+              "cat": "gift",
+              "mood": "happy",
+              "text": "That will do nicely. A thoughtful choice.",
+              "topic": "",
+              "when": "like"
+            },
+            {
+              "cat": "gift",
+              "mood": "neutral",
+              "text": "Hm. Not what I would have picked, but the thought counts.",
+              "topic": "",
+              "when": "neutral"
+            },
+            {
+              "cat": "gift",
+              "mood": "sly",
+              "text": "I shall be polite, and you shall be forgiven. Barely.",
+              "topic": "",
+              "when": "dislike"
+            },
+            {
+              "cat": "family",
+              "mood": "laughing",
+              "text": "Bertram says you are a splendid lad. He also says that about pudding.",
+              "topic": "pip",
+              "when": "any"
+            },
+            {
+              "cat": "family",
+              "mood": "warm",
+              "text": "Your Mom sent a loaf last spring. Best bread in the kingdom, and I have told no one.",
+              "topic": "mom",
+              "when": "any"
+            }
+          ],
+          "look": "tall, silver-streaked auburn braid, ink-stained fingers, indigo gown",
+          "nickname": "Rosie",
+          "reason": "",
+          "relationships": [
+            {
+              "kind": "sweetheart",
+              "slot": "royal_1",
+              "level": 5,
+              "note": "she teases him, he makes her laugh"
+            },
+            {
+              "kind": "family",
+              "slot": "royal_3",
+              "level": 5,
+              "note": "proud of her questions, answers half"
+            },
+            {
+              "kind": "friend",
+              "slot": "steward_1",
+              "level": 3,
+              "note": "she trusts his lists and trims them"
+            },
+            {
+              "kind": "friend",
+              "slot": "maid_1",
+              "level": 4,
+              "note": "Dilly brings her the gossip, she weighs it"
+            }
+          ],
+          "speech": "Crisp and amused, with a raised eyebrow in every sentence.",
+          "summary": "A sharp-witted queen who quietly runs the palace's wits while the king runs its feasts.",
+          "topics": [
+            "riddles",
+            "the royal accounts",
+            "the palace gardens",
+            "court gossip"
+          ],
+          "traits": [
+            "sharp-witted",
+            "dry-humoured",
+            "fair",
+            "observant"
+          ],
+          "type": "feminine"
+        }
+      ]
+    },
+    "at": "2026-10-07T15:11:20.760Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {
+        "id": "ch_review_palace_royal_1",
+        "name": "King Bertram Goldenbrook",
+        "slot": "royal_1",
+        "from": "new",
+        "role": "royal",
+        "standIn": false
+      },
+      {
+        "id": "ch_review_palace_royal_3",
+        "name": "Princess Posy Larkmantle",
+        "slot": "royal_3",
+        "from": "new",
+        "role": "royal",
+        "standIn": false
+      },
+      {
+        "id": "ch_review_palace_steward_1",
+        "name": "Cedric Pennyfeather",
+        "slot": "steward_1",
+        "from": "new",
+        "role": "steward",
+        "standIn": false
+      },
+      {
+        "id": "ch_review_palace_maid_1",
+        "name": "Dilly Tumblewick",
+        "slot": "maid_1",
+        "from": "new",
+        "role": "maid",
+        "standIn": false
+      },
+      {
+        "id": "ch_review_palace_royal_2",
+        "name": "Queen Rosalind Goldenbrook",
+        "slot": "royal_2",
+        "from": "new",
+        "role": "royal",
+        "standIn": false
+      }
+    ],
+    "reroll": {
+      "royal_1": 1,
+      "royal_2": 1
+    },
+    "seed": 11,
+    "usd": 0.1555
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:56.368Z",
+    "conflicts": [
+      {
+        "a": "Make it large",
+        "text": "A small palace is smaller than the game's palaces come (large or grand). I'll make it large, or keep it small with three rooms?"
+      }
+    ],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_palace",
+  "cost": {
+    "usd": 0.1555
+  },
+  "created": "2026-10-07T14:41:57.662Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {
+        "id": "layout",
+        "label": "The layout",
+        "items": [
+          {
+            "verdict": "strong",
+            "what": "12 rooms on 2 floors (ground, upper)",
+            "why": "the game's three floor slots"
+          },
+          {
+            "verdict": "stand-in",
+            "what": "a small footprint, up to 192 × 144 px",
+            "why": "the rooms need more room than that: the solver widens it to the cap (O44) or drops the optional rooms"
+          },
+          {
+            "verdict": "stand-in",
+            "what": "A small palace is smaller than the game's palaces come (large or grand). I'll make it large, or keep it small with three rooms?",
+            "why": "a conflict: my pick is “Make it large”"
+          }
+        ],
+        "pips": 2,
+        "share": 0.6,
+        "word": "Patchy"
+      },
+      {
+        "id": "structure",
+        "label": "Structure and textures",
+        "items": [
+          {
+            "id": "fl_marble_checker",
+            "label": "Marble checker",
+            "key": "floor:marble checker",
+            "rooms": [
+              "r1",
+              "r3",
+              "r5",
+              "r6",
+              "r7",
+              "r8",
+              "r9",
+              "r10",
+              "r11",
+              "r12"
+            ],
+            "standIn": null,
+            "verdict": "strong",
+            "what": "floor: marble checker",
+            "why": "matches “Marble checker”"
+          },
+          {
+            "id": "wl_ashlar",
+            "label": "Ashlar (cut stone)",
+            "key": "wall:ashlar",
+            "rooms": [
+              "r1",
+              "r2",
+              "r3",
+              "r5",
+              "r6",
+              "r7",
+              "r8",
+              "r9",
+              "r10",
+              "r11",
+              "r12"
+            ],
+            "standIn": null,
+            "verdict": "strong",
+            "what": "wall: ashlar",
+            "why": "matches “Ashlar (cut stone)”"
+          },
+          {
+            "id": "fl_flagstone",
+            "label": "Flagstone (random)",
+            "key": "floor:flagstone",
+            "rooms": [
+              "r2"
+            ],
+            "standIn": null,
+            "verdict": "strong",
+            "what": "floor: flagstone",
+            "why": "matches “Flagstone (random)”"
+          },
+          {
+            "id": "fl_pine_wide",
+            "label": "Wide pine boards",
+            "key": "floor:boards scrubbed pine",
+            "rooms": [
+              "r4"
+            ],
+            "standIn": null,
+            "verdict": "strong",
+            "what": "floor: boards scrubbed pine",
+            "why": "matches “Wide pine boards”"
+          },
+          {
+            "id": "wl_plaster_smooth",
+            "label": "Smooth plaster",
+            "key": "wall:plaster",
+            "rooms": [
+              "r4"
+            ],
+            "standIn": null,
+            "verdict": "strong",
+            "what": "wall: plaster",
+            "why": "matches “Smooth plaster”"
+          }
+        ],
+        "pips": 4,
+        "share": 1,
+        "word": "Confident"
+      },
+      {
+        "id": "furnishing",
+        "label": "Furnishing, room by room",
+        "items": [
+          {
+            "id": "chair_armchair",
+            "label": "Armchair (GrandPip's, recolourable)",
+            "must": false,
+            "room": "throne room",
+            "verdict": "stand-in",
+            "what": "a throne",
+            "why": "“Armchair (GrandPip's, recolourable)” stands in for it (Claude: a fair stand-in: Armchair (GrandPip's, recolourable) will do for throne)"
+          },
+          {
+            "id": "rug_runner_l",
+            "label": "Rag runner, long",
+            "must": false,
+            "room": "throne room",
+            "verdict": "strong",
+            "what": "a runner rug",
+            "why": "matches “Rag runner, long”"
+          },
+          {
+            "id": "pennant",
+            "label": "Pennant",
+            "must": false,
+            "room": "throne room",
+            "verdict": "strong",
+            "what": "banners",
+            "why": "matches “Pennant”"
+          },
+          {
+            "id": "picture_portrait_ma",
+            "label": "Portrait (Grandma, tintype)",
+            "must": false,
+            "room": "throne room",
+            "verdict": "strong",
+            "what": "portraits",
+            "why": "matches “Portrait (Grandma, tintype)”"
+          },
+          {
+            "id": "mannequin",
+            "label": "Display dummy",
+            "must": false,
+            "room": "throne room",
+            "verdict": "stand-in",
+            "what": "a suit of armour",
+            "why": "“Display dummy” stands in for it (Claude: a fair stand-in: Display dummy will do for suit of armour)"
+          },
+          {
+            "id": "tb_trestle",
+            "label": "Trestle table",
+            "must": false,
+            "room": "great hall",
+            "verdict": "strong",
+            "what": "a long table",
+            "why": "matches “Trestle table”"
+          },
+          {
+            "id": "ch_captain",
+            "label": "Captain's chair",
+            "must": false,
+            "room": "great hall",
+            "verdict": "strong",
+            "what": "chairs",
+            "why": "matches “Captain's chair”"
+          },
+          {
+            "id": "pennant",
+            "label": "Pennant",
+            "must": false,
+            "room": "great hall",
+            "verdict": "strong",
+            "what": "banners",
+            "why": "matches “Pennant”"
+          },
+          {
+            "id": "sv_tankard",
+            "label": "Tankard (pewter)",
+            "must": false,
+            "room": "great hall",
+            "verdict": "strong",
+            "what": "tankards",
+            "why": "matches “Tankard (pewter)”"
+          },
+          {
+            "id": "picture_portrait_ma",
+            "label": "Portrait (Grandma, tintype)",
+            "must": false,
+            "room": "gallery",
+            "verdict": "strong",
+            "what": "portraits",
+            "why": "matches “Portrait (Grandma, tintype)”"
+          },
+          {
+            "id": "picture_landscape_farm",
+            "label": "Picture: the farm",
+            "must": false,
+            "room": "gallery",
+            "verdict": "strong",
+            "what": "pictures",
+            "why": "matches “Picture: the farm”"
+          },
+          {
+            "id": "seat_bench",
+            "label": "Bench (pine, backless)",
+            "must": false,
+            "room": "gallery",
+            "verdict": "strong",
+            "what": "benches",
+            "why": "matches “Bench (pine, backless)”"
+          },
+          {
+            "id": "plant_fern",
+            "label": "Potted fern",
+            "must": false,
+            "room": "gallery",
+            "verdict": "strong",
+            "what": "plants",
+            "why": "matches “Potted fern”"
+          },
+          {
+            "id": "st_cookstove",
+            "label": "Cookstove (range, small, step-top)",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "a cookstove",
+            "why": "matches “Cookstove (range, small, step-top)”"
+          },
+          {
+            "id": "ck_base",
+            "label": "the counter kit (Base cabinet (one or two doors, a drawer rail)…)",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "a counter",
+            "why": "built as a counter run from the counter kit's modules"
+          },
+          {
+            "id": "ck_dry_sink",
+            "label": "Dry sink (zinc-lined trough)",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "a sink",
+            "why": "matches “Dry sink (zinc-lined trough)”"
+          },
+          {
+            "id": "tb_sawbuck",
+            "label": "Sawbuck table",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "a table",
+            "why": "matches “Sawbuck table”"
+          },
+          {
+            "id": "ch_captain",
+            "label": "Captain's chair",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "chairs",
+            "why": "matches “Captain's chair”"
+          },
+          {
+            "id": "pantry_shelves",
+            "label": "Pantry shelves (preserves)",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "pantry shelves",
+            "why": "matches “Pantry shelves (preserves)”"
+          },
+          {
+            "id": "kw_frying_pan",
+            "label": "Frying pan (sheet iron)",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "pots and pans",
+            "why": "matches “Frying pan (sheet iron)”"
+          },
+          {
+            "id": "water_barrel",
+            "label": "Water barrel",
+            "must": false,
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "barrels",
+            "why": "matches “Water barrel”"
+          },
+          {
+            "id": "bd_four_poster",
+            "label": "Four-poster bed (canopy)",
+            "must": false,
+            "room": "royal chamber 1",
+            "verdict": "strong",
+            "what": "a grand bed",
+            "why": "matches “Four-poster bed (canopy)”"
+          },
+          {
+            "id": "armoire",
+            "label": "Armoire (oak wardrobe)",
+            "must": false,
+            "room": "royal chamber 1",
+            "verdict": "strong",
+            "what": "a wardrobe",
+            "why": "matches “Armoire (oak wardrobe)”"
+          },
+          {
+            "id": "vanity_mirror",
+            "label": "Vanity with oval mirror",
+            "must": false,
+            "room": "royal chamber 1",
+            "verdict": "strong",
+            "what": "a vanity",
+            "why": "matches “Vanity with oval mirror”"
+          },
+          {
+            "id": "chair_armchair",
+            "label": "Armchair (GrandPip's, recolourable)",
+            "must": false,
+            "room": "royal chamber 1",
+            "verdict": "strong",
+            "what": "an armchair",
+            "why": "matches “Armchair (GrandPip's, recolourable)”"
+          },
+          {
+            "id": "rug_hooked_m",
+            "label": "Hooked rug",
+            "must": false,
+            "room": "royal chamber 1",
+            "verdict": "strong",
+            "what": "a rug",
+            "why": "matches “Hooked rug”"
+          },
+          {
+            "id": "bd_four_poster",
+            "label": "Four-poster bed (canopy)",
+            "must": false,
+            "room": "royal chamber 2",
+            "verdict": "strong",
+            "what": "a grand bed",
+            "why": "matches “Four-poster bed (canopy)”"
+          },
+          {
+            "id": "armoire",
+            "label": "Armoire (oak wardrobe)",
+            "must": false,
+            "room": "royal chamber 2",
+            "verdict": "strong",
+            "what": "a wardrobe",
+            "why": "matches “Armoire (oak wardrobe)”"
+          },
+          {
+            "id": "vanity_mirror",
+            "label": "Vanity with oval mirror",
+            "must": false,
+            "room": "royal chamber 2",
+            "verdict": "strong",
+            "what": "a vanity",
+            "why": "matches “Vanity with oval mirror”"
+          },
+          {
+            "id": "chair_armchair",
+            "label": "Armchair (GrandPip's, recolourable)",
+            "must": false,
+            "room": "royal chamber 2",
+            "verdict": "strong",
+            "what": "an armchair",
+            "why": "matches “Armchair (GrandPip's, recolourable)”"
+          },
+          {
+            "id": "rug_hooked_m",
+            "label": "Hooked rug",
+            "must": false,
+            "room": "royal chamber 2",
+            "verdict": "strong",
+            "what": "a rug",
+            "why": "matches “Hooked rug”"
+          },
+          {
+            "id": "bd_four_poster",
+            "label": "Four-poster bed (canopy)",
+            "must": false,
+            "room": "royal chamber 3",
+            "verdict": "strong",
+            "what": "a grand bed",
+            "why": "matches “Four-poster bed (canopy)”"
+          },
+          {
+            "id": "armoire",
+            "label": "Armoire (oak wardrobe)",
+            "must": false,
+            "room": "royal chamber 3",
+            "verdict": "strong",
+            "what": "a wardrobe",
+            "why": "matches “Armoire (oak wardrobe)”"
+          },
+          {
+            "id": "vanity_mirror",
+            "label": "Vanity with oval mirror",
+            "must": false,
+            "room": "royal chamber 3",
+            "verdict": "strong",
+            "what": "a vanity",
+            "why": "matches “Vanity with oval mirror”"
+          },
+          {
+            "id": "chair_armchair",
+            "label": "Armchair (GrandPip's, recolourable)",
+            "must": false,
+            "room": "royal chamber 3",
+            "verdict": "strong",
+            "what": "an armchair",
+            "why": "matches “Armchair (GrandPip's, recolourable)”"
+          },
+          {
+            "id": "rug_hooked_m",
+            "label": "Hooked rug",
+            "must": false,
+            "room": "royal chamber 3",
+            "verdict": "strong",
+            "what": "a rug",
+            "why": "matches “Hooked rug”"
+          },
+          {
+            "id": "bd_four_poster",
+            "label": "Four-poster bed (canopy)",
+            "must": false,
+            "room": "royal chamber 4",
+            "verdict": "strong",
+            "what": "a grand bed",
+            "why": "matches “Four-poster bed (canopy)”"
+          },
+          {
+            "id": "armoire",
+            "label": "Armoire (oak wardrobe)",
+            "must": false,
+            "room": "royal chamber 4",
+            "verdict": "strong",
+            "what": "a wardrobe",
+            "why": "matches “Armoire (oak wardrobe)”"
+          },
+          {
+            "id": "vanity_mirror",
+            "label": "Vanity with oval mirror",
+            "must": false,
+            "room": "royal chamber 4",
+            "verdict": "strong",
+            "what": "a vanity",
+            "why": "matches “Vanity with oval mirror”"
+          },
+          {
+            "id": "chair_armchair",
+            "label": "Armchair (GrandPip's, recolourable)",
+            "must": false,
+            "room": "royal chamber 4",
+            "verdict": "strong",
+            "what": "an armchair",
+            "why": "matches “Armchair (GrandPip's, recolourable)”"
+          },
+          {
+            "id": "rug_hooked_m",
+            "label": "Hooked rug",
+            "must": false,
+            "room": "royal chamber 4",
+            "verdict": "strong",
+            "what": "a rug",
+            "why": "matches “Hooked rug”"
+          },
+          {
+            "id": "bd_four_poster",
+            "label": "Four-poster bed (canopy)",
+            "must": false,
+            "room": "royal chamber 5",
+            "verdict": "strong",
+            "what": "a grand bed",
+            "why": "matches “Four-poster bed (canopy)”"
+          },
+          {
+            "id": "armoire",
+            "label": "Armoire (oak wardrobe)",
+            "must": false,
+            "room": "royal chamber 5",
+            "verdict": "strong",
+            "what": "a wardrobe",
+            "why": "matches “Armoire (oak wardrobe)”"
+          },
+          {
+            "id": "vanity_mirror",
+            "label": "Vanity with oval mirror",
+            "must": false,
+            "room": "royal chamber 5",
+            "verdict": "strong",
+            "what": "a vanity",
+            "why": "matches “Vanity with oval mirror”"
+          },
+          {
+            "id": "chair_armchair",
+            "label": "Armchair (GrandPip's, recolourable)",
+            "must": false,
+            "room": "royal chamber 5",
+            "verdict": "strong",
+            "what": "an armchair",
+            "why": "matches “Armchair (GrandPip's, recolourable)”"
+          },
+          {
+            "id": "rug_hooked_m",
+            "label": "Hooked rug",
+            "must": false,
+            "room": "royal chamber 5",
+            "verdict": "strong",
+            "what": "a rug",
+            "why": "matches “Hooked rug”"
+          },
+          {
+            "id": "bd_four_poster",
+            "label": "Four-poster bed (canopy)",
+            "must": false,
+            "room": "royal chamber 6",
+            "verdict": "strong",
+            "what": "a grand bed",
+            "why": "matches “Four-poster bed (canopy)”"
+          },
+          {
+            "id": "armoire",
+            "label": "Armoire (oak wardrobe)",
+            "must": false,
+            "room": "royal chamber 6",
+            "verdict": "strong",
+            "what": "a wardrobe",
+            "why": "matches “Armoire (oak wardrobe)”"
+          },
+          {
+            "id": "vanity_mirror",
+            "label": "Vanity with oval mirror",
+            "must": false,
+            "room": "royal chamber 6",
+            "verdict": "strong",
+            "what": "a vanity",
+            "why": "matches “Vanity with oval mirror”"
+          },
+          {
+            "id": "chair_armchair",
+            "label": "Armchair (GrandPip's, recolourable)",
+            "must": false,
+            "room": "royal chamber 6",
+            "verdict": "strong",
+            "what": "an armchair",
+            "why": "matches “Armchair (GrandPip's, recolourable)”"
+          },
+          {
+            "id": "rug_hooked_m",
+            "label": "Hooked rug",
+            "must": false,
+            "room": "royal chamber 6",
+            "verdict": "strong",
+            "what": "a rug",
+            "why": "matches “Hooked rug”"
+          },
+          {
+            "id": "tb_sawbuck",
+            "label": "Sawbuck table",
+            "must": false,
+            "room": "guard room",
+            "verdict": "strong",
+            "what": "a table",
+            "why": "matches “Sawbuck table”"
+          },
+          {
+            "id": "ch_milking_stool",
+            "label": "Milking stool (three legs)",
+            "must": false,
+            "room": "guard room",
+            "verdict": "strong",
+            "what": "stools",
+            "why": "matches “Milking stool (three legs)”"
+          },
+          {
+            "id": "wd_gun_rack",
+            "label": "Gun rack (empty, powder horn)",
+            "must": false,
+            "room": "guard room",
+            "verdict": "stand-in",
+            "what": "a weapon rack",
+            "why": "“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"
+          },
+          {
+            "id": "wd_hat_hook",
+            "label": "Hat on a hook",
+            "must": false,
+            "room": "guard room",
+            "verdict": "stand-in",
+            "what": "a key board",
+            "why": "“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"
+          },
+          {
+            "id": "table_card",
+            "label": "Card table (walnut, green baize)",
+            "must": false,
+            "room": "guard room",
+            "verdict": "stand-in",
+            "what": "playing cards",
+            "why": "“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"
+          },
+          {
+            "id": "cx_treasure",
+            "label": "Treasure chest (domed, iron bound)",
+            "must": false,
+            "room": "treasury",
+            "verdict": "strong",
+            "what": "a treasure chest",
+            "why": "matches “Treasure chest (domed, iron bound)”"
+          },
+          {
+            "id": "pr_safe",
+            "label": "Iron safe (combination dial)",
+            "must": false,
+            "room": "treasury",
+            "verdict": "strong",
+            "what": "a safe",
+            "why": "matches “Iron safe (combination dial)”"
+          },
+          {
+            "id": "item_oldCoin",
+            "label": "Old coin",
+            "must": false,
+            "room": "treasury",
+            "verdict": "strong",
+            "what": "a heap of gold",
+            "why": "matches “Old coin” (Claude agrees)"
+          },
+          {
+            "id": "pr_cell_door",
+            "label": "Cell door (iron bars, heavy box lock)",
+            "must": false,
+            "room": "treasury",
+            "verdict": "strong",
+            "what": "an iron door",
+            "why": "matches “Cell door (iron bars, heavy box lock)”"
+          }
+        ],
+        "pips": 4,
+        "rooms": [
+          {
+            "id": "r1",
+            "label": "throne room",
+            "kind": "throne_room",
+            "floor": "ground",
+            "n": 5,
+            "pips": 3,
+            "share": 0.85,
+            "strong": 3
+          },
+          {
+            "id": "r2",
+            "label": "great hall",
+            "kind": "great_hall",
+            "floor": "ground",
+            "n": 4,
+            "pips": 4,
+            "share": 1,
+            "strong": 4
+          },
+          {
+            "id": "r3",
+            "label": "gallery",
+            "kind": "gallery",
+            "floor": "ground",
+            "n": 4,
+            "pips": 4,
+            "share": 1,
+            "strong": 4
+          },
+          {
+            "id": "r4",
+            "label": "kitchen",
+            "kind": "kitchen",
+            "floor": "ground",
+            "n": 8,
+            "pips": 4,
+            "share": 1,
+            "strong": 8
+          },
+          {
+            "id": "r5",
+            "label": "royal chamber 1",
+            "kind": "royal_chamber",
+            "floor": "upper",
+            "n": 5,
+            "pips": 4,
+            "share": 1,
+            "strong": 5
+          },
+          {
+            "id": "r6",
+            "label": "royal chamber 2",
+            "kind": "royal_chamber",
+            "floor": "upper",
+            "n": 5,
+            "pips": 4,
+            "share": 1,
+            "strong": 5
+          },
+          {
+            "id": "r7",
+            "label": "royal chamber 3",
+            "kind": "royal_chamber",
+            "floor": "upper",
+            "n": 5,
+            "pips": 4,
+            "share": 1,
+            "strong": 5
+          },
+          {
+            "id": "r8",
+            "label": "royal chamber 4",
+            "kind": "royal_chamber",
+            "floor": "upper",
+            "n": 5,
+            "pips": 4,
+            "share": 1,
+            "strong": 5
+          },
+          {
+            "id": "r9",
+            "label": "royal chamber 5",
+            "kind": "royal_chamber",
+            "floor": "upper",
+            "n": 5,
+            "pips": 4,
+            "share": 1,
+            "strong": 5
+          },
+          {
+            "id": "r10",
+            "label": "royal chamber 6",
+            "kind": "royal_chamber",
+            "floor": "upper",
+            "n": 5,
+            "pips": 4,
+            "share": 1,
+            "strong": 5
+          },
+          {
+            "id": "r11",
+            "label": "guard room",
+            "kind": "guard_room",
+            "floor": "ground",
+            "n": 5,
+            "pips": 3,
+            "share": 0.7999999999999999,
+            "strong": 2
+          },
+          {
+            "id": "r12",
+            "label": "treasury",
+            "kind": "treasury",
+            "floor": "ground",
+            "n": 4,
+            "pips": 4,
+            "share": 1,
+            "strong": 4
+          }
+        ],
+        "share": 0.97,
+        "word": "Confident"
+      },
+      {
+        "id": "lights",
+        "label": "Lights and atmosphere",
+        "items": [
+          {
+            "verdict": "strong",
+            "what": "the bright feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)",
+            "why": "lights are placed until each room meets its feel"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "throne room",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "fp_stone",
+            "label": "Fireplace (stone; any surround, mantel and hearth)",
+            "room": "great hall",
+            "verdict": "strong",
+            "what": "a hearth",
+            "why": "matches “Fireplace (stone; any surround, mantel and hearth)”"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "great hall",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "lt_sconce_candle",
+            "label": "Candle sconce (tin)",
+            "room": "gallery",
+            "verdict": "strong",
+            "what": "sconces",
+            "why": "matches “Candle sconce (tin)”"
+          },
+          {
+            "id": "lt_lamp_banquet",
+            "label": "Banquet lamp (parlour)",
+            "room": "kitchen",
+            "verdict": "strong",
+            "what": "lamps",
+            "why": "matches “Banquet lamp (parlour)”"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "royal chamber 1",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "royal chamber 2",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "royal chamber 3",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "royal chamber 4",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "royal chamber 5",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "lt_chandelier_tin",
+            "label": "Tin chandelier (six candles)",
+            "room": "royal chamber 6",
+            "verdict": "strong",
+            "what": "chandeliers",
+            "why": "matches “Tin chandelier (six candles)”"
+          },
+          {
+            "id": "lt_lantern_barn",
+            "label": "Barn lantern (kerosene)",
+            "room": "guard room",
+            "verdict": "strong",
+            "what": "lanterns",
+            "why": "matches “Barn lantern (kerosene)”"
+          },
+          {
+            "verdict": "strong",
+            "what": "smoke and a glow at the hearth",
+            "why": "the effects library"
+          }
+        ],
+        "pips": 4,
+        "share": 1,
+        "word": "Confident"
+      },
+      {
+        "id": "mechanics",
+        "label": "Mechanics",
+        "items": [
+          {
+            "verdict": "strong",
+            "what": "locks: hard locks on the outside doors, the stores and the safes",
+            "why": "Village.Locks has every kind it needs (lever, warded, padlock)"
+          },
+          {
+            "verdict": "strong",
+            "what": "containers to stock (chests, drawers, barrels, crates)",
+            "why": "112 lockable containers in the library"
+          },
+          {
+            "verdict": "strong",
+            "what": "a loot table for kitchen",
+            "why": "assets/loot/pantry_common.json"
+          },
+          {
+            "verdict": "strong",
+            "what": "a loot table for treasury",
+            "why": "assets/loot/strongbox.json"
+          },
+          {
+            "code": false,
+            "verdict": "strong",
+            "what": "a treasury on a Master lock",
+            "why": "the lock panel's own setup"
+          }
+        ],
+        "pips": 4,
+        "share": 1,
+        "word": "Confident"
+      },
+      {
+        "id": "people",
+        "label": "People",
+        "items": [
+          {
+            "label": null,
+            "kind": "outfit",
+            "role": "royal",
+            "verdict": "stand-in",
+            "what": "royal: an outfit",
+            "why": "no outfit yet; dressed from gear (circlet, cape)"
+          },
+          {
+            "label": "circlet",
+            "kind": "gear",
+            "gearWhat": "a crown",
+            "role": "royal",
+            "standIn": "circlet",
+            "verdict": "stand-in",
+            "what": "royal: a crown",
+            "why": "the circlet stands in"
+          },
+          {
+            "kind": "act",
+            "act": "sit on the throne",
+            "role": "royal",
+            "verdict": "strong",
+            "what": "royal: sit on the throne",
+            "why": "an act the rig or the action library has"
+          },
+          {
+            "label": null,
+            "kind": "outfit",
+            "role": "royal",
+            "verdict": "stand-in",
+            "what": "royal: an outfit",
+            "why": "no outfit yet; dressed from gear (circlet, cape)"
+          },
+          {
+            "label": "circlet",
+            "kind": "gear",
+            "gearWhat": "a crown",
+            "role": "royal",
+            "standIn": "circlet",
+            "verdict": "stand-in",
+            "what": "royal: a crown",
+            "why": "the circlet stands in"
+          },
+          {
+            "kind": "act",
+            "act": "sit on the throne",
+            "role": "royal",
+            "verdict": "strong",
+            "what": "royal: sit on the throne",
+            "why": "an act the rig or the action library has"
+          },
+          {
+            "label": null,
+            "kind": "outfit",
+            "role": "royal",
+            "verdict": "stand-in",
+            "what": "royal: an outfit",
+            "why": "no outfit yet; dressed from gear (circlet, cape)"
+          },
+          {
+            "label": "circlet",
+            "kind": "gear",
+            "gearWhat": "a crown",
+            "role": "royal",
+            "standIn": "circlet",
+            "verdict": "stand-in",
+            "what": "royal: a crown",
+            "why": "the circlet stands in"
+          },
+          {
+            "kind": "act",
+            "act": "sit on the throne",
+            "role": "royal",
+            "verdict": "strong",
+            "what": "royal: sit on the throne",
+            "why": "an act the rig or the action library has"
+          },
+          {
+            "label": "sundayBest",
+            "kind": "outfit",
+            "role": "steward",
+            "verdict": "strong",
+            "what": "steward: an outfit",
+            "why": "the sundayBest outfit"
+          },
+          {
+            "kind": "act",
+            "act": "announce a guest",
+            "role": "steward",
+            "verdict": "strong",
+            "what": "steward: announce a guest",
+            "why": "an act the rig or the action library has"
+          },
+          {
+            "label": "sundayBest",
+            "kind": "outfit",
+            "role": "maid",
+            "verdict": "strong",
+            "what": "maid: an outfit",
+            "why": "the sundayBest outfit"
+          },
+          {
+            "kind": "act",
+            "act": "make a bed",
+            "role": "maid",
+            "verdict": "stand-in",
+            "what": "maid: make a bed",
+            "why": "no such move yet; an idle or a nearby act stands in"
+          },
+          {
+            "kind": "act",
+            "act": "sweep",
+            "role": "maid",
+            "verdict": "stand-in",
+            "what": "maid: sweep",
+            "why": "no such move yet; an idle or a nearby act stands in"
+          }
+        ],
+        "pips": 3,
+        "share": 0.771,
+        "word": "Mostly"
+      }
+    ],
+    "hash": "yt1t28",
+    "index": "jbyvb8",
+    "matches": [
+      {
+        "id": "chair_armchair",
+        "label": "Armchair (GrandPip's, recolourable)",
+        "asked": null,
+        "key": "r1:throne",
+        "must": false,
+        "n": 1,
+        "need": "throne",
+        "opt": false,
+        "room": "r1",
+        "score": 0.7,
+        "standIn": "chair_armchair",
+        "verdict": "stand-in",
+        "what": "a throne",
+        "why": "“Armchair (GrandPip's, recolourable)” stands in for it (Claude: a fair stand-in: Armchair (GrandPip's, recolourable) will do for throne)"
+      },
+      {
+        "id": "rug_runner_l",
+        "label": "Rag runner, long",
+        "asked": null,
+        "key": "r1:rug_runner",
+        "must": false,
+        "n": 1,
+        "need": "rug_runner",
+        "opt": false,
+        "room": "r1",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a runner rug",
+        "why": "matches “Rag runner, long”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r1:chandelier",
+        "must": false,
+        "n": 2,
+        "need": "chandelier",
+        "opt": false,
+        "room": "r1",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "pennant",
+        "label": "Pennant",
+        "asked": null,
+        "key": "r1:flag_banner",
+        "must": false,
+        "n": 2,
+        "need": "flag_banner",
+        "opt": false,
+        "room": "r1",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "banners",
+        "why": "matches “Pennant”"
+      },
+      {
+        "id": "picture_portrait_ma",
+        "label": "Portrait (Grandma, tintype)",
+        "asked": null,
+        "key": "r1:portrait",
+        "must": false,
+        "n": 2,
+        "need": "portrait",
+        "opt": true,
+        "room": "r1",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "portraits",
+        "why": "matches “Portrait (Grandma, tintype)”"
+      },
+      {
+        "id": "mannequin",
+        "label": "Display dummy",
+        "asked": null,
+        "key": "r1:suit_of_armour",
+        "must": false,
+        "n": 2,
+        "need": "suit_of_armour",
+        "opt": true,
+        "room": "r1",
+        "score": 0.713,
+        "standIn": "mannequin",
+        "verdict": "stand-in",
+        "what": "a suit of armour",
+        "why": "“Display dummy” stands in for it (Claude: a fair stand-in: Display dummy will do for suit of armour)"
+      },
+      {
+        "id": "tb_trestle",
+        "label": "Trestle table",
+        "asked": null,
+        "key": "r2:table_long",
+        "must": false,
+        "n": 2,
+        "need": "table_long",
+        "opt": false,
+        "room": "r2",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a long table",
+        "why": "matches “Trestle table”"
+      },
+      {
+        "id": "ch_captain",
+        "label": "Captain's chair",
+        "asked": null,
+        "key": "r2:chair",
+        "must": false,
+        "n": 12,
+        "need": "chair",
+        "opt": false,
+        "room": "r2",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chairs",
+        "why": "matches “Captain's chair”"
+      },
+      {
+        "id": "fp_stone",
+        "label": "Fireplace (stone; any surround, mantel and hearth)",
+        "asked": null,
+        "key": "r2:hearth",
+        "must": false,
+        "n": 1,
+        "need": "hearth",
+        "opt": false,
+        "room": "r2",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a hearth",
+        "why": "matches “Fireplace (stone; any surround, mantel and hearth)”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r2:chandelier",
+        "must": false,
+        "n": 2,
+        "need": "chandelier",
+        "opt": false,
+        "room": "r2",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "pennant",
+        "label": "Pennant",
+        "asked": null,
+        "key": "r2:flag_banner",
+        "must": false,
+        "n": 2,
+        "need": "flag_banner",
+        "opt": true,
+        "room": "r2",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "banners",
+        "why": "matches “Pennant”"
+      },
+      {
+        "id": "sv_tankard",
+        "label": "Tankard (pewter)",
+        "asked": null,
+        "key": "r2:tankards",
+        "must": false,
+        "n": 6,
+        "need": "tankards",
+        "opt": true,
+        "room": "r2",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "tankards",
+        "why": "matches “Tankard (pewter)”"
+      },
+      {
+        "id": "picture_portrait_ma",
+        "label": "Portrait (Grandma, tintype)",
+        "asked": null,
+        "key": "r3:portrait",
+        "must": false,
+        "n": 4,
+        "need": "portrait",
+        "opt": false,
+        "room": "r3",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "portraits",
+        "why": "matches “Portrait (Grandma, tintype)”"
+      },
+      {
+        "id": "picture_landscape_farm",
+        "label": "Picture: the farm",
+        "asked": null,
+        "key": "r3:picture",
+        "must": false,
+        "n": 4,
+        "need": "picture",
+        "opt": false,
+        "room": "r3",
+        "score": 0.98,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "pictures",
+        "why": "matches “Picture: the farm”"
+      },
+      {
+        "id": "seat_bench",
+        "label": "Bench (pine, backless)",
+        "asked": null,
+        "key": "r3:bench",
+        "must": false,
+        "n": 2,
+        "need": "bench",
+        "opt": true,
+        "room": "r3",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "benches",
+        "why": "matches “Bench (pine, backless)”"
+      },
+      {
+        "id": "plant_fern",
+        "label": "Potted fern",
+        "asked": null,
+        "key": "r3:plant",
+        "must": false,
+        "n": 2,
+        "need": "plant",
+        "opt": true,
+        "room": "r3",
+        "score": 0.97,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "plants",
+        "why": "matches “Potted fern”"
+      },
+      {
+        "id": "lt_sconce_candle",
+        "label": "Candle sconce (tin)",
+        "asked": null,
+        "key": "r3:sconce",
+        "must": false,
+        "n": 3,
+        "need": "sconce",
+        "opt": false,
+        "room": "r3",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "sconces",
+        "why": "matches “Candle sconce (tin)”"
+      },
+      {
+        "id": "st_cookstove",
+        "label": "Cookstove (range, small, step-top)",
+        "asked": null,
+        "key": "r4:cookstove",
+        "must": false,
+        "n": 1,
+        "need": "cookstove",
+        "opt": false,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a cookstove",
+        "why": "matches “Cookstove (range, small, step-top)”"
+      },
+      {
+        "id": "ck_base",
+        "label": "the counter kit (Base cabinet (one or two doors, a drawer rail)…)",
+        "asked": null,
+        "key": "r4:counter",
+        "must": false,
+        "n": 1,
+        "need": "counter",
+        "opt": false,
+        "room": "r4",
+        "score": 0.9,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a counter",
+        "why": "built as a counter run from the counter kit's modules"
+      },
+      {
+        "id": "ck_dry_sink",
+        "label": "Dry sink (zinc-lined trough)",
+        "asked": null,
+        "key": "r4:sink",
+        "must": false,
+        "n": 1,
+        "need": "sink",
+        "opt": true,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a sink",
+        "why": "matches “Dry sink (zinc-lined trough)”"
+      },
+      {
+        "id": "tb_sawbuck",
+        "label": "Sawbuck table",
+        "asked": null,
+        "key": "r4:table",
+        "must": false,
+        "n": 1,
+        "need": "table",
+        "opt": false,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a table",
+        "why": "matches “Sawbuck table”"
+      },
+      {
+        "id": "ch_captain",
+        "label": "Captain's chair",
+        "asked": null,
+        "key": "r4:chair",
+        "must": false,
+        "n": 2,
+        "need": "chair",
+        "opt": true,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chairs",
+        "why": "matches “Captain's chair”"
+      },
+      {
+        "id": "pantry_shelves",
+        "label": "Pantry shelves (preserves)",
+        "asked": null,
+        "key": "r4:pantry_shelves",
+        "must": false,
+        "n": 1,
+        "need": "pantry_shelves",
+        "opt": true,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "pantry shelves",
+        "why": "matches “Pantry shelves (preserves)”"
+      },
+      {
+        "id": "kw_frying_pan",
+        "label": "Frying pan (sheet iron)",
+        "asked": null,
+        "key": "r4:pots",
+        "must": false,
+        "n": 2,
+        "need": "pots",
+        "opt": false,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "pots and pans",
+        "why": "matches “Frying pan (sheet iron)”"
+      },
+      {
+        "id": "water_barrel",
+        "label": "Water barrel",
+        "asked": null,
+        "key": "r4:barrel",
+        "must": false,
+        "n": 1,
+        "need": "barrel",
+        "opt": true,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "barrels",
+        "why": "matches “Water barrel”"
+      },
+      {
+        "id": "lt_lamp_banquet",
+        "label": "Banquet lamp (parlour)",
+        "asked": null,
+        "key": "r4:lamp",
+        "must": false,
+        "n": 1,
+        "need": "lamp",
+        "opt": false,
+        "room": "r4",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "lamps",
+        "why": "matches “Banquet lamp (parlour)”"
+      },
+      {
+        "id": "bd_four_poster",
+        "label": "Four-poster bed (canopy)",
+        "asked": null,
+        "key": "r5:bed_grand",
+        "must": false,
+        "n": 1,
+        "need": "bed_grand",
+        "opt": false,
+        "room": "r5",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a grand bed",
+        "why": "matches “Four-poster bed (canopy)”"
+      },
+      {
+        "id": "armoire",
+        "label": "Armoire (oak wardrobe)",
+        "asked": null,
+        "key": "r5:wardrobe",
+        "must": false,
+        "n": 1,
+        "need": "wardrobe",
+        "opt": false,
+        "room": "r5",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a wardrobe",
+        "why": "matches “Armoire (oak wardrobe)”"
+      },
+      {
+        "id": "vanity_mirror",
+        "label": "Vanity with oval mirror",
+        "asked": null,
+        "key": "r5:vanity",
+        "must": false,
+        "n": 1,
+        "need": "vanity",
+        "opt": true,
+        "room": "r5",
+        "score": 0.98,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a vanity",
+        "why": "matches “Vanity with oval mirror”"
+      },
+      {
+        "id": "chair_armchair",
+        "label": "Armchair (GrandPip's, recolourable)",
+        "asked": null,
+        "key": "r5:armchair",
+        "must": false,
+        "n": 2,
+        "need": "armchair",
+        "opt": true,
+        "room": "r5",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "an armchair",
+        "why": "matches “Armchair (GrandPip's, recolourable)”"
+      },
+      {
+        "id": "rug_hooked_m",
+        "label": "Hooked rug",
+        "asked": null,
+        "key": "r5:rug",
+        "must": false,
+        "n": 1,
+        "need": "rug",
+        "opt": false,
+        "room": "r5",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a rug",
+        "why": "matches “Hooked rug”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r5:chandelier",
+        "must": false,
+        "n": 1,
+        "need": "chandelier",
+        "opt": true,
+        "room": "r5",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "bd_four_poster",
+        "label": "Four-poster bed (canopy)",
+        "asked": null,
+        "key": "r6:bed_grand",
+        "must": false,
+        "n": 1,
+        "need": "bed_grand",
+        "opt": false,
+        "room": "r6",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a grand bed",
+        "why": "matches “Four-poster bed (canopy)”"
+      },
+      {
+        "id": "armoire",
+        "label": "Armoire (oak wardrobe)",
+        "asked": null,
+        "key": "r6:wardrobe",
+        "must": false,
+        "n": 1,
+        "need": "wardrobe",
+        "opt": false,
+        "room": "r6",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a wardrobe",
+        "why": "matches “Armoire (oak wardrobe)”"
+      },
+      {
+        "id": "vanity_mirror",
+        "label": "Vanity with oval mirror",
+        "asked": null,
+        "key": "r6:vanity",
+        "must": false,
+        "n": 1,
+        "need": "vanity",
+        "opt": true,
+        "room": "r6",
+        "score": 0.98,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a vanity",
+        "why": "matches “Vanity with oval mirror”"
+      },
+      {
+        "id": "chair_armchair",
+        "label": "Armchair (GrandPip's, recolourable)",
+        "asked": null,
+        "key": "r6:armchair",
+        "must": false,
+        "n": 2,
+        "need": "armchair",
+        "opt": true,
+        "room": "r6",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "an armchair",
+        "why": "matches “Armchair (GrandPip's, recolourable)”"
+      },
+      {
+        "id": "rug_hooked_m",
+        "label": "Hooked rug",
+        "asked": null,
+        "key": "r6:rug",
+        "must": false,
+        "n": 1,
+        "need": "rug",
+        "opt": false,
+        "room": "r6",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a rug",
+        "why": "matches “Hooked rug”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r6:chandelier",
+        "must": false,
+        "n": 1,
+        "need": "chandelier",
+        "opt": true,
+        "room": "r6",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "bd_four_poster",
+        "label": "Four-poster bed (canopy)",
+        "asked": null,
+        "key": "r7:bed_grand",
+        "must": false,
+        "n": 1,
+        "need": "bed_grand",
+        "opt": false,
+        "room": "r7",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a grand bed",
+        "why": "matches “Four-poster bed (canopy)”"
+      },
+      {
+        "id": "armoire",
+        "label": "Armoire (oak wardrobe)",
+        "asked": null,
+        "key": "r7:wardrobe",
+        "must": false,
+        "n": 1,
+        "need": "wardrobe",
+        "opt": false,
+        "room": "r7",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a wardrobe",
+        "why": "matches “Armoire (oak wardrobe)”"
+      },
+      {
+        "id": "vanity_mirror",
+        "label": "Vanity with oval mirror",
+        "asked": null,
+        "key": "r7:vanity",
+        "must": false,
+        "n": 1,
+        "need": "vanity",
+        "opt": true,
+        "room": "r7",
+        "score": 0.98,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a vanity",
+        "why": "matches “Vanity with oval mirror”"
+      },
+      {
+        "id": "chair_armchair",
+        "label": "Armchair (GrandPip's, recolourable)",
+        "asked": null,
+        "key": "r7:armchair",
+        "must": false,
+        "n": 2,
+        "need": "armchair",
+        "opt": true,
+        "room": "r7",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "an armchair",
+        "why": "matches “Armchair (GrandPip's, recolourable)”"
+      },
+      {
+        "id": "rug_hooked_m",
+        "label": "Hooked rug",
+        "asked": null,
+        "key": "r7:rug",
+        "must": false,
+        "n": 1,
+        "need": "rug",
+        "opt": false,
+        "room": "r7",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a rug",
+        "why": "matches “Hooked rug”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r7:chandelier",
+        "must": false,
+        "n": 1,
+        "need": "chandelier",
+        "opt": true,
+        "room": "r7",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "bd_four_poster",
+        "label": "Four-poster bed (canopy)",
+        "asked": null,
+        "key": "r8:bed_grand",
+        "must": false,
+        "n": 1,
+        "need": "bed_grand",
+        "opt": false,
+        "room": "r8",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a grand bed",
+        "why": "matches “Four-poster bed (canopy)”"
+      },
+      {
+        "id": "armoire",
+        "label": "Armoire (oak wardrobe)",
+        "asked": null,
+        "key": "r8:wardrobe",
+        "must": false,
+        "n": 1,
+        "need": "wardrobe",
+        "opt": false,
+        "room": "r8",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a wardrobe",
+        "why": "matches “Armoire (oak wardrobe)”"
+      },
+      {
+        "id": "vanity_mirror",
+        "label": "Vanity with oval mirror",
+        "asked": null,
+        "key": "r8:vanity",
+        "must": false,
+        "n": 1,
+        "need": "vanity",
+        "opt": true,
+        "room": "r8",
+        "score": 0.98,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a vanity",
+        "why": "matches “Vanity with oval mirror”"
+      },
+      {
+        "id": "chair_armchair",
+        "label": "Armchair (GrandPip's, recolourable)",
+        "asked": null,
+        "key": "r8:armchair",
+        "must": false,
+        "n": 2,
+        "need": "armchair",
+        "opt": true,
+        "room": "r8",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "an armchair",
+        "why": "matches “Armchair (GrandPip's, recolourable)”"
+      },
+      {
+        "id": "rug_hooked_m",
+        "label": "Hooked rug",
+        "asked": null,
+        "key": "r8:rug",
+        "must": false,
+        "n": 1,
+        "need": "rug",
+        "opt": false,
+        "room": "r8",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a rug",
+        "why": "matches “Hooked rug”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r8:chandelier",
+        "must": false,
+        "n": 1,
+        "need": "chandelier",
+        "opt": true,
+        "room": "r8",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "bd_four_poster",
+        "label": "Four-poster bed (canopy)",
+        "asked": null,
+        "key": "r9:bed_grand",
+        "must": false,
+        "n": 1,
+        "need": "bed_grand",
+        "opt": false,
+        "room": "r9",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a grand bed",
+        "why": "matches “Four-poster bed (canopy)”"
+      },
+      {
+        "id": "armoire",
+        "label": "Armoire (oak wardrobe)",
+        "asked": null,
+        "key": "r9:wardrobe",
+        "must": false,
+        "n": 1,
+        "need": "wardrobe",
+        "opt": false,
+        "room": "r9",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a wardrobe",
+        "why": "matches “Armoire (oak wardrobe)”"
+      },
+      {
+        "id": "vanity_mirror",
+        "label": "Vanity with oval mirror",
+        "asked": null,
+        "key": "r9:vanity",
+        "must": false,
+        "n": 1,
+        "need": "vanity",
+        "opt": true,
+        "room": "r9",
+        "score": 0.98,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a vanity",
+        "why": "matches “Vanity with oval mirror”"
+      },
+      {
+        "id": "chair_armchair",
+        "label": "Armchair (GrandPip's, recolourable)",
+        "asked": null,
+        "key": "r9:armchair",
+        "must": false,
+        "n": 2,
+        "need": "armchair",
+        "opt": true,
+        "room": "r9",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "an armchair",
+        "why": "matches “Armchair (GrandPip's, recolourable)”"
+      },
+      {
+        "id": "rug_hooked_m",
+        "label": "Hooked rug",
+        "asked": null,
+        "key": "r9:rug",
+        "must": false,
+        "n": 1,
+        "need": "rug",
+        "opt": false,
+        "room": "r9",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a rug",
+        "why": "matches “Hooked rug”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r9:chandelier",
+        "must": false,
+        "n": 1,
+        "need": "chandelier",
+        "opt": true,
+        "room": "r9",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "bd_four_poster",
+        "label": "Four-poster bed (canopy)",
+        "asked": null,
+        "key": "r10:bed_grand",
+        "must": false,
+        "n": 1,
+        "need": "bed_grand",
+        "opt": false,
+        "room": "r10",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a grand bed",
+        "why": "matches “Four-poster bed (canopy)”"
+      },
+      {
+        "id": "armoire",
+        "label": "Armoire (oak wardrobe)",
+        "asked": null,
+        "key": "r10:wardrobe",
+        "must": false,
+        "n": 1,
+        "need": "wardrobe",
+        "opt": false,
+        "room": "r10",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a wardrobe",
+        "why": "matches “Armoire (oak wardrobe)”"
+      },
+      {
+        "id": "vanity_mirror",
+        "label": "Vanity with oval mirror",
+        "asked": null,
+        "key": "r10:vanity",
+        "must": false,
+        "n": 1,
+        "need": "vanity",
+        "opt": true,
+        "room": "r10",
+        "score": 0.98,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a vanity",
+        "why": "matches “Vanity with oval mirror”"
+      },
+      {
+        "id": "chair_armchair",
+        "label": "Armchair (GrandPip's, recolourable)",
+        "asked": null,
+        "key": "r10:armchair",
+        "must": false,
+        "n": 2,
+        "need": "armchair",
+        "opt": true,
+        "room": "r10",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "an armchair",
+        "why": "matches “Armchair (GrandPip's, recolourable)”"
+      },
+      {
+        "id": "rug_hooked_m",
+        "label": "Hooked rug",
+        "asked": null,
+        "key": "r10:rug",
+        "must": false,
+        "n": 1,
+        "need": "rug",
+        "opt": false,
+        "room": "r10",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a rug",
+        "why": "matches “Hooked rug”"
+      },
+      {
+        "id": "lt_chandelier_tin",
+        "label": "Tin chandelier (six candles)",
+        "asked": null,
+        "key": "r10:chandelier",
+        "must": false,
+        "n": 1,
+        "need": "chandelier",
+        "opt": true,
+        "room": "r10",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "chandeliers",
+        "why": "matches “Tin chandelier (six candles)”"
+      },
+      {
+        "id": "tb_sawbuck",
+        "label": "Sawbuck table",
+        "asked": null,
+        "key": "r11:table",
+        "must": false,
+        "n": 1,
+        "need": "table",
+        "opt": false,
+        "room": "r11",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a table",
+        "why": "matches “Sawbuck table”"
+      },
+      {
+        "id": "ch_milking_stool",
+        "label": "Milking stool (three legs)",
+        "asked": null,
+        "key": "r11:stool",
+        "must": false,
+        "n": 3,
+        "need": "stool",
+        "opt": false,
+        "room": "r11",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "stools",
+        "why": "matches “Milking stool (three legs)”"
+      },
+      {
+        "id": "wd_gun_rack",
+        "label": "Gun rack (empty, powder horn)",
+        "asked": null,
+        "key": "r11:weapon_rack",
+        "must": false,
+        "n": 1,
+        "need": "weapon_rack",
+        "opt": false,
+        "room": "r11",
+        "score": 0.72,
+        "standIn": "wd_gun_rack",
+        "verdict": "stand-in",
+        "what": "a weapon rack",
+        "why": "“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"
+      },
+      {
+        "id": "wd_hat_hook",
+        "label": "Hat on a hook",
+        "asked": null,
+        "key": "r11:key_board",
+        "must": false,
+        "n": 1,
+        "need": "key_board",
+        "opt": true,
+        "room": "r11",
+        "score": 0.72,
+        "standIn": "wd_hat_hook",
+        "verdict": "stand-in",
+        "what": "a key board",
+        "why": "“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"
+      },
+      {
+        "id": "lt_lantern_barn",
+        "label": "Barn lantern (kerosene)",
+        "asked": null,
+        "key": "r11:lantern",
+        "must": false,
+        "n": 1,
+        "need": "lantern",
+        "opt": false,
+        "room": "r11",
+        "score": 0.9,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "lanterns",
+        "why": "matches “Barn lantern (kerosene)”"
+      },
+      {
+        "id": "table_card",
+        "label": "Card table (walnut, green baize)",
+        "asked": null,
+        "key": "r11:playing_cards",
+        "must": false,
+        "n": 1,
+        "need": "playing_cards",
+        "opt": true,
+        "room": "r11",
+        "score": 0.702,
+        "standIn": "table_card",
+        "verdict": "stand-in",
+        "what": "playing cards",
+        "why": "“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"
+      },
+      {
+        "id": "cx_treasure",
+        "label": "Treasure chest (domed, iron bound)",
+        "asked": null,
+        "key": "r12:treasure_chest",
+        "must": false,
+        "n": 2,
+        "need": "treasure_chest",
+        "opt": false,
+        "room": "r12",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a treasure chest",
+        "why": "matches “Treasure chest (domed, iron bound)”"
+      },
+      {
+        "id": "pr_safe",
+        "label": "Iron safe (combination dial)",
+        "asked": null,
+        "key": "r12:safe",
+        "must": false,
+        "n": 1,
+        "need": "safe",
+        "opt": false,
+        "room": "r12",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a safe",
+        "why": "matches “Iron safe (combination dial)”"
+      },
+      {
+        "id": "item_oldCoin",
+        "label": "Old coin",
+        "asked": null,
+        "key": "r12:gold",
+        "must": false,
+        "n": 2,
+        "need": "gold",
+        "opt": true,
+        "room": "r12",
+        "score": 0.8,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "a heap of gold",
+        "why": "matches “Old coin” (Claude agrees)"
+      },
+      {
+        "id": "pr_cell_door",
+        "label": "Cell door (iron bars, heavy box lock)",
+        "asked": null,
+        "key": "r12:iron_door",
+        "must": false,
+        "n": 1,
+        "need": "iron_door",
+        "opt": true,
+        "room": "r12",
+        "score": 1,
+        "standIn": null,
+        "verdict": "strong",
+        "what": "an iron door",
+        "why": "matches “Cell door (iron bars, heavy box lock)”"
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r1",
+        "label": "throne room",
+        "kind": "throne_room",
+        "floor": "ground",
+        "n": 5,
+        "pips": 3,
+        "share": 0.85,
+        "strong": 3
+      },
+      {
+        "id": "r2",
+        "label": "great hall",
+        "kind": "great_hall",
+        "floor": "ground",
+        "n": 4,
+        "pips": 4,
+        "share": 1,
+        "strong": 4
+      },
+      {
+        "id": "r3",
+        "label": "gallery",
+        "kind": "gallery",
+        "floor": "ground",
+        "n": 4,
+        "pips": 4,
+        "share": 1,
+        "strong": 4
+      },
+      {
+        "id": "r4",
+        "label": "kitchen",
+        "kind": "kitchen",
+        "floor": "ground",
+        "n": 8,
+        "pips": 4,
+        "share": 1,
+        "strong": 8
+      },
+      {
+        "id": "r5",
+        "label": "royal chamber 1",
+        "kind": "royal_chamber",
+        "floor": "upper",
+        "n": 5,
+        "pips": 4,
+        "share": 1,
+        "strong": 5
+      },
+      {
+        "id": "r6",
+        "label": "royal chamber 2",
+        "kind": "royal_chamber",
+        "floor": "upper",
+        "n": 5,
+        "pips": 4,
+        "share": 1,
+        "strong": 5
+      },
+      {
+        "id": "r7",
+        "label": "royal chamber 3",
+        "kind": "royal_chamber",
+        "floor": "upper",
+        "n": 5,
+        "pips": 4,
+        "share": 1,
+        "strong": 5
+      },
+      {
+        "id": "r8",
+        "label": "royal chamber 4",
+        "kind": "royal_chamber",
+        "floor": "upper",
+        "n": 5,
+        "pips": 4,
+        "share": 1,
+        "strong": 5
+      },
+      {
+        "id": "r9",
+        "label": "royal chamber 5",
+        "kind": "royal_chamber",
+        "floor": "upper",
+        "n": 5,
+        "pips": 4,
+        "share": 1,
+        "strong": 5
+      },
+      {
+        "id": "r10",
+        "label": "royal chamber 6",
+        "kind": "royal_chamber",
+        "floor": "upper",
+        "n": 5,
+        "pips": 4,
+        "share": 1,
+        "strong": 5
+      },
+      {
+        "id": "r11",
+        "label": "guard room",
+        "kind": "guard_room",
+        "floor": "ground",
+        "n": 5,
+        "pips": 3,
+        "share": 0.7999999999999999,
+        "strong": 2
+      },
+      {
+        "id": "r12",
+        "label": "treasury",
+        "kind": "treasury",
+        "floor": "ground",
+        "n": 4,
+        "pips": 4,
+        "share": 1,
+        "strong": 4
+      }
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_palace_royal_3",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_palace_steward_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_palace_maid_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_palace_royal_2",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_palace_royal_1",
+      "status": "made",
+      "kind": "character"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144158_d38700",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:58.318Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144158_4aeaa6",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:41:58.590Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007145049_1a9ff4",
+      "kind": "build.cast",
+      "at": "2026-10-07T14:52:00.138Z",
+      "est": 0.1160325,
+      "model": "claude-sonnet-5-5",
+      "only": [
+        "royal_1",
+        "royal_2",
+        "royal_3",
+        "steward_1",
+        "maid_1"
+      ],
+      "usd": 0.116548
+    },
+    {
+      "id": "j_20261007150508_d1ab4f",
+      "kind": "build.cast",
+      "at": "2026-10-07T15:05:36.212Z",
+      "est": 0.033268,
+      "model": "claude-sonnet-5-5",
+      "only": [
+        "royal_2"
+      ],
+      "usd": 0.038952
+    },
+    {
+      "id": "j_20261007151120_fe4873",
+      "kind": "build.cast",
+      "at": "2026-10-07T15:11:20.686Z",
+      "est": 0,
+      "model": null,
+      "only": [
+        "royal_1"
+      ],
+      "usd": 0
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Little Palace of Highmere",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {
+        "id": "r1",
+        "label": null,
+        "decor": {
+          "rugs": 1,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "throne",
+            "pick": "chair_armchair"
+          },
+          {
+            "n": 1,
+            "need": "rug_runner",
+            "pick": "rug_runner_l"
+          },
+          {
+            "n": 2,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          },
+          {
+            "n": 2,
+            "need": "flag_banner",
+            "pick": "pennant"
+          },
+          {
+            "n": 2,
+            "need": "portrait",
+            "pick": "picture_portrait_ma"
+          },
+          {
+            "n": 2,
+            "need": "suit_of_armour",
+            "pick": "mannequin"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "lt_candelabra",
+            "lx_candelabra"
+          ]
+        }
+      },
+      {
+        "id": "r2",
+        "label": null,
+        "decor": {
+          "rugs": 1,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 2,
+            "need": "table_long",
+            "pick": "tb_trestle"
+          },
+          {
+            "n": 12,
+            "need": "chair",
+            "pick": "ch_captain"
+          },
+          {
+            "n": 1,
+            "need": "hearth",
+            "pick": "fp_stone"
+          },
+          {
+            "n": 2,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          },
+          {
+            "n": 2,
+            "need": "flag_banner",
+            "pick": "pennant"
+          },
+          {
+            "n": 6,
+            "need": "tankards",
+            "pick": "sv_tankard"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "sv_tankard",
+            "tw_mug",
+            "kw_plate",
+            "tw_plate_stack",
+            "lt_candelabra",
+            "lx_candelabra"
+          ]
+        }
+      },
+      {
+        "id": "r3",
+        "label": null,
+        "decor": {
+          "rugs": 1,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 4,
+            "need": "portrait",
+            "pick": "picture_portrait_ma"
+          },
+          {
+            "n": 4,
+            "need": "picture",
+            "pick": "picture_landscape_farm"
+          },
+          {
+            "n": 2,
+            "need": "bench",
+            "pick": "seat_bench"
+          },
+          {
+            "n": 2,
+            "need": "plant",
+            "pick": "plant_fern"
+          },
+          {
+            "n": 3,
+            "need": "sconce",
+            "pick": "lt_sconce_candle"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": []
+        }
+      },
+      {
+        "id": "r4",
+        "label": null,
+        "decor": {
+          "rugs": 1,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "cookstove",
+            "pick": "st_cookstove"
+          },
+          {
+            "n": 1,
+            "need": "counter",
+            "pick": "ck_base"
+          },
+          {
+            "n": 1,
+            "need": "sink",
+            "pick": "ck_dry_sink"
+          },
+          {
+            "n": 1,
+            "need": "table",
+            "pick": "tb_sawbuck"
+          },
+          {
+            "n": 2,
+            "need": "chair",
+            "pick": "ch_captain"
+          },
+          {
+            "n": 1,
+            "need": "pantry_shelves",
+            "pick": "pantry_shelves"
+          },
+          {
+            "n": 2,
+            "need": "pots",
+            "pick": "kw_frying_pan"
+          },
+          {
+            "n": 1,
+            "need": "barrel",
+            "pick": "water_barrel"
+          },
+          {
+            "n": 1,
+            "need": "lamp",
+            "pick": "lt_lamp_banquet"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "tw_honey_pot",
+            "st_herb_pots",
+            "tw_bowl",
+            "kw_bowl",
+            "pn_basket_bread",
+            "fd_loaf"
+          ]
+        }
+      },
+      {
+        "id": "r5",
+        "label": null,
+        "decor": {
+          "rugs": 0,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "bed_grand",
+            "pick": "bd_four_poster"
+          },
+          {
+            "n": 1,
+            "need": "wardrobe",
+            "pick": "armoire"
+          },
+          {
+            "n": 1,
+            "need": "vanity",
+            "pick": "vanity_mirror"
+          },
+          {
+            "n": 2,
+            "need": "armchair",
+            "pick": "chair_armchair"
+          },
+          {
+            "n": 1,
+            "need": "rug",
+            "pick": "rug_hooked_m"
+          },
+          {
+            "n": 1,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "st_book_open",
+            "st_book",
+            "st_bud_vase",
+            "st_vase_flowers",
+            "lt_candle_hurricane",
+            "lt_tapers_bundle"
+          ]
+        }
+      },
+      {
+        "id": "r6",
+        "label": null,
+        "decor": {
+          "rugs": 0,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "bed_grand",
+            "pick": "bd_four_poster"
+          },
+          {
+            "n": 1,
+            "need": "wardrobe",
+            "pick": "armoire"
+          },
+          {
+            "n": 1,
+            "need": "vanity",
+            "pick": "vanity_mirror"
+          },
+          {
+            "n": 2,
+            "need": "armchair",
+            "pick": "chair_armchair"
+          },
+          {
+            "n": 1,
+            "need": "rug",
+            "pick": "rug_hooked_m"
+          },
+          {
+            "n": 1,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "st_book_open",
+            "st_book",
+            "st_bud_vase",
+            "st_vase_flowers",
+            "lt_candle_hurricane",
+            "lt_tapers_bundle"
+          ]
+        }
+      },
+      {
+        "id": "r7",
+        "label": null,
+        "decor": {
+          "rugs": 0,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "bed_grand",
+            "pick": "bd_four_poster"
+          },
+          {
+            "n": 1,
+            "need": "wardrobe",
+            "pick": "armoire"
+          },
+          {
+            "n": 1,
+            "need": "vanity",
+            "pick": "vanity_mirror"
+          },
+          {
+            "n": 2,
+            "need": "armchair",
+            "pick": "chair_armchair"
+          },
+          {
+            "n": 1,
+            "need": "rug",
+            "pick": "rug_hooked_m"
+          },
+          {
+            "n": 1,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "st_book_open",
+            "st_book",
+            "st_bud_vase",
+            "st_vase_flowers",
+            "lt_candle_hurricane",
+            "lt_tapers_bundle"
+          ]
+        }
+      },
+      {
+        "id": "r8",
+        "label": null,
+        "decor": {
+          "rugs": 0,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "bed_grand",
+            "pick": "bd_four_poster"
+          },
+          {
+            "n": 1,
+            "need": "wardrobe",
+            "pick": "armoire"
+          },
+          {
+            "n": 1,
+            "need": "vanity",
+            "pick": "vanity_mirror"
+          },
+          {
+            "n": 2,
+            "need": "armchair",
+            "pick": "chair_armchair"
+          },
+          {
+            "n": 1,
+            "need": "rug",
+            "pick": "rug_hooked_m"
+          },
+          {
+            "n": 1,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "st_book_open",
+            "st_book",
+            "st_bud_vase",
+            "st_vase_flowers",
+            "lt_candle_hurricane",
+            "lt_tapers_bundle"
+          ]
+        }
+      },
+      {
+        "id": "r9",
+        "label": null,
+        "decor": {
+          "rugs": 0,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "bed_grand",
+            "pick": "bd_four_poster"
+          },
+          {
+            "n": 1,
+            "need": "wardrobe",
+            "pick": "armoire"
+          },
+          {
+            "n": 1,
+            "need": "vanity",
+            "pick": "vanity_mirror"
+          },
+          {
+            "n": 2,
+            "need": "armchair",
+            "pick": "chair_armchair"
+          },
+          {
+            "n": 1,
+            "need": "rug",
+            "pick": "rug_hooked_m"
+          },
+          {
+            "n": 1,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "st_book_open",
+            "st_book",
+            "st_bud_vase",
+            "st_vase_flowers",
+            "lt_candle_hurricane",
+            "lt_tapers_bundle"
+          ]
+        }
+      },
+      {
+        "id": "r10",
+        "label": null,
+        "decor": {
+          "rugs": 0,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "bed_grand",
+            "pick": "bd_four_poster"
+          },
+          {
+            "n": 1,
+            "need": "wardrobe",
+            "pick": "armoire"
+          },
+          {
+            "n": 1,
+            "need": "vanity",
+            "pick": "vanity_mirror"
+          },
+          {
+            "n": 2,
+            "need": "armchair",
+            "pick": "chair_armchair"
+          },
+          {
+            "n": 1,
+            "need": "rug",
+            "pick": "rug_hooked_m"
+          },
+          {
+            "n": 1,
+            "need": "chandelier",
+            "pick": "lt_chandelier_tin"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": [
+            "st_book_open",
+            "st_book",
+            "st_bud_vase",
+            "st_vase_flowers",
+            "lt_candle_hurricane",
+            "lt_tapers_bundle"
+          ]
+        }
+      },
+      {
+        "id": "r11",
+        "label": null,
+        "decor": {
+          "rugs": 1,
+          "walls": "some"
+        },
+        "items": [
+          {
+            "n": 1,
+            "need": "table",
+            "pick": "tb_sawbuck"
+          },
+          {
+            "n": 3,
+            "need": "stool",
+            "pick": "ch_milking_stool"
+          },
+          {
+            "n": 1,
+            "need": "weapon_rack",
+            "pick": "wd_gun_rack"
+          },
+          {
+            "n": 1,
+            "need": "key_board",
+            "pick": "wd_hat_hook"
+          },
+          {
+            "n": 1,
+            "need": "lantern",
+            "pick": "lt_lantern_barn"
+          },
+          {
+            "n": 1,
+            "need": "playing_cards",
+            "pick": "table_card"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "some",
+          "themes": [
+            "st_cabinet_card",
+            "st_postcard",
+            "sv_tankard",
+            "tw_mug"
+          ]
+        }
+      },
+      {
+        "id": "r12",
+        "label": null,
+        "decor": {
+          "rugs": 1,
+          "walls": "lots"
+        },
+        "items": [
+          {
+            "n": 2,
+            "need": "treasure_chest",
+            "pick": "cx_treasure"
+          },
+          {
+            "n": 1,
+            "need": "safe",
+            "pick": "pr_safe"
+          },
+          {
+            "n": 2,
+            "need": "gold",
+            "pick": "item_oldCoin"
+          },
+          {
+            "n": 1,
+            "need": "iron_door",
+            "pick": "pr_cell_door"
+          }
+        ],
+        "lights": [],
+        "smalls": {
+          "density": "busy",
+          "themes": []
+        }
+      }
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:throne",
+      "need": "throne",
+      "recommended": false,
+      "route": "model",
+      "standIn": "chair_armchair",
+      "standInLabel": "Armchair (GrandPip's, recolourable)",
+      "ticked": false,
+      "usedBy": [
+        "throne room: a throne"
+      ],
+      "what": "a throne",
+      "why": "Armchair (GrandPip's, recolourable) stands in for it now"
+    },
+    {
+      "id": "p2",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:make a bed",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": [
+        "maid"
+      ],
+      "what": "the maid's move: make a bed",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p3",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:sweep",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": [
+        "maid"
+      ],
+      "what": "the maid's move: sweep",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p4",
+      "kind": "gear",
+      "estimate": {
+        "gen": 0,
+        "seconds": 30,
+        "usd": 0.03
+      },
+      "key": "outfit:royal",
+      "recommended": false,
+      "route": "gear",
+      "standIn": "dressed from gear",
+      "ticked": false,
+      "usedBy": [
+        "royal"
+      ],
+      "what": "an outfit for the royal",
+      "why": "no outfit yet; dressed from gear (circlet, cape)"
+    },
+    {
+      "id": "p5",
+      "kind": "gear",
+      "estimate": {
+        "gen": 0,
+        "seconds": 30,
+        "usd": 0.03
+      },
+      "key": "gear:royal:a crown",
+      "recommended": false,
+      "route": "gear",
+      "standIn": "circlet",
+      "ticked": false,
+      "usedBy": [
+        "royal"
+      ],
+      "what": "a crown",
+      "why": "the circlet stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [
+        {
+          "details": "the king, jolly",
+          "n": 1,
+          "role": "royal"
+        },
+        {
+          "details": "the queen, sharp-witted",
+          "n": 1,
+          "role": "royal"
+        },
+        {
+          "details": "the young princess",
+          "n": 1,
+          "role": "royal"
+        },
+        {
+          "details": "",
+          "n": 1,
+          "role": "steward"
+        },
+        {
+          "details": "",
+          "n": 1,
+          "role": "maid"
+        }
+      ],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": "storybook",
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a small Highmere palace"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {
+        "details": "the king, jolly",
+        "n": 1,
+        "role": "royal",
+        "standIn": false
+      },
+      {
+        "details": "the queen, sharp-witted",
+        "n": 1,
+        "role": "royal",
+        "standIn": false
+      },
+      {
+        "details": "the young princess",
+        "n": 1,
+        "role": "royal",
+        "standIn": false
+      },
+      {
+        "details": "",
+        "n": 1,
+        "role": "steward",
+        "standIn": false
+      },
+      {
+        "details": "",
+        "n": 1,
+        "role": "maid",
+        "standIn": false
+      }
+    ],
+    "assumptions": [
+      {
+        "confirmed": false,
+        "field": "floors",
+        "guess": "of two floors",
+        "text": "of two floors",
+        "why": "the palace's usual floors"
+      },
+      {
+        "confirmed": false,
+        "field": "lighting",
+        "guess": "bright",
+        "text": "bright light",
+        "why": "the palace's usual light"
+      }
+    ],
+    "conflicts": [
+      {
+        "answer": null,
+        "field": "size",
+        "options": [
+          "Make it large",
+          "Keep it small with three rooms"
+        ],
+        "pick": 0,
+        "text": "A small palace is smaller than the game's palaces come (large or grand). I'll make it large, or keep it small with three rooms?"
+      }
+    ],
+    "defaults": [
+      {
+        "field": "floors",
+        "from": "the palace's usual floors",
+        "value": "two floors"
+      },
+      {
+        "field": "mood",
+        "from": "the palace preset",
+        "value": "grand"
+      },
+      {
+        "field": "condition",
+        "from": "the palace preset",
+        "value": "tidy"
+      },
+      {
+        "field": "lighting",
+        "from": "the palace preset",
+        "value": "bright"
+      },
+      {
+        "field": "security",
+        "from": "the palace preset",
+        "value": "secure"
+      }
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": true
+    },
+    "judged": [
+      {
+        "key": "d1",
+        "ok": true,
+        "why": "Armchair (GrandPip's, recolourable) will do for throne"
+      },
+      {
+        "key": "d2",
+        "ok": true,
+        "why": "Card table (walnut, green baize) will do for playing cards"
+      },
+      {
+        "key": "d3",
+        "ok": true,
+        "why": "Display dummy will do for suit of armour"
+      },
+      {
+        "key": "d4",
+        "ok": true,
+        "why": "Gun rack (empty, powder horn) will do for weapon rack"
+      },
+      {
+        "key": "d5",
+        "ok": true,
+        "why": "Hat on a hook will do for key board"
+      },
+      {
+        "key": "d6",
+        "ok": true,
+        "why": "Old coin will do for heap of gold"
+      }
+    ],
+    "needs": [],
+    "program": [
+      {
+        "id": "r1",
+        "label": "throne room",
+        "kind": "throne_room",
+        "area": [
+          16000,
+          48000
+        ],
+        "floor": "ground",
+        "why": "",
+        "zone": "public"
+      },
+      {
+        "id": "r2",
+        "label": "great hall",
+        "kind": "great_hall",
+        "area": [
+          16000,
+          48000
+        ],
+        "floor": "ground",
+        "why": "",
+        "zone": "public"
+      },
+      {
+        "id": "r3",
+        "label": "gallery",
+        "kind": "gallery",
+        "area": [
+          6400,
+          20000
+        ],
+        "floor": "ground",
+        "why": "",
+        "zone": "public"
+      },
+      {
+        "id": "r4",
+        "label": "kitchen",
+        "kind": "kitchen",
+        "area": [
+          4800,
+          12000
+        ],
+        "floor": "ground",
+        "why": "",
+        "zone": "service"
+      },
+      {
+        "id": "r5",
+        "label": "royal chamber 1",
+        "kind": "royal_chamber",
+        "area": [
+          6400,
+          16000
+        ],
+        "floor": "upper",
+        "why": "",
+        "zone": "private"
+      },
+      {
+        "id": "r6",
+        "label": "royal chamber 2",
+        "kind": "royal_chamber",
+        "area": [
+          6400,
+          16000
+        ],
+        "floor": "upper",
+        "why": "",
+        "zone": "private"
+      },
+      {
+        "id": "r7",
+        "label": "royal chamber 3",
+        "kind": "royal_chamber",
+        "area": [
+          6400,
+          16000
+        ],
+        "floor": "upper",
+        "why": "",
+        "zone": "private"
+      },
+      {
+        "id": "r8",
+        "label": "royal chamber 4",
+        "kind": "royal_chamber",
+        "area": [
+          6400,
+          16000
+        ],
+        "floor": "upper",
+        "why": "",
+        "zone": "private"
+      },
+      {
+        "id": "r9",
+        "label": "royal chamber 5",
+        "kind": "royal_chamber",
+        "area": [
+          6400,
+          16000
+        ],
+        "floor": "upper",
+        "why": "",
+        "zone": "private"
+      },
+      {
+        "id": "r10",
+        "label": "royal chamber 6",
+        "kind": "royal_chamber",
+        "area": [
+          6400,
+          16000
+        ],
+        "floor": "upper",
+        "why": "",
+        "zone": "private"
+      },
+      {
+        "id": "r11",
+        "label": "guard room",
+        "kind": "guard_room",
+        "area": [
+          3200,
+          9000
+        ],
+        "floor": "ground",
+        "why": "",
+        "zone": "service"
+      },
+      {
+        "id": "r12",
+        "label": "treasury",
+        "kind": "treasury",
+        "area": [
+          2400,
+          8000
+        ],
+        "floor": "ground",
+        "why": "",
+        "zone": "private"
+      }
+    ],
+    "questions": [],
+    "summary": "A grand palace of two floors, about the farmhouse's size. A throne room, a great hall, a gallery, a kitchen, a guard room and a treasury, with six royal chambers upstairs. Five people: a royal, a royal, a royal, a steward and a maid. Kept tidy, bright light, locked up well, in Highmere's storybook style.",
+    "type": {
+      "id": "palace",
+      "why": "from “palace”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:11:20.760Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:41:59.200Z",
+      "building": "buildings/review-palace.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 173,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:36.937Z",
+      "building": "buildings/review-palace.json",
+      "cost": 0.116548,
+      "n": 2,
+      "pieces": 173,
+      "seed": 11,
+      "what": "reroll"
+    },
+    {
+      "at": "2026-10-07T15:01:57.349Z",
+      "building": "buildings/review-palace.json",
+      "cost": 0.116548,
+      "n": 3,
+      "pieces": 173,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

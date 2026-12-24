@@ -1,0 +1,211 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "backpack",
+  "name": "Rucksack",
+  "notes": "A canvas rucksack with leather straps and a flap: for long walks (and, one day, four more spaces).",
+  "slot": "back",
+  "layer": "back",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "capacity": 4,
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["leather"],
+  "letters2d": {
+    "M": "main.1",
+    "m": "main.2",
+    "T": "trim.1",
+    "B": "buckle.0"
+  },
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {
+          "rows": [
+            "TTTTTT",
+            "TTBBTT",
+            "MMMMMM",
+            "MmMMmM",
+            "MMMMMM",
+            "MMMMMM",
+            "mmmmmm"
+          ],
+          "x": "tx0 + lean + floor(tW / 2) - 3",
+          "y": "top + 1",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["side"],
+      "do": [
+        {
+          "rows": ["TT.","MMm","MMm","MMm","MMm","mm."],
+          "x": "tx0 + lean - 2",
+          "y": "top + 1",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {
+          "for": {
+            "v": "y",
+            "from": "top",
+            "to": "top + tH - 2",
+            "lt": true,
+            "do": [
+              {
+                "set": ["tx0 + lean + 1","y","pal.T"]
+              },
+              {
+                "set": ["tx0 + lean + tW - 2","y","pal.T"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "green": {
+      "label": "green canvas",
+      "regions": {
+        "main": {
+          "ramp": ["#a8b88a","#7e9462","#5a6e46","#3c4a30"],
+          "alt": ["#8a9771","#677950","#4a5a39","#313d27"],
+          "tex": "fab_twill"
+        }
+      }
+    },
+    "red": {
+      "label": "red canvas",
+      "regions": {
+        "main": {
+          "ramp": ["#d8907a","#b4624a","#843e34","#562826"],
+          "alt": ["#b17664","#94503d","#6c332b","#47211f"],
+          "tex": "fab_twill"
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,5.4,-4.6],
+      "r": [3.4,3.8,1.9],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,8,-4.9],
+      "r": [3.3,1.5,1.8],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,7.2,-6.6],
+      "r": [0.5,0.5,0.3],
+      "region": "buckle"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [2.6,9.6,-3.2],
+      "b": [2.8,9.8,1.8],
+      "r": [0.45,0.45],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [-2.6,9.6,-3.2],
+      "b": [-2.8,9.8,1.8],
+      "r": [0.45,0.45],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [2.8,9.8,1.8],
+      "b": [3,3.2,3.4],
+      "r": [0.45,0.45],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "bone": "torso",
+      "a": [-2.8,9.8,1.8],
+      "b": [-3,3.2,3.4],
+      "r": [0.45,0.45],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": {
+    "craft": {
+      "yarn": 2,
+      "stick": 2
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Canvas",
+      "ramp": ["#e8dcb8","#cdbb90","#9c8a68","#6a5c48"],
+      "alt": ["#beb497","#a89976","#807155","#574b3b"],
+      "tex": "fab_twill"
+    },
+    "trim": {
+      "label": "Straps and flap",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "buckle": {
+      "label": "Buckles",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 8,
+  "variants": ["colour presets","worn"],
+  "wave": "G4"
+}

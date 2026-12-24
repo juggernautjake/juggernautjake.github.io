@@ -1,0 +1,173 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "greaves",
+  "name": "Greaves",
+  "notes": "Shin guards strapped over the trousers, with a knee cop above. Leather for the road, iron and steel for a fight. (They go on the legs: the trousers under them stay as they are.)",
+  "slot": "legs",
+  "layer": "legs",
+  "regions": {
+    "main": {
+      "label": "Greaves",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "leather": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":"fab_leather_tooled"},
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"met_hammered"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "met_iron"
+    },
+    "trim": {
+      "label": "Straps",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "held": null,
+  "kinds": ["metal"],
+  "material": "iron",
+  "materials": ["leather","iron","steel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "brass": {
+      "label": "brass-edged",
+      "regions": {
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sleeve",
+      "from": 0.1,
+      "hi": 0.65,
+      "pad": 0.55,
+      "region": "main",
+      "seg": "shin",
+      "to": 0.86
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "hi": 0.65,
+      "pad": 0.85,
+      "region": "main",
+      "seg": "shin",
+      "to": 0.12
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.86,
+      "hi": 0.65,
+      "pad": 0.7,
+      "region": "main",
+      "seg": "thigh",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.4,
+      "hi": 0.65,
+      "pad": 0.66,
+      "region": "trim",
+      "seg": "shin",
+      "to": 0.46
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.7,
+      "hi": 0.65,
+      "pad": 0.66,
+      "region": "trim",
+      "seg": "shin",
+      "to": 0.76
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "mom": {},
+    "skirt": {}
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 40
+    },
+    "leather": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 12
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 120
+    }
+  },
+  "value": 40,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

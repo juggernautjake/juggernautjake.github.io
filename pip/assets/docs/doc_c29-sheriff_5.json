@@ -1,0 +1,39 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-sheriff_5",
+  "kind": "note",
+  "title": "Cell 1",
+  "author": "A two-floor sheriff's office with 3 cells, a sheriff and two deputies, one prisoner",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Please do not feed the prisoner twice."
+        },
+        {
+          "t": "p",
+          "text": "He has already had pie."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-sheriff"
+  ],
+  "gen": {
+    "building": "c29-sheriff"
+  }
+}

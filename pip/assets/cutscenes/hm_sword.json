@@ -1,0 +1,65 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_sword",
+  "name": "Dawnbringer (hand-made)",
+  "about": "The first time Pip holds the sword: the world dims, a fanfare, and he raises Dawnbringer over his head (the He-Man raise, swordRaise). Then he picks the letter up by himself and starts reading it (the real first time only, never in a replay). Hand-made in sword.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"item","item":"sword","mirror":true,"note":"the first time Dawnbringer comes into the satchel (sword.js wraps the satchel's add); it starts as soon as he's free"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"raise","do":"legacy","est":6,"from":"raise","note":"the moment: the world dims and focuses away, the overhead raise; then (not in test play) the automatic letter pickup and the reading","scene":"sword","timeout":20}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": true,
+    "facts": [
+      {
+        "label": "The animation",
+        "value": "swordRaise (Pip.Anims): behold, peak, shine"
+      },
+      {
+        "label": "Saved in",
+        "value": "localStorage pip-village-sword"
+      }
+    ],
+    "file": "sword.js",
+    "params": [],
+    "replay": {
+      "id": "sword",
+      "name": "Dawnbringer",
+      "about": "The first time Pip holds the sword: the world dims and he lifts it to the sky.",
+      "order": 1
+    },
+    "rules": ["Story-critical: wrapped only, never written again as data.","The overhead raise is Pip's own animation (swordRaise) on the shared clock: both styles match frame for frame.","The world's sounds focus away to the fanfare on the cutscene bus.","Right after it Pip picks up the letter from the relic chest by himself and starts reading it: the real first time only."],
+    "scene": "sword",
+    "tune": {}
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "coat",
+  "name": "Greatcoat",
+  "notes": "A long wool coat to the knee, double-buttoned with a wide collar, a split at the back and deep cuffs. Winter's coat. The over layer (armour slot).",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "button": {
+      "label": "Buttons",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Wool",
+      "alt": ["#8e919a","#6e7486","#5c576b","#433a4e"],
+      "ramp": ["#6d686c","#4a4650","#453847","#35283a"],
+      "tex": "fab_wool_felt"
+    },
+    "trim": {
+      "label": "Collar and cuffs",
+      "ramp": ["#5d575d","#3a3440","#3a2d3d","#2f2134"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "b": "button.1"
+  },
+  "material": "wool",
+  "materials": ["wool"],
+  "over": true,
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","j < 2 ? 1.5 : 0"],["so","j < 2 ? 1 : 0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","(front && abs(i - mx) < ow + 1) || (side && i === tr.length - so - 1) ? pc(rg.trim, X, Y, 1) : pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"let":[["n","min(5, FY - hipY - 3)"],["pw","side ? 8 : tW"]]},
+        {"for":{"v":"j","do":[{"let":[["w","pw + floor(j / 4)"],["xl","side ? tx0 + lean + -1 - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.main, xl + i, yy, 1 + md(i, 2)) : pc(rg.main, xl + i, yy, i === w - 1 ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "views": ["front"],
+      "do": [
+        {"for":{"v":"y","do":[{"set":["tx0 + lean + floor(tW / 2) - 2","y","pal.b"]},{"set":["tx0 + lean + floor(tW / 2) + 1","y","pal.b"]}],"from":"top + 2","step":2,"to":"hipY + 2"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "brown": {
+      "label": "brown oilcloth",
+      "regions": {
+        "main": {"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":null},
+        "trim": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null}
+      }
+    },
+    "camel": {
+      "label": "camel",
+      "regions": {
+        "button": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null},
+        "main": {"ramp":["#d7b176","#c99a52","#987048","#65483a"],"tex":null},
+        "trim": {"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":null}
+      }
+    },
+    "forest": {
+      "label": "forest green",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":null}
+      }
+    },
+    "navy": {
+      "label": "navy",
+      "regions": {
+        "main": {"alt":["#7a86a9","#56689a","#4c4f78","#393556"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "tweed": {
+      "label": "grey tweed",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_tweed"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "back": -3.5,
+      "bands": [
+        {"from":9.6,"region":"trim","to":10.6}
+      ],
+      "buttons": "button",
+      "edge": "trim",
+      "flare": "fit.skirt ? 0.04 : 0.16",
+      "from": -9.2,
+      "neck": false,
+      "open": [0.05,0.2],
+      "pad": 0.75,
+      "region": "main",
+      "to": 10.6
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.55,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.25,
+      "from": 0,
+      "pad": 0.55,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.98
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {
+      "d": "main.2",
+      "D": "main.1"
+    },
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 1,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": -1,
+    "stamina": 0,
+    "warmth": 4
+  },
+  "value": 30,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

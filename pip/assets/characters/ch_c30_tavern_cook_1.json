@@ -1,0 +1,249 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_c30_tavern_cook_1",
+  "name": "Elias Ashby",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:c30_tavern",
+    "role:cook"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.93,
+    "build": "slim",
+    "type": "masculine",
+    "skin": "skinUmber",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "oval",
+    "eyes": "big",
+    "eyeColour": "#5a3a2a",
+    "brows": "stern",
+    "nose": "round",
+    "mouth": "smirk",
+    "ears": "round",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "cropped",
+    "colour": "#b8402a",
+    "mode": null
+  },
+  "palette": {
+    "top": "madder",
+    "bottom": "moss",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "hard-working",
+        "warm",
+        "generous"
+      ],
+      "sliders": {
+        "kind": 0.63,
+        "bold": 0.77,
+        "funny": 0.33,
+        "busy": 0.4,
+        "tidy": 0.57,
+        "cheerful": 0.6,
+        "brave": 0.46,
+        "curious": 0.7
+      },
+      "summary": "Chatty cook at The Merry Kettle."
+    },
+    "location": "The Merry Kettle",
+    "home": "a cottage down the road",
+    "role": "cook",
+    "purpose": "the cook at The Merry Kettle",
+    "interests": [
+      "fishing",
+      "the fiddle"
+    ],
+    "topics": [
+      "cook",
+      "The Merry Kettle"
+    ],
+    "speech": {
+      "style": "warm and chatty",
+      "dialect": "light country",
+      "catchphrases": [
+        "Coming right up!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Bess Thatcher",
+        "kind": "friend",
+        "level": 3,
+        "note": "old friends"
+      },
+      {
+        "who": "Clara Larkspur",
+        "kind": "friend",
+        "level": 3,
+        "note": "old friends"
+      },
+      {
+        "who": "Opal Pickett",
+        "kind": "customer",
+        "level": 1,
+        "note": "a regular"
+      },
+      {
+        "who": "Ada Whitlow",
+        "kind": "customer",
+        "level": 1,
+        "note": "a regular"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "up early",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "08:00",
+          "to": "13:30",
+          "where": "work",
+          "doing": "stirring the stew",
+          "with": "",
+          "act": "",
+          "acts": [
+            "stir",
+            "taste",
+            "stir",
+            "wash"
+          ],
+          "at": "r3_st_cookstove5"
+        },
+        {
+          "from": "13:30",
+          "to": "14:30",
+          "where": "kitchen",
+          "doing": "dinner, feet up",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "14:30",
+          "to": "21:00",
+          "where": "work",
+          "doing": "baking pies for the evening",
+          "with": "",
+          "act": "",
+          "acts": [
+            "stir",
+            "taste",
+            "stir",
+            "wash"
+          ],
+          "at": "r3_st_cookstove5"
+        },
+        {
+          "from": "21:00",
+          "to": "06:00",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "apples",
+      "a clean tankard"
+    ],
+    "dislikes": [
+      "mud on the floor"
+    ],
+    "gifts": [
+      "a shiny pebble"
+    ],
+    "backstory": "Came to the road years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "he / him",
+    "years": "23",
+    "look": "a cook with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "name": "Will",
+    "labels": {
+      "description": "friendly and relaxed",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "kerchief~plain",
+    "body": "shirt~oatmeal",
+    "waist": "apron",
+    "legs": "trousers~slate",
+    "feet": "clogs~pale"
+  },
+  "gen": {
+    "building": "c30-tavern",
+    "slot": "cook_1",
+    "role": "cook",
+    "from": "new",
+    "made": "mock"
+  }
+}

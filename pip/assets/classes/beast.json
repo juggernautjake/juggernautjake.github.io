@@ -1,0 +1,39 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "beast",
+  "name": "Beast",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": [],
+  "affinity": [],
+  "anims": {},
+  "behaviour": "beast",
+  "desc": "An animal's ways: teeth and claws, no gear.",
+  "equipment": {
+    "allow": [],
+    "deny": ["armor:heavy","weapon"],
+    "proficient": [],
+    "require": []
+  },
+  "faction": null,
+  "icon": "paw",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {},
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": ""
+  },
+  "stats": {
+    "add": {
+      "strength": 1
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

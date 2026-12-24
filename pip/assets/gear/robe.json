@@ -1,0 +1,229 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "robe",
+  "name": "Robe",
+  "notes": "A long robe to the ankle with wide sleeves and a corded belt, for scholars, clerics and hedge wizards.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {
+    "main": {
+      "label": "Wool",
+      "ramp": ["#7a86a9","#56689a","#4c4f78","#393556"]
+    },
+    "stock": {
+      "label": "Under",
+      "ramp": ["#967b65","#7a5a44","#64463f","#473035"]
+    },
+    "trim": {
+      "label": "Cord and hems",
+      "ramp": ["#eacf90","#e2c070","#a9895c","#6f5746"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["mage","cleric"],
+  "covers": ["legs"],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "body",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","FY - hipY - 1"],["bw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 3)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.trim, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "grey": {
+      "label": "pilgrim grey",
+      "regions": {
+        "main": {"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":null},
+        "trim": {"ramp":["#f7f1e3","#f4efe4","#b5a8a9","#766872"],"tex":null}
+      }
+    },
+    "monk": {
+      "label": "brown homespun",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_burlap"},
+        "trim": {"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":null}
+      }
+    },
+    "plum": {
+      "label": "plum velvet",
+      "regions": {
+        "main": {"alt":["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],"ramp":["#956d83","#7a4a6a","#643b58","#472a44"],"tex":"fab_velvet"},
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    },
+    "stars": {
+      "label": "star-cloth",
+      "regions": {
+        "main": {"alt":["#eacf90","#e2c070","#a9895c","#6f5746"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_polka"}
+      }
+    },
+    "white": {
+      "label": "chapel white",
+      "regions": {
+        "main": {"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":null},
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":-11.8,"region":"trim","to":-11.1},
+        {"from":0.1,"region":"trim","to":0.8},
+        {"from":9.9,"region":"trim","to":10.6}
+      ],
+      "flare": "fit.skirt ? 0.03 : 0.26",
+      "from": -11.8,
+      "neck": 1.2,
+      "pad": 0.4,
+      "region": "main",
+      "to": 10.6
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.45,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.12,
+      "from": 0,
+      "pad": 0.85,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.95
+    },
+    {
+      "kind": "capsule",
+      "a": [0.8,0.4,4.6],
+      "b": [1,-3.6,5],
+      "bone": "torso",
+      "r": [0.3,0.25],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "K": "trim.1",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "c": "trim.1",
+      "o": "main.1"
+    },
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "repaint2d": {
+    "any": {
+      "t": "main.2",
+      "K": "trim.1",
+      "L": "main.1",
+      "T": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "v": "main.2",
+      "t": "main.2",
+      "L": "main.1",
+      "P": "main.1",
+      "T": "main.1",
+      "U": "main.1",
+      "V": "main.1",
+      "l": "main.2"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "o": "main.1"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "=main",
+      "burlapDk": "=main",
+      "cuff": "=stock",
+      "patch": "=stock",
+      "roll": "=main",
+      "rope": "=trim",
+      "ropeDk": "=trim",
+      "trousers": "=stock"
+    }
+  },
+  "set": "hedgeWizard",
+  "skirt": true,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "swap3d": {
+    "elder": {
+      "oldTrousers": "=stock",
+      "shirt": "=main",
+      "suspender": "=main",
+      "vest": "=main",
+      "vestPatch": "=main"
+    },
+    "humanoid": {
+      "huBelt": "=trim",
+      "huBottom": "=stock",
+      "huBottomDk": "=stock",
+      "huTop": "=main",
+      "huTopDk": "=main"
+    },
+    "prairie": {
+      "apron": "=main",
+      "dress": "=main",
+      "dressDot": "=main",
+      "lace": "=main"
+    }
+  },
+  "value": 18,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

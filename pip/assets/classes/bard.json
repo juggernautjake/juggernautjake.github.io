@@ -1,0 +1,47 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "bard",
+  "name": "Bard",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": ["ab_rally"],
+  "affinity": ["bard"],
+  "anims": {},
+  "behaviour": "performer",
+  "desc": "Plays a tune that puts a spring in everyone's step.",
+  "equipment": {
+    "allow": [],
+    "deny": [],
+    "proficient": ["instrument"],
+    "require": []
+  },
+  "faction": null,
+  "icon": "lute",
+  "immune": [],
+  "includes": [],
+  "itemActions": [
+    {
+      "actions": ["wk_play_lute"],
+      "role": "special",
+      "when": "cat:instrument"
+    }
+  ],
+  "keys": {
+    "special": "ab_rally"
+  },
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": "sing-song"
+  },
+  "stats": {
+    "add": {
+      "stamina": 10
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

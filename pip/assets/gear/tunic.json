@@ -1,0 +1,169 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "tunic",
+  "name": "Linen tunic",
+  "notes": "A plain tunic to the thigh, pulled on over the head, with a hem band and sleeves to the elbow. Worn belted.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {
+    "main": {
+      "label": "Linen",
+      "ramp": ["#c8786b","#b8554a","#8d4243","#5f2e37"]
+    },
+    "trim": {
+      "label": "Hem and neck",
+      "ramp": ["#eadebe","#e2d4b0","#a99687","#6f5e5e"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["farmer","ranger"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "body",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","2"],["bw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 9)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.trim, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "burlap": {
+      "label": "homespun burlap",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"tex":"fab_burlap"},
+        "trim": {"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":null}
+      }
+    },
+    "indigo": {
+      "label": "indigo",
+      "regions": {
+        "main": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null}
+      }
+    },
+    "moss": {
+      "label": "moss green",
+      "regions": {
+        "main": {"ramp":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"tex":null}
+      }
+    },
+    "oatmeal": {
+      "label": "oatmeal",
+      "regions": {
+        "main": {"ramp":["#dbc9a9","#cdb894","#9b8474","#675454"],"tex":null},
+        "trim": {"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":null}
+      }
+    },
+    "russet": {
+      "label": "russet",
+      "regions": {
+        "main": {"ramp":["#b07b5e","#9a5a3a","#794639","#533031"],"tex":null},
+        "trim": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":-4.2,"region":"trim","to":-3.5}
+      ],
+      "from": -4.2,
+      "fromSkirt": 0.3,
+      "neck": 1.5,
+      "pad": 0.36,
+      "region": "main",
+      "to": 10.5
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.15,
+      "from": 0,
+      "pad": 0.3,
+      "region": "main",
+      "seg": "upper",
+      "to": 0.95
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {}
+  },
+  "repaint2d": {
+    "any": {
+      "t": "main.2",
+      "L": "main.1",
+      "T": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "c": "main.a1",
+      "o": "main.1"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "=main",
+      "burlapDk": "=main",
+      "roll": "=main"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "shirt": "=main"
+    },
+    "humanoid": {
+      "huTop": "=main",
+      "huTopDk": "=trim"
+    }
+  },
+  "value": 4,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

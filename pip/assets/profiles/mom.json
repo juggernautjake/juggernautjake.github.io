@@ -1,0 +1,43 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "Mom",
+  "size": "medium",
+  "about": "Pip's mother: warm, steady, protective of her family. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 100,
+    "mana": 50,
+    "perception": 11,
+    "resist": {},
+    "speed": 50,
+    "stamina": 110,
+    "strength": 4
+  },
+  "danger": 0,
+  "diet": "anything",
+  "nature": "person",
+  "sentience": "sapient",
+  "talk": {
+    "words": "kind and practical, with a gentle tease"
+  },
+  "temperament": {
+    "aggression": 5,
+    "bravery": 70,
+    "curiosity": 50,
+    "friendly": 95,
+    "greedy": 10,
+    "loyalty": 100,
+    "pack": 85,
+    "sneaky": 10,
+    "tameable": 100,
+    "territoriality": 55
+  },
+  "weapons": [],
+  "who": "mom"
+}

@@ -1,0 +1,250 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "pitchforkWeapon",
+  "name": "Pitchfork (the farm's own)",
+  "notes": "Grandpip's hay fork, pressed into service. Comic, honest, and pointy.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "thrust",
+  "band": "B0",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["thrust","thrust","lunge"],
+    "grip": 0,
+    "grip2": 5,
+    "slung": "back",
+    "tip": 18.6
+  },
+  "held2d": {
+    "at": "t < -5.1 || t > 16.01 ? null : (t >= 11.7 && t <= 14.51 && (abs(kk - -1.08) < 0.5 || abs(kk - 0) < 0.5 || abs(kk - 1.08) < 0.5)) || (abs(t - 11.7) < 0.5 && kk >= -0.94 && kk <= 0.94) ? (pal.M) : t >= -3.9 && t <= 11.86 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 17,
+    "fore": true,
+    "pal": {
+      "m": "#c8a08a",
+      "M": "#9a6a52",
+      "D": "#6a4436",
+      "w": "#ecc894",
+      "W": "#d4a670",
+      "V": "#ac7e4c",
+      "e": "#e6d4ca"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "pitchforkWeapon"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "rusted",
+  "materials": ["rusted"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#c8a08a","#9a6a52","#6a4436","#4a2c26"],
+      "alt": ["#b07050","#8a4a30","#5e3020","#3e2018"],
+      "tex": "met_iron_rust"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#e6d4ca","#bd9e8f","#9e857c","#897672"],
+      "alt": ["#d3b3a1","#ae8875","#88695e","#6e5651"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.9,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 9,
+    "warmth": 0
+  },
+  "tiers": {
+    "rusted": {
+      "band": "B0",
+      "rarity": "common",
+      "value": 4,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 2,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.9,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 9,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 4,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "pitchforkWeapon",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,0.8))"],
+              ["d","w.dir ?? [0.2,-0.35,1]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 15)), mulS(side, -1.2))",
+          "b": "add(add(grip, mulS(axis, 15)), mulS(side, 1.2))",
+          "ra": 0.36,
+          "rb": 0.36,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 15)), mulS(side, -1.2))",
+          "b": "add(add(grip, mulS(axis, 18.6)), mulS(side, -1.38))",
+          "ra": 0.3,
+          "rb": 0.1,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 15)), mulS(side, 0))",
+          "b": "add(add(grip, mulS(axis, 18.6)), mulS(side, 0))",
+          "ra": 0.3,
+          "rb": 0.1,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, 15)), mulS(side, 1.2))",
+          "b": "add(add(grip, mulS(axis, 18.6)), mulS(side, 1.38))",
+          "ra": 0.3,
+          "rb": 0.1,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -5))",
+          "b": "add(grip, mulS(axis, 15.2))",
+          "ra": 0.48,
+          "rb": 0.48,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 48.48, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 19))"
+        }
+      }
+    ]
+  }
+}

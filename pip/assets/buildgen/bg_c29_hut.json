@@ -1,0 +1,199 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_c29_hut",
+  "name": "A tiny hut for a hermit",
+  "status": "built",
+  "tags": [],
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T11:35:38.414Z",
+    "conflicts": [],
+    "index": "1ik2ni7",
+    "seed": 3,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "c29_hut",
+  "cost": {
+    "usd": 0
+  },
+  "created": "2026-10-07T11:35:37.358Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"1 room on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a tiny footprint, up to 112 × 96 px","why":"the rooms need about 40% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_earth_packed","label":"Packed earth","key":"floor:earth packed","rooms":["r1"],"standIn":null,"verdict":"strong","what":"floor: earth packed","why":"matches “Packed earth”"},{"id":"wl_log_hewn","label":"Hewn logs","key":"wall:log","rooms":["r1"],"standIn":null,"verdict":"strong","what":"wall: log","why":"matches “Hewn logs”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"fp_brick","label":"Fireplace (brick, bracketed shelf)","must":false,"room":"one room (sleep, cook and sit)","verdict":"strong","what":"a hearth or a stove","why":"matches “Fireplace (brick, bracketed shelf)”"},{"id":"bd_rope","label":"Rope bed","must":false,"room":"one room (sleep, cook and sit)","verdict":"strong","what":"a plain bed","why":"matches “Rope bed”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"one room (sleep, cook and sit)","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_milking_stool","label":"Milking stool (three legs)","must":false,"room":"one room (sleep, cook and sit)","verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},{"id":"trophy_shelf","label":"Trophy shelf","must":false,"room":"one room (sleep, cook and sit)","verdict":"strong","what":"a shelf","why":"matches “Trophy shelf”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"one room (sleep, cook and sit)","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"kw_frying_pan","label":"Frying pan (sheet iron)","must":false,"room":"one room (sleep, cook and sit)","verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"}],"pips":4,"rooms":[{"id":"r1","label":"one room (sleep, cook and sit)","kind":"one_room","floor":"ground","n":7,"pips":4,"share":1,"strong":7}],"share":1,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the warm-dim feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"one room (sleep, cook and sit)","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: latches only","why":"Village.Locks has every kind it needs (latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"woodsman","kind":"outfit","role":"hermit","verdict":"strong","what":"hermit: an outfit","why":"the woodsman outfit"},{"kind":"act","act":"stir the pot","role":"hermit","verdict":"strong","what":"hermit: stir the pot","why":"an act the rig or the action library has"},{"kind":"act","act":"whittle","role":"hermit","verdict":"stand-in","what":"hermit: whittle","why":"no such move yet; an idle or a nearby act stands in"}],"pips":3,"share":0.867,"word":"Mostly"}
+    ],
+    "hash": "6uyu6u",
+    "index": "1ik2ni7",
+    "matches": [
+      {"id":"fp_brick","label":"Fireplace (brick, bracketed shelf)","asked":null,"key":"r1:hearth_or_stove","must":false,"n":1,"need":"hearth_or_stove","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a hearth or a stove","why":"matches “Fireplace (brick, bracketed shelf)”"},
+      {"id":"bd_rope","label":"Rope bed","asked":null,"key":"r1:bed_simple","must":false,"n":1,"need":"bed_simple","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a plain bed","why":"matches “Rope bed”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r1:table","must":false,"n":1,"need":"table","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_milking_stool","label":"Milking stool (three legs)","asked":null,"key":"r1:stool","must":false,"n":2,"need":"stool","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},
+      {"id":"trophy_shelf","label":"Trophy shelf","asked":null,"key":"r1:shelf","must":false,"n":1,"need":"shelf","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a shelf","why":"matches “Trophy shelf”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r1:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"kw_frying_pan","label":"Frying pan (sheet iron)","asked":null,"key":"r1:pots","must":false,"n":1,"need":"pots","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r1:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"one room (sleep, cook and sit)","kind":"one_room","floor":"ground","n":7,"pips":4,"share":1,"strong":7}
+    ]
+  },
+  "generated": [],
+  "jobs": [
+    {
+      "id": "j_20261007113537_70e59e",
+      "kind": "build.understand",
+      "at": "2026-10-07T11:35:37.684Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007100716_242e11",
+      "kind": "build.plan",
+      "at": "2026-10-07T11:35:38.118Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Little Shack by the Brook",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"hearth_or_stove","pick":"fp_brick"},{"n":1,"need":"bed_simple","pick":"bd_rope"},{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":2,"need":"stool","pick":"ch_milking_stool"},{"n":1,"need":"shelf","pick":"trophy_shelf"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"pots","pick":"kw_frying_pan"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["tw_honey_pot","st_herb_pots","sv_tankard","tw_mug","lt_candle_hurricane","lt_tapers_bundle"]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:whittle",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["hermit"],
+      "what": "the hermit's move: whittle",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a tiny hut for a hermit"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "tiny",
+    "cast": [
+      {"details":"","n":1,"role":"hermit","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the hut's usual floors"},
+      {"confirmed":false,"field":"lighting","guess":"warm-dim","text":"warm and dim light","why":"the hut's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the hut's usual floors","value":"one floor"},
+      {"field":"mood","from":"the hut preset","value":"cosy"},
+      {"field":"condition","from":"the hut preset","value":"worn"},
+      {"field":"lighting","from":"the hut preset","value":"warm-dim"},
+      {"field":"security","from":"the hut preset","value":"none"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"one room (sleep, cook and sit)","kind":"one_room","area":[3600,9000],"floor":"ground","why":"","zone":"public"}
+    ],
+    "questions": [],
+    "summary": "A cosy hut of one floor, a little smaller than the farmhouse. An one room (sleep, cook and sit). One person: a hermit. Worn, warm and dim light.",
+    "type": {
+      "id": "hut",
+      "why": "from “hut”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T11:35:38.544Z",
+  "versions": [
+    {
+      "at": "2026-10-07T11:35:38.147Z",
+      "building": "buildings/c29-hut.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 11,
+      "seed": 3,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T11:35:38.361Z",
+      "building": "buildings/c29-hut.json",
+      "cost": 0,
+      "n": 2,
+      "pieces": 14,
+      "seed": 4242,
+      "what": "reroll"
+    },
+    {
+      "at": "2026-10-07T11:35:38.511Z",
+      "building": "buildings/c29-hut.json",
+      "cost": 0,
+      "n": 3,
+      "pieces": 11,
+      "seed": 3,
+      "what": "reroll"
+    }
+  ]
+}

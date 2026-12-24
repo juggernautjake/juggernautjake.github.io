@@ -1,0 +1,276 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_school",
+  "name": "Review: a schoolhouse",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "Child_1 is Tilly from the store (no lines needed); Jem and Wren are new children on starter looks.",
+      "people": [
+        {"name":"Miss Hollis","slot":"teacher_1","age":"adult","catchphrase":"Slates up, hearts open.","dislikes":["muddy boots on the floor","fibbing"],"from":"ch_sample_teacher","gifts":["wildflowers","honey cakes"],"hook":"","likes":["wildflowers","fresh chalk","honey cakes","neat handwriting"],"lines":[{"cat":"greeting","mood":"neutral","text":"Good morning, Pip. Boots on the mat, please.","topic":"school","when":"morning"},{"cat":"greeting","mood":"warm","text":"Good afternoon! Come in, the sums are friendly today.","topic":"school","when":"afternoon"},{"cat":"greeting","mood":"warm","text":"Still here at this hour? The lamp is lit, so come in.","topic":"school","when":"evening"},{"cat":"greeting","mood":"happy","text":"Welcome to the schoolhouse, Pip. Mind the inkwells.","topic":"school","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"A tidy room is a tidy mind. I tell the children so daily.","topic":"tidiness","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Tilly sweeps the floor as if the Queen were visiting. I do admire it.","topic":"Tilly","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Jem has the quickest tongue and the slowest handwriting in the county.","topic":"Jem","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Wren asked why the sky is blue. I said we shall find out together.","topic":"Wren","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"I ring the bell at nine sharp. Not a minute after, mind.","topic":"the bell","when":"any"},{"cat":"smalltalk","mood":"happy","text":"I press wildflowers in the big atlas. Spring is hiding in there.","topic":"flowers","when":"any"},{"cat":"weather","mood":"warm","text":"Rain on the roof. A fine day for reading aloud.","topic":"weather","when":"rain"},{"cat":"weather","mood":"happy","text":"Such sunshine! We may take our lessons by the door.","topic":"weather","when":"sun"},{"cat":"bark","mood":"neutral","text":"Eyes on your slates, please.","topic":"work","when":"any"},{"cat":"bark","mood":"thoughtful","text":"Chalk, chalk, where is you?","topic":"work","when":"any"},{"cat":"bark","mood":"neutral","text":"Sit up straight, dears.","topic":"work","when":"any"},{"cat":"bark","mood":"happy","text":"Splendid work, that!","topic":"work","when":"any"},{"cat":"reaction","mood":"happy","text":"Oh, how lovely!","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Goodness! Who left a frog in my desk?","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha! Now that is clever.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Off you go, Pip. Mind the road.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Good evening. Mind the lamplight home.","topic":"","when":"evening"},{"cat":"gift","mood":"happy","text":"Wildflowers! You have made my whole day.","topic":"gift","when":"love"},{"cat":"gift","mood":"warm","text":"How thoughtful. Thank you, Pip.","topic":"gift","when":"like"},{"cat":"gift","mood":"neutral","text":"Well. Thank you. I shall find a use for it.","topic":"gift","when":"neutral"},{"cat":"gift","mood":"thoughtful","text":"Hm. Not quite for the classroom, but kindly meant.","topic":"gift","when":"dislike"},{"cat":"family","mood":"warm","text":"Give GrandPip my regards. He taught me my first riddle.","topic":"grandpip","when":"any"}],"look":"neat bun, indigo dress, chalk-dusted cuffs, small spectacles","nickname":"Teacher","reason":"","relationships":[{"kind":"mentor","slot":"child_1","level":4,"note":"Tilly is her best sweeper and a careful reader"},{"kind":"mentor","slot":"child_2","level":3,"note":"Jem is a handful but means well"},{"kind":"mentor","slot":"child_3","level":4,"note":"Wren asks the best questions"}],"speech":"Clear and crisp, like a bell, with a twinkle behind the firm words.","summary":"A strict but kind schoolmistress who keeps a tidy room and a soft spot for every pupil.","topics":["lessons","reading","the school bell","pressed flowers"],"traits":["strict","kind","tidy","fair"],"type":"feminine"},
+        {"name":"Tilly Pennywhistle","slot":"child_1","age":"child","catchphrase":"","dislikes":[],"from":"ch_review_store_child_1","gifts":[],"hook":"","likes":[],"lines":[],"look":"","nickname":"","reason":"","relationships":[{"kind":"mentor","slot":"teacher_1","level":4,"note":"she adores Miss Hollis"},{"kind":"friend","slot":"child_2","level":2,"note":"Jem teases her broom"},{"kind":"friend","slot":"child_3","level":4,"note":"share slate pencils"}],"speech":"","summary":"The shopkeeper's earnest nine-year-old, who sweeps the schoolroom floor with great seriousness.","topics":[],"traits":[],"type":"feminine"},
+        {"name":"Jem Cooper","slot":"child_2","age":"child","catchphrase":"I bet I can!","dislikes":["long sums","sitting still"],"from":"ch_sample_lad","gifts":["marbles","gingerbread"],"hook":"","likes":["marbles","apples","frogs","gingerbread"],"lines":[{"cat":"greeting","mood":"excited","text":"Pip! Guess what I found by the pond!","topic":"pond","when":"any"},{"cat":"greeting","mood":"happy","text":"Morning! Is it recess yet?","topic":"recess","when":"morning"},{"cat":"smalltalk","mood":"sly","text":"Miss Hollis is strict, but she laughs at my jokes. Sometimes.","topic":"Miss Hollis","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Wren is clever. Tilly is tidy. I am... quick!","topic":"classmates","when":"any"},{"cat":"weather","mood":"excited","text":"Sun! Recess outside, hooray!","topic":"weather","when":"sun"},{"cat":"bark","mood":"excited","text":"I bet I can!","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha ha! Good one!","topic":"","when":"any"},{"cat":"farewell","mood":"happy","text":"See you, Pip! Race you home!","topic":"","when":"any"},{"cat":"gift","mood":"excited","text":"Marbles! You are the best!","topic":"gift","when":"love"},{"cat":"gift","mood":"neutral","text":"Thank you, Pip. Not much use, but kind.","topic":"gift","when":"dislike"}],"look":"freckled, cowlick, patched knees","nickname":"Jem","reason":"","relationships":[{"kind":"mentor","slot":"teacher_1","level":2,"note":"she sees through his fibs"},{"kind":"friend","slot":"child_1","level":2,"note":"teases Tilly kindly"},{"kind":"friend","slot":"child_3","level":3,"note":"plays marbles together"}],"speech":"Fast and bouncy, full of 'I bet' and 'guess what'.","summary":"A cheerful scamp with a quick tongue and ink on his fingers.","topics":["marbles","recess","Miss Hollis","the pond"],"traits":["cheeky","quick","friendly"],"type":"masculine"},
+        {"name":"Wren Alder","slot":"child_3","age":"child","catchphrase":"I wonder why?","dislikes":["loud noises","being rushed"],"from":"ch_sample_child","gifts":["feathers","pears"],"hook":"","likes":["books","feathers","pressed flowers","pears"],"lines":[{"cat":"greeting","mood":"warm","text":"Oh, hello Pip. I was reading.","topic":"books","when":"any"},{"cat":"greeting","mood":"happy","text":"Good afternoon. Have you seen the swallows?","topic":"birds","when":"afternoon"},{"cat":"smalltalk","mood":"thoughtful","text":"I wonder how many stars there are. Miss Hollis says too many to count.","topic":"stars","when":"any"},{"cat":"smalltalk","mood":"happy","text":"Tilly and I share a table. She sweeps, I read.","topic":"Tilly","when":"any"},{"cat":"weather","mood":"thoughtful","text":"Rain makes the windows sing.","topic":"weather","when":"rain"},{"cat":"bark","mood":"thoughtful","text":"I wonder why?","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Oh! Goodness.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Goodbye, Pip. Mind the puddles.","topic":"","when":"any"},{"cat":"gift","mood":"happy","text":"A feather! It is perfect.","topic":"gift","when":"love"},{"cat":"gift","mood":"neutral","text":"Oh. Thank you, I think.","topic":"gift","when":"dislike"}],"look":"two plaits, ribbon, ink-stained thumb","nickname":"Wren","reason":"","relationships":[{"kind":"mentor","slot":"teacher_1","level":4,"note":"loves her atlas"},{"kind":"friend","slot":"child_1","level":4,"note":"best friends with Tilly"},{"kind":"friend","slot":"child_2","level":3,"note":"Jem makes her giggle"}],"speech":"Soft and careful, with lots of 'why' and 'I wonder'.","summary":"A curious, quiet girl who asks the best questions.","topics":["stars","books","birds","Miss Hollis"],"traits":["curious","shy","clever"],"type":"feminine"}
+      ]
+    },
+    "at": "2026-10-07T14:45:22.648Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_school_teacher_1","name":"Miss Hollis","slot":"teacher_1","from":"ch_sample_teacher","role":"teacher","standIn":false},
+      {"id":"ch_review_store_child_1","name":"Tilly Pennywhistle","slot":"child_1","from":"ch_review_store_child_1","role":"child","standIn":true},
+      {"id":"ch_review_school_child_2","name":"Jem Cooper","slot":"child_2","from":"ch_sample_lad","role":"child","standIn":true},
+      {"id":"ch_review_school_child_3","name":"Wren Alder","slot":"child_3","from":"ch_sample_child","role":"child","standIn":true}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.05889
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:32.911Z",
+    "conflicts": [],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_school",
+  "cost": {
+    "usd": 0.05889
+  },
+  "created": "2026-10-07T14:41:50.067Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"2 rooms on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a small footprint, up to 192 × 144 px","why":"the rooms need about 49% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r1","r2"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_beadboard","label":"Beadboard","key":"wall:beadboard","rooms":["r1"],"standIn":null,"verdict":"strong","what":"wall: beadboard","why":"matches “Beadboard”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r2"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"dk_school","label":"Schoolhouse desk","must":false,"room":"classroom","verdict":"strong","what":"school desks","why":"matches “Schoolhouse desk”"},{"id":"st_slate","label":"Slate and chalk","must":false,"room":"classroom","verdict":"stand-in","what":"a chalkboard","why":"“Slate and chalk” stands in for it (Claude: a fair stand-in: Slate and chalk will do for chalkboard)"},{"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","must":false,"room":"classroom","verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},{"id":"st_box","label":"Box stove","must":false,"room":"classroom","verdict":"strong","what":"a stove","why":"matches “Box stove”"},{"id":"wd_map_county","label":"County map (pinned up)","must":false,"room":"classroom","verdict":"strong","what":"a map","why":"matches “County map (pinned up)”"},{"id":"globe","label":"Globe","must":false,"room":"classroom","verdict":"strong","what":"a globe","why":"matches “Globe”"},{"id":"wd_clock_cuckoo","label":"Cuckoo clock","must":false,"room":"classroom","verdict":"strong","what":"a clock","why":"matches “Cuckoo clock”"},{"id":"coatPegs","label":"Coat Pegs","must":false,"room":"cloakroom","verdict":"strong","what":"coat hooks","why":"matches “Coat Pegs”"},{"id":"seat_bench","label":"Bench (pine, backless)","must":false,"room":"cloakroom","verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},{"id":"bucket","label":"Bucket","must":false,"room":"cloakroom","verdict":"stand-in","what":"lunch pails","why":"“Bucket” stands in for it (Claude: a fair stand-in: Bucket will do for lunch pails)"}],"pips":4,"rooms":[{"id":"r1","label":"classroom","kind":"classroom","floor":"ground","n":7,"pips":4,"share":0.9272727272727272,"strong":6},{"id":"r2","label":"cloakroom","kind":"cloakroom","floor":"ground","n":3,"pips":4,"share":0.9199999999999999,"strong":2}],"share":0.925,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the bright feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: latches only","why":"Village.Locks has every kind it needs (latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"code":false,"verdict":"strong","what":"lessons on the chalkboard","why":"Claude writes it during the build"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"schoolteacher","kind":"outfit","role":"teacher","verdict":"strong","what":"teacher: an outfit","why":"the schoolteacher outfit"},{"kind":"act","act":"write on the chalkboard","role":"teacher","verdict":"stand-in","what":"teacher: write on the chalkboard","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"read aloud","role":"teacher","verdict":"strong","what":"teacher: read aloud","why":"an act the rig or the action library has"},{"role":"child","verdict":"strong","what":"3 childs","why":"stand-in people (C18's base humanoid) unless you ask for real ones (O46)"}],"pips":4,"share":0.9,"word":"Confident"}
+    ],
+    "hash": "1nvqr42",
+    "index": "jbyvb8",
+    "matches": [
+      {"id":"dk_school","label":"Schoolhouse desk","asked":null,"key":"r1:school_desk","must":false,"n":8,"need":"school_desk","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"school desks","why":"matches “Schoolhouse desk”"},
+      {"id":"st_slate","label":"Slate and chalk","asked":null,"key":"r1:chalkboard","must":false,"n":1,"need":"chalkboard","opt":false,"room":"r1","score":0.681,"standIn":"st_slate","verdict":"stand-in","what":"a chalkboard","why":"“Slate and chalk” stands in for it (Claude: a fair stand-in: Slate and chalk will do for chalkboard)"},
+      {"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","asked":null,"key":"r1:desk","must":false,"n":1,"need":"desk","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},
+      {"id":"st_box","label":"Box stove","asked":null,"key":"r1:stove","must":false,"n":1,"need":"stove","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a stove","why":"matches “Box stove”"},
+      {"id":"wd_map_county","label":"County map (pinned up)","asked":null,"key":"r1:map","must":false,"n":1,"need":"map","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a map","why":"matches “County map (pinned up)”"},
+      {"id":"globe","label":"Globe","asked":null,"key":"r1:globe","must":false,"n":1,"need":"globe","opt":true,"room":"r1","score":0.9,"standIn":null,"verdict":"strong","what":"a globe","why":"matches “Globe”"},
+      {"id":"wd_clock_cuckoo","label":"Cuckoo clock","asked":null,"key":"r1:clock","must":false,"n":1,"need":"clock","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a clock","why":"matches “Cuckoo clock”"},
+      {"id":"coatPegs","label":"Coat Pegs","asked":null,"key":"r2:coat_hooks","must":false,"n":2,"need":"coat_hooks","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"coat hooks","why":"matches “Coat Pegs”"},
+      {"id":"seat_bench","label":"Bench (pine, backless)","asked":null,"key":"r2:bench","must":false,"n":1,"need":"bench","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},
+      {"id":"bucket","label":"Bucket","asked":null,"key":"r2:lunch_pails","must":false,"n":2,"need":"lunch_pails","opt":true,"room":"r2","score":0.72,"standIn":"bucket","verdict":"stand-in","what":"lunch pails","why":"“Bucket” stands in for it (Claude: a fair stand-in: Bucket will do for lunch pails)"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"classroom","kind":"classroom","floor":"ground","n":7,"pips":4,"share":0.9272727272727272,"strong":6},
+      {"id":"r2","label":"cloakroom","kind":"cloakroom","floor":"ground","n":3,"pips":4,"share":0.9199999999999999,"strong":2}
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_school_teacher_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_school_child_2",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_school_child_3",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "doc_review-school_1",
+      "status": "made",
+      "kind": "doc"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144150_c8db85",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:50.715Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144150_eaceba",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:41:50.889Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144441_236201",
+      "kind": "build.cast",
+      "at": "2026-10-07T14:45:22.563Z",
+      "est": 0.050695,
+      "model": "claude-sonnet-5-5",
+      "only": ["teacher_1","child_1","child_2","child_3"],
+      "usd": 0.05889
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "Prairie Schoolhouse",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":8,"need":"school_desk","pick":"dk_school"},{"n":1,"need":"chalkboard","pick":"st_slate"},{"n":1,"need":"desk","pick":"table_writing_desk"},{"n":1,"need":"stove","pick":"st_box"},{"n":1,"need":"map","pick":"wd_map_county"},{"n":1,"need":"globe","pick":"globe"},{"n":1,"need":"clock","pick":"wd_clock_cuckoo"}],"lights":[],"smalls":{"density":"some","themes":["st_book_open","st_book","st_slate"]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":2,"need":"coat_hooks","pick":"coatPegs"},{"n":1,"need":"bench","pick":"seat_bench"},{"n":2,"need":"lunch_pails","pick":"bucket"}],"lights":[],"smalls":{"density":"busy","themes":[]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:chalkboard",
+      "need": "chalkboard",
+      "recommended": false,
+      "route": "model",
+      "standIn": "st_slate",
+      "standInLabel": "Slate and chalk",
+      "ticked": false,
+      "usedBy": ["classroom: a chalkboard"],
+      "what": "a chalkboard (wall-mounted)",
+      "why": "Slate and chalk stands in for it now"
+    },
+    {
+      "id": "p2",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:write on the chalkboard",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["teacher"],
+      "what": "the teacher's move: write on the chalkboard",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [
+        {"details":"strict but kind","n":1,"role":"teacher"},
+        {"details":"pupils","n":3,"role":"child"}
+      ],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a schoolhouse"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {"details":"strict but kind","n":1,"role":"teacher","standIn":false},
+      {"details":"pupils","n":3,"role":"child","standIn":true}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the schoolhouse's usual floors"},
+      {"confirmed":false,"field":"size","guess":"small","text":"about the farmhouse's size","why":"nothing said how big, so the schoolhouse's usual size"},
+      {"confirmed":false,"field":"lighting","guess":"bright","text":"bright light","why":"the schoolhouse's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the schoolhouse's usual floors","value":"one floor"},
+      {"field":"size","from":"the schoolhouse's usual size","value":"small"},
+      {"field":"mood","from":"the schoolhouse preset","value":"cheerful"},
+      {"field":"condition","from":"the schoolhouse preset","value":"tidy"},
+      {"field":"lighting","from":"the schoolhouse preset","value":"bright"},
+      {"field":"security","from":"the schoolhouse preset","value":"none"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Slate and chalk will do for chalkboard"},
+      {"key":"d2","ok":true,"why":"Bucket will do for lunch pails"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"classroom","kind":"classroom","area":[9600,24000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"cloakroom","kind":"cloakroom","area":[1600,4000],"floor":"ground","why":"","zone":"service"}
+    ],
+    "questions": [],
+    "summary": "A cheerful schoolhouse of one floor, about the farmhouse's size. A classroom and a cloakroom. Four people: a teacher and three childs (stand-ins who come and go). Kept tidy, bright light.",
+    "type": {
+      "id": "schoolhouse",
+      "why": "from “school house”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:01:33.503Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:41:50.958Z",
+      "building": "buildings/review-school.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 22,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:33.088Z",
+      "building": "buildings/review-school.json",
+      "cost": 0.05889,
+      "n": 2,
+      "pieces": 22,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

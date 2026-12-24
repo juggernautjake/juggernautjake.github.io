@@ -1,0 +1,72 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_hoarder_sneaky",
+  "name": "Hoarder (sneaky)",
+  "tags": ["template"],
+  "about": "Takes shiny things nobody's holding, but only while Pip isn't looking, and stashes them in its hoard (always there to take back).",
+  "actions": [
+    {
+      "id": "offer",
+      "name": "Offer it something shinier",
+      "anim": "",
+      "cooldown": 4,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 50,
+      "prompt": "Offer the shiny",
+      "qte": null,
+      "result": {
+        "effect": "distract",
+        "line": "Ooh! Shinier!",
+        "seconds": 10
+      },
+      "stand": "throwAway",
+      "while": {
+        "holding": "shiny",
+        "rule": null,
+        "state": ["sneak","steal"]
+      }
+    }
+  ],
+  "lists": {},
+  "params": {
+    "idle": "wander",
+    "spotted": {
+      "do": "casual",
+      "retry": 2.5,
+      "wary": 1.2
+    }
+  },
+  "rules": [
+    {
+      "id": "steal",
+      "name": "Steal shiny things (sneakily)",
+      "commit": 0.4,
+      "cooldown": 20,
+      "if": [
+        {"not":"watched-by:pip"},
+        {"state":"!fleeing"},
+        {"has":"nothing"}
+      ],
+      "interruptible": true,
+      "needs": ["sm_gremlin_sneak","vb_steal_grab","vb_stash"],
+      "priority": 60,
+      "then": {
+        "style": "sneak",
+        "after": {"after":{"id":"qs_hoard_cackle","do":"quickscene"},"at":"spot:hoard","do":"hoard"},
+        "do": "steal",
+        "to": "$target"
+      },
+      "urgency": 0.7,
+      "when": {
+        "event": "perceives",
+        "target": "shiny AND NOT held-by:pip",
+        "within": null
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

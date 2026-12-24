@@ -1,0 +1,260 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_inn_innkeeper_1",
+  "name": "Dorothea Wimble",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_inn",
+    "role:innkeeper"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.04,
+    "build": "broad",
+    "type": "feminine",
+    "skin": "skinOlive",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "oval",
+    "eyes": "sleepy",
+    "eyeColour": "#7a5a2a",
+    "brows": "thick",
+    "nose": "button",
+    "mouth": "grin",
+    "ears": "big",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "highBun",
+    "colour": "#b8402a",
+    "mode": null
+  },
+  "palette": {
+    "top": "moss",
+    "bottom": "walnut",
+    "under": "shift",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "warm",
+        "bustling",
+        "nosy-in-a-kind-way",
+        "proud of her stew"
+      ],
+      "sliders": {
+        "kind": 0.74,
+        "bold": 0.32,
+        "funny": 0.8,
+        "busy": 0.45,
+        "tidy": 0.76,
+        "cheerful": 0.6,
+        "brave": 0.48,
+        "curious": 0.4
+      },
+      "summary": "Dot runs the Golden Goose from behind the bar with a ladle in one hand and a kind word in the other."
+    },
+    "location": "The Golden Goose Inn",
+    "home": "The Golden Goose Inn",
+    "role": "innkeeper",
+    "purpose": "the innkeeper at The Golden Goose Inn",
+    "interests": [
+      "fishing",
+      "quilting"
+    ],
+    "topics": [
+      "the stew",
+      "cider",
+      "the guests",
+      "the Golden Goose"
+    ],
+    "speech": {
+      "style": "Brisk and chatty, with homely sayings and a laugh never far off.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Sit, sit, the pot's still hot."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Verity Sloane",
+        "kind": "friend",
+        "level": 4,
+        "note": "Dot thinks of Verity as a niece"
+      },
+      {
+        "who": "Eben Crane",
+        "kind": "mentor",
+        "level": 3,
+        "note": "she feeds him twice what he asks for"
+      },
+      {
+        "who": "Alvin Quill",
+        "kind": "customer",
+        "level": 2,
+        "note": "he pays on time and tells tall tales"
+      },
+      {
+        "who": "Lavinia Booth",
+        "kind": "customer",
+        "level": 3,
+        "note": "always stays a week"
+      },
+      {
+        "who": "Otis Greer",
+        "kind": "customer",
+        "level": 2,
+        "note": "leaves cheese rinds on the saucer"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "09:30",
+          "where": "home",
+          "doing": "up and about, a mug of tea",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "09:30",
+          "to": "14:00",
+          "where": "work",
+          "doing": "behind the bar, wiping tankards",
+          "with": "",
+          "act": "",
+          "acts": [
+            "wipe",
+            "reach",
+            "dust"
+          ],
+          "at": "r2_counter2"
+        },
+        {
+          "from": "14:00",
+          "to": "15:00",
+          "where": "kitchen",
+          "doing": "a bowl of stew",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "15:00",
+          "to": "23:00",
+          "where": "work",
+          "doing": "pulling cider for the regulars",
+          "with": "",
+          "act": "",
+          "acts": [
+            "wipe",
+            "reach",
+            "dust"
+          ],
+          "at": "r2_counter2"
+        },
+        {
+          "from": "23:00",
+          "to": "06:30",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "apples",
+      "honey",
+      "fresh eggs",
+      "hand-knitted socks"
+    ],
+    "dislikes": [
+      "muddy boots on the rug",
+      "cold stew"
+    ],
+    "gifts": [
+      "honey",
+      "apples"
+    ],
+    "backstory": "Came to the creek years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Dot",
+    "pronouns": "she / her",
+    "years": "43",
+    "look": "a innkeeper with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "name": "Sarah",
+    "labels": {
+      "description": "soft",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "body": "blouse",
+    "armor": "waistcoat~brocade",
+    "waist": "apron",
+    "legs": "skirt~russet",
+    "feet": "shoes~brown"
+  },
+  "gen": {
+    "building": "review-inn",
+    "slot": "innkeeper_1",
+    "role": "innkeeper",
+    "from": "new",
+    "made": "claude"
+  }
+}

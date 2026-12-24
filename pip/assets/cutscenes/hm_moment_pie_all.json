@@ -1,0 +1,57 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_pie_all",
+  "name": "Pie for everyone (hand-made)",
+  "about": "Mom fetches the pie off the sill and brings slices: GrandPip's overjoyed; then Pip's slice (a sugar rush). Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"},
+    {"role":"pip","who":"pip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"the director's fourth meal beat (or when the pie on the sill is due)","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"pieAll\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":45,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:pieAll","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "the director's fourth meal beat (or when the pie on the sill is due)"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:pieAll",
+    "tune": {}
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "format": "pip-creature",
+  "v": 3,
+  "id": "cr_squirrel",
+  "name": "Squirrel",
+  "tags": ["creature","animal","mammal","type:squirrel","role:prey"],
+  "registry": 14012,
+  "about": "A red squirrel with tufted ears and a great bushy tail: it scampers along the fences and the woodpile looking for nuts, freezes the moment Pip looks its way, and chitters crossly if he comes too close.",
+  "actions": ["ac_cr_squirrel_idle","ac_cr_squirrel_nibble","ac_cr_squirrel_startle","ac_cr_squirrel_chitter"],
+  "behaviours": [
+    {
+      "template": "bt_timid_critter"
+    },
+    {
+      "defaults": {
+        "spotted": {"do":"freeze","retry":1.5,"wary":0.4}
+      }
+    }
+  ],
+  "from": "cp_quadruped",
+  "origin": {
+    "by": "hand"
+  },
+  "profile": {
+    "format": "pip-profile",
+    "v": 2,
+    "combat": {
+      "behaviour": null,
+      "hurt": null,
+      "moveset": null
+    },
+    "core": {
+      "armour": 0,
+      "hp": 4,
+      "mana": 50,
+      "perception": 16,
+      "resist": {},
+      "speed": 150,
+      "stamina": 100,
+      "strength": 3
+    },
+    "danger": 0,
+    "diet": "seeds",
+    "loot": {
+      "beaten": "sparkles"
+    },
+    "nature": "beast",
+    "sentience": "animal",
+    "spawn": {
+      "cap": 2,
+      "chance": 0.6,
+      "group": [1,1],
+      "season": ["spring","summer","autumn"],
+      "time": ["day"],
+      "weather": ["clear","cloud"],
+      "where": ["woodpile","fence","yard"]
+    },
+    "temperament": {
+      "aggression": 0,
+      "bravery": 15,
+      "curiosity": 70,
+      "friendly": 35,
+      "greedy": 55,
+      "loyalty": 50,
+      "pack": 50,
+      "sneaky": 60,
+      "tameable": 30,
+      "territoriality": 50
+    },
+    "weapons": []
+  },
+  "rig": {
+    "format": "pip-creature-rig",
+    "v": 1,
+    "id": "cr_squirrel",
+    "name": "Squirrel",
+    "tags": ["animal","mammal"],
+    "size": {
+      "class": "tiny"
+    },
+    "face": {
+      "blush": true,
+      "mouth": "cat"
+    },
+    "about": "Four legs: a fox, a dog, a deer, a wolf. Walks, trots and gallops with its feet planted; ears and tail on springs.",
+    "chains": [
+      {"kind":"tail","amp":10,"axis":"y","hz":1.6,"parts":["tail1","tail2","tail3"]}
+    ],
+    "gait": {
+      "style": "trot",
+      "kind": "legs",
+      "bob": 0.8,
+      "lift": 2.2,
+      "speed": {
+        "run": "sprint",
+        "walk": "brisk"
+      }
+    },
+    "legs": [
+      {"id":"legFL","bend":"back","foot":"legFL_ft","lower":"legFL_lo","phase":0.25,"side":"L","upper":"legFL_up"},
+      {"id":"legFR","bend":"back","foot":"legFR_ft","lower":"legFR_lo","phase":0.75,"side":"R","upper":"legFR_up"},
+      {"id":"legBL","bend":"front","foot":"legBL_ft","lower":"legBL_lo","phase":0,"side":"L","upper":"legBL_up"},
+      {"id":"legBR","bend":"front","foot":"legBR_ft","lower":"legBR_lo","phase":0.5,"side":"R","upper":"legBR_up"}
+    ],
+    "look": {
+      "part": "head",
+      "pitch": 25,
+      "yaw": 45
+    },
+    "mats": {
+      "belly": ["#ffffff","#f2e2c4","#e1be88","#cd8d50"],
+      "fur": ["#e59e6a","#c46a34","#844627","#472218"],
+      "tuft": ["#da672a","#8a4224","#4b2316","#100705"]
+    },
+    "parts": [
+      {"id":"body","tags":["body","back"],"at":[0,9.4,0],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":null,"rest":[-14,0,0],"shape":{"kind":"ellipsoid","size":[8,8.4,11],"mat":"fur","mat2":"belly","split":-0.45}},
+      {"id":"chest","at":[0,0.2,5.2],"blend":true,"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"body","shape":{"kind":"ellipsoid","size":[7.2,8.4,6.4],"mat":"fur","mat2":"belly","split":-0.2}},
+      {"id":"neck","at":[0,2.6,1.6],"blend":true,"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"chest","shape":{"kind":"capsule","size":[4.4,1,1],"mat":"fur","r2":3.6,"to":[0,3.6,1.8]}},
+      {"id":"head","tags":["head"],"at":[0,4,2.4],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"neck","shape":{"kind":"ellipsoid","size":[8.4,7.8,8],"mat":"fur"}},
+      {"id":"snout","tags":["mouth"],"at":[0,-1.4,3.4],"blend":true,"joint":{"kind":"hinge","axis":"x","max":[25,0,0],"min":[-10,0,0]},"parent":"head","shape":{"kind":"ellipsoid","size":[3.4,2.6,3.4],"mat":"belly","off":[0,0,1.2]}},
+      {"id":"nose","at":[0,0.7,3.4],"joint":{"kind":"fixed"},"parent":"snout","shape":{"kind":"sphere","size":[1.9,1.5,1.3],"mat":"nose"}},
+      {"id":"eyeL","at":[2,0.9,3.4],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.4,2.4,2.4]}},
+      {"id":"eyeR","at":[-2,0.9,3.4],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.4,2.4,2.4]}},
+      {"id":"earL","at":[2.4,3.2,-0.8],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"spring","amp":5,"axis":"z","drive":"idle","hz":1.1},"parent":"head","rest":[0,0,-16],"shape":{"kind":"cone","size":[2.6,5,1.6],"mat":"fur","off":[0,2.8,0]}},
+      {"id":"earR","at":[-2.4,3.2,-0.8],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"spring","amp":5,"axis":"z","drive":"idle","hz":1.1,"phase":0.5},"parent":"head","rest":[0,0,16],"shape":{"kind":"cone","size":[2.6,5,1.6],"mat":"fur","off":[0,2.8,0]}},
+      {"id":"tail1","tags":["tail"],"at":[0,0.6,-5.2],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"body","rest":[10,0,0],"shape":{"kind":"capsule","size":[5,1,1],"mat":"fur","r2":6,"to":[0,3.4,-2.2]}},
+      {"id":"tail2","at":[0,3.4,-2.2],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"tail1","rest":[0,0,0],"shape":{"kind":"capsule","size":[6.4,1,1],"mat":"fur","r2":7,"to":[0,4.4,0.4]}},
+      {"id":"tail3","at":[0,4.4,0.4],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"tail2","rest":[0,0,0],"shape":{"kind":"capsule","size":[6.6,1,1],"mat":"fur","mat2":"belly","r2":5.4,"split":-0.6,"to":[0,1.4,3]}},
+      {"id":"legFL_up","at":[2.5,-2.2,0.6],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"chest","shape":{"kind":"capsule","size":[2.2,2,2.2],"mat":"fur","r2":2,"to":[0,-3.6,0]}},
+      {"id":"legFL_lo","at":[0,-3.6,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legFL_up","shape":{"kind":"capsule","size":[1.6,1,1],"mat":"fur","r2":1.6,"to":[0,-3.2,0]}},
+      {"id":"legFL_ft","at":[0,-3.2,0],"joint":{"kind":"fixed"},"parent":"legFL_lo","shape":{"kind":"ellipsoid","size":[2.16,1.44,2.88],"mat":"belly","off":[0,0.65,0.72]}},
+      {"id":"legFR_up","at":[-2.5,-2.2,0.6],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"chest","shape":{"kind":"capsule","size":[2.2,2,2.2],"mat":"fur","r2":2,"to":[0,-3.6,0]}},
+      {"id":"legFR_lo","at":[0,-3.6,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legFR_up","shape":{"kind":"capsule","size":[1.6,1,1],"mat":"fur","r2":1.6,"to":[0,-3.2,0]}},
+      {"id":"legFR_ft","at":[0,-3.2,0],"joint":{"kind":"fixed"},"parent":"legFR_lo","shape":{"kind":"ellipsoid","size":[2.16,1.44,2.88],"mat":"belly","off":[0,0.65,0.72]}},
+      {"id":"legBL_up","at":[2.6,-1.4,-5],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"body","shape":{"kind":"capsule","size":[3.6,3.4,3.6],"mat":"fur","r2":2.4,"to":[0,-3.8,0]}},
+      {"id":"legBL_lo","at":[0,-3.8,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legBL_up","shape":{"kind":"capsule","size":[2.4,1,1],"mat":"fur","r2":1.6,"to":[0,-3.4,0]}},
+      {"id":"legBL_ft","at":[0,-3.4,0],"joint":{"kind":"fixed"},"parent":"legBL_lo","shape":{"kind":"ellipsoid","size":[2.88,1.92,3.84],"mat":"belly","off":[0,0.86,0.96]}},
+      {"id":"legBR_up","at":[-2.6,-1.4,-5],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"body","shape":{"kind":"capsule","size":[3.6,3.4,3.6],"mat":"fur","r2":2.4,"to":[0,-3.8,0]}},
+      {"id":"legBR_lo","at":[0,-3.8,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legBR_up","shape":{"kind":"capsule","size":[2.4,1,1],"mat":"fur","r2":1.6,"to":[0,-3.4,0]}},
+      {"id":"legBR_ft","at":[0,-3.4,0],"joint":{"kind":"fixed"},"parent":"legBR_lo","shape":{"kind":"ellipsoid","size":[2.88,1.92,3.84],"mat":"belly","off":[0,0.86,0.96]}},
+      {"id":"tuftL","at":[0,4.4,0],"joint":{"kind":"fixed"},"parent":"earL","shape":{"kind":"cone","size":[1.6,3,1.2],"mat":"tuft","off":[0,1.4,0]}},
+      {"id":"tuftR","at":[0,4.4,0],"joint":{"kind":"fixed"},"parent":"earR","shape":{"kind":"cone","size":[1.6,3,1.2],"mat":"tuft","off":[0,1.4,0]}}
+    ],
+    "plan": "quadruped",
+    "scale": 0.62
+  },
+  "version": 1
+}

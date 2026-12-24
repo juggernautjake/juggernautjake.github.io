@@ -1,0 +1,68 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_diary",
+  "kind": "book",
+  "title": "Pip's Journal",
+  "author": "Pip",
+  "hand": "pip",
+  "look": {
+    "binding": "cloth",
+    "color": "#5e9a5e",
+    "emblem": "star",
+    "size": "pocket",
+    "paper": "white",
+    "age": 0.2,
+    "ink": "#3a3a6a"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**MY JURNAL**"
+        },
+        {
+          "t": "center",
+          "text": "PRIVIT"
+        },
+        {
+          "t": "center",
+          "text": "(keep out Biscuit)"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Today I found a shiny pebble. It is the shiniest one yet. I put it with the others."
+        },
+        {
+          "t": "p",
+          "text": "Biscuit ate a sock. Not mine."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GrandPip told the story about the sea monster again. It was bigger this time."
+        },
+        {
+          "t": "p",
+          "text": "Mom made pie. Best day."
+        },
+        {
+          "t": "p",
+          "text": "*(the rest of the pages are blank, waiting)*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

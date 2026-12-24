@@ -1,0 +1,92 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "book_moonsteel",
+  "kind": "book",
+  "title": "Moonsteel: A Smith's Notes",
+  "author": "J. Hargreave, smith",
+  "hand": "print",
+  "look": {
+    "binding": "leather",
+    "color": "#4e6290",
+    "emblem": "moon",
+    "size": "octavo",
+    "paper": "cream",
+    "age": 0.55,
+    "ink": "#3a3a6a"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "*Moonsteel*"
+        },
+        {
+          "t": "center",
+          "text": "A Smith's Notes"
+        },
+        {
+          "t": "center",
+          "text": ""
+        },
+        {
+          "t": "center",
+          "text": "(written in a careful, cramped hand)"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "On the Metal"
+        },
+        {
+          "t": "p",
+          "text": "\"Silver-blue and light as frost, it is forged only under a full moon.\""
+        },
+        {
+          "t": "p",
+          "text": "Struck in daylight it goes soft and dull as pewter. Under the moon it rings like a bell and takes an edge you could shave a cat with (do not shave a cat)."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "On the Working"
+        },
+        {
+          "t": "p",
+          "text": "The ore comes from the high fells, from the places where the snow lies all summer. It must be quenched in snow-water, never in the trough."
+        },
+        {
+          "t": "p",
+          "text": "A Moonsteel blade does not like the dark things of the world. It goes cold in their presence, and sometimes it hums."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "A Note"
+        },
+        {
+          "t": "p",
+          "text": "I made one sword of it in my life, for a traveller in a purple cloak who paid me in starlight and a good supper. He said a child would need it someday."
+        },
+        {
+          "t": "p",
+          "text": "I hope the child is a kind one."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

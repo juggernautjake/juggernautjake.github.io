@@ -1,0 +1,233 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_c29_dungeon",
+  "name": "A dungeon",
+  "status": "built",
+  "tags": [],
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T11:38:27.355Z",
+    "conflicts": [],
+    "index": "1ik2ni7",
+    "seed": 4,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "c29_dungeon",
+  "cost": {
+    "usd": 0
+  },
+  "created": "2026-10-07T11:38:27.099Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"6 rooms on 2 floors (ground, cellar)","why":"the game's three floor slots"},{"verdict":"strong","what":"a medium footprint, up to 320 × 208 px","why":"the rooms need about 17% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone cracked","rooms":["r1"],"standIn":null,"verdict":"strong","what":"floor: flagstone cracked","why":"matches “Flagstone (random)”"},{"id":"wl_rubble","label":"Rubble stone","key":"wall:rubble","rooms":["r1","r2","r3","r6"],"standIn":null,"verdict":"strong","what":"wall: rubble","why":"matches “Rubble stone”"},{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone","rooms":["r2","r3","r4","r5","r6"],"standIn":null,"verdict":"strong","what":"floor: flagstone","why":"matches “Flagstone (random)”"},{"id":"wl_brick_buff","label":"Buff brick","key":"wall:brick","rooms":["r4","r5"],"standIn":null,"verdict":"strong","what":"wall: brick","why":"matches “Buff brick”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"pr_gate_iron","label":"Iron gate (spear tops, stone piers)","must":false,"room":"entry","verdict":"strong","what":"an iron gate","why":"matches “Iron gate (spear tops, stone piers)”"},{"id":"dmg_rubble","label":"Rubble (plaster and lath)","must":false,"room":"entry","verdict":"strong","what":"rubble","why":"matches “Rubble (plaster and lath)”"},{"id":"dmg_rubble","label":"Rubble (plaster and lath)","must":false,"room":"passage 1","verdict":"strong","what":"rubble","why":"matches “Rubble (plaster and lath)”"},{"id":"dmg_rubble","label":"Rubble (plaster and lath)","must":false,"room":"passage 2","verdict":"strong","what":"rubble","why":"matches “Rubble (plaster and lath)”"},{"id":"pr_cell_bars","label":"Iron-bar cell wall","must":false,"room":"cell 1","verdict":"strong","what":"cell bars","why":"matches “Iron-bar cell wall”"},{"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","must":false,"room":"cell 1","verdict":"strong","what":"a cell door","why":"matches “Cell door (iron bars, heavy box lock)”"},{"id":"pr_cell_cot","label":"Cell cot (a plank bunk on chains)","must":false,"room":"cell 1","verdict":"strong","what":"a cell cot","why":"matches “Cell cot (a plank bunk on chains)”"},{"id":"hh_slop_pail","label":"Slop pail (enamel, lidded)","must":false,"room":"cell 1","verdict":"strong","what":"a slop bucket","why":"matches “Slop pail (enamel, lidded)”"},{"id":"seat_stool","label":"Kitchen stool (pine)","must":false,"room":"cell 1","verdict":"strong","what":"a cell stool","why":"matches “Kitchen stool (pine)”"},{"id":"pr_cell_window","label":"Little barred window (cell)","must":false,"room":"cell 1","verdict":"strong","what":"a barred window","why":"matches “Little barred window (cell)”"},{"id":"pr_cell_bars","label":"Iron-bar cell wall","must":false,"room":"cell 2","verdict":"strong","what":"cell bars","why":"matches “Iron-bar cell wall”"},{"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","must":false,"room":"cell 2","verdict":"strong","what":"a cell door","why":"matches “Cell door (iron bars, heavy box lock)”"},{"id":"pr_cell_cot","label":"Cell cot (a plank bunk on chains)","must":false,"room":"cell 2","verdict":"strong","what":"a cell cot","why":"matches “Cell cot (a plank bunk on chains)”"},{"id":"hh_slop_pail","label":"Slop pail (enamel, lidded)","must":false,"room":"cell 2","verdict":"strong","what":"a slop bucket","why":"matches “Slop pail (enamel, lidded)”"},{"id":"seat_stool","label":"Kitchen stool (pine)","must":false,"room":"cell 2","verdict":"strong","what":"a cell stool","why":"matches “Kitchen stool (pine)”"},{"id":"pr_cell_window","label":"Little barred window (cell)","must":false,"room":"cell 2","verdict":"strong","what":"a barred window","why":"matches “Little barred window (cell)”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"guard room","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_milking_stool","label":"Milking stool (three legs)","must":false,"room":"guard room","verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},{"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","must":false,"room":"guard room","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},{"id":"wd_hat_hook","label":"Hat on a hook","must":false,"room":"guard room","verdict":"stand-in","what":"a key board","why":"“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"},{"id":"table_card","label":"Card table (walnut, green baize)","must":false,"room":"guard room","verdict":"stand-in","what":"playing cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"},{"id":"crates","label":"Old crates","must":false,"room":"cell 1","verdict":"strong","what":"crates","why":"matches “Old crates”"},{"id":"cx_treasure","label":"Treasure chest (domed, iron bound)","must":false,"room":"entry","verdict":"strong","what":"a treasure chest","why":"matches “Treasure chest (domed, iron bound)”"}],"pips":4,"rooms":[{"id":"r1","label":"entry","kind":"entry","floor":"ground","n":3,"pips":4,"share":1,"strong":3},{"id":"r2","label":"passage 1","kind":"passage","floor":"cellar","n":1,"pips":4,"share":1,"strong":1},{"id":"r3","label":"passage 2","kind":"passage","floor":"cellar","n":1,"pips":4,"share":1,"strong":1},{"id":"r4","label":"cell 1","kind":"cell","floor":"cellar","n":7,"pips":4,"share":1,"strong":7},{"id":"r5","label":"cell 2","kind":"cell","floor":"cellar","n":6,"pips":4,"share":1,"strong":6},{"id":"r6","label":"guard room","kind":"guard_room","floor":"cellar","n":5,"pips":3,"share":0.7999999999999999,"strong":2}],"share":0.953,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the dark feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"mc_sconce_turn","label":"Turning torch sconce","room":"entry","verdict":"strong","what":"torches in sconces","why":"matches “Turning torch sconce” (Claude agrees)"},{"id":"mc_sconce_turn","label":"Turning torch sconce","room":"passage 1","verdict":"strong","what":"torches in sconces","why":"matches “Turning torch sconce” (Claude agrees)"},{"id":"cobweb","label":"Cobweb (corner)","room":"passage 1","verdict":"strong","what":"cobwebs","why":"matches “Cobweb (corner)”"},{"id":"mc_sconce_turn","label":"Turning torch sconce","room":"passage 2","verdict":"strong","what":"torches in sconces","why":"matches “Turning torch sconce” (Claude agrees)"},{"id":"cobweb","label":"Cobweb (corner)","room":"passage 2","verdict":"strong","what":"cobwebs","why":"matches “Cobweb (corner)”"},{"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","room":"guard room","verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: hard locks on the outside doors, the stores and the safes","why":"Village.Locks has every kind it needs (lever, warded, padlock)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"id":"sg_bookcase_glass","label":"Glass-door bookcase","mech":true,"need":"secret_door","room":"entry","verdict":"missing","what":"a secret door","why":"needs a helper (it can't be generated)"},{"code":false,"verdict":"strong","what":"a locked chest with loot","why":"the loot tables"},{"code":false,"verdict":"strong","what":"a scrawled note","why":"Claude writes it during the build"}],"pips":3,"share":0.8,"word":"Mostly"},
+      {"id":"people","label":"People","items":[{"label":"townGuard","kind":"outfit","role":"guard","verdict":"strong","what":"guard: an outfit","why":"the townGuard outfit"},{"kind":"act","act":"stand guard","role":"guard","verdict":"strong","what":"guard: stand guard","why":"an act the rig or the action library has"},{"kind":"act","act":"patrol","role":"guard","verdict":"strong","what":"guard: patrol","why":"an act the rig or the action library has"}],"pips":4,"share":1,"word":"Confident"}
+    ],
+    "hash": "1hrtl9y",
+    "index": "1ik2ni7",
+    "matches": [
+      {"id":"mc_sconce_turn","label":"Turning torch sconce","asked":null,"key":"r1:torch_sconce","must":false,"n":2,"need":"torch_sconce","opt":false,"room":"r1","score":0.785,"standIn":null,"verdict":"strong","what":"torches in sconces","why":"matches “Turning torch sconce” (Claude agrees)"},
+      {"id":"pr_gate_iron","label":"Iron gate (spear tops, stone piers)","asked":null,"key":"r1:iron_gate","must":false,"n":1,"need":"iron_gate","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"an iron gate","why":"matches “Iron gate (spear tops, stone piers)”"},
+      {"id":"dmg_rubble","label":"Rubble (plaster and lath)","asked":null,"key":"r1:rubble","must":false,"n":1,"need":"rubble","opt":true,"room":"r1","score":0.95,"standIn":null,"verdict":"strong","what":"rubble","why":"matches “Rubble (plaster and lath)”"},
+      {"id":"mc_sconce_turn","label":"Turning torch sconce","asked":null,"key":"r2:torch_sconce","must":false,"n":2,"need":"torch_sconce","opt":false,"room":"r2","score":0.785,"standIn":null,"verdict":"strong","what":"torches in sconces","why":"matches “Turning torch sconce” (Claude agrees)"},
+      {"id":"cobweb","label":"Cobweb (corner)","asked":null,"key":"r2:cobwebs","must":false,"n":1,"need":"cobwebs","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"cobwebs","why":"matches “Cobweb (corner)”"},
+      {"id":"dmg_rubble","label":"Rubble (plaster and lath)","asked":null,"key":"r2:rubble","must":false,"n":1,"need":"rubble","opt":true,"room":"r2","score":0.95,"standIn":null,"verdict":"strong","what":"rubble","why":"matches “Rubble (plaster and lath)”"},
+      {"id":"mc_sconce_turn","label":"Turning torch sconce","asked":null,"key":"r3:torch_sconce","must":false,"n":2,"need":"torch_sconce","opt":false,"room":"r3","score":0.785,"standIn":null,"verdict":"strong","what":"torches in sconces","why":"matches “Turning torch sconce” (Claude agrees)"},
+      {"id":"cobweb","label":"Cobweb (corner)","asked":null,"key":"r3:cobwebs","must":false,"n":1,"need":"cobwebs","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"cobwebs","why":"matches “Cobweb (corner)”"},
+      {"id":"dmg_rubble","label":"Rubble (plaster and lath)","asked":null,"key":"r3:rubble","must":false,"n":1,"need":"rubble","opt":true,"room":"r3","score":0.95,"standIn":null,"verdict":"strong","what":"rubble","why":"matches “Rubble (plaster and lath)”"},
+      {"id":"pr_cell_bars","label":"Iron-bar cell wall","asked":null,"key":"r4:cell_bars","must":false,"n":1,"need":"cell_bars","opt":false,"room":"r4","score":0.97,"standIn":null,"verdict":"strong","what":"cell bars","why":"matches “Iron-bar cell wall”"},
+      {"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","asked":null,"key":"r4:cell_door","must":false,"n":1,"need":"cell_door","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a cell door","why":"matches “Cell door (iron bars, heavy box lock)”"},
+      {"id":"pr_cell_cot","label":"Cell cot (a plank bunk on chains)","asked":null,"key":"r4:cell_cot","must":false,"n":1,"need":"cell_cot","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a cell cot","why":"matches “Cell cot (a plank bunk on chains)”"},
+      {"id":"hh_slop_pail","label":"Slop pail (enamel, lidded)","asked":null,"key":"r4:cell_bucket","must":false,"n":1,"need":"cell_bucket","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a slop bucket","why":"matches “Slop pail (enamel, lidded)”"},
+      {"id":"seat_stool","label":"Kitchen stool (pine)","asked":null,"key":"r4:cell_stool","must":false,"n":1,"need":"cell_stool","opt":true,"room":"r4","score":0.97,"standIn":null,"verdict":"strong","what":"a cell stool","why":"matches “Kitchen stool (pine)”"},
+      {"id":"pr_cell_window","label":"Little barred window (cell)","asked":null,"key":"r4:cell_window","must":false,"n":1,"need":"cell_window","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"a barred window","why":"matches “Little barred window (cell)”"},
+      {"id":"pr_cell_bars","label":"Iron-bar cell wall","asked":null,"key":"r5:cell_bars","must":false,"n":1,"need":"cell_bars","opt":false,"room":"r5","score":0.97,"standIn":null,"verdict":"strong","what":"cell bars","why":"matches “Iron-bar cell wall”"},
+      {"id":"pr_cell_door","label":"Cell door (iron bars, heavy box lock)","asked":null,"key":"r5:cell_door","must":false,"n":1,"need":"cell_door","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a cell door","why":"matches “Cell door (iron bars, heavy box lock)”"},
+      {"id":"pr_cell_cot","label":"Cell cot (a plank bunk on chains)","asked":null,"key":"r5:cell_cot","must":false,"n":1,"need":"cell_cot","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a cell cot","why":"matches “Cell cot (a plank bunk on chains)”"},
+      {"id":"hh_slop_pail","label":"Slop pail (enamel, lidded)","asked":null,"key":"r5:cell_bucket","must":false,"n":1,"need":"cell_bucket","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a slop bucket","why":"matches “Slop pail (enamel, lidded)”"},
+      {"id":"seat_stool","label":"Kitchen stool (pine)","asked":null,"key":"r5:cell_stool","must":false,"n":1,"need":"cell_stool","opt":true,"room":"r5","score":0.97,"standIn":null,"verdict":"strong","what":"a cell stool","why":"matches “Kitchen stool (pine)”"},
+      {"id":"pr_cell_window","label":"Little barred window (cell)","asked":null,"key":"r5:cell_window","must":false,"n":1,"need":"cell_window","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a barred window","why":"matches “Little barred window (cell)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r6:table","must":false,"n":1,"need":"table","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_milking_stool","label":"Milking stool (three legs)","asked":null,"key":"r6:stool","must":false,"n":3,"need":"stool","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"stools","why":"matches “Milking stool (three legs)”"},
+      {"id":"wd_gun_rack","label":"Gun rack (empty, powder horn)","asked":null,"key":"r6:weapon_rack","must":false,"n":1,"need":"weapon_rack","opt":false,"room":"r6","score":0.72,"standIn":"wd_gun_rack","verdict":"stand-in","what":"a weapon rack","why":"“Gun rack (empty, powder horn)” stands in for it (Claude: a fair stand-in: Gun rack (empty, powder horn) will do for weapon rack)"},
+      {"id":"wd_hat_hook","label":"Hat on a hook","asked":null,"key":"r6:key_board","must":false,"n":1,"need":"key_board","opt":true,"room":"r6","score":0.72,"standIn":"wd_hat_hook","verdict":"stand-in","what":"a key board","why":"“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"},
+      {"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","asked":null,"key":"r6:lantern","must":false,"n":1,"need":"lantern","opt":false,"room":"r6","score":0.9,"standIn":null,"verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},
+      {"id":"table_card","label":"Card table (walnut, green baize)","asked":null,"key":"r6:playing_cards","must":false,"n":1,"need":"playing_cards","opt":true,"room":"r6","score":0.702,"standIn":"table_card","verdict":"stand-in","what":"playing cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"},
+      {"id":"crates","label":"Old crates","asked":null,"key":"r4:crate","must":false,"n":1,"need":"crate","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"crates","why":"matches “Old crates”"},
+      {"id":"sg_bookcase_glass","label":"Glass-door bookcase","asked":null,"key":"r1:secret_door","must":false,"n":1,"need":"secret_door","opt":false,"room":"r1","score":0.97,"standIn":null,"verdict":"strong","what":"a secret door","why":"matches “Glass-door bookcase”"},
+      {"id":"cx_treasure","label":"Treasure chest (domed, iron bound)","asked":null,"key":"r1:treasure_chest","must":false,"n":1,"need":"treasure_chest","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a treasure chest","why":"matches “Treasure chest (domed, iron bound)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"entry","kind":"entry","floor":"ground","n":3,"pips":4,"share":1,"strong":3},
+      {"id":"r2","label":"passage 1","kind":"passage","floor":"cellar","n":1,"pips":4,"share":1,"strong":1},
+      {"id":"r3","label":"passage 2","kind":"passage","floor":"cellar","n":1,"pips":4,"share":1,"strong":1},
+      {"id":"r4","label":"cell 1","kind":"cell","floor":"cellar","n":7,"pips":4,"share":1,"strong":7},
+      {"id":"r5","label":"cell 2","kind":"cell","floor":"cellar","n":6,"pips":4,"share":1,"strong":6},
+      {"id":"r6","label":"guard room","kind":"guard_room","floor":"cellar","n":5,"pips":3,"share":0.7999999999999999,"strong":2}
+    ]
+  },
+  "generated": [
+    {
+      "id": "doc_c29-dungeon_1",
+      "status": "made",
+      "kind": "doc"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007113827_589638",
+      "kind": "build.understand",
+      "at": "2026-10-07T11:38:27.342Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007100734_97a44b",
+      "kind": "build.plan",
+      "at": "2026-10-07T11:38:27.773Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Old Keep's Dungeon",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":2,"need":"torch_sconce","pick":"mc_sconce_turn"},{"n":1,"need":"iron_gate","pick":"pr_gate_iron"},{"n":1,"need":"rubble","pick":"dmg_rubble"},{"n":1,"need":"secret_door","pick":"sg_bookcase_glass"},{"n":1,"need":"treasure_chest","pick":"cx_treasure"}],"lights":[],"smalls":{"density":"some","themes":[]}},
+      {"id":"r2","label":null,"decor":{"rugs":0,"walls":"few"},"items":[{"n":2,"need":"torch_sconce","pick":"mc_sconce_turn"},{"n":1,"need":"cobwebs","pick":"cobweb"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r3","label":null,"decor":{"rugs":0,"walls":"few"},"items":[{"n":2,"need":"torch_sconce","pick":"mc_sconce_turn"},{"n":1,"need":"cobwebs","pick":"cobweb"},{"n":1,"need":"rubble","pick":"dmg_rubble"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r4","label":null,"decor":{"rugs":0,"walls":"few"},"items":[{"n":1,"need":"cell_bars","pick":"pr_cell_bars"},{"n":1,"need":"cell_door","pick":"pr_cell_door"},{"n":1,"need":"cell_cot","pick":"pr_cell_cot"},{"n":1,"need":"cell_window","pick":"pr_cell_window"},{"n":1,"need":"crate","pick":"crates"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r5","label":null,"decor":{"rugs":0,"walls":"few"},"items":[{"n":1,"need":"cell_bars","pick":"pr_cell_bars"},{"n":1,"need":"cell_door","pick":"pr_cell_door"},{"n":1,"need":"cell_cot","pick":"pr_cell_cot"},{"n":1,"need":"cell_stool","pick":"seat_stool"},{"n":1,"need":"cell_window","pick":"pr_cell_window"}],"lights":[],"smalls":{"density":"sparse","themes":[]}},
+      {"id":"r6","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":3,"need":"stool","pick":"ch_milking_stool"},{"n":1,"need":"weapon_rack","pick":"wd_gun_rack"},{"n":1,"need":"key_board","pick":"wd_hat_hook"},{"n":1,"need":"lantern","pick":"lt_lantern_barn"},{"n":1,"need":"playing_cards","pick":"table_card"}],"lights":[],"smalls":{"density":"some","themes":["st_cabinet_card","st_postcard","sv_tankard","tw_mug"]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "mechanic",
+      "estimate": {
+        "gen": 0,
+        "seconds": 0,
+        "usd": 0
+      },
+      "key": "mech:a secret door",
+      "recommended": false,
+      "route": "code",
+      "standIn": null,
+      "ticked": false,
+      "usedBy": ["entry"],
+      "what": "a secret door",
+      "why": "needs a helper (it can't be generated)"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a dungeon"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "medium",
+    "cast": [
+      {"details":"","n":1,"role":"guard","standIn":false}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"dug in below the ground, with a way in at the top","text":"dug in below the ground, with a way in at the top","why":"the dungeon's usual floors"},
+      {"confirmed":false,"field":"size","guess":"medium","text":"about the farmhouse's size","why":"nothing said how big, so the dungeon's usual size"},
+      {"confirmed":false,"field":"cast","guess":"1 guard","text":"One person","why":"the dungeon's usual people for its size"},
+      {"confirmed":false,"field":"lighting","guess":"dark","text":"dark light","why":"the dungeon's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the dungeon's usual floors","value":"underground (a ground-level way in)"},
+      {"field":"size","from":"the dungeon's usual size","value":"medium"},
+      {"field":"cast","from":"the dungeon's usual people","value":"one guard"},
+      {"field":"mood","from":"the dungeon preset","value":"cosy-spooky"},
+      {"field":"condition","from":"the dungeon preset","value":"worn"},
+      {"field":"lighting","from":"the dungeon preset","value":"dark"},
+      {"field":"security","from":"the dungeon preset","value":"secure"},
+      {"field":"era","from":"Highmere's storybook era for a dungeon","value":"storybook"}
+    ],
+    "floors": {
+      "cellar": true,
+      "upper": false
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Turning torch sconce will do for torches in sconces"},
+      {"key":"d2","ok":true,"why":"Card table (walnut, green baize) will do for playing cards"},
+      {"key":"d3","ok":true,"why":"Gun rack (empty, powder horn) will do for weapon rack"},
+      {"key":"d4","ok":true,"why":"Hat on a hook will do for key board"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"entry","kind":"entry","area":[2400,8000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"passage 1","kind":"passage","area":[1600,9000],"floor":"cellar","why":"","zone":"public"},
+      {"id":"r3","label":"passage 2","kind":"passage","area":[1600,9000],"floor":"cellar","why":"","zone":"public"},
+      {"id":"r4","label":"cell 1","kind":"cell","area":[1600,3600],"floor":"cellar","why":"","zone":"private"},
+      {"id":"r5","label":"cell 2","kind":"cell","area":[1600,3600],"floor":"cellar","why":"","zone":"private"},
+      {"id":"r6","label":"guard room","kind":"guard_room","area":[3200,9000],"floor":"cellar","why":"","zone":"service"}
+    ],
+    "questions": [],
+    "summary": "A cosy-spooky dungeon dug in below the ground, with a way in at the top, about the farmhouse's size. Below: two passages, two cells and a guard room, entered by an entry. One person: a guard. Worn, dark light, locked up well, in Highmere's storybook style.",
+    "type": {
+      "id": "dungeon",
+      "why": "from “dungeon”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T11:38:28.180Z",
+  "versions": [
+    {
+      "at": "2026-10-07T11:38:28.128Z",
+      "building": "buildings/c29-dungeon.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 50,
+      "seed": 209462,
+      "what": "generate"
+    }
+  ]
+}

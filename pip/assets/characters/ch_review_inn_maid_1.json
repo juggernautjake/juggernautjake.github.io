@@ -1,0 +1,267 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_inn_maid_1",
+  "name": "Verity Sloane",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_inn",
+    "role:maid"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.93,
+    "build": "slim",
+    "type": "feminine",
+    "skin": "skinOlive",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "big",
+    "eyeColour": "#3a2a1a",
+    "brows": "straight",
+    "nose": "hooked",
+    "mouth": "smile",
+    "ears": "big",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "pigtails",
+    "colour": "#a0622e",
+    "mode": null
+  },
+  "palette": {
+    "top": "sage",
+    "bottom": "russet",
+    "under": "shift",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "tidy",
+        "cheerful",
+        "observant",
+        "a little shy"
+      ],
+      "sliders": {
+        "kind": 0.55,
+        "bold": 0.69,
+        "funny": 0.67,
+        "busy": 0.33,
+        "tidy": 0.48,
+        "cheerful": 0.6,
+        "brave": 0.51,
+        "curious": 0.45
+      },
+      "summary": "Verity keeps every room spotless and hums while she does it, with a sharp eye for lost buttons."
+    },
+    "location": "The Golden Goose Inn",
+    "home": "The Golden Goose Inn",
+    "role": "maid",
+    "purpose": "the maid at The Golden Goose Inn",
+    "interests": [
+      "old maps",
+      "pie"
+    ],
+    "topics": [
+      "linens",
+      "the guest rooms",
+      "dust",
+      "humming songs"
+    ],
+    "speech": {
+      "style": "Soft and quick, tucking small jokes between sentences.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Spick and span, that's the plan."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Dorothea Wimble",
+        "kind": "friend",
+        "level": 4,
+        "note": "Dot taught her everything"
+      },
+      {
+        "who": "Eben Crane",
+        "kind": "friend",
+        "level": 3,
+        "note": "she sews on his lost buttons"
+      },
+      {
+        "who": "Alvin Quill",
+        "kind": "customer",
+        "level": 1,
+        "note": "leaves peddler's trinkets about"
+      },
+      {
+        "who": "Lavinia Booth",
+        "kind": "customer",
+        "level": 3,
+        "note": "admires her stitching"
+      },
+      {
+        "who": "Otis Greer",
+        "kind": "customer",
+        "level": 1,
+        "note": "cheese crumbs in the sheets"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up early",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "common room",
+          "doing": "making the beds",
+          "with": "",
+          "act": "",
+          "acts": [
+            "sweep",
+            "dust",
+            "foldQuilt"
+          ]
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "kitchen",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "common room",
+          "doing": "sweeping and dusting",
+          "with": "",
+          "act": "",
+          "acts": [
+            "sweep",
+            "dust",
+            "foldQuilt"
+          ]
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "home",
+          "doing": "mending by the lamp",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "lavender",
+      "ribbons",
+      "clean linen",
+      "pressed flowers"
+    ],
+    "dislikes": [
+      "crumbs in beds",
+      "slammed doors"
+    ],
+    "gifts": [
+      "lavender",
+      "ribbons"
+    ],
+    "backstory": "Came to Highmere years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Vee",
+    "pronouns": "she / her",
+    "years": "40",
+    "look": "a maid with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "name": "Jessica",
+    "labels": {
+      "description": "bright and expressive",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "bonnet~white",
+    "body": "prairieDress~sunday",
+    "armor": "waistcoat~black",
+    "legs": "trousers~black",
+    "feet": "shoes",
+    "neck": "neckerchief~black"
+  },
+  "gen": {
+    "building": "review-inn",
+    "slot": "maid_1",
+    "role": "maid",
+    "from": "new",
+    "made": "claude"
+  }
+}

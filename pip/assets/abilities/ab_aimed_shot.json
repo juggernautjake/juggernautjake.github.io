@@ -1,0 +1,44 @@
+{
+  "format": "pip-ability",
+  "v": 1,
+  "id": "ab_aimed_shot",
+  "name": "Aimed shot",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "skill",
+  "slot": "special",
+  "cast": {
+    "act": null,
+    "channel": 0,
+    "interruptible": true,
+    "move": "none",
+    "time": 450
+  },
+  "cooldown": 4,
+  "cost": {
+    "stamina": 12
+  },
+  "desc": "A steady breath, a careful aim: an arrow that hits harder.",
+  "effects": [
+    {
+      "tags": ["arrow","aimed"],
+      "kind": "damage",
+      "power": 3.3,
+      "types": ["pierce"]
+    }
+  ],
+  "group": "shot",
+  "icon": "bow",
+  "legacy": "aimedShot",
+  "projectile": "pj_arrow",
+  "range": 170,
+  "requires": {
+    "item": "bow"
+  },
+  "sfx": {
+    "cast": "whiff"
+  },
+  "shape": null,
+  "targeting": "direction",
+  "vfx": {},
+  "words": ["Steady…","Got it!"]
+}

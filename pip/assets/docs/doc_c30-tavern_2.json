@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c30-tavern_2",
+  "kind": "note",
+  "title": "A notice",
+  "author": "A cosy tavern",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Darts on Thursday**"
+        },
+        {
+          "t": "p",
+          "text": "Bring your own arrows."
+        },
+        {
+          "t": "p",
+          "text": "Prize: a free pie and the right to boast."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c30-tavern"
+  ],
+  "gen": {
+    "building": "c30-tavern"
+  }
+}

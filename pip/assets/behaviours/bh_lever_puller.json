@@ -1,0 +1,14 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bh_lever_puller",
+  "name": "The lever-puller (the Test Arena)",
+  "tags": ["test"],
+  "about": "The C53 checkpoint's character: he pulls every lever he sees (the compulsive activator, commitment 1) and wanders about between; Pip can grab him in time (a mash).",
+  "actions": [],
+  "lists": {},
+  "params": {},
+  "rules": [],
+  "spots": {},
+  "uses": ["bt_compulsive_activator"]
+}

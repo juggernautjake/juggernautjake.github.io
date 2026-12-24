@@ -1,0 +1,254 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_tavern_server_1",
+  "name": "Lena Birch",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_tavern",
+    "role:server"
+  ],
+  "body": {
+    "age": "teen",
+    "height": 1.05,
+    "build": "slim",
+    "type": "feminine",
+    "skin": "skinOlive",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "round",
+    "eyes": "tired",
+    "eyeColour": "#7a5a2a",
+    "brows": "thick",
+    "nose": "hooked",
+    "mouth": "frown",
+    "ears": "pointy",
+    "freckles": 0.5,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "braid",
+    "colour": "#b8402a",
+    "mode": null
+  },
+  "palette": {
+    "top": "butternut",
+    "bottom": "moss",
+    "under": "shift",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "quick",
+        "cheerful",
+        "chatty",
+        "tidy"
+      ],
+      "sliders": {
+        "kind": 0.39,
+        "bold": 0.78,
+        "funny": 0.36,
+        "busy": 0.79,
+        "tidy": 0.72,
+        "cheerful": 0.6,
+        "brave": 0.58,
+        "curious": 0.42
+      },
+      "summary": "A bright, nimble server who remembers every order and hums while she weaves between tables."
+    },
+    "location": "The Rusty Tankard",
+    "home": "a cottage down the road",
+    "role": "server",
+    "purpose": "the server at The Rusty Tankard",
+    "interests": [
+      "the fiddle",
+      "birdsong"
+    ],
+    "topics": [
+      "the orders",
+      "Gideon's kindness",
+      "the tunes she hums",
+      "the regulars"
+    ],
+    "speech": {
+      "style": "Fast and bubbly, finishing sentences with a grin.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Sit tight, it's on its way!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Gideon Marlow",
+        "kind": "friend",
+        "level": 4,
+        "note": "he taught her to carry mugs"
+      },
+      {
+        "who": "Hester Plum",
+        "kind": "mentor",
+        "level": 3,
+        "note": "scolds her kindly about running"
+      },
+      {
+        "who": "Cyrus Pell",
+        "kind": "customer",
+        "level": 3,
+        "note": "she saves him the warm seat"
+      },
+      {
+        "who": "Nora Fitch",
+        "kind": "customer",
+        "level": 4,
+        "note": "they swap pattern ideas"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "07:00",
+          "to": "10:00",
+          "where": "the town",
+          "doing": "up and about",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "10:00",
+          "to": "14:00",
+          "where": "work",
+          "doing": "taking orders round the tables",
+          "with": "",
+          "act": "",
+          "acts": [
+            "give",
+            "wipe",
+            "reach"
+          ],
+          "at": "r1_table2"
+        },
+        {
+          "from": "14:00",
+          "to": "15:00",
+          "where": "kitchen",
+          "doing": "a quick bite",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "15:00",
+          "to": "22:30",
+          "where": "work",
+          "doing": "carrying trays and wiping tables",
+          "with": "",
+          "act": "",
+          "acts": [
+            "give",
+            "wipe",
+            "reach"
+          ],
+          "at": "r1_table2"
+        },
+        {
+          "from": "22:30",
+          "to": "07:00",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "ribbons",
+      "ripe plums",
+      "songs",
+      "shiny buttons"
+    ],
+    "dislikes": [
+      "spilled gravy",
+      "grumpy mornings"
+    ],
+    "gifts": [
+      "blue ribbons",
+      "plum jam"
+    ],
+    "backstory": "Came to the yard years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Lennie",
+    "pronouns": "she / her",
+    "years": "17",
+    "look": "a server with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+    "name": "Alice",
+    "labels": {
+      "description": "confident and British",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "body": "blouse",
+    "armor": "waistcoat~brocade",
+    "waist": "apron",
+    "legs": "skirt~russet",
+    "feet": "shoes~brown"
+  },
+  "gen": {
+    "building": "review-tavern",
+    "slot": "server_1",
+    "role": "server",
+    "from": "new",
+    "made": "claude"
+  }
+}

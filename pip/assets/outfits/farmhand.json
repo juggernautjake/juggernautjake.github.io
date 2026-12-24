@@ -1,0 +1,21 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "farmhand",
+  "name": "Farmhand",
+  "roles": [
+    "farmer",
+    "farmhand",
+    "miller"
+  ],
+  "notes": "Straw hat, flannel shirt, denim overalls, work boots and gloves, a neckerchief: the homestead look (the Farmhand set).",
+  "wear": {
+    "head": "strawHat",
+    "neck": "neckerchief",
+    "body": "shirt~flannel",
+    "legs": "overalls",
+    "hands": "workGloves",
+    "feet": "workBoots"
+  },
+  "wave": "G1"
+}

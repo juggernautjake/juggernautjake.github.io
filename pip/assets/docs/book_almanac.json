@@ -1,0 +1,116 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "book_almanac",
+  "kind": "book",
+  "title": "The Farmer's Almanac",
+  "author": "for the Year of Our Lord 1891",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#e0b85a",
+    "emblem": "leaf",
+    "size": "pocket",
+    "paper": "cream",
+    "age": 0.3,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**THE FARMER'S ALMANAC**"
+        },
+        {
+          "t": "center",
+          "text": "Calculated for the Prairie Counties"
+        },
+        {
+          "t": "center",
+          "text": "1891"
+        },
+        {
+          "t": "center",
+          "text": "Weather · Moons · Planting Days · Useful Receipts"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "The Forecast"
+        },
+        {
+          "t": "p",
+          "text": "\"Fair skies, mild winds\"… or so it says."
+        },
+        {
+          "t": "p",
+          "text": "*Today, out the window:* {weather}"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Planting"
+        },
+        {
+          "t": "p",
+          "text": "**Beans and corn:** when the oak leaves are as big as a squirrel's ear."
+        },
+        {
+          "t": "p",
+          "text": "**Potatoes:** in the dark of the moon."
+        },
+        {
+          "t": "p",
+          "text": "**Pumpkins:** after the last frost, which is always a week later than you think."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Weather Signs"
+        },
+        {
+          "t": "p",
+          "text": "Red sky at night, the farmer's delight. Red sky at morning, the farmer takes warning."
+        },
+        {
+          "t": "p",
+          "text": "When the cows lie down in the pasture, rain is coming. When GrandPip's knee aches, rain is ALREADY here."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Useful Receipts"
+        },
+        {
+          "t": "p",
+          "text": "*For a cough:* honey and onion syrup, a spoonful at bedtime."
+        },
+        {
+          "t": "p",
+          "text": "*For rust:* lard, and patience."
+        },
+        {
+          "t": "p",
+          "text": "*For a long winter:* a full woodpile and a good book."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

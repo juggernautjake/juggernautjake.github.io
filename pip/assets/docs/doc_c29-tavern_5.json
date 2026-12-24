@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-tavern_5",
+  "kind": "note",
+  "title": "Cellar Sign",
+  "author": "A cosy tavern",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Mind the step."
+        },
+        {
+          "t": "p",
+          "text": "Mind the kegs."
+        },
+        {
+          "t": "p",
+          "text": "Mind your head."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-tavern"
+  ],
+  "gen": {
+    "building": "c29-tavern"
+  }
+}

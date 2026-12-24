@@ -1,0 +1,21 @@
+{
+  "format": "pip-aliases",
+  "v": 1,
+  "aliases": {
+    "wk_playFiddle": {
+      "to": "wk_play_fiddle",
+      "at": "2026-10-07T11:54:21.383Z",
+      "type": "action"
+    },
+    "wk_playFlute": {
+      "to": "wk_play_flute",
+      "at": "2026-10-07T11:54:21.959Z",
+      "type": "action"
+    },
+    "wk_playLute": {
+      "to": "wk_play_lute",
+      "at": "2026-10-07T11:54:22.615Z",
+      "type": "action"
+    }
+  }
+}

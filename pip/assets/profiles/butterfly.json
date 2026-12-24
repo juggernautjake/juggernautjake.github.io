@@ -1,0 +1,52 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "The butterflies",
+  "size": "tiny",
+  "about": "Butterflies over the flowers on warm days. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 1,
+    "mana": 0,
+    "perception": 6,
+    "resist": {},
+    "speed": 40,
+    "stamina": 40,
+    "strength": 1
+  },
+  "danger": 0,
+  "diet": "plants",
+  "loot": {
+    "beaten": "flees"
+  },
+  "nature": "bug",
+  "sentience": "instinct",
+  "spawn": {
+    "cap": 5,
+    "chance": 1,
+    "group": [1,3],
+    "season": ["spring","summer"],
+    "time": ["day"],
+    "weather": ["clear"],
+    "where": ["garden","meadow"]
+  },
+  "temperament": {
+    "aggression": 0,
+    "bravery": 20,
+    "curiosity": 30,
+    "friendly": 50,
+    "greedy": 0,
+    "loyalty": 0,
+    "pack": 40,
+    "sneaky": 10,
+    "tameable": 10,
+    "territoriality": 0
+  },
+  "weapons": [],
+  "who": "butterfly"
+}

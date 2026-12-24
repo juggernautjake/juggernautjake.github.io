@@ -1,0 +1,238 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "lute",
+  "name": "Lute",
+  "notes": "A round-backed lute: a bard's instrument (and, in a pinch, a very surprised club).",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "overhead",
+  "band": "B0",
+  "classAffinity": ["bard"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["overhead","side","overhead"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 8.4
+  },
+  "held2d": {
+    "at": "t < -1.67 || t > 8.05 ? null : pow(t - 6.55, 2) + pow(kk, 2) <= 4.42 ? (kk < -0.4 || t < 6.55 - 0.5 ? pal.w : pal.W) : t >= 0 && t <= 5.15 && ak <= 0.5 ? (kk < 0 ? pal.f : pal.F) : abs(t - -0.47) < 0.6 && ak <= 0.62 ? (kk < 0 ? pal.f : pal.F) : null",
+    "len": 9,
+    "fore": true,
+    "pal": {
+      "w": "#b07a50",
+      "W": "#8a5a36",
+      "V": "#603c24",
+      "f": "#d8a46c",
+      "F": "#b07a46"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "lute"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "pale": {
+      "label": "pale wood",
+      "regions": {
+        "wood": {
+          "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+          "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+          "tex": "wd_ash"
+        }
+      }
+    },
+    "dark": {
+      "label": "dark wood",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "wood": {
+      "label": "Body",
+      "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+      "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+      "tex": "wd_walnut"
+    },
+    "fit": {
+      "label": "Fittings",
+      "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+      "alt": ["#ad8356","#8d6238","#684325","#422813"],
+      "tex": "wd_oak"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 1,
+    "luck": 1,
+    "magic": 0,
+    "reach": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 6,
+    "warmth": 0
+  },
+  "tiers": {
+    "wood": {
+      "band": "B0",
+      "rarity": "uncommon",
+      "value": 10,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 1,
+        "luck": 1,
+        "magic": 0,
+        "reach": 1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 6,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 10,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "lute",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 8.4))",
+          "r": [2.6,2.6,2.6],
+          "M": "I3",
+          "mat": "=tone(TX[\"wood\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"wood\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 0))",
+          "b": "add(grip, mulS(axis, 6.6))",
+          "ra": 0.5,
+          "rb": 0.5,
+          "mat": "=tone(TX[\"fit\"], ang * 2, t * 15.84, \"fit\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(add(grip, mulS(axis, -0.6)), mulS(side, -0.8))",
+          "b": "add(add(grip, mulS(axis, -0.6)), mulS(side, 0.8))",
+          "ra": 0.5,
+          "rb": 0.5,
+          "mat": "fit",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 8.8))"
+        }
+      }
+    ]
+  },
+  "work": {
+    "act": "wk_play_lute",
+    "label": "Play"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format": "pip-class-pairs",
+  "v": 1,
+  "id": "_pairs",
+  "name": "Class pair resolutions",
+  "notes": ["Creator C45 (§27.8.3): a class conflict resolved for every character with the same classes (the review sheet's \"Apply to all with Mage and Knight\"). A character's own choice wins over the pair's. Empty until the owner makes one."],
+  "rules": []
+}

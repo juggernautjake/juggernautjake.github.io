@@ -1,0 +1,48 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_wanted",
+  "kind": "note",
+  "title": "WANTED poster",
+  "author": "the County Sheriff",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "aged",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**WANTED**"
+        },
+        {
+          "t": "center",
+          "text": "for the theft of eleven pies"
+        },
+        {
+          "t": "center",
+          "text": "from the County Fair"
+        },
+        {
+          "t": "p",
+          "text": "*A drawing of a raccoon. It is definitely a raccoon.*"
+        },
+        {
+          "t": "center",
+          "text": "REWARD: one pie"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

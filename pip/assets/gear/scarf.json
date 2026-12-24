@@ -1,0 +1,104 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "scarf",
+  "name": "Knitted scarf",
+  "notes": "Round the neck in stripes, one tail down the front swinging with the motion. Fitted: the ring follows the body's width (kx, kz) and neck height (ky), exactly 1 on Pip.",
+  "slot": "neck",
+  "layer": "neck",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "knitScarf",
+  "band": "B0",
+  "classAffinity": [],
+  "code3d": {
+    "neck/knitScarf": {
+      "draw": [
+        {"let":{"y":"10.0 * ky"}},
+        {"let":{"n":"ceil(2 * PI * 4 / STEP)"}},
+        {"for":{"v":"i","do":[{"let":{"a":"2 * PI * i / n"}},{"let":{"c":"[sin(a) * 3.4 * kx, y - 0.3 * cos(a), cos(a) * 2.8 * kz]"}},{"blob":{"M":"T.M","c":"add(T.o, mv(T.M, c))","g":"neck","mat":"=floor(i / (n / 8)) % 2 ? 'scarfMain' : 'scarfTrim'","o":{"hi":0.5},"r":[1.5,1.35,1.5]}}],"from":0,"lt":true,"to":"n"}},
+        {"let":{"ta":"add(T.o, mv(T.M, [1.6 * kx, y - 0.6, 2.8 * kz]))"}},
+        {"let":{"tb":"add(add(ta, mv(T.M, [0.4 * kx, -6.0 * ky, 0.8 * kz])), mulS(p.tail, 1.4))"}},
+        {"capsule":{"a":"ta","b":"tb","g":"neck","mat":"=floor(t * 5) % 2 ? 'scarfMain' : 'scarfTrim'","ra":1.3,"rb":1.1}}
+      ]
+    }
+  },
+  "covers": [],
+  "from": "Mom",
+  "held": null,
+  "human2d": {
+    "layer": "neck",
+    "parts": [
+      {"layer":"neck","do":[{"if":"side","then":[{"for":{"v":"x","do":[{"set":["x","top","x % 2 ? pal.B : pal.W"]},{"set":["x","top + 1","pal.b"]}],"from":"cx - 4 + lean","lt":true,"to":"cx + 3 + lean"}},{"for":{"v":"j","do":[{"set":["cx - 5 + lean - round(j * 0.4) + (j > 3 ? round(sway) : 0)","top + 1 + j","j % 2 ? pal.W : pal.B"]}],"from":0,"lt":true,"to":6}},{"return":{}}]},{"let":{"x0":"tx0 + lean"}},{"let":{"x1":"tx0 + tW + lean"}},{"for":{"v":"x","do":[{"set":["x","top","x % 2 ? pal.B : pal.W"]},{"set":["x","top + 1","pal.b"]}],"from":"x0","lt":true,"to":"x1"}},{"let":{"tx":"back ? x0 + 1 : x1 - 3"}},{"for":{"v":"j","do":[{"let":{"xx":"tx + (j > 3 ? round(sway) : 0)"}},{"set":["xx","top + 2 + j","j % 2 ? pal.W : pal.B"]},{"set":["xx + 1","top + 2 + j","j % 2 ? pal.W : pal.b"]}],"from":0,"lt":true,"to":6}}]}
+    ]
+  },
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "pal2d": {
+    "B": "#5a8ad8",
+    "W": "#f6f4ee",
+    "b": "#3e68b0"
+  },
+  "palFromLook": {
+    "B": "mainR.1",
+    "W": "trimR.1",
+    "b": "mainR.2"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "knitScarf": {
+      "slot": "neck",
+      "colours": {
+        "B": "#5a8ad8",
+        "W": "#f6f4ee",
+        "b": "#3e68b0"
+      },
+      "draw": [
+        {"if":"view === 'side'","then":[{"for":{"v":"x","do":[{"set":["x","y0","x % 2 ? pal.B : pal.W"]},{"set":["x","y0 + 1","pal.b"]}],"from":"x0","lt":true,"to":"x0 + 7"}},{"for":{"v":"j","do":[{"set":["x0 - 1 - round(j * 0.4) + (j > 3 ? sway : 0)","y0 + 1 + j","j % 2 ? pal.W : pal.B"]}],"from":0,"lt":true,"to":6}},{"return":{}}]},
+        {"for":{"v":"x","do":[{"set":["x","y0","x % 2 ? pal.B : pal.W"]},{"set":["x","y0 + 1","pal.b"]}],"from":"x0","lt":true,"to":"x0 + 8"}},
+        {"let":{"tx":"view === 'back' ? x0 + 1 : x0 + 5"}},
+        {"for":{"v":"j","do":[{"let":{"xx":"tx + (j > 3 ? sway : 0)"}},{"set":["xx","y0 + 2 + j","j % 2 ? pal.W : pal.B"]},{"set":["xx + 1","y0 + 2 + j","j % 2 ? pal.W : pal.b"]}],"from":0,"lt":true,"to":6}},
+        {"set":["tx + sway","y0 + 8","pal.B"]},
+        {"set":["tx + 1 + sway","y0 + 8","pal.W"]}
+      ]
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "rig": {
+    "neck": "knitScarf"
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 1,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 6,
+  "variants": ["knit colours (shared/knit-colors.js)"],
+  "wardrobe": {
+    "name": "Knitted scarf",
+    "slot": "neck",
+    "art2d": "knitScarf",
+    "from": "Mom",
+    "rig": {
+      "neck": "knitScarf"
+    }
+  }
+}

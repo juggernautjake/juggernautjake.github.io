@@ -1,0 +1,56 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_ledger",
+  "kind": "book",
+  "title": "The Farm Ledger",
+  "author": "Mom",
+  "hand": "mom",
+  "look": {
+    "binding": "board",
+    "color": "#5a4a3a",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "white",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Accounts — 1891"
+        },
+        {
+          "t": "p",
+          "text": "*Sold:* 6 doz. eggs, 1.20 · 4 lb butter, 1.00 · 1 quilt (the wedding ring), 3.50"
+        },
+        {
+          "t": "p",
+          "text": "*Bought:* coffee, sugar, a new corn broom, 1 spool linen thread, 1 bag of peppermints (Pip)"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Notes"
+        },
+        {
+          "t": "p",
+          "text": "Mend the fence by the creek before the neighbours' cow finds the gap again."
+        },
+        {
+          "t": "p",
+          "text": "Ask GrandPip about the sea trunk key. He says he doesn't know where it is. He knows."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_hymnal",
+  "kind": "book",
+  "title": "Hymnal",
+  "author": "",
+  "hand": "print",
+  "look": {
+    "binding": "cloth",
+    "color": "#2c3a5a",
+    "emblem": "star",
+    "size": "pocket",
+    "paper": "cream",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Hymns for the Prairie Church**"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "No. 12"
+        },
+        {
+          "t": "center",
+          "text": "*Shall we gather at the river,*"
+        },
+        {
+          "t": "center",
+          "text": "*where bright angel feet have trod…*"
+        },
+        {
+          "t": "p",
+          "text": "Mom's favourite. Somebody has pressed a violet between these pages."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

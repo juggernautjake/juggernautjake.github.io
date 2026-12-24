@@ -1,0 +1,39 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "qs_rabbit_thump",
+  "name": "A rabbit's warning thump",
+  "about": "A quickscene (C52.3): the rabbit freezes and thumps a warning.",
+  "cast": [
+    {"role":"self","who":"$self"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [],
+  "rules": {
+    "input": "free",
+    "interruptible": true,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"s1","do":"emote","who":"self","emote":"!"},
+    {"id":"s2","do":"wait","dur":0.4}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "quick": true,
+  "roles": ["$self","$target","$pip"]
+}

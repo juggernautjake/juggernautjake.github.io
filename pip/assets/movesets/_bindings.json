@@ -1,0 +1,99 @@
+{
+  "format": "pip-moveset-bindings",
+  "v": 1,
+  "id": "_bindings",
+  "name": "Move set bindings",
+  "notes": ["Creator C42 (§27.3.2): the most specific rule wins: the item, its category, a tag, the weapon type, the class, the character, the default. These are the sets the game always played, written as documents: the game plays them now (Village.Combat's resolver; the switch pip-moveset-driver = legacy plays the old tables, for the golden test).","\"@weapon\" is a weapon's own moves: a weapon made from data with no attack set swings the club's."],
+  "rules": [
+    {
+      "match": "item:club",
+      "note": "the wooden club",
+      "set": "ms_club"
+    },
+    {
+      "match": "type:sword",
+      "note": "Dawnbringer (the hero's sword)",
+      "set": "ms_dawnbringer"
+    },
+    {
+      "match": "type:slash",
+      "note": "Swords: slash",
+      "set": "ms_slash"
+    },
+    {
+      "match": "type:slash2h",
+      "note": "Two-handed swords: cleave",
+      "set": "ms_slash2h"
+    },
+    {
+      "match": "type:overhead",
+      "note": "Axes, maces and hammers: overhead",
+      "set": "ms_overhead"
+    },
+    {
+      "match": "type:overhead2h",
+      "note": "Great axes and hammers: two-handed overhead",
+      "set": "ms_overhead2h"
+    },
+    {
+      "match": "type:thrust",
+      "note": "Spears and forks: thrust",
+      "set": "ms_thrust"
+    },
+    {
+      "match": "type:stab",
+      "note": "Daggers: stab",
+      "set": "ms_stab"
+    },
+    {
+      "match": "type:sweep",
+      "note": "Staves: sweep",
+      "set": "ms_sweep"
+    },
+    {
+      "match": "type:sweep1h",
+      "note": "Short staves and poles: one-handed sweep",
+      "set": "ms_sweep1h"
+    },
+    {
+      "match": "type:flail",
+      "note": "Flails: whirl",
+      "set": "ms_flail"
+    },
+    {
+      "match": "type:punch",
+      "note": "brass knuckles",
+      "set": "ms_punch"
+    },
+    {
+      "match": "type:bow",
+      "note": "Bows: draw and loose",
+      "set": "ms_bow"
+    },
+    {
+      "match": "type:crossbow",
+      "note": "Crossbows: crank and loose",
+      "set": "ms_crossbow"
+    },
+    {
+      "match": "type:sling",
+      "note": "Slings: whirl and let fly",
+      "set": "ms_sling"
+    },
+    {
+      "match": "type:thrown",
+      "note": "Thrown weapons: aim and throw",
+      "set": "ms_thrown"
+    },
+    {
+      "match": "default:weapon",
+      "note": "any other weapon: its own moves",
+      "set": "@weapon"
+    },
+    {
+      "match": "default:fists",
+      "note": "an empty hand",
+      "set": "ms_fists"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_tavern_patron_1",
+  "name": "Cyrus Pell",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_tavern",
+    "role:patron",
+    "stand-in"
+  ],
+  "body": {
+    "age": "elder",
+    "height": 1.05,
+    "build": "slim",
+    "type": "masculine",
+    "skin": "skinOld"
+  },
+  "face": {
+    "head": "long",
+    "eyes": "sleepy",
+    "brows": "stern",
+    "nose": "hooked",
+    "mouth": "neutral",
+    "facialHair": "chops",
+    "ears": "big"
+  },
+  "hair": {
+    "style": "balding",
+    "colour": "#b8b4ac"
+  },
+  "palette": {
+    "top": "indigo",
+    "bottom": "moss",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "talkative",
+        "friendly",
+        "forgetful"
+      ],
+      "sliders": {
+        "kind": 0.62,
+        "bold": 0.53,
+        "funny": 0.54,
+        "busy": 0.65,
+        "tidy": 0.67,
+        "cheerful": 0.6,
+        "brave": 0.34,
+        "curious": 0.38
+      },
+      "summary": "A retired farmer who tells the same long tale each evening and enjoys every word."
+    },
+    "location": "The Rusty Tankard",
+    "home": "a cottage down the road",
+    "role": "patron",
+    "purpose": "the patron at The Rusty Tankard",
+    "interests": [
+      "fishing",
+      "pie"
+    ],
+    "topics": [
+      "the old goose tale",
+      "the harvest",
+      "Hester's pie"
+    ],
+    "speech": {
+      "style": "Slow and wandering, with tangents.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Did I ever tell you about the goose?"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Gideon Marlow",
+        "kind": "friend",
+        "level": 4,
+        "note": "Gideon always listens"
+      },
+      {
+        "who": "Lena Birch",
+        "kind": "friend",
+        "level": 3,
+        "note": "she giggles at his tales"
+      },
+      {
+        "who": "Hester Plum",
+        "kind": "friend",
+        "level": 3,
+        "note": "he swears by her crust"
+      },
+      {
+        "who": "Nora Fitch",
+        "kind": "neighbour",
+        "level": 2,
+        "note": "nods across the room"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "11:30",
+          "where": "the town",
+          "doing": "at work about town",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "11:30",
+          "to": "13:30",
+          "where": "seat_r1_chair3",
+          "doing": "a bite and a cider",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair3"
+        },
+        {
+          "from": "13:30",
+          "to": "17:00",
+          "where": "the town",
+          "doing": "back to work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "17:00",
+          "to": "22:00",
+          "where": "seat_r1_chair3",
+          "doing": "an evening by the fire",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair3"
+        },
+        {
+          "from": "22:00",
+          "to": "06:00",
+          "where": "the town",
+          "doing": "gone home",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "pie",
+      "old stories",
+      "pipe-free quiet",
+      "warm socks"
+    ],
+    "dislikes": [
+      "being rushed",
+      "cold tea"
+    ],
+    "gifts": [
+      "warm socks",
+      "pie"
+    ],
+    "backstory": "Came to Highmere years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "he / him",
+    "years": "64",
+    "look": "a patron with silver hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "name": "George",
+    "labels": {
+      "description": "warm and British",
+      "gender": "male"
+    },
+    "age": "old",
+    "accent": "plain prairie",
+    "rate": 0.92,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 0.8,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-tavern",
+    "slot": "patron_1",
+    "role": "patron",
+    "from": "ch_sample_farmer",
+    "made": "claude"
+  }
+}

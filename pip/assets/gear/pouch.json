@@ -1,0 +1,120 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "pouch",
+  "name": "Belt pouch",
+  "notes": "A belt with a leather pouch on the hip, for seeds, a pocket knife and lucky things.",
+  "slot": "waist",
+  "layer": "waist",
+  "regions": {
+    "bag": {
+      "label": "Pouch",
+      "alt": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "tex": "fab_leather_worn"
+    },
+    "buckle": {
+      "label": "Buckle",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Leather",
+      "alt": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"],
+      "tex": "fab_leather"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {"let":[["found",0],["by","dress ? top + tH - 1 : hipY - 2"]]},
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"]]},{"for":{"v":"i","do":[{"if":"tr[i] === 'K'","then":[{"let":[["found",1],["by","top + j"]]},{"set":["tx0 + i + sh","top + j","pc(rg.main, tx0 + i, top + j, i === tr.length - 1 ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH"}},
+        {"if":"!found","then":[{"for":{"v":"x","do":[{"set":["x","by","pc(rg.main, x, by, 1)"]}],"from":"tx0 + lean","lt":true,"to":"tx0 + lean + tW"}}]},
+        {"if":"front","then":[{"set":["tx0 + lean + floor(tW / 2)","by","pc(rg.buckle, 0, 0, 1)"]},{"set":["tx0 + lean + floor(tW / 2) - 1","by","pc(rg.buckle, 0, 0, 2)"]}]},
+        {"if":"!back","then":[{"let":[["px","side ? tx0 + lean + 3 : tx0 + lean + tW - 3"]]},{"c":"pc(rg.bag, 0, 0, 1)","rect":["px","by + 1",2,2]},{"set":["px + 1","by + 2","pc(rg.bag, 0, 0, 2)"]},{"set":["px","by + 1","pc(rg.main, 0, 0, 2)"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "green": {
+      "label": "green pouch",
+      "regions": {
+        "bag": {"alt":["#b8c2a1","#9fb08a","#7d7e6d","#555150"],"ramp":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"tex":"fab_wool_felt"}
+      }
+    },
+    "red": {
+      "label": "red pouch",
+      "regions": {
+        "bag": {"alt":["#a45f55","#8e3a32","#713033","#4f242e"],"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":"fab_leather_worn"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "from": -0.1,
+      "neck": false,
+      "pad": 0.45,
+      "region": "main",
+      "to": 0.9
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.4,4.3],
+      "bone": "torso",
+      "r": [0.8,0.65,0.45],
+      "region": "buckle"
+    },
+    {
+      "kind": "blob",
+      "at": [3.9,-0.8,2.6],
+      "bone": "torso",
+      "r": [1.5,1.7,1.1],
+      "region": "bag"
+    },
+    {
+      "kind": "blob",
+      "at": [3.9,0.3,3.1],
+      "bone": "torso",
+      "r": [1.5,0.6,0.9],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 10,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

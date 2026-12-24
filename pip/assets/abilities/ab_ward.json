@@ -1,0 +1,43 @@
+{
+  "format": "pip-ability",
+  "v": 1,
+  "id": "ab_ward",
+  "name": "Ward",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "spell",
+  "slot": "special",
+  "cast": {
+    "act": "ab_cast_bolt",
+    "channel": 0,
+    "interruptible": true,
+    "move": "slowed",
+    "time": 250
+  },
+  "cooldown": 12,
+  "cost": {
+    "mana": 10
+  },
+  "desc": "A shimmer of protection.",
+  "effects": [
+    {
+      "kind": "buff",
+      "add": 2,
+      "s": 10,
+      "stat": "armour",
+      "who": "self"
+    }
+  ],
+  "group": "ward",
+  "icon": "shield",
+  "legacy": null,
+  "projectile": null,
+  "range": 0,
+  "requires": {},
+  "sfx": {},
+  "shape": null,
+  "targeting": "self",
+  "vfx": {
+    "cast": "sparkle"
+  },
+  "words": ["Shield me!"]
+}

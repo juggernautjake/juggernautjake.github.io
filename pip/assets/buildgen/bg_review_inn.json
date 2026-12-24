@@ -1,0 +1,467 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_inn",
+  "name": "Review: a roadside inn",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "All six are new; none of the library characters were used, as several may live at other buildings. No key lines, since the plan names none.",
+      "people": [
+        {"name":"Dorothea Wimble","slot":"innkeeper_1","age":"adult","catchphrase":"Sit, sit, the pot's still hot.","dislikes":["muddy boots on the rug","cold stew"],"from":"new","gifts":["honey","apples"],"hook":"","likes":["apples","honey","fresh eggs","hand-knitted socks"],"lines":[{"cat":"greeting","mood":"happy","text":"Morning, Pip! Porridge is on and the kettle's singing.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"There you are. Come warm your toes by the fire.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"excited","text":"Evening, love. The pie's just out and smelling fit to fly.","topic":"","when":"evening"},{"cat":"greeting","mood":"happy","text":"Well, if it isn't my favourite farmhand.","topic":"","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Verity polishes the brass till I can see my own nose in it.","topic":"verity","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Eben eats like three boys, but he mucks the stalls like five.","topic":"eben","when":"any"},{"cat":"smalltalk","mood":"sly","text":"My stew has carrots, barley and a secret. The secret is patience.","topic":"stew","when":"any"},{"cat":"smalltalk","mood":"happy","text":"Cider's pressed from orchard apples down the lane. Sweet as a Sunday.","topic":"cider","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"The Golden Goose got its name from a goose that wouldn't leave. She's still on the sign.","topic":"inn","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Guests come and go, but a good bed and a hot bowl bring them back.","topic":"guests","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"Keep the cellar cool and the kegs snug, that's half of innkeeping.","topic":"cellar","when":"any"},{"cat":"weather","mood":"warm","text":"Rain on the roof. Best sound in the world with a full pot.","topic":"","when":"rain"},{"cat":"weather","mood":"happy","text":"Sunny as butter out there. Prop the door, let the smells wander.","topic":"","when":"sun"},{"cat":"bark","mood":"neutral","text":"Mind the wet floor, dears!","topic":"","when":"any"},{"cat":"bark","mood":"happy","text":"Another cider coming up.","topic":"","when":"any"},{"cat":"bark","mood":"excited","text":"Stew's on, bowls are out!","topic":"","when":"any"},{"cat":"bark","mood":"thoughtful","text":"Now where's my ladle gone?","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha! That tickles me right down to my apron strings.","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Well, I never did! Say that again.","topic":"","when":"any"},{"cat":"reaction","mood":"sad","text":"Now that's a sorry business. Come, have some pie.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Off you trot. Mind the lane, and come back hungry.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Dark's coming on. Go home safe, little one.","topic":"","when":"evening"},{"cat":"gift","mood":"excited","text":"Honey! My scones will sing for a week. You're a treasure.","topic":"","when":"love"},{"cat":"gift","mood":"happy","text":"Apples, and ripe ones. Into the pie they go.","topic":"","when":"like"},{"cat":"gift","mood":"neutral","text":"Hm, well, somebody will want it, I expect.","topic":"","when":"neutral"},{"cat":"gift","mood":"cross","text":"Oh, a wet frog. Out to the pond with him, there's a dear.","topic":"","when":"dislike"},{"cat":"family","mood":"warm","text":"How's your Mom? Tell her there's a pie here with her name on.","topic":"mom","when":"any"},{"cat":"family","mood":"laughing","text":"Does Biscuit still bury every bone he's given? Clever dog.","topic":"biscuit","when":"any"}],"look":"broad, rosy-cheeked, flour-dusted apron, keys-free grin","nickname":"Dot","reason":"","relationships":[{"kind":"friend","slot":"maid_1","level":4,"note":"Dot thinks of Verity as a niece"},{"kind":"mentor","slot":"stable_hand_1","level":3,"note":"she feeds him twice what he asks for"},{"kind":"customer","slot":"guest_1","level":2,"note":"he pays on time and tells tall tales"},{"kind":"customer","slot":"guest_2","level":3,"note":"always stays a week"},{"kind":"customer","slot":"guest_3","level":2,"note":"leaves cheese rinds on the saucer"}],"speech":"Brisk and chatty, with homely sayings and a laugh never far off.","summary":"Dot runs the Golden Goose from behind the bar with a ladle in one hand and a kind word in the other.","topics":["the stew","cider","the guests","the Golden Goose"],"traits":["warm","bustling","nosy-in-a-kind-way","proud of her stew"],"type":"feminine"},
+        {"name":"Verity Sloane","slot":"maid_1","age":"adult","catchphrase":"Spick and span, that's the plan.","dislikes":["crumbs in beds","slammed doors"],"from":"new","gifts":["lavender","ribbons"],"hook":"","likes":["lavender","ribbons","clean linen","pressed flowers"],"lines":[{"cat":"greeting","mood":"happy","text":"Oh, hello Pip! Mind, I've just swept there.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon! The sheets are drying and smell like clover.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"neutral","text":"Lamps are lit, so you've timed it nicely.","topic":"","when":"evening"},{"cat":"greeting","mood":"laughing","text":"Pip! I was just thinking about you. Well, about dust, then you.","topic":"","when":"any"},{"cat":"smalltalk","mood":"sly","text":"Dot says I'll wear a hole in the floor, scrubbing. I say good.","topic":"dot","when":"any"},{"cat":"smalltalk","mood":"cross","text":"Eben tracks in half the paddock. I've started leaving him a doormat with a note.","topic":"eben","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Five guest rooms, one linen store, and one very stubborn cobweb.","topic":"rooms","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Hang sheets in the sun and they hold the day till bedtime.","topic":"linens","when":"any"},{"cat":"smalltalk","mood":"happy","text":"Mrs. Booth taught me a feather stitch. Tiny as a sparrow's footprint.","topic":"stitching","when":"any"},{"cat":"smalltalk","mood":"happy","text":"I hum when I fold. Folds come out straighter that way, truly.","topic":"humming","when":"any"},{"cat":"weather","mood":"surprised","text":"Rain! Shut the windows and fetch the towels, quick.","topic":"","when":"rain"},{"cat":"weather","mood":"excited","text":"Fine drying weather. Every sheet on the line!","topic":"","when":"sun"},{"cat":"bark","mood":"neutral","text":"Fluff, fold, tuck, done.","topic":"","when":"any"},{"cat":"bark","mood":"thoughtful","text":"Who left a sock here?","topic":"","when":"any"},{"cat":"bark","mood":"happy","text":"Fresh linen, coming through!","topic":"","when":"any"},{"cat":"bark","mood":"happy","text":"Hmm-hm-hmm, dust be gone.","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Hee! You nearly made me drop the pillowcases.","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Is that so? Gracious, a whole new tale.","topic":"","when":"any"},{"cat":"reaction","mood":"sad","text":"Oh dear. I'll put the kettle on for that.","topic":"","when":"any"},{"cat":"farewell","mood":"happy","text":"Bye now! Wipe your boots on the way out.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Sleep well, Pip. I'm off to turn down the beds.","topic":"","when":"evening"},{"cat":"gift","mood":"excited","text":"Lavender! Under every pillow it goes. You've made my whole week.","topic":"","when":"love"},{"cat":"gift","mood":"happy","text":"A ribbon. Pretty as a robin's egg, thank you.","topic":"","when":"like"},{"cat":"gift","mood":"neutral","text":"Hm. I'll tuck it in my apron pocket, shall I?","topic":"","when":"neutral"},{"cat":"gift","mood":"cross","text":"Mud? On my clean floor? Oh, Pip, no.","topic":"","when":"dislike"},{"cat":"family","mood":"warm","text":"Your Mom's pies are the talk of the kitchen, you know.","topic":"mom","when":"any"}],"look":"slim, neat plait, blue checked dress, sleeves pinned up","nickname":"Vee","reason":"","relationships":[{"kind":"friend","slot":"innkeeper_1","level":4,"note":"Dot taught her everything"},{"kind":"friend","slot":"stable_hand_1","level":3,"note":"she sews on his lost buttons"},{"kind":"customer","slot":"guest_1","level":1,"note":"leaves peddler's trinkets about"},{"kind":"customer","slot":"guest_2","level":3,"note":"admires her stitching"},{"kind":"customer","slot":"guest_3","level":1,"note":"cheese crumbs in the sheets"}],"speech":"Soft and quick, tucking small jokes between sentences.","summary":"Verity keeps every room spotless and hums while she does it, with a sharp eye for lost buttons.","topics":["linens","the guest rooms","dust","humming songs"],"traits":["tidy","cheerful","observant","a little shy"],"type":"feminine"},
+        {"name":"Eben Crane","slot":"stable_hand_1","age":"teen","catchphrase":"Shush now, the horses are listening.","dislikes":["rough hands near a pony","being called late for supper"],"from":"new","gifts":["carrots","sugar lumps"],"hook":"","likes":["carrots","sugar lumps","brushes","horse stories"],"lines":[{"cat":"greeting","mood":"tired","text":"Oh. Hey, Pip. Sun's barely up and the mare's already talking.","topic":"","when":"morning"},{"cat":"greeting","mood":"warm","text":"Afternoon. Come see the new foal, if you're quiet.","topic":"","when":"afternoon"},{"cat":"greeting","mood":"neutral","text":"Evening already? Hay's done, so I'm yours.","topic":"","when":"evening"},{"cat":"greeting","mood":"happy","text":"Pip! You smell like apples. Brought any spare?","topic":"","when":"any"},{"cat":"smalltalk","mood":"sly","text":"Dot slips me extra bread when she thinks I'm not looking. I'm always looking.","topic":"dot","when":"any"},{"cat":"smalltalk","mood":"laughing","text":"Verity sews my buttons back on. I keep losing them on purpose, maybe.","topic":"verity","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Horses know when you're sad. They lean on you, gentle as a gate.","topic":"horses","when":"any"},{"cat":"smalltalk","mood":"neutral","text":"Clean straw first, then water, then a scratch behind the ears. Always in that order.","topic":"chores","when":"any"},{"cat":"smalltalk","mood":"happy","text":"The stable roof leaks over the third stall. The grey pony doesn't mind.","topic":"stable","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Someday I'll have a farm of my own, with a whole field of foals.","topic":"dreams","when":"any"},{"cat":"weather","mood":"thoughtful","text":"Rain's drumming the roof. The ponies like it, mostly.","topic":"","when":"rain"},{"cat":"weather","mood":"surprised","text":"Wind's up. Hay's going everywhere, hat too.","topic":"","when":"wind"},{"cat":"bark","mood":"warm","text":"Easy, girl. Easy now.","topic":"","when":"any"},{"cat":"bark","mood":"thoughtful","text":"Pitchfork, where'd you go?","topic":"","when":"any"},{"cat":"bark","mood":"excited","text":"Whoa, steady, lads!","topic":"","when":"any"},{"cat":"bark","mood":"happy","text":"Is it supper yet?","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha! I nearly fell in the trough.","topic":"","when":"any"},{"cat":"reaction","mood":"surprised","text":"Huh. Did not see that coming.","topic":"","when":"any"},{"cat":"reaction","mood":"sad","text":"That's a shame. Poor thing.","topic":"","when":"any"},{"cat":"farewell","mood":"happy","text":"See you, Pip. Say hi to Biscuit's nose for me.","topic":"","when":"any"},{"cat":"farewell","mood":"tired","text":"Night, Pip. I'm off to tell the ponies goodnight.","topic":"","when":"evening"},{"cat":"gift","mood":"excited","text":"A carrot! The grey will follow me about for a week. Thanks, Pip.","topic":"","when":"love"},{"cat":"gift","mood":"happy","text":"Sugar lumps. Sneaky good ones, too.","topic":"","when":"like"},{"cat":"gift","mood":"neutral","text":"Oh. Huh. Thanks, I reckon.","topic":"","when":"neutral"},{"cat":"gift","mood":"cross","text":"Ugh, a boot-brush with no bristles? Poor ponies.","topic":"","when":"dislike"},{"cat":"family","mood":"laughing","text":"Does GrandPip still tell the story of the three-legged mule?","topic":"grandpip","when":"any"}],"look":"lanky, straw-coloured hair, patched overalls, hay in his hat","nickname":"Eb","reason":"","relationships":[{"kind":"mentor","slot":"innkeeper_1","level":3,"note":"Dot keeps his plate full"},{"kind":"friend","slot":"maid_1","level":3,"note":"she scolds his boots and mends his sleeves"},{"kind":"customer","slot":"guest_1","level":1,"note":"his cart pony is cranky"},{"kind":"customer","slot":"guest_2","level":2,"note":"her mare is a sweetheart"},{"kind":"customer","slot":"guest_3","level":1,"note":"keeps feeding the donkey cheese"}],"speech":"Slow and easy, trailing off when he thinks of horses.","summary":"Eben is a gangly, good-natured lad who loves every horse in the stable and forgets everything else.","topics":["horses","the stable","hay","big dinners"],"traits":["gentle","hungry","daydreamy","loyal"],"type":"masculine"},
+        {"name":"Alvin Quill","slot":"guest_1","age":"adult","catchphrase":"Now that reminds me of a tale.","dislikes":["rain on his wares"],"from":"new","gifts":["buttons","pie"],"hook":"","likes":["buttons","pie","good listeners"],"lines":[{"cat":"greeting","mood":"excited","text":"Ho there, young master! Care to see a button from a faraway king?","topic":"","when":"any"},{"cat":"greeting","mood":"happy","text":"Good evening! The road was long but the stew smells longer.","topic":"","when":"evening"},{"cat":"smalltalk","mood":"sly","text":"I once sold a spoon to a man who already owned seven. Charming fellow.","topic":"peddling","when":"any"},{"cat":"smalltalk","mood":"warm","text":"Dot's stew beats any I've had between here and the river.","topic":"stew","when":"any"},{"cat":"weather","mood":"surprised","text":"Wind like this blows my ribbons clear to the next county.","topic":"","when":"wind"},{"cat":"bark","mood":"happy","text":"Buttons, ribbons, pins and pans!","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ha! Fine as a fiddle on market day.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Fare thee well! I'll be round again with news.","topic":"","when":"any"}],"look":"thin, tall hat, patched coat, pack of trinkets","nickname":"","reason":"","relationships":[{"kind":"customer","slot":"innkeeper_1","level":2,"note":"she laughs at his tales"},{"kind":"stranger","slot":"guest_2","level":0,"note":"nods across the room"},{"kind":"rival","slot":"guest_3","level":-1,"note":"both sell to the same folk"}],"speech":"Grand and sing-song, like a fair-day crier.","summary":"A travelling peddler with a tall tale for every pin and button in his pack.","topics":["peddling","tall tales","the road"],"traits":["talkative","hopeful","a bit of a fibber"],"type":"masculine"},
+        {"name":"Lavinia Booth","slot":"guest_2","age":"adult","catchphrase":"A stitch in time, dear.","dislikes":["tangled yarn","loud boots"],"from":"new","gifts":["thread","thimbles"],"hook":"","likes":["thread","thimbles","tea","quiet corners"],"lines":[{"cat":"greeting","mood":"warm","text":"Good day, child. Your cuff is loose. Hold still a moment.","topic":"","when":"any"},{"cat":"greeting","mood":"neutral","text":"Evening. The fire's just right for darning.","topic":"","when":"evening"},{"cat":"smalltalk","mood":"warm","text":"Verity has the neatest hand with a hem I've seen in years.","topic":"verity","when":"any"},{"cat":"smalltalk","mood":"thoughtful","text":"Every coat tells a story if you read its seams.","topic":"mending","when":"any"},{"cat":"weather","mood":"warm","text":"Snow today. A good day to finish a quilt.","topic":"","when":"snow"},{"cat":"bark","mood":"thoughtful","text":"Needle, thread, patience.","topic":"","when":"any"},{"cat":"reaction","mood":"happy","text":"My, that did make me smile.","topic":"","when":"any"},{"cat":"farewell","mood":"warm","text":"Good night, dear. Mind the stairs.","topic":"","when":"evening"}],"look":"neat bun, plum shawl, sewing basket on her arm","nickname":"Mrs. Booth","reason":"","relationships":[{"kind":"customer","slot":"innkeeper_1","level":3,"note":"stays every season"},{"kind":"stranger","slot":"guest_1","level":0,"note":"hears his tales politely"},{"kind":"stranger","slot":"guest_3","level":0,"note":"shares the fire"}],"speech":"Quiet and tidy, with sentences as even as her stitches.","summary":"A travelling seamstress who mends anything and hums while she stitches.","topics":["sewing","mending","the road"],"traits":["calm","precise","kindly"],"type":"feminine"},
+        {"name":"Otis Greer","slot":"guest_3","age":"elder","catchphrase":"Ah, that's the good rind.","dislikes":["hurry","hard bread"],"from":"new","gifts":["cheese","cider"],"hook":"","likes":["cheese","naps","warm fires","cider"],"lines":[{"cat":"greeting","mood":"warm","text":"Mm? Oh, hello, little one. Try a nibble of this.","topic":"","when":"any"},{"cat":"greeting","mood":"tired","text":"Afternoon, afternoon. Best hour for dozing.","topic":"","when":"afternoon"},{"cat":"smalltalk","mood":"thoughtful","text":"Good cheese can't be rushed. Nor can good naps.","topic":"cheese","when":"any"},{"cat":"smalltalk","mood":"sly","text":"My cows were named after my aunts. Never told the aunts.","topic":"cows","when":"any"},{"cat":"weather","mood":"happy","text":"Rain. Fine weather for cheese and a nap.","topic":"","when":"rain"},{"cat":"bark","mood":"happy","text":"Mmm, a bit of cheddar.","topic":"","when":"any"},{"cat":"reaction","mood":"laughing","text":"Ho ho! That jiggled my whiskers.","topic":"","when":"any"},{"cat":"farewell","mood":"tired","text":"Off to bed, then. Dream of cheese, Pip.","topic":"","when":"evening"}],"look":"round, white whiskers, floppy cap, apron smelling of cheese","nickname":"","reason":"","relationships":[{"kind":"customer","slot":"innkeeper_1","level":2,"note":"trades cheese for stew"},{"kind":"rival","slot":"guest_1","level":-1,"note":"his tales keep Otis from napping"},{"kind":"stranger","slot":"guest_2","level":1,"note":"likes her humming"}],"speech":"Rumbly and slow, chuckling between words.","summary":"A jolly cheese seller who naps in the chair by the fire between sales.","topics":["cheese","naps","dairy farms"],"traits":["jolly","sleepy","generous"],"type":"masculine"}
+      ]
+    },
+    "at": "2026-10-07T15:03:41.810Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_inn_innkeeper_1","name":"Dorothea Wimble","slot":"innkeeper_1","from":"new","role":"innkeeper","standIn":false},
+      {"id":"ch_review_inn_maid_1","name":"Verity Sloane","slot":"maid_1","from":"new","role":"maid","standIn":false},
+      {"id":"ch_review_inn_stable_hand_1","name":"Eben Crane","slot":"stable_hand_1","from":"new","role":"stable_hand","standIn":false},
+      {"id":"ch_review_inn_guest_1","name":"Alvin Quill","slot":"guest_1","from":"new","role":"guest","standIn":true},
+      {"id":"ch_review_inn_guest_2","name":"Lavinia Booth","slot":"guest_2","from":"new","role":"guest","standIn":true},
+      {"id":"ch_review_inn_guest_3","name":"Otis Greer","slot":"guest_3","from":"new","role":"guest","standIn":true}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.105205
+  },
+  "approved": {
+    "answers": [
+      {"a":"Rooms to let","q":"Upstairs: rooms to let, or the landlord's own rooms?"}
+    ],
+    "at": "2026-10-07T15:04:39.516Z",
+    "conflicts": [],
+    "index": "jbyvb8",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_inn",
+  "cost": {
+    "usd": 0.105205
+  },
+  "created": "2026-10-07T14:41:54.970Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"13 rooms on 3 floors (ground, cellar, upper)","why":"the game's three floor slots"},{"verdict":"strong","what":"a large footprint, up to 480 × 288 px","why":"the rooms need about 21% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_oak","label":"Oak boards","key":"floor:boards oak","rooms":["r1","r2"],"standIn":null,"verdict":"strong","what":"floor: boards oak","why":"matches “Oak boards”"},{"id":"wall_upstairs","label":"Wall, upstairs (timber frame, sloped ceiling)","key":"wall:timber frame","rooms":["r1"],"standIn":null,"verdict":"strong","what":"wall: timber frame","why":"matches “Wall, upstairs (timber frame, sloped ceiling)”"},{"id":"wl_panel_flat","label":"Flat panels","key":"wall:panel","rooms":["r2"],"standIn":null,"verdict":"strong","what":"wall: panel","why":"matches “Flat panels”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards scrubbed pine","rooms":["r3"],"standIn":null,"verdict":"strong","what":"floor: boards scrubbed pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r3","r5","r6","r7","r8","r9","r10","r11","r12"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"},{"id":"fl_flagstone","label":"Flagstone (random)","key":"floor:flagstone","rooms":["r4"],"standIn":null,"verdict":"strong","what":"floor: flagstone","why":"matches “Flagstone (random)”"},{"id":"wl_fieldstone","label":"Fieldstone","key":"wall:fieldstone","rooms":["r4"],"standIn":null,"verdict":"strong","what":"wall: fieldstone","why":"matches “Fieldstone”"},{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r5","r6","r7","r8","r9","r10","r11","r12"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"fl_painted","label":"Painted boards","key":"floor:boards painted","rooms":["r13"],"standIn":null,"verdict":"strong","what":"floor: boards painted","why":"matches “Painted boards”"},{"id":"wl_beadboard","label":"Beadboard","key":"wall:beadboard","rooms":["r13"],"standIn":null,"verdict":"strong","what":"wall: beadboard","why":"matches “Beadboard”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"table_side_round","label":"Round side table (walnut tripod)","must":false,"room":"common room","verdict":"strong","what":"round tables","why":"matches “Round side table (walnut tripod)”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"common room","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"seat_bench","label":"Bench (pine, backless)","must":false,"room":"common room","verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},{"id":"tb_trestle","label":"Trestle table","must":false,"room":"common room","verdict":"strong","what":"a long table","why":"matches “Trestle table”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"common room","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"picture_landscape_farm","label":"Picture: the farm","must":false,"room":"common room","verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},{"id":"sv_tankard","label":"Tankard (pewter)","must":false,"room":"common room","verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},{"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","must":false,"room":"bar","verdict":"strong","what":"a bar counter","why":"built as a counter run from the counter kit's modules"},{"id":"ch_milking_stool","label":"Milking stool (three legs)","must":false,"room":"bar","verdict":"stand-in","what":"bar stools","why":"“Milking stool (three legs)” stands in for it (Claude: a fair stand-in: Milking stool (three legs) will do for bar stools)"},{"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","must":false,"room":"bar","verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},{"id":"wd_plate_shelf","label":"Plate shelf (plates on show)","must":false,"room":"bar","verdict":"stand-in","what":"a shelf of bottles","why":"“Plate shelf (plates on show)” stands in for it (Claude: a fair stand-in: Plate shelf (plates on show) will do for shelf of bottles)"},{"id":"sv_tankard","label":"Tankard (pewter)","must":false,"room":"bar","verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},{"id":"cx_lockbox","label":"Lockbox (steel cash box, lever lock)","must":false,"room":"bar","verdict":"strong","what":"a till","why":"matches “Lockbox (steel cash box, lever lock)”"},{"id":"st_cookstove","label":"Cookstove (range, small, step-top)","must":false,"room":"kitchen","verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},{"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","must":false,"room":"kitchen","verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},{"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","must":false,"room":"kitchen","verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"kitchen","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"kitchen","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"pantry_shelves","label":"Pantry shelves (preserves)","must":false,"room":"kitchen","verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},{"id":"kw_frying_pan","label":"Frying pan (sheet iron)","must":false,"room":"kitchen","verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"kitchen","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","must":false,"room":"keg cellar","verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},{"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","must":false,"room":"keg cellar","verdict":"stand-in","what":"a rack of kegs","why":"“Cider keg on its cradle (spigot)” stands in for it (Claude: a fair stand-in: Cider keg on its cradle (spigot) will do for rack of kegs)"},{"id":"water_barrel","label":"Water barrel","must":false,"room":"keg cellar","verdict":"strong","what":"barrels","why":"matches “Water barrel”"},{"id":"crates","label":"Old crates","must":false,"room":"keg cellar","verdict":"strong","what":"crates","why":"matches “Old crates”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"guest room 1","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"guest room 1","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"guest room 1","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"guest room 1","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"guest room 2","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"guest room 2","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"guest room 2","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"guest room 2","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"guest room 3","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"guest room 3","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"guest room 3","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"guest room 3","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"guest room 4","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"guest room 4","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"guest room 4","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"guest room 4","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"guest room 5","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"guest room 5","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"guest room 5","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"guest room 5","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"landlord's room","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"landlord's room","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","must":false,"room":"landlord's room","verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},{"id":"cx_strongbox","label":"Strongbox (iron, padlocked)","must":false,"room":"landlord's room","verdict":"strong","what":"a strongbox","why":"matches “Strongbox (iron, padlocked)”"},{"id":"linen_press","label":"Linen press (cherry)","must":false,"room":"linen store","verdict":"strong","what":"a linen press","why":"matches “Linen press (cherry)”"},{"id":"sf_towel","label":"Towel (folded / hung)","must":false,"room":"linen store","verdict":"strong","what":"stacks of linen","why":"matches “Towel (folded / hung)”"},{"id":"sf_laundry_basket","label":"Laundry basket (washing in it)","must":false,"room":"linen store","verdict":"strong","what":"a laundry basket","why":"matches “Laundry basket (washing in it)”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"snug","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"snug","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"snug","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"table_card","label":"Card table (walnut, green baize)","must":false,"room":"snug","verdict":"stand-in","what":"playing cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"},{"id":"ba_washstand_marble","label":"Washstand, marble top","must":false,"room":"washroom","verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},{"id":"tub_clawfoot","label":"Clawfoot tub","must":false,"room":"washroom","verdict":"strong","what":"a bathtub","why":"matches “Clawfoot tub”"},{"id":"chamber_pot","label":"Chamber pot","must":false,"room":"washroom","verdict":"strong","what":"a chamber pot","why":"matches “Chamber pot”"},{"id":"towel_rail","label":"Towel rail (towel horse)","must":false,"room":"washroom","verdict":"strong","what":"a towel rail","why":"matches “Towel rail (towel horse)”"},{"id":"wd_hat_hook","label":"Hat on a hook","must":false,"room":"common room","verdict":"stand-in","what":"a key board","why":"“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"}],"pips":4,"rooms":[{"id":"r1","label":"common room","kind":"common_room","floor":"ground","n":8,"pips":4,"share":0.9272727272727272,"strong":7},{"id":"r2","label":"bar","kind":"bar","floor":"ground","n":6,"pips":3,"share":0.8545454545454546,"strong":4},{"id":"r3","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},{"id":"r4","label":"keg cellar","kind":"keg_cellar","floor":"cellar","n":4,"pips":4,"share":0.9333333333333332,"strong":3},{"id":"r5","label":"guest room 1","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},{"id":"r6","label":"guest room 2","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},{"id":"r7","label":"guest room 3","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},{"id":"r8","label":"guest room 4","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},{"id":"r9","label":"guest room 5","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},{"id":"r10","label":"landlord's room","kind":"landlord_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},{"id":"r11","label":"linen store","kind":"linen_store","floor":"upper","n":3,"pips":4,"share":1,"strong":3},{"id":"r12","label":"snug","kind":"snug","floor":"ground","n":4,"pips":4,"share":0.9333333333333332,"strong":3},{"id":"r13","label":"washroom","kind":"washroom","floor":"ground","n":4,"pips":4,"share":1,"strong":4}],"share":0.965,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the warm feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","room":"common room","verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"common room","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bar","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"kitchen","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","room":"keg cellar","verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"guest room 1","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"guest room 2","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"guest room 3","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"guest room 4","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"guest room 5","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"landlord's room","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"snug","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for kitchen","why":"assets/loot/pantry_common.json"},{"verdict":"strong","what":"a loot table for guest room 1 and guest room 2","why":"assets/loot/drawer_odds.json"},{"verdict":"strong","what":"a loot table for linen store","why":"assets/loot/linen_chest.json"},{"code":true,"verdict":"missing","what":"renting a room for the night","why":"needs a helper (O50): the game has no shop or money yet"},{"code":false,"verdict":"strong","what":"a key board with a key per room","why":"the lock panel's own setup"}],"pips":4,"share":0.957,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"innkeeper","kind":"outfit","role":"innkeeper","verdict":"strong","what":"innkeeper: an outfit","why":"the innkeeper outfit"},{"kind":"act","act":"wipe a tankard","role":"innkeeper","verdict":"stand-in","what":"innkeeper: wipe a tankard","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"hand over a key","role":"innkeeper","verdict":"stand-in","what":"innkeeper: hand over a key","why":"no such move yet; an idle or a nearby act stands in"},{"label":"sundayBest","kind":"outfit","role":"maid","verdict":"strong","what":"maid: an outfit","why":"the sundayBest outfit"},{"kind":"act","act":"make a bed","role":"maid","verdict":"stand-in","what":"maid: make a bed","why":"no such move yet; an idle or a nearby act stands in"},{"kind":"act","act":"sweep","role":"maid","verdict":"stand-in","what":"maid: sweep","why":"no such move yet; an idle or a nearby act stands in"},{"label":"farmhand","kind":"outfit","role":"stable_hand","verdict":"strong","what":"stable hand: an outfit","why":"the farmhand outfit"},{"kind":"act","act":"pitch hay","role":"stable_hand","verdict":"strong","what":"stable hand: pitch hay","why":"an act the rig or the action library has"},{"role":"guest","verdict":"strong","what":"3 guests","why":"stand-in people (C18's base humanoid) unless you ask for real ones (O46)"}],"pips":3,"share":0.822,"word":"Mostly"}
+    ],
+    "hash": "113caro",
+    "index": "jbyvb8",
+    "matches": [
+      {"id":"table_side_round","label":"Round side table (walnut tripod)","asked":null,"key":"r1:table_round","must":false,"n":3,"need":"table_round","opt":false,"room":"r1","score":0.98,"standIn":null,"verdict":"strong","what":"round tables","why":"matches “Round side table (walnut tripod)”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r1:chair","must":false,"n":8,"need":"chair","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"seat_bench","label":"Bench (pine, backless)","asked":null,"key":"r1:bench","must":false,"n":2,"need":"bench","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"benches","why":"matches “Bench (pine, backless)”"},
+      {"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","asked":null,"key":"r1:hearth","must":false,"n":1,"need":"hearth","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},
+      {"id":"tb_trestle","label":"Trestle table","asked":null,"key":"r1:table_long","must":false,"n":1,"need":"table_long","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a long table","why":"matches “Trestle table”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r1:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"picture_landscape_farm","label":"Picture: the farm","asked":null,"key":"r1:picture","must":false,"n":2,"need":"picture","opt":true,"room":"r1","score":0.98,"standIn":null,"verdict":"strong","what":"pictures","why":"matches “Picture: the farm”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r1:lamp","must":false,"n":3,"need":"lamp","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"sv_tankard","label":"Tankard (pewter)","asked":null,"key":"r1:tankards","must":false,"n":4,"need":"tankards","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},
+      {"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","asked":null,"key":"r2:bar_counter","must":false,"n":1,"need":"bar_counter","opt":false,"room":"r2","score":0.9,"standIn":null,"verdict":"strong","what":"a bar counter","why":"built as a counter run from the counter kit's modules"},
+      {"id":"ch_milking_stool","label":"Milking stool (three legs)","asked":null,"key":"r2:bar_stool","must":false,"n":4,"need":"bar_stool","opt":false,"room":"r2","score":0.713,"standIn":"ch_milking_stool","verdict":"stand-in","what":"bar stools","why":"“Milking stool (three legs)” stands in for it (Claude: a fair stand-in: Milking stool (three legs) will do for bar stools)"},
+      {"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","asked":null,"key":"r2:keg","must":false,"n":2,"need":"keg","opt":false,"room":"r2","score":0.97,"standIn":null,"verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},
+      {"id":"wd_plate_shelf","label":"Plate shelf (plates on show)","asked":null,"key":"r2:bottle_shelf","must":false,"n":1,"need":"bottle_shelf","opt":false,"room":"r2","score":0.72,"standIn":"wd_plate_shelf","verdict":"stand-in","what":"a shelf of bottles","why":"“Plate shelf (plates on show)” stands in for it (Claude: a fair stand-in: Plate shelf (plates on show) will do for shelf of bottles)"},
+      {"id":"sv_tankard","label":"Tankard (pewter)","asked":null,"key":"r2:tankards","must":false,"n":4,"need":"tankards","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"tankards","why":"matches “Tankard (pewter)”"},
+      {"id":"cx_lockbox","label":"Lockbox (steel cash box, lever lock)","asked":null,"key":"r2:till","must":false,"n":1,"need":"till","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a till","why":"matches “Lockbox (steel cash box, lever lock)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r2:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"st_cookstove","label":"Cookstove (range, small, step-top)","asked":null,"key":"r3:cookstove","must":false,"n":1,"need":"cookstove","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a cookstove","why":"matches “Cookstove (range, small, step-top)”"},
+      {"id":"ck_base","label":"the counter kit (Base cabinet (one or two doors, a drawer rail)…)","asked":null,"key":"r3:counter","must":false,"n":1,"need":"counter","opt":false,"room":"r3","score":0.9,"standIn":null,"verdict":"strong","what":"a counter","why":"built as a counter run from the counter kit's modules"},
+      {"id":"ck_dry_sink","label":"Dry sink (zinc-lined trough)","asked":null,"key":"r3:sink","must":false,"n":1,"need":"sink","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a sink","why":"matches “Dry sink (zinc-lined trough)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r3:table","must":false,"n":1,"need":"table","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r3:chair","must":false,"n":2,"need":"chair","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"pantry_shelves","label":"Pantry shelves (preserves)","asked":null,"key":"r3:pantry_shelves","must":false,"n":1,"need":"pantry_shelves","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"pantry shelves","why":"matches “Pantry shelves (preserves)”"},
+      {"id":"kw_frying_pan","label":"Frying pan (sheet iron)","asked":null,"key":"r3:pots","must":false,"n":2,"need":"pots","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r3:barrel","must":false,"n":1,"need":"barrel","opt":true,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r3:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r3","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","asked":null,"key":"r4:keg","must":false,"n":4,"need":"keg","opt":false,"room":"r4","score":0.97,"standIn":null,"verdict":"strong","what":"kegs","why":"matches “Cider keg on its cradle (spigot)”"},
+      {"id":"hh_cider_keg","label":"Cider keg on its cradle (spigot)","asked":null,"key":"r4:keg_rack","must":false,"n":1,"need":"keg_rack","opt":true,"room":"r4","score":0.713,"standIn":"hh_cider_keg","verdict":"stand-in","what":"a rack of kegs","why":"“Cider keg on its cradle (spigot)” stands in for it (Claude: a fair stand-in: Cider keg on its cradle (spigot) will do for rack of kegs)"},
+      {"id":"water_barrel","label":"Water barrel","asked":null,"key":"r4:barrel","must":false,"n":2,"need":"barrel","opt":false,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"barrels","why":"matches “Water barrel”"},
+      {"id":"crates","label":"Old crates","asked":null,"key":"r4:crate","must":false,"n":2,"need":"crate","opt":true,"room":"r4","score":1,"standIn":null,"verdict":"strong","what":"crates","why":"matches “Old crates”"},
+      {"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","asked":null,"key":"r4:lantern","must":false,"n":1,"need":"lantern","opt":false,"room":"r4","score":0.9,"standIn":null,"verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r5:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r5:washstand","must":false,"n":1,"need":"washstand","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r5:chair","must":false,"n":1,"need":"chair","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r5:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r5:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r5","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r6:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r6:washstand","must":false,"n":1,"need":"washstand","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r6:chair","must":false,"n":1,"need":"chair","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r6:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r6:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r6","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r7:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r7:washstand","must":false,"n":1,"need":"washstand","opt":false,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r7:chair","must":false,"n":1,"need":"chair","opt":true,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r7:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r7:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r7","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r8:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r8:washstand","must":false,"n":1,"need":"washstand","opt":false,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r8:chair","must":false,"n":1,"need":"chair","opt":true,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r8:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r8:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r8","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r9:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r9:washstand","must":false,"n":1,"need":"washstand","opt":false,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r9:chair","must":false,"n":1,"need":"chair","opt":true,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r9:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r9:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r9","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r10:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r10:wardrobe","must":false,"n":1,"need":"wardrobe","opt":true,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"table_writing_desk","label":"Writing desk (walnut, pigeonholes)","asked":null,"key":"r10:desk","must":false,"n":1,"need":"desk","opt":true,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"a desk","why":"matches “Writing desk (walnut, pigeonholes)”"},
+      {"id":"cx_strongbox","label":"Strongbox (iron, padlocked)","asked":null,"key":"r10:strongbox","must":false,"n":1,"need":"strongbox","opt":true,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"a strongbox","why":"matches “Strongbox (iron, padlocked)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r10:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r10","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"linen_press","label":"Linen press (cherry)","asked":null,"key":"r11:linen_press","must":false,"n":1,"need":"linen_press","opt":false,"room":"r11","score":1,"standIn":null,"verdict":"strong","what":"a linen press","why":"matches “Linen press (cherry)”"},
+      {"id":"sf_towel","label":"Towel (folded / hung)","asked":null,"key":"r11:linen_stack","must":false,"n":2,"need":"linen_stack","opt":false,"room":"r11","score":1,"standIn":null,"verdict":"strong","what":"stacks of linen","why":"matches “Towel (folded / hung)”"},
+      {"id":"sf_laundry_basket","label":"Laundry basket (washing in it)","asked":null,"key":"r11:laundry_basket","must":false,"n":1,"need":"laundry_basket","opt":true,"room":"r11","score":1,"standIn":null,"verdict":"strong","what":"a laundry basket","why":"matches “Laundry basket (washing in it)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r12:table","must":false,"n":1,"need":"table","opt":false,"room":"r12","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r12:chair","must":false,"n":4,"need":"chair","opt":false,"room":"r12","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r12:armchair","must":false,"n":1,"need":"armchair","opt":true,"room":"r12","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r12:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r12","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"table_card","label":"Card table (walnut, green baize)","asked":null,"key":"r12:playing_cards","must":false,"n":1,"need":"playing_cards","opt":true,"room":"r12","score":0.702,"standIn":"table_card","verdict":"stand-in","what":"playing cards","why":"“Card table (walnut, green baize)” stands in for it (Claude: a fair stand-in: Card table (walnut, green baize) will do for playing cards)"},
+      {"id":"ba_washstand_marble","label":"Washstand, marble top","asked":null,"key":"r13:washstand","must":false,"n":1,"need":"washstand","opt":false,"room":"r13","score":1,"standIn":null,"verdict":"strong","what":"a washstand","why":"matches “Washstand, marble top”"},
+      {"id":"tub_clawfoot","label":"Clawfoot tub","asked":null,"key":"r13:tub","must":false,"n":1,"need":"tub","opt":true,"room":"r13","score":1,"standIn":null,"verdict":"strong","what":"a bathtub","why":"matches “Clawfoot tub”"},
+      {"id":"chamber_pot","label":"Chamber pot","asked":null,"key":"r13:chamber_pot","must":false,"n":1,"need":"chamber_pot","opt":true,"room":"r13","score":1,"standIn":null,"verdict":"strong","what":"a chamber pot","why":"matches “Chamber pot”"},
+      {"id":"towel_rail","label":"Towel rail (towel horse)","asked":null,"key":"r13:towel_rail","must":false,"n":1,"need":"towel_rail","opt":true,"room":"r13","score":1,"standIn":null,"verdict":"strong","what":"a towel rail","why":"matches “Towel rail (towel horse)”"},
+      {"id":"wd_hat_hook","label":"Hat on a hook","asked":null,"key":"r1:key_board","must":false,"n":1,"need":"key_board","opt":false,"room":"r1","score":0.72,"standIn":"wd_hat_hook","verdict":"stand-in","what":"a key board","why":"“Hat on a hook” stands in for it (Claude: a fair stand-in: Hat on a hook will do for key board)"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"common room","kind":"common_room","floor":"ground","n":8,"pips":4,"share":0.9272727272727272,"strong":7},
+      {"id":"r2","label":"bar","kind":"bar","floor":"ground","n":6,"pips":3,"share":0.8545454545454546,"strong":4},
+      {"id":"r3","label":"kitchen","kind":"kitchen","floor":"ground","n":8,"pips":4,"share":1,"strong":8},
+      {"id":"r4","label":"keg cellar","kind":"keg_cellar","floor":"cellar","n":4,"pips":4,"share":0.9333333333333332,"strong":3},
+      {"id":"r5","label":"guest room 1","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r6","label":"guest room 2","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r7","label":"guest room 3","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r8","label":"guest room 4","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r9","label":"guest room 5","kind":"guest_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r10","label":"landlord's room","kind":"landlord_room","floor":"upper","n":4,"pips":4,"share":1,"strong":4},
+      {"id":"r11","label":"linen store","kind":"linen_store","floor":"upper","n":3,"pips":4,"share":1,"strong":3},
+      {"id":"r12","label":"snug","kind":"snug","floor":"ground","n":4,"pips":4,"share":0.9333333333333332,"strong":3},
+      {"id":"r13","label":"washroom","kind":"washroom","floor":"ground","n":4,"pips":4,"share":1,"strong":4}
+    ]
+  },
+  "generated": [
+    {
+      "id": "ch_review_inn_innkeeper_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_inn_maid_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_inn_stable_hand_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_inn_guest_1",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_inn_guest_2",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "ch_review_inn_guest_3",
+      "status": "made",
+      "kind": "character"
+    },
+    {
+      "id": "doc_review-inn_1",
+      "status": "made",
+      "kind": "doc"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j_20261007144155_fb1071",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:41:55.677Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007144155_1e6767",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:41:55.953Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007150232_7e0707",
+      "kind": "build.cast",
+      "at": "2026-10-07T15:03:41.684Z",
+      "est": 0.098932,
+      "model": "claude-sonnet-5-5",
+      "only": ["innkeeper_1","maid_1","stable_hand_1","guest_1","guest_2","guest_3"],
+      "usd": 0.105205
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Golden Goose Inn",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":3,"need":"table_round","pick":"tb_pedestal_round"},{"n":8,"need":"chair","pick":"ch_captain"},{"n":2,"need":"bench","pick":"seat_bench"},{"n":1,"need":"hearth","pick":"fp_stone"},{"n":1,"need":"table_long","pick":"tb_trestle"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":2,"need":"picture","pick":"picture_landscape_farm"},{"n":3,"need":"lamp","pick":"lt_lamp_banquet"},{"n":4,"need":"tankards","pick":"sv_tankard"},{"n":1,"need":"key_board","pick":"wd_hat_hook"}],"lights":[],"smalls":{"density":"busy","themes":["sv_tankard","tw_mug","sv_tankard","tw_mug","kw_bottle","br_bottle"]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"bar_counter","pick":"ck_base"},{"n":4,"need":"bar_stool","pick":"ch_milking_stool"},{"n":2,"need":"keg","pick":"hh_cider_keg"},{"n":1,"need":"bottle_shelf","pick":"wd_plate_shelf"},{"n":4,"need":"tankards","pick":"sv_tankard"},{"n":1,"need":"till","pick":"cx_lockbox"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["sv_tankard","tw_mug","kw_bottle","br_bottle","sv_tankard","tw_mug"]}},
+      {"id":"r3","label":null,"decor":{"rugs":1,"walls":"lots"},"items":[{"n":1,"need":"cookstove","pick":"st_cookstove"},{"n":1,"need":"counter","pick":"ck_base"},{"n":1,"need":"sink","pick":"ck_dry_sink"},{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":2,"need":"chair","pick":"ch_captain"},{"n":1,"need":"pantry_shelves","pick":"pantry_shelves"},{"n":2,"need":"pots","pick":"kw_frying_pan"},{"n":1,"need":"barrel","pick":"water_barrel"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"busy","themes":["tw_honey_pot","st_herb_pots","tw_bowl","kw_bowl","pn_basket_bread","fd_loaf"]}},
+      {"id":"r4","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":4,"need":"keg","pick":"hh_cider_keg"},{"n":1,"need":"keg_rack","pick":"hh_cider_keg"},{"n":2,"need":"barrel","pick":"water_barrel"},{"n":2,"need":"crate","pick":"crates"},{"n":1,"need":"lantern","pick":"lt_lantern_barn"}],"lights":[],"smalls":{"density":"busy","themes":[]}},
+      {"id":"r5","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"chair","pick":"ch_captain"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r6","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"chair","pick":"ch_captain"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r7","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"chair","pick":"ch_captain"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r8","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"chair","pick":"ch_captain"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r9","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"chair","pick":"ch_captain"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r10","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"desk","pick":"table_writing_desk"},{"n":1,"need":"strongbox","pick":"cx_strongbox"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":[]}},
+      {"id":"r11","label":null,"decor":{"rugs":0,"walls":"lots"},"items":[{"n":1,"need":"linen_press","pick":"linen_press"},{"n":2,"need":"linen_stack","pick":"sf_towel"},{"n":1,"need":"laundry_basket","pick":"sf_laundry_basket"}],"lights":[],"smalls":{"density":"busy","themes":[]}},
+      {"id":"r12","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":4,"need":"chair","pick":"ch_captain"},{"n":1,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"},{"n":1,"need":"playing_cards","pick":"table_card"}],"lights":[],"smalls":{"density":"some","themes":["st_cabinet_card","st_postcard","sv_tankard","tw_mug","lt_candle_hurricane","lt_tapers_bundle"]}},
+      {"id":"r13","label":null,"decor":{"rugs":1,"walls":"few"},"items":[{"n":1,"need":"washstand","pick":"ba_washstand_marble"},{"n":1,"need":"chamber_pot","pick":"chamber_pot"},{"n":1,"need":"towel_rail","pick":"towel_rail"}],"lights":[],"smalls":{"density":"sparse","themes":[]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:key_board",
+      "need": "key_board",
+      "recommended": false,
+      "route": "model",
+      "standIn": "wd_hat_hook",
+      "standInLabel": "Hat on a hook",
+      "ticked": false,
+      "usedBy": ["common room: a key board"],
+      "what": "a key board (wall-mounted)",
+      "why": "Hat on a hook stands in for it now"
+    },
+    {
+      "id": "p2",
+      "kind": "mechanic",
+      "estimate": {
+        "gen": 0,
+        "seconds": 0,
+        "usd": 0
+      },
+      "key": "mech:renting a room for the night",
+      "recommended": false,
+      "route": "code",
+      "standIn": null,
+      "ticked": false,
+      "usedBy": ["Inn"],
+      "what": "renting a room for the night",
+      "why": "the game has no shop or money yet"
+    },
+    {
+      "id": "p3",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:wipe a tankard",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["innkeeper"],
+      "what": "the innkeeper's move: wipe a tankard",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p4",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:hand over a key",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["innkeeper"],
+      "what": "the innkeeper's move: hand over a key",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p5",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:make a bed",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["maid"],
+      "what": "the maid's move: make a bed",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    },
+    {
+      "id": "p6",
+      "kind": "action",
+      "estimate": {
+        "gen": 0,
+        "seconds": 120,
+        "usd": 0.22
+      },
+      "key": "act:sweep",
+      "recommended": false,
+      "route": "action",
+      "standIn": "idle",
+      "ticked": false,
+      "usedBy": ["maid"],
+      "what": "the maid's move: sweep",
+      "why": "no such move yet; an idle or a nearby act stands in"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "yes"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a roadside inn"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "large",
+    "cast": [
+      {"details":"","n":1,"role":"innkeeper","standIn":false},
+      {"details":"","n":1,"role":"maid","standIn":false},
+      {"details":"","n":1,"role":"stable_hand","standIn":false},
+      {"details":"","n":3,"role":"guest","standIn":true}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of two floors and a cellar","text":"of two floors and a cellar","why":"the inn's usual floors"},
+      {"confirmed":false,"field":"size","guess":"large","text":"about twice the farmhouse","why":"nothing said how big, so the inn's usual size"},
+      {"confirmed":false,"field":"cast","guess":"1 innkeeper, 1 maid, 1 stable_hand, 3 guest","text":"Six people","why":"the inn's usual people for its size"},
+      {"confirmed":false,"field":"lighting","guess":"warm","text":"warm light","why":"the inn's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the inn's usual floors","value":"two floors and a cellar"},
+      {"field":"size","from":"the inn's usual size","value":"large"},
+      {"field":"cast","from":"the inn's usual people","value":"one innkeeper, one maid, one stable hand, three guests"},
+      {"field":"mood","from":"the inn preset","value":"cosy"},
+      {"field":"condition","from":"the inn preset","value":"tidy"},
+      {"field":"lighting","from":"the inn preset","value":"warm"},
+      {"field":"security","from":"the inn preset","value":"some"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": true,
+      "upper": true
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Hat on a hook will do for key board"},
+      {"key":"d2","ok":true,"why":"Card table (walnut, green baize) will do for playing cards"},
+      {"key":"d3","ok":true,"why":"Milking stool (three legs) will do for bar stools"},
+      {"key":"d4","ok":true,"why":"Cider keg on its cradle (spigot) will do for rack of kegs"},
+      {"key":"d5","ok":true,"why":"Plate shelf (plates on show) will do for shelf of bottles"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"common room","kind":"common_room","area":[9600,24000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"bar","kind":"bar","area":[3200,9000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r3","label":"kitchen","kind":"kitchen","area":[4800,12000],"floor":"ground","why":"","zone":"service"},
+      {"id":"r4","label":"keg cellar","kind":"keg_cellar","area":[4800,16000],"floor":"cellar","why":"","zone":"service"},
+      {"id":"r5","label":"guest room 1","kind":"guest_room","area":[3600,7200],"floor":"upper","why":"","zone":"private"},
+      {"id":"r6","label":"guest room 2","kind":"guest_room","area":[3600,7200],"floor":"upper","why":"","zone":"private"},
+      {"id":"r7","label":"guest room 3","kind":"guest_room","area":[3600,7200],"floor":"upper","why":"","zone":"private"},
+      {"id":"r8","label":"guest room 4","kind":"guest_room","area":[3600,7200],"floor":"upper","why":"","zone":"private"},
+      {"id":"r9","label":"guest room 5","kind":"guest_room","area":[3600,7200],"floor":"upper","why":"","zone":"private"},
+      {"id":"r10","label":"landlord's room","kind":"landlord_room","area":[4800,9000],"floor":"upper","why":"","zone":"private"},
+      {"id":"r11","label":"linen store","kind":"linen_store","area":[1600,3600],"floor":"upper","why":"","zone":"service"},
+      {"id":"r12","label":"snug","kind":"snug","area":[2400,6000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r13","label":"washroom","kind":"washroom","area":[1600,4800],"floor":"ground","why":"","zone":"private"}
+    ],
+    "questions": [
+      {"answer":null,"field":"rooms","options":["Rooms to let","The landlord's own rooms"],"pick":0,"q":"Upstairs: rooms to let, or the landlord's own rooms?"}
+    ],
+    "summary": "A cosy inn of two floors and a cellar, about twice the farmhouse. A common room, a bar, a kitchen, a snug and a washroom, with five guest rooms, a landlord's room and a linen store upstairs, and a keg cellar below. Six people: an innkeeper, a maid, a stable hand and three guests (stand-ins who come and go). Kept tidy, warm light.",
+    "type": {
+      "id": "inn",
+      "why": "from “inn”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:04:40.882Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:41:56.881Z",
+      "building": "buildings/review-inn.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 163,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:04:40.762Z",
+      "building": "buildings/review-inn.json",
+      "cost": 0.105205,
+      "n": 2,
+      "pieces": 163,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

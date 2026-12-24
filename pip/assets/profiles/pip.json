@@ -1,0 +1,43 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "Pip",
+  "size": "medium",
+  "about": "The boy himself: curious, cheerful and brave enough. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 100,
+    "mana": 50,
+    "perception": 10,
+    "resist": {},
+    "speed": 50,
+    "stamina": 100,
+    "strength": 3
+  },
+  "danger": 0,
+  "diet": "anything",
+  "nature": "person",
+  "sentience": "sapient",
+  "talk": {
+    "words": "bright and eager; asks a lot of questions"
+  },
+  "temperament": {
+    "aggression": 15,
+    "bravery": 65,
+    "curiosity": 95,
+    "friendly": 90,
+    "greedy": 25,
+    "loyalty": 90,
+    "pack": 75,
+    "sneaky": 35,
+    "tameable": 100,
+    "territoriality": 20
+  },
+  "weapons": [],
+  "who": "pip"
+}

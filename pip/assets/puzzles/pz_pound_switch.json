@@ -1,0 +1,126 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_pound_switch",
+ "name": "Ground-pound switch",
+ "about": "A stone plate only a ground pound presses (needs pound, 22 damage: the dive kick's 21 isn't enough); beside it, cracked boards a pound breaks to find what's under them.",
+ "difficulty": 2,
+ "size": {
+  "w": 120,
+  "d": 70
+ },
+ "tags": [
+  "pound",
+  "plate",
+  "gate",
+  "breakable"
+ ],
+ "resets": "it stays down (the gate stays open): nothing to undo",
+ "hint": {
+  "text": "GrandPip always says: some things only open for a real THUNDER-STOMP.",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "plate",
+   "a": "mc_plate_pound",
+   "dx": -16,
+   "dy": 8
+  },
+  {
+   "key": "gate",
+   "a": "mc_portcullis",
+   "dx": 34,
+   "dy": -22,
+   "label": "the portcullis"
+  },
+  {
+   "key": "cracked",
+   "a": "mc_floor_cracked",
+   "dx": -64,
+   "dy": 14,
+   "label": "the cracked boards",
+   "breakable": {
+    "on": true,
+    "needs": {
+     "any": [
+      "pound"
+     ]
+    },
+    "hp": 22,
+    "threshold": 22,
+    "material": "lightwood",
+    "stages": {
+     "broken": "state:broken",
+     "shattered": "state:broken"
+    },
+    "onBreak": {
+     "spill": {
+      "items": [
+       {
+        "kind": "pebble",
+        "n": 1
+       }
+      ]
+     },
+     "debris": "none",
+     "owner": "none"
+    }
+   }
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -10,
+   "dy": -34,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "plate",
+   "when": "on",
+   "to": "gate",
+   "do": "open"
+  }
+ ],
+ "solve": [
+  {
+   "hit": "plate",
+   "tags": "punch",
+   "power": 1,
+   "refused": true
+  },
+  {
+   "expect": {
+    "gate": "closed"
+   }
+  },
+  {
+   "hit": "plate",
+   "tags": "blunt pound area",
+   "power": 2.4
+  },
+  {
+   "expect": {
+    "gate": "open"
+   }
+  }
+ ],
+ "fails": [
+  [
+   {
+    "hit": "plate",
+    "tags": "pound area",
+    "power": 2.1
+   },
+   {
+    "expect": {
+     "gate": "open"
+    }
+   }
+  ]
+ ]
+}

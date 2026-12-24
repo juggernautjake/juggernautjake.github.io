@@ -1,0 +1,106 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "belt",
+  "name": "Leather belt",
+  "notes": "A plain leather belt with a brass buckle.",
+  "slot": "waist",
+  "layer": "waist",
+  "regions": {
+    "buckle": {
+      "label": "Buckle",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Leather",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "tex": "fab_leather"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {"let":[["found",0],["by","dress ? top + tH - 1 : hipY - 2"]]},
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"]]},{"for":{"v":"i","do":[{"if":"tr[i] === 'K'","then":[{"let":[["found",1],["by","top + j"]]},{"set":["tx0 + i + sh","top + j","pc(rg.main, tx0 + i, top + j, i === tr.length - 1 ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH"}},
+        {"if":"!found","then":[{"for":{"v":"x","do":[{"set":["x","by","pc(rg.main, x, by, 1)"]}],"from":"tx0 + lean","lt":true,"to":"tx0 + lean + tW"}}]},
+        {"if":"front","then":[{"set":["tx0 + lean + floor(tW / 2)","by","pc(rg.buckle, 0, 0, 1)"]},{"set":["tx0 + lean + floor(tW / 2) - 1","by","pc(rg.buckle, 0, 0, 2)"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black, silver buckle",
+      "regions": {
+        "buckle": {"ramp":["#a6a5aa","#8a8c98","#6f6777","#4d4355"],"tex":null},
+        "main": {"alt":["#6d686c","#4a4650","#453847","#35283a"],"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":"fab_leather"}
+      }
+    },
+    "tan": {
+      "label": "tan",
+      "regions": {
+        "main": {"alt":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":"fab_leather"}
+      }
+    },
+    "tooled": {
+      "label": "tooled",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#b0815d","#9a6038","#794a37","#533231"],"tex":"fab_leather_tooled"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "from": -0.1,
+      "neck": false,
+      "pad": 0.45,
+      "region": "main",
+      "to": 0.9
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.4,4.3],
+      "bone": "torso",
+      "r": [0.8,0.65,0.45],
+      "region": "buckle"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 3,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

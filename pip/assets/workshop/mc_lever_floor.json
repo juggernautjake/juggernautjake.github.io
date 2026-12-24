@@ -1,0 +1,156 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_lever_floor",
+ "name": "Lever (floor)",
+ "label": "Lever (floor)",
+ "era": "1890s",
+ "cat": "Mechanisms/Levers and switches",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "floor",
+ "foot": {
+  "w": 10,
+  "d": 8
+ },
+ "meta": {
+  "h": 18
+ },
+ "regions": {
+  "base": {
+   "label": "Base",
+   "mat": "oak"
+  },
+  "arm": {
+   "label": "Arm",
+   "mat": "iron"
+  },
+  "knob": {
+   "label": "Knob",
+   "mat": "paintRed"
+  }
+ },
+ "parts": [
+  {
+   "id": "base",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -4,
+    1.6
+   ],
+   "size": [
+    10,
+    8,
+    3.2
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "base",
+   "bevel": 0.5,
+   "pattern": "boards"
+  },
+  {
+   "id": "slot",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -4,
+    3.3
+   ],
+   "size": [
+    2,
+    6,
+    0.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "arm"
+  },
+  {
+   "id": "arm",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -6,
+    9
+   ],
+   "size": [
+    1.4,
+    1.4,
+    12
+   ],
+   "rot": [
+    -25,
+    0,
+    0
+   ],
+   "region": "arm"
+  },
+  {
+   "id": "knob",
+   "name": "sphere",
+   "kind": "sphere",
+   "pos": [
+    0,
+    -8.6,
+    15
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "knob"
+  }
+ ],
+ "states": [
+  "up",
+  "down"
+ ],
+ "stateDefs": {
+  "down": {
+   "parts": {
+    "arm": {
+     "pos": [
+      0,
+      -2,
+      9
+     ],
+     "rot": [
+      25,
+      0,
+      0
+     ]
+    },
+    "knob": {
+     "pos": [
+      0,
+      0.6,
+      15
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

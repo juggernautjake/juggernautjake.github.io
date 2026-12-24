@@ -1,0 +1,52 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "The cats",
+  "size": "small",
+  "about": "The homestead's cats: shy, nosy from a distance, fond of fence tops. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 15,
+    "mana": 0,
+    "perception": 14,
+    "resist": {},
+    "speed": 90,
+    "stamina": 90,
+    "strength": 1
+  },
+  "danger": 0,
+  "diet": "meat",
+  "loot": {
+    "beaten": "flees"
+  },
+  "nature": "beast",
+  "sentience": "animal",
+  "spawn": {
+    "cap": 3,
+    "chance": 1,
+    "group": [1,1],
+    "season": [],
+    "time": [],
+    "weather": [],
+    "where": ["yard","fence","barn"]
+  },
+  "temperament": {
+    "aggression": 15,
+    "bravery": 25,
+    "curiosity": 70,
+    "friendly": 50,
+    "greedy": 30,
+    "loyalty": 40,
+    "pack": 20,
+    "sneaky": 80,
+    "tameable": 60,
+    "territoriality": 60
+  },
+  "weapons": [],
+  "who": "cat"
+}

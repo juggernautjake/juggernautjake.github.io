@@ -1,0 +1,152 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-forge",
+  "name": "The Ringing Anvil",
+  "kind": "custom",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:01:42.960Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 168
+  },
+  "exterior": {
+    "type": "smithy",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [168,0],
+      [168,144],
+      [0,144]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 168,
+      "D": 144,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_earth_packed","p":{},"pal":{}},
+        "layers": [
+          {"id":"fl_r2","area":[[0,9,20],[1,9,20],[2,9,20],[3,9,20],[4,9,20],[5,9,20],[6,9,20],[7,9,20],[8,9,20],[9,9,20],[10,9,20]],"mat":"fl_pine_wide","p":{"wear":0.38},"pal":{"wood":"#cc9f6c"}}
+        ],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[168,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_brick_soot","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_soot","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_rough","z1":null}],"u0":72,"u1":168}]}}},
+        {"id":"wFront","a":[0,144],"b":[168,144],"role":"front","faces":{"n":{"bands":[{"mat":"wl_brick_soot","z1":null}],"runs":[{"bands":[{"mat":"wl_brick_soot","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_hewn_planks","z1":null}],"u0":72,"u1":168}]}}},
+        {"id":"wLeft","b":[0,144],"t":8,"faces":{"e":{"bands":[{"mat":"wl_brick_soot","z1":null}]}}},
+        {"id":"wRight","a":[168,0],"b":[168,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_rough","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_rough","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_hewn_planks","z1":null}],"u0":88,"u1":144}]}}},
+        {"id":"wv1","a":[72,0],"b":[72,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_brick_soot","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_rough","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_rough","z1":null}],"u0":0,"u1":88},{"bands":[{"mat":"wl_hewn_planks","z1":null}],"u0":88,"u1":144}]}}},
+        {"id":"wh2","kind":"knee","a":[72,88],"b":[168,88],"faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_rough","z1":null}]},"s":{"bands":[{"mat":"wl_hewn_planks","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":32,"u":100,"wall":"wv1","rooms":["r1","r3"]},
+        {"id":"d2","type":"opening","w":32,"u":16,"wall":"wv1","rooms":["r1","r2"]},
+        {"id":"frontDoor","label":"the front door","w":32,"u":22,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":100,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"forge","kind":"forge","area":{"rects":[[0,0,72,144]]},"acoustics":{"muffle":1,"space":"room","wet":0.06},"ambient":{"day":[0.6,0.52,0.46],"night":[0.18,0.14,0.18]},"dog":true,"sound":[{"at":"r1_fp_iron1","bed":"fireCrackle"}]},
+        {"id":"r2","label":"workshop","kind":"workshop","area":{"rects":[[72,0,168,88]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true},
+        {"id":"r3","label":"store","kind":"store","area":{"rects":[[72,88,168,144]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.62,0.6,0.6],"night":[0.16,0.15,0.22]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r1_fp_iron1","a":"fp_iron","x":16,"y":72,"rot":"E","effects":{"embers":{"rate":0.5},"smoke":{"rate":1}},"interact":{"actions":[],"npc":{"as":"smith","use":true,"who":["ch_review_forge_smith_1"]}},"light":{"rule":"always"},"tags":["def:forge_hearth","gen:review-forge","room:r1"]},
+        {"id":"r1_bucket2","a":"bucket","x":58.5,"y":6,"tags":["gen:review-forge","room:r1"]},
+        {"id":"r1_hh_tub_half3","a":"hh_tub_half","x":13,"y":96,"rot":"E","tags":["gen:review-forge","room:r1"]},
+        {"id":"r1_tool_rack4","a":"old_tools","x":37,"z":38,"wall":{"u":37,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-forge","room:r1"]},
+        {"id":"r1_preserve_shelf5","a":"preserve_shelf","x":24,"y":12,"tags":["gen:cluster","cl:r1_50","gen:review-forge","room:r1"]},
+        {"id":"r1_wear6","a":"wear_mud_tracks","x":51,"y":86,"layer":"floor-decal","tags":["gen:review-forge","room:r1"]},
+        {"id":"r1_wear7","a":"wear_water_rings","x":24,"y":138,"layer":"floor-decal","tags":["gen:review-forge","room:r1"]},
+        {"id":"r1_wear8","a":"wear_nail_holes","x":48,"z":10,"wall":{"u":48,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-forge","room:r1"]},
+        {"id":"r1_web9","a":"web_corner","x":10,"z":52,"wall":{"u":10,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-forge","room:r1"]},
+        {"id":"r2_wk_workbench1","a":"wk_workbench","x":136,"y":18,"tags":["def:workbench","gen:review-forge","room:r2"]},
+        {"id":"r2_crates2","a":"crates","x":155,"y":56,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r2_crates2","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_crates3","a":"crates","x":155,"y":80,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r2_crates3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_lt_candlestick14","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r2_wk_workbench1","dx":-7.5,"dy":-6},"tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_light15","a":"lt_sconce_oil","x":90,"z":28,"wall":{"u":90,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_wb_pliers16","a":"wb_pliers","x":null,"layer":"small-object","on":{"id":"r2_wk_workbench1","dx":6,"dy":-5},"tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_lt_firefly_jar17","a":"lt_firefly_jar","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r2_wk_workbench1","dx":-17,"dy":-3},"tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_rug18","a":"rug_doormat","x":120,"y":49.5,"layer":"floor-decal","tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_decor19","a":"picture_flowers","x":88,"z":44,"wall":{"u":88,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_decor20","a":"picture_flowers","x":152,"z":44,"wall":{"u":152,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-forge","room:r2"]},
+        {"id":"r2_wear21","a":"wear_scuffs","x":90,"y":28,"layer":"floor-decal","tags":["gen:review-forge","room:r2"]},
+        {"id":"r3_pn_flour_sack1","a":"pn_flour_sack","x":114,"y":100,"breakable":{"on":true,"respawn":"daily"},"tags":["def:sacks","gen:review-forge","room:r3"]},
+        {"id":"r3_pn_flour_sack2","a":"pn_flour_sack","x":154,"y":100,"breakable":{"on":true,"respawn":"daily"},"tags":["def:sacks","gen:review-forge","room:r3"]},
+        {"id":"r3_pn_flour_sack3","a":"pn_flour_sack","x":130,"y":100,"breakable":{"on":true,"respawn":"daily"},"tags":["def:sacks","gen:review-forge","room:r3"]},
+        {"id":"r3_pn_flour_sack4","a":"pn_flour_sack","x":159.5,"y":139,"rot":"W","breakable":{"on":true,"respawn":"daily"},"tags":["def:sacks","gen:review-forge","room:r3"]},
+        {"id":"r3_water_barrel5","a":"water_barrel","x":155,"y":125,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_water_barrel5","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-forge","room:r3"]},
+        {"id":"r3_water_barrel6","a":"water_barrel","x":121,"y":140,"rot":"N","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r3_water_barrel6","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-forge","room:r3"]},
+        {"id":"r3_wear7","a":"wear_mud_tracks","x":107,"y":135,"layer":"floor-decal","tags":["gen:review-forge","room:r3"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":120,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.58,"when":"day"}},"tags":["gen:effect","gen:review-forge"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":168,"h":144,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AHQBAQBzAQEApwEBAP8AEgIBAKgCAgD/AEwCAQACAgEArgIBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AC0DAQACAwEAogMBAAYDAQChAwEAAQMBAAEDBACgAwEAAgMDAAIDAQCeAwEABAMCAKQDAQACAwEAAgMCAJwDAQADAwEAAQMCAAEDAQChAwEAAQMCAKIDAQACAwEABQMBAP8ASgMBAHACAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A6AICAP8ADQECAP8A/wABAQEA/wAgAQIA/wD7AQIApQECACABAQB5AQEACgEDACEBAQB2AQIADAECAIQBAQAJAQEAAwEBABABAQCnAQEAiAEBAAgBAQABAQEA/wD/AJ8BAQD/AP8AAQEBAKQBAQD/AP8A/wD/AP8A/wD/ABg="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"work_smith_1","label":"Blacksmith's work","x":38,"y":43,"tags":["gen","reserve:work","role:smith"]},
+        {"id":"start_door","label":"Just inside the front door","x":38,"y":116,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_smith_1_work","label":"Bram Ironwood's work","kind":"cast","x":38,"y":43,"tags":["work","gen","gen:cast","obj:r1_fp_iron1"],"who":["ch_review_forge_smith_1"]},
+        {"id":"cast_smith_1_start","label":"Where Bram Ironwood comes in","kind":"cast","x":38,"y":116,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_forge_smith_1"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 2,
+      "kind": null,
+      "type": "smithy",
+      "size": "small",
+      "cast": [
+        {"name":"Bram Ironwood","from":"ch_sample_smith","role":"smith","bed":null,"carries":[],"cell":null,"character":"ch_review_forge_smith_1","day":[{"from":"06:30","to":"08:00","act":"","doing":"up and about","where":"the town","with":""},{"from":"08:00","to":"12:00","act":"","acts":["wk_hammer","wipeBrow"],"at":"r1_fp_iron1","doing":"at work","where":"work","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"forge","with":""},{"from":"13:00","to":"18:00","act":"","acts":["wk_hammer","wipeBrow"],"at":"r1_fp_iron1","doing":"at work","where":"work","with":""},{"from":"18:00","to":"21:30","act":"","doing":"supper and the evening","where":"the town","with":""},{"from":"21:30","to":"06:30","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:smith#1","work":{"floor":"ground","obj":"r1_fp_iron1","seat":null,"spot":"work_smith_1"}}
+      ],
+      "castMade": 1,
+      "doc": "bg_review_forge",
+      "index": "1286n0l",
+      "seed": 11,
+      "tries": {
+        "layout": 0,
+        "strategy": "columns"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_forge. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-forge","smithy"]
+  }
+}

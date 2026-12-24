@@ -1,0 +1,22 @@
+{
+  "format": "pip-projectile",
+  "v": 1,
+  "id": "pj_thrown",
+  "name": "A thrown weapon",
+  "notes": ["Creator C39: bow.js flies these (its looks and landings kept); a v2 frame's spawn uses them."],
+  "tags": ["shot","thrown"],
+  "band": [10,30],
+  "damage": 2.5,
+  "fx": null,
+  "gravity": 0,
+  "look": "spear",
+  "onHit": "stick",
+  "onMiss": "drop",
+  "pierce": 0,
+  "radius": 5,
+  "range": 110,
+  "sound": "thunk",
+  "speed": 160,
+  "types": ["pierce"],
+  "words": ["Thunk!"]
+}

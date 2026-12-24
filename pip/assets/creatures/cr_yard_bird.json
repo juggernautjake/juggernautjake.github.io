@@ -1,0 +1,146 @@
+{
+  "format": "pip-creature",
+  "v": 3,
+  "id": "cr_yard_bird",
+  "name": "Sparrow",
+  "tags": ["creature","animal","bird","type:bird"],
+  "registry": 14004,
+  "about": "A little brown sparrow (the yard bird): hops about pecking at seeds, and scatters from any creature that isn't a bird or a bug, and from Pip up close (the golden examples' bird, §30.10, 2).",
+  "actions": ["ac_cr_yard_bird_idle","ac_cr_yard_bird_peck","ac_cr_yard_bird_startle"],
+  "behaviours": [
+    {
+      "template": "bt_birds_scatter"
+    },
+    {
+      "id": "scatter_pip",
+      "name": "Scatter from Pip up close",
+      "commit": 0.8,
+      "cooldown": 4,
+      "if": [],
+      "interruptible": true,
+      "needs": [],
+      "priority": 78,
+      "then": {
+        "after": {"do":"emote","emote":"!"},
+        "do": "flee",
+        "from": "$target"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "perceives",
+        "target": "@char:pip",
+        "within": 40
+      }
+    }
+  ],
+  "from": "cp_flyer",
+  "origin": {
+    "by": "hand"
+  },
+  "profile": {
+    "format": "pip-profile",
+    "v": 2,
+    "combat": {
+      "behaviour": null,
+      "hurt": null,
+      "moveset": null
+    },
+    "core": {
+      "armour": 0,
+      "hp": 10,
+      "mana": 50,
+      "perception": 10,
+      "resist": {},
+      "speed": 50,
+      "stamina": 100,
+      "strength": 3
+    },
+    "danger": 0,
+    "diet": "seeds",
+    "loot": {
+      "beaten": "sparkles"
+    },
+    "nature": "bird",
+    "sentience": "animal",
+    "spawn": {
+      "cap": 4,
+      "chance": 0.8,
+      "group": [1,3],
+      "season": ["spring","summer","autumn"],
+      "time": ["dawn","day"],
+      "weather": ["clear","cloud","fog"],
+      "where": ["yard","meadow","fence"]
+    },
+    "temperament": {
+      "aggression": 0,
+      "bravery": 15,
+      "curiosity": 50,
+      "friendly": 50,
+      "greedy": 10,
+      "loyalty": 50,
+      "pack": 50,
+      "sneaky": 30,
+      "tameable": 30,
+      "territoriality": 30
+    },
+    "weapons": []
+  },
+  "rig": {
+    "format": "pip-creature-rig",
+    "v": 1,
+    "id": "cr_yard_bird",
+    "name": "Sparrow",
+    "tags": ["animal","bird"],
+    "size": {
+      "class": "tiny"
+    },
+    "face": {
+      "blush": true
+    },
+    "about": "Wings: a bird, a bat, a moth. Flaps, glides now and then, bobs in the air; leans into its flight.",
+    "chains": [],
+    "gait": {
+      "kind": "flap",
+      "bob": 1.4,
+      "hover": 11,
+      "hz": 3,
+      "lift": 2.6,
+      "perch": "hop",
+      "speed": {
+        "run": "sprint",
+        "walk": "brisk"
+      },
+      "stride": 6
+    },
+    "legs": [],
+    "look": {
+      "part": "head",
+      "pitch": 25,
+      "yaw": 50
+    },
+    "mats": {
+      "beak": ["#9f6d59","#5e4a44","#302726","#050404"],
+      "belly": ["#ffffff","#efe0c4","#dcbb8b","#c58b55"],
+      "cap": ["#b7b2c9","#8e8c98","#6b6a6d","#464646"],
+      "feather": ["#cda87a","#a07850","#6a4f3a","#372820"],
+      "wing": ["#c58546","#7e5636","#463021","#120c09"]
+    },
+    "parts": [
+      {"id":"body","tags":["body"],"at":[0,4.5,0],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":null,"shape":{"kind":"ellipsoid","size":[8,8.4,9],"mat":"feather","mat2":"belly","split":-0.1}},
+      {"id":"head","tags":["head"],"at":[0,5.8,1.2],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"body","shape":{"kind":"ellipsoid","size":[8,7.4,7.2],"mat":"feather"}},
+      {"id":"beak","tags":["mouth"],"at":[0,-1,3.6],"joint":{"kind":"fixed"},"parent":"head","rest":[90,0,0],"shape":{"kind":"cone","size":[1.6,2,1.4],"mat":"beak","off":[0,0,1]}},
+      {"id":"eyeL","at":[2.1,0.8,3.1],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.4,2.4,2.4]}},
+      {"id":"eyeR","at":[-2.1,0.8,3.1],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.4,2.4,2.4]}},
+      {"id":"wingL","tags":["wing"],"at":[3.6,1.6,0],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"flap","amp":48,"axis":"z","bias":8,"fold":[55,0,-92],"glide":2.6,"hz":3},"parent":"body","rest":[0,0,10],"shape":{"kind":"disc","size":[9.5,0.9,6],"mat":"wing","off":[3.9899999999999998,0,0]}},
+      {"id":"wingR","tags":["wing"],"at":[-3.6,1.6,0],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"flap","amp":-48,"axis":"z","bias":-8,"fold":[55,0,92],"glide":2.6,"hz":3},"parent":"body","rest":[0,0,-10],"shape":{"kind":"disc","size":[9.5,0.9,6],"mat":"wing","off":[-3.9899999999999998,0,0]}},
+      {"id":"tail","tags":["tail"],"at":[0,-1,-4],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"spring","amp":6,"axis":"x","hz":1.5},"parent":"body","rest":[-12,0,0],"shape":{"kind":"disc","size":[5,0.8,6.4],"mat":"wing","off":[0,0,-1.8]}},
+      {"id":"footL","at":[1.6,-4.4,0.6],"joint":{"kind":"fixed"},"parent":"body","shape":{"kind":"ellipsoid","size":[1.4,1,2],"mat":"beak"}},
+      {"id":"footR","at":[-1.6,-4.4,0.6],"joint":{"kind":"fixed"},"parent":"body","shape":{"kind":"ellipsoid","size":[1.4,1,2],"mat":"beak"}},
+      {"id":"cap","at":[0,2.9,-0.9],"blend":true,"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"ellipsoid","size":[5.4,2.6,5.2],"mat":"cap"}},
+      {"id":"bib","at":[0,1.4,3.4],"blend":true,"joint":{"kind":"fixed"},"parent":"body","shape":{"kind":"ellipsoid","size":[4.4,4.2,2.6],"mat":"belly"}}
+    ],
+    "plan": "flyer",
+    "scale": 1
+  },
+  "version": 1
+}

@@ -1,0 +1,201 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_c29_belltent",
+  "name": "A bell tent",
+  "status": "built",
+  "tags": [],
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T11:40:03.810Z",
+    "conflicts": [],
+    "index": "1ik2ni7",
+    "seed": 2,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "c29_belltent",
+  "cost": {
+    "usd": 0
+  },
+  "created": "2026-10-07T11:40:03.632Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"1 room on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a small footprint, up to 192 × 144 px","why":"the rooms need about 10% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_earth_packed","label":"Packed earth","key":"floor:earth packed","rooms":["r1"],"standIn":null,"verdict":"strong","what":"floor: earth packed","why":"matches “Packed earth”"},{"id":"fab_burlap","label":"Burlap","key":"wall:canvas","rooms":["r1"],"standIn":"fab_burlap","verdict":"stand-in","what":"wall: canvas","why":"“Burlap” stands in for it"}],"pips":3,"share":0.8,"word":"Mostly"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"cellar_post","label":"Timber post","must":false,"room":"inside the tent","verdict":"stand-in","what":"a tent pole","why":"“Timber post” stands in for it (Claude: a fair stand-in: Timber post will do for tent pole)"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"inside the tent","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"inside the tent","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"sf_floor_cushion","label":"Floor cushion (tufted)","must":false,"room":"inside the tent","verdict":"strong","what":"cushions","why":"matches “Floor cushion (tufted)”"},{"id":"bd_cot","label":"Cot (camp bed)","must":false,"room":"inside the tent","verdict":"strong","what":"a cot","why":"matches “Cot (camp bed)”"}],"pips":4,"rooms":[{"id":"r1","label":"inside the tent","kind":"tent_space","floor":"ground","n":5,"pips":4,"share":0.9,"strong":4}],"share":0.9,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the warm-dim feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","room":"inside the tent","verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: latches only","why":"Village.Locks has every kind it needs (latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"verdict":"strong","what":"no people","why":"none asked for"}],"pips":4,"share":1,"word":"Confident"}
+    ],
+    "hash": "t50ci2",
+    "index": "1ik2ni7",
+    "matches": [
+      {"id":"cellar_post","label":"Timber post","asked":null,"key":"r1:tent_pole","must":false,"n":1,"need":"tent_pole","opt":false,"room":"r1","score":0.72,"standIn":"cellar_post","verdict":"stand-in","what":"a tent pole","why":"“Timber post” stands in for it (Claude: a fair stand-in: Timber post will do for tent pole)"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r1:rug","must":false,"n":1,"need":"rug","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lantern_barn","label":"Barn lantern (kerosene)","asked":null,"key":"r1:lantern","must":false,"n":1,"need":"lantern","opt":false,"room":"r1","score":0.9,"standIn":null,"verdict":"strong","what":"lanterns","why":"matches “Barn lantern (kerosene)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r1:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"sf_floor_cushion","label":"Floor cushion (tufted)","asked":null,"key":"r1:cushion","must":false,"n":2,"need":"cushion","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"cushions","why":"matches “Floor cushion (tufted)”"},
+      {"id":"bd_cot","label":"Cot (camp bed)","asked":null,"key":"r1:cot","must":false,"n":1,"need":"cot","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a cot","why":"matches “Cot (camp bed)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"inside the tent","kind":"tent_space","floor":"ground","n":5,"pips":4,"share":0.9,"strong":4}
+    ]
+  },
+  "generated": [],
+  "jobs": [
+    {
+      "id": "j_20261007114003_0f3d16",
+      "kind": "build.understand",
+      "at": "2026-10-07T11:40:03.798Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007100744_c3d6ff",
+      "kind": "build.plan",
+      "at": "2026-10-07T11:40:04.151Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "The Bell Tent",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"tent_pole","pick":"cellar_post"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"lantern","pick":"lt_lantern_barn"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":2,"need":"cushion","pick":"sf_floor_cushion"},{"n":1,"need":"cot","pick":"bd_cot"}],"lights":[],"smalls":{"density":"some","themes":["sv_tankard","tw_mug","st_book_open","st_book","lt_candle_hurricane","lt_tapers_bundle"]}}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "p1",
+      "kind": "asset",
+      "estimate": {
+        "gen": 0,
+        "seconds": 40,
+        "usd": 0.05
+      },
+      "key": "need:tent_pole",
+      "need": "tent_pole",
+      "recommended": false,
+      "route": "model",
+      "standIn": "cellar_post",
+      "standInLabel": "Timber post",
+      "ticked": false,
+      "usedBy": ["inside the tent: a tent pole"],
+      "what": "a tent pole",
+      "why": "Timber post stands in for it now"
+    },
+    {
+      "id": "p2",
+      "kind": "material",
+      "estimate": {
+        "gen": 0,
+        "seconds": 15,
+        "usd": 0.006
+      },
+      "key": "mat:wall:canvas",
+      "recommended": false,
+      "route": "material",
+      "standIn": "fab_burlap",
+      "standInLabel": "Burlap",
+      "ticked": false,
+      "usedBy": ["r1"],
+      "what": "a canvas wall material",
+      "why": "Burlap stands in for it now"
+    }
+  ],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": [],
+      "roles": [],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a bell tent"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the bell tent's usual floors"},
+      {"confirmed":false,"field":"size","guess":"small","text":"about the farmhouse's size","why":"nothing said how big, so the bell tent's usual size"},
+      {"confirmed":false,"field":"lighting","guess":"warm-dim","text":"warm and dim light","why":"the bell tent's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the bell tent's usual floors","value":"one floor"},
+      {"field":"size","from":"the bell tent's usual size","value":"small"},
+      {"field":"mood","from":"the bell tent preset","value":"cosy"},
+      {"field":"condition","from":"the bell tent preset","value":"lived-in"},
+      {"field":"lighting","from":"the bell tent preset","value":"warm-dim"},
+      {"field":"security","from":"the bell tent preset","value":"none"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [
+      {"key":"d1","ok":true,"why":"Timber post will do for tent pole"}
+    ],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"inside the tent","kind":"tent_space","area":[2400,20000],"floor":"ground","why":"","zone":"public"}
+    ],
+    "questions": [],
+    "summary": "A cosy bell tent of one floor, about the farmhouse's size. An inside the tent. No people, unless you'd like some. Lived-in, warm and dim light.",
+    "type": {
+      "id": "tent:bell",
+      "why": "from “bell tent”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T11:40:04.235Z",
+  "versions": [
+    {
+      "at": "2026-10-07T11:40:04.220Z",
+      "building": "buildings/c29-belltent.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 17,
+      "seed": 2,
+      "what": "generate"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_serpent",
+  "name": "Serpent",
+  "tags": ["animal","reptile"],
+  "size": {
+    "class": "small"
+  },
+  "face": {
+    "blush": true,
+    "mouth": "smile"
+  },
+  "about": "A segmented body with no legs: a snake, a worm, a caterpillar. Slithers by a wave that travels down its body at its own speed.",
+  "chains": [
+    {
+      "kind": "body",
+      "amp": 26,
+      "axis": "y",
+      "parts": ["seg0","seg1","seg2","seg3","seg4","seg5","seg6"],
+      "wave": 6,
+      "wavePx": 19.2
+    }
+  ],
+  "gait": {
+    "kind": "slither",
+    "speed": {
+      "run": "brisk",
+      "walk": "slow"
+    }
+  },
+  "legs": [],
+  "look": {
+    "part": "head",
+    "pitch": 20,
+    "yaw": 40
+  },
+  "mats": {
+    "belly": ["#fff6c8","#efe09a","#c2b070","#7f7248"]
+  },
+  "parts": [
+    {
+      "id": "seg0",
+      "tags": ["body"],
+      "at": [0,2.9,6],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": null,
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [6.2,5.6,5],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.4
+      }
+    },
+    {
+      "id": "seg1",
+      "at": [0,0,-3.2],
+      "joint": {
+        "kind": "ball",
+        "max": [20,60,10],
+        "min": [-20,-60,-10]
+      },
+      "parent": "seg0",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [5.65,5.15,5],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.4
+      }
+    },
+    {
+      "id": "seg2",
+      "at": [0,0,-3.2],
+      "joint": {
+        "kind": "ball",
+        "max": [20,60,10],
+        "min": [-20,-60,-10]
+      },
+      "parent": "seg1",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [5.1,4.7,5],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.4
+      }
+    },
+    {
+      "id": "seg3",
+      "at": [0,0,-3.2],
+      "joint": {
+        "kind": "ball",
+        "max": [20,60,10],
+        "min": [-20,-60,-10]
+      },
+      "parent": "seg2",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [4.55,4.25,5],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.4
+      }
+    },
+    {
+      "id": "seg4",
+      "at": [0,0,-3.2],
+      "joint": {
+        "kind": "ball",
+        "max": [20,60,10],
+        "min": [-20,-60,-10]
+      },
+      "parent": "seg3",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [4,3.8,5],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.4
+      }
+    },
+    {
+      "id": "seg5",
+      "at": [0,0,-3.2],
+      "joint": {
+        "kind": "ball",
+        "max": [20,60,10],
+        "min": [-20,-60,-10]
+      },
+      "parent": "seg4",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [3.45,3.35,5],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.4
+      }
+    },
+    {
+      "id": "seg6",
+      "at": [0,0,-3.2],
+      "joint": {
+        "kind": "ball",
+        "max": [20,60,10],
+        "min": [-20,-60,-10]
+      },
+      "parent": "seg5",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [2.9,2.9,5],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.4
+      }
+    },
+    {
+      "id": "head",
+      "tags": ["head","mouth"],
+      "at": [0,2.2,3.4],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "seg0",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [7.6,6.4,7],
+        "mat": "scale",
+        "mat2": "belly",
+        "off": [0,0,0.6],
+        "split": -0.55
+      }
+    },
+    {
+      "id": "eyeL",
+      "at": [1.9,1.2,3.4],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "eye",
+        "size": [2.4,2.4,2.4]
+      }
+    },
+    {
+      "id": "eyeR",
+      "at": [-1.9,1.2,3.4],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "eye",
+        "size": [2.4,2.4,2.4]
+      }
+    },
+    {
+      "id": "tongue",
+      "at": [0,-1.6,3.8],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "piston",
+        "amp": 10,
+        "axis": "z",
+        "hz": 1.6
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "capsule",
+        "size": [0.7,1,1],
+        "mat": "tongue",
+        "r2": 0.5,
+        "to": [0,0,2]
+      }
+    }
+  ],
+  "plan": "serpent",
+  "scale": 1.25
+}

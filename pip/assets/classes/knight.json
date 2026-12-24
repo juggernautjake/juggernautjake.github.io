@@ -1,0 +1,53 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "knight",
+  "name": "Knight",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes.","Creator C45: a staff in hand is held like a short spear (the thrust), and the idle is a guard stance (the golden example mage + knight: K1, K9)."],
+  "abilities": ["ab_stand_firm"],
+  "affinity": ["warrior"],
+  "anims": {
+    "idle": "atk_thrust_idle"
+  },
+  "behaviour": "guard",
+  "desc": "Sworn to guard: heavy armour, a steady shield.",
+  "equipment": {
+    "allow": ["armor:heavy","shield"],
+    "deny": [],
+    "proficient": ["sword","spear","shield"],
+    "require": ["armor:heavy"]
+  },
+  "faction": null,
+  "icon": "shield",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {
+    "special": "ab_stand_firm"
+  },
+  "movesets": [
+    {
+      "set": "ms_thrust",
+      "when": "type:sweep"
+    }
+  ],
+  "resist": {
+    "sharp": 1
+  },
+  "speech": {
+    "style": "formal"
+  },
+  "stats": {
+    "add": {
+      "armour": 2,
+      "hp": 25
+    },
+    "max": {},
+    "min": {},
+    "mult": {
+      "speed": 0.95
+    }
+  },
+  "traits": [],
+  "weak": {}
+}

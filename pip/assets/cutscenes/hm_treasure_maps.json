@@ -1,0 +1,99 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_treasure_maps",
+  "name": "The treasure maps (hand-made)",
+  "about": "A bluebird flies in with a rolled-up map and drops it near Pip; he turns to look and says his two lines about it. Three maps, one after another: the gold, the Moonsteel, the old scorched relic map. Hand-made in treasure.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"90–150 s of play into a new game: the gold map","mirror":true,"note":"treasure.js tickSchedule (SCHED.first)"},
+    {"on":"code","when":"25–45 s after the gold spot is dug: the steel map; after the steel spot: the relic map (never more than a minute after the last treasure)","mirror":true,"note":"treasure.js armNext (SCHED.gap); waits for a calm moment: not at bedtime, in a cutscene or while Pip is busy"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 2,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"bird","do":"legacy","est":9,"from":"bird","note":"the next map in the chain is brought now (test play: in the sandbox, put back after)","scene":"treasure","timeout":40}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Maps",
+        "value": "gold → steel → relic (each after the spot before it is dug)"
+      },
+      {
+        "label": "Saved in",
+        "value": "localStorage pip-village-treasure"
+      }
+    ],
+    "file": "treasure.js",
+    "params": [
+      {
+        "label": "The first map (gold)",
+        "about": "seconds of play into a new game: a time is rolled between these two",
+        "def": [90,150],
+        "key": "first",
+        "max": 900,
+        "min": 10,
+        "type": "range"
+      },
+      {
+        "label": "Each next map",
+        "about": "seconds after the spot before it is dug (keep the far end under 45 s: the owner's minute)",
+        "def": [25,45],
+        "key": "gap",
+        "max": 300,
+        "min": 5,
+        "type": "range"
+      },
+      {
+        "label": "Pip's lines about each map",
+        "about": "two lines per map, each [text, mood]; a recorded clip with the same words plays itself (change the words and he says it in his chirp voice)",
+        "def": {
+          "gold": [
+            ["What's that over there on the ground?","neutral"],
+            ["Looks like some kind of paper rolled up over there… I wonder where that came from…","neutral"]
+          ],
+          "relic": [
+            ["Another one?! Somebody really wants me to find something…","excited"],
+            ["This one looks really old… I better go see!","neutral"]
+          ],
+          "steel": [
+            ["That looks like another treasure map!","excited"],
+            ["Whoa, where are these maps coming from? I better go check it out!","excited"]
+          ]
+        },
+        "key": "mapLines",
+        "type": "pairs"
+      }
+    ],
+    "rules": ["The maps come one at a time: each waits for the spot before it to be dug.","The next map is never more than a minute after the last treasure (the gap, then at most 15 s waiting for a calm moment).","Pip says two lines about each map, a few seconds apart, never over another of his lines; once he picks the map up the rest are dropped."],
+    "scene": "treasure",
+    "tune": {}
+  }
+}

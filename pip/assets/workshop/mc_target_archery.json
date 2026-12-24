@@ -1,0 +1,237 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_target_archery",
+ "name": "Archery target (straw)",
+ "label": "Archery target (straw)",
+ "era": "1890s",
+ "cat": "Mechanisms/Bells and targets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "floor",
+ "foot": {
+  "w": 16,
+  "d": 8
+ },
+ "meta": {
+  "h": 26
+ },
+ "regions": {
+  "stand": {
+   "label": "Stand",
+   "mat": "pine"
+  },
+  "straw": {
+   "label": "Straw",
+   "mat": "wicker"
+  },
+  "ring": {
+   "label": "Ring",
+   "mat": "paintRed"
+  },
+  "gold": {
+   "label": "Bullseye",
+   "mat": "gilt"
+  },
+  "arrow": {
+   "label": "Arrow",
+   "mat": "walnut"
+  }
+ },
+ "parts": [
+  {
+   "id": "legL",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -5,
+    -5,
+    10
+   ],
+   "size": [
+    1.6,
+    1.6,
+    20
+   ],
+   "rot": [
+    0,
+    0,
+    8
+   ],
+   "region": "stand",
+   "mirror": "x"
+  },
+  {
+   "id": "legB",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -7,
+    9
+   ],
+   "size": [
+    1.6,
+    1.6,
+    18
+   ],
+   "rot": [
+    20,
+    0,
+    0
+   ],
+   "region": "stand"
+  },
+  {
+   "id": "boss",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -3.4,
+    16
+   ],
+   "size": [
+    16,
+    16,
+    3.4
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "straw",
+   "pattern": "stripes"
+  },
+  {
+   "id": "ring1",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -1.6,
+    16
+   ],
+   "size": [
+    10,
+    10,
+    0.4
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "ring"
+  },
+  {
+   "id": "ring2",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -1.4,
+    16
+   ],
+   "size": [
+    6.4,
+    6.4,
+    0.4
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "straw"
+  },
+  {
+   "id": "gold",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -1.2,
+    16
+   ],
+   "size": [
+    3,
+    3,
+    0.4
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "gold"
+  },
+  {
+   "id": "arrow",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    1.2,
+    1.2,
+    16.6
+   ],
+   "size": [
+    0.7,
+    0.7,
+    6
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "arrow",
+   "hidden": true
+  },
+  {
+   "id": "fletch",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    1.2,
+    4.2,
+    16.6
+   ],
+   "size": [
+    1.8,
+    0.6,
+    1.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "ring",
+   "hidden": true
+  }
+ ],
+ "states": [
+  "plain",
+  "hit"
+ ],
+ "stateDefs": {
+  "hit": {
+   "parts": {
+    "arrow": {
+     "hidden": false
+    },
+    "fletch": {
+     "hidden": false
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

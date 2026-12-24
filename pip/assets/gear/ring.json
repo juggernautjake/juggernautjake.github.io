@@ -1,0 +1,200 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "ring",
+  "name": "Ring",
+  "notes": "A band for his finger, with a little stone: worn on either hand (two rings at most).",
+  "slot": "ring1",
+  "layer": "hands",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": "copper",
+  "materials": ["copper","silver","gold"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "hands",
+      "do": [
+        {
+          "if": "!back",
+          "then": [
+            {
+              "set": ["round(hL[0])","round(hL[1])","pc(rg.gem,0,0,0)"]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "sapphire": {
+      "label": "sapphire",
+      "regions": {
+        "gem": {
+          "ramp": ["#d0e4ff","#5a88e0","#3456a8","#203470"],
+          "alt": ["#abbbd1","#4a70b8","#2b478a","#1a2b5c"],
+          "tex": null
+        }
+      }
+    },
+    "emerald": {
+      "label": "emerald",
+      "regions": {
+        "gem": {
+          "ramp": ["#c8ffd8","#40c070","#24884a","#14562e"],
+          "alt": ["#a4d1b1","#349d5c","#1e703d","#104726"],
+          "tex": null
+        }
+      }
+    },
+    "pearl": {
+      "label": "pearl",
+      "regions": {
+        "gem": {
+          "ramp": ["#ffffff","#f6f0e8","#dcd0c4","#a89a8e"],
+          "alt": ["#d1d1d1","#cac5be","#b4aba1","#8a7e74"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "bone": "handL",
+      "at": [0,0.9,0.9],
+      "r": [0.55,0.55,0.55],
+      "region": "gem",
+      "hi": 0.3,
+      "dbias": 0.9
+    },
+    {
+      "kind": "blob",
+      "bone": "handL",
+      "at": [0,0.6,0.7],
+      "r": [0.7,0.35,0.7],
+      "region": "main",
+      "hi": 0.5,
+      "dbias": 0.8
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Band",
+      "ramp": ["#f8c098","#d88850","#a05a34","#6a3824"],
+      "alt": ["#cb9d7d","#b17042","#834a2b","#572e1e"],
+      "tex": "met_brass",
+      "materials": {
+        "silver": {
+          "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+          "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+          "tex": "met_hammered"
+        },
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    },
+    "gem": {
+      "label": "Stone",
+      "ramp": ["#ffc0c0","#e85060","#a83040","#6a1e2c"],
+      "alt": ["#d19d9d","#be424f","#8a2734","#571924"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "copper": {
+      "band": "B0",
+      "rarity": "common",
+      "value": 6,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 0,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "silver": {
+      "band": "B1",
+      "rarity": "rare",
+      "value": 25,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "gold": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 80,
+      "stats": {
+        "armor": 0,
+        "luck": 2,
+        "magic": 1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 6,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

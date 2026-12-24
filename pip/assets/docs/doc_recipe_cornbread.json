@@ -1,0 +1,40 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_recipe_cornbread",
+  "kind": "recipe",
+  "title": "Mom's Cornbread",
+  "author": "Mom",
+  "hand": "mom",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "cream",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Mom's Cornbread"
+        },
+        {
+          "t": "p",
+          "text": "1 cup cornmeal · 1 cup flour · 1 spoon sugar · 1 spoon baking powder · a pinch of salt · 1 egg · 1 cup buttermilk · lard for the skillet"
+        },
+        {
+          "t": "p",
+          "text": "Heat the skillet with the lard in it till it smokes. Stir it all together, not too much. Pour it in. Bake till golden, about as long as it takes Pip to ask \"is it ready yet?\" eleven times."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

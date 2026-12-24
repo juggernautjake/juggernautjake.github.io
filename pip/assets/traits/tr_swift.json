@@ -1,0 +1,28 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_swift",
+  "name": "Swift",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "perk",
+  "anims": {},
+  "auras": [],
+  "desc": "Light on their feet.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "feather",
+  "immune": [],
+  "locomotion": {
+    "speed": 1.15
+  },
+  "resist": {},
+  "stats": {
+    "add": {},
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {},
+  "when": "always"
+}

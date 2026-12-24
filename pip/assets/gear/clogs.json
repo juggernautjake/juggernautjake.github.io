@@ -1,0 +1,133 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "clogs",
+  "name": "Wooden clogs",
+  "notes": "Carved wooden clogs with a turned-up toe. They clop.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Wood",
+      "alt": ["#bc9268","#a87444","#83573f","#593a35"],
+      "ramp": ["#c2976a","#b07a46","#885b41","#5c3c36"],
+      "tex": "fab_twill"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["wood"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "dark oak",
+      "regions": {
+        "main": {"alt":["#967b65","#7a5a44","#64463f","#473035"],"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":"fab_twill"}
+      }
+    },
+    "painted": {
+      "label": "painted blue",
+      "regions": {
+        "main": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null}
+      }
+    },
+    "pale": {
+      "label": "pale willow",
+      "regions": {
+        "main": {"alt":["#c2976a","#b07a46","#885b41","#5c3c36"],"ramp":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"tex":"fab_twill"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.3,1.3],
+      "bone": "footL",
+      "r": [1.95,1.35,2.9],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.3,1.3],
+      "bone": "footR",
+      "r": [1.95,1.35,2.9],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.2,3.5],
+      "bone": "footL",
+      "r": [1,0.7,0.8],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.2,3.5],
+      "bone": "footR",
+      "r": [1,0.7,0.8],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": "smithy",
+  "src": "craft",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "value": 5,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

@@ -1,0 +1,268 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "spellbook",
+  "name": "Spellbook",
+  "notes": "A leather-bound book of small charms, its pages full of Mom's careful handwriting and stranger hands before hers.",
+  "slot": "offhand",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B1",
+  "classAffinity": ["mage"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": [],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "let": {
+              "x": "round(hL[0])"
+            }
+          },
+          {
+            "let": {
+              "y": "round(hL[1])"
+            }
+          },
+          {
+            "if": "side",
+            "then": [
+              {
+                "rows": ["cp","cp","cK","cp"],
+                "x": "x + 0",
+                "y": "y + -3",
+                "pal": "pal"
+              }
+            ],
+            "else": [
+              {
+                "rows": ["cccc","cppc","cccK","cccc"],
+                "x": "x + -2",
+                "y": "y + -3",
+                "pal": "pal"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": [],
+  "letters2d": {
+    "c": "cover.1",
+    "p": "pages.0",
+    "K": "clasp.0"
+  },
+  "material": "bookRed",
+  "materials": ["bookRed","bone","gold"],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": [
+        ["Lw","sk.sides.L"],
+        ["fwd","norm(sub(Lw.wr,Lw.el))"],
+        ["h","add(Lw.wr,mulS(fwd,1.0))"],
+        ["oz","norm(mv(T.M,[0,0,1]))"],
+        ["ox","norm(sub(Lw.sh,sk.sides.R.sh))"],
+        ["up","norm(add(mv(T.M,[0,1,0]),add(mulS(ox,0.28),mulS(oz,0.32))))"]
+      ]
+    },
+    {
+      "let": [
+        ["bc","add(h,add(mulS(up,0.6),add(mulS(ox,-0.9),mulS(oz,1.4))))"],
+        ["BM","frame3(ox,up,oz)"]
+      ]
+    },
+    {
+      "blob": {
+        "c": "bc",
+        "r": [2.2,2.7,0.95],
+        "M": "BM",
+        "shape": "min(1.35, 1 / max(abs(u[0]), max(abs(u[1]), abs(u[2]) * 0.8)))",
+        "mat": "=abs(u[2]) > 0.55 || u[0] < -0.72 ? tone(TX[\"cover\"], u[0] * 8, u[1] * 8, \"cover\") : 'pages'",
+        "g": "gear",
+        "o": {
+          "hi": 0.5,
+          "dbias": 1.1
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(bc, mv(BM, [2.3, 0, 0]))",
+        "r": [0.45,0.7,0.55],
+        "M": "BM",
+        "mat": "clasp",
+        "g": "gear",
+        "o": {
+          "hi": 0.6,
+          "dbias": 1.3
+        }
+      }
+    }
+  ],
+  "presets": {
+    "green": {
+      "label": "green cover",
+      "regions": {
+        "cover": {
+          "ramp": ["#8ab07a","#5a8a4a","#3e6634","#284422"],
+          "alt": ["#719064","#4a713d","#33542b","#21381c"],
+          "tex": "fab_leather_tooled"
+        }
+      }
+    },
+    "blue": {
+      "label": "blue cover",
+      "regions": {
+        "cover": {
+          "ramp": ["#7a8ac8","#4e5ea8","#36427a","#242a52"],
+          "alt": ["#6471a4","#404d8a","#2c3664","#1e2243"],
+          "tex": "fab_leather_tooled"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "cover": {
+      "label": "Cover",
+      "ramp": ["#d0685c","#a8443c","#7a2e2e","#4e1e22"],
+      "alt": ["#ab554b","#8a3831","#642626","#40191c"],
+      "tex": "fab_leather_tooled",
+      "materials": {
+        "bone": {
+          "ramp": ["#fbf4e0","#e6d6b4","#b8a482","#7e6c52"],
+          "alt": ["#cec8b8","#bdaf94","#97866b","#675943"],
+          "tex": null
+        },
+        "gold": {
+          "ramp": ["#8a6aa8","#5c4280","#432e60","#2c1e42"],
+          "alt": ["#71578a","#4b3669","#37264f","#241936"],
+          "tex": "fab_velvet"
+        }
+      }
+    },
+    "pages": {
+      "label": "Pages",
+      "ramp": ["#fffaf0","#f2e8cc","#cabc94","#8e7e5c"],
+      "alt": ["#d1cdc5","#c6bea7","#a69a79","#74674b"],
+      "tex": null
+    },
+    "clasp": {
+      "label": "Clasp",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass",
+      "materials": {
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        },
+        "bone": {
+          "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+          "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+          "tex": "met_hammered"
+        }
+      }
+    }
+  },
+  "set": "hedgeWizard",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "bookRed": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 25,
+      "stats": {
+        "armor": 0,
+        "luck": 0,
+        "magic": 1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "bone": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "value": 80,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 2,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "gold": {
+      "band": "B4",
+      "gate": "highmere",
+      "rarity": "epic",
+      "value": 380,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 4,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 25,
+  "variants": ["colour presets","worn","golden"],
+  "wave": "G4"
+}

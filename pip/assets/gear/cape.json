@@ -1,0 +1,134 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "cape",
+  "name": "Cape",
+  "notes": "A wool cape from the shoulders to the knee, fastened with a clasp at the throat, swinging behind.",
+  "slot": "back",
+  "layer": "backCloth",
+  "regions": {
+    "clasp": {
+      "label": "Clasp",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Wool",
+      "alt": ["#c8786b","#b8554a","#8d4243","#5f2e37"],
+      "ramp": ["#a45f55","#8e3a32","#713033","#4f242e"],
+      "tex": "fab_wool_felt"
+    },
+    "trim": {
+      "label": "Edge",
+      "ramp": ["#945964","#7a3446","#642d41","#472136"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "backCloth",
+      "views": ["front","side"],
+      "do": [
+        {"let":[["n","tH + 5"]]},
+        {"for":{"v":"j","do":[{"let":[["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],["yy","top + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {"let":[["n","tH + 5"]]},
+        {"for":{"v":"j","do":[{"let":[["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],["yy","top + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {"set":["tx0 + lean + floor(tW / 2) - 1","top","pc(rg.clasp, 0, 0, 1)"]},
+        {"set":["tx0 + lean + floor(tW / 2)","top","pc(rg.clasp, 0, 0, 2)"]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "blue",
+      "regions": {
+        "main": {"alt":["#7a86a9","#56689a","#4c4f78","#393556"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "green": {
+      "label": "green",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":null}
+      }
+    },
+    "grey": {
+      "label": "grey",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    },
+    "plaid": {
+      "label": "plaid",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_plaid"},
+        "trim": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "cape",
+      "bottom": -6.5,
+      "region": "main",
+      "top": 9.8,
+      "trim": "trim",
+      "width": 1.05
+    },
+    {
+      "kind": "blob",
+      "at": [0,10.2,2.7],
+      "bone": "torso",
+      "r": [0.8,0.7,0.5],
+      "region": "clasp"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "value": 6,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

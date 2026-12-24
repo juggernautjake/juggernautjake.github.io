@@ -1,0 +1,201 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "mailCoif",
+  "name": "Mail coif",
+  "notes": "A hood of mail over a padded cap, open at the face, falling over the shoulders in a short cape. Worn alone, or under a kettle hat in the stories.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Mail",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "moonsteel": {"alt":["#ffffff","#dce8fa","#9fb4d8","#6a80aa"],"ramp":["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],"tex":"arm_mail"},
+        "rusted": {"alt":["#d08a58","#a8582e","#7a3e2c","#4e2a24"],"ramp":["#a69a92","#7e7470","#5c4c52","#40323c"],"tex":"arm_mail"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "arm_mail"
+    },
+    "trim": {
+      "label": "Brow lace",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    }
+  },
+  "hair": "hidden",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["warrior","cleric"],
+  "covers": ["hair","ears"],
+  "held": null,
+  "kinds": ["metal"],
+  "material": "chain",
+  "materials": ["chain","rusted","moonsteel"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "t": "trim.1",
+      "M": "main.2",
+      "m": "main.1"
+    },
+    "views": {
+      "back": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...mmmmmm...",
+          ".mmmmmmmmmm.",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "mmmmmmmmmmmm",
+          "MMMMMMMMMMMM"
+        ]
+      },
+      "front": {
+        "x": -1,
+        "y": -2,
+        "rows": [
+          "...mmmmmm...",
+          ".mmmmmmmmmm.",
+          "mmmmmmmmmmmm",
+          "mmttttttttmm",
+          "mM........Mm",
+          "mM........Mm",
+          "mM........Mm",
+          "mM........Mm",
+          "mM........Mm",
+          "mm........mm",
+          "mmm......mmm",
+          "mmmmm..mmmmm"
+        ]
+      },
+      "side": {
+        "x": -2,
+        "y": -2,
+        "rows": [
+          "...mmmmmm....",
+          ".mmmmmmmmmm..",
+          "mmmmmmmmmmmM.",
+          "mmmmmmmmtt...",
+          "mmmmmmmM.....",
+          "mmmmmmmM.....",
+          "mmmmmmmM.....",
+          "mmmmmmmM.....",
+          "mmmmmmmM.....",
+          "mmmmmmmm.....",
+          "mmmmmmmmm....",
+          "mmmmmmmmmm..."
+        ]
+      }
+    }
+  },
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - tH - 2"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "prims": [
+    {
+      "kind": "shell",
+      "face": [0.66,0.56],
+      "at": [0,0.6,-0.5],
+      "bands": [
+        {"from":0.5,"region":"trim","to":0.6}
+      ],
+      "cut": -0.62,
+      "hi": 0.55,
+      "nape": -0.95,
+      "pad": [0.85,0.75,0.95],
+      "region": "main"
+    },
+    {
+      "kind": "sweep",
+      "from": 7.6,
+      "hem": "scallop",
+      "hi": 0.55,
+      "neck": false,
+      "pad": 1.15,
+      "region": "main",
+      "to": 10.9
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "chain": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 35
+    },
+    "moonsteel": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":1,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 90
+    },
+    "rusted": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 12
+    }
+  },
+  "value": 35,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

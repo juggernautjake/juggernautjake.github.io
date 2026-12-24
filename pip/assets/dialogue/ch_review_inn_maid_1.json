@@ -1,0 +1,275 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_inn_maid_1",
+  "who": "ch_review_inn_maid_1",
+  "name": "Verity Sloane",
+  "made": "2026-10-07T15:03:41.664Z",
+  "by": "claude",
+  "job": "j_20261007150232_7e0707",
+  "style": "Soft and quick, tucking small jokes between sentences.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Oh, hello Pip! Mind, I've just swept there.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon! The sheets are drying and smell like clover.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Lamps are lit, so you've timed it nicely.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Pip! I was just thinking about you. Well, about dust, then you.",
+      "mood": "laughing",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "dot",
+      "when": "any",
+      "with": "",
+      "text": "Dot says I'll wear a hole in the floor, scrubbing. I say good.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "eben",
+      "when": "any",
+      "with": "",
+      "text": "Eben tracks in half the paddock. I've started leaving him a doormat with a note.",
+      "mood": "cross",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "rooms",
+      "when": "any",
+      "with": "",
+      "text": "Five guest rooms, one linen store, and one very stubborn cobweb.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "linens",
+      "when": "any",
+      "with": "",
+      "text": "Hang sheets in the sun and they hold the day till bedtime.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "stitching",
+      "when": "any",
+      "with": "",
+      "text": "Mrs. Booth taught me a feather stitch. Tiny as a sparrow's footprint.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "humming",
+      "when": "any",
+      "with": "",
+      "text": "I hum when I fold. Folds come out straighter that way, truly.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain! Shut the windows and fetch the towels, quick.",
+      "mood": "surprised",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Fine drying weather. Every sheet on the line!",
+      "mood": "excited",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Fluff, fold, tuck, done.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Who left a sock here?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Fresh linen, coming through!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hmm-hm-hmm, dust be gone.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hee! You nearly made me drop the pillowcases.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Is that so? Gracious, a whole new tale.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh dear. I'll put the kettle on for that.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Bye now! Wipe your boots on the way out.",
+      "mood": "happy",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Sleep well, Pip. I'm off to turn down the beds.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Lavender! Under every pillow it goes. You've made my whole week.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "A ribbon. Pretty as a robin's egg, thank you.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hm. I'll tuck it in my apron pocket, shall I?",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Mud? On my clean floor? Oh, Pip, no.",
+      "mood": "cross",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Your Mom's pies are the talk of the kitchen, you know.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

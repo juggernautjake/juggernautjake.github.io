@@ -1,0 +1,98 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_crystal_light",
+ "name": "Crystal light",
+ "about": "Two cold crystals; light both with fire (a fire arrow, a small fire beside it) or magic and the vault's portcullis lifts.",
+ "difficulty": 3,
+ "size": {
+  "w": 100,
+  "d": 80
+ },
+ "tags": [
+  "crystal",
+  "fire",
+  "magic",
+  "and",
+  "gate"
+ ],
+ "resets": "they stay lit (the vault stays open): nothing to undo",
+ "hint": {
+  "text": "Cold stones that remember the sun. A flame might wake them.",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "c1",
+   "a": "mc_crystal",
+   "dx": -30,
+   "dy": -4
+  },
+  {
+   "key": "c2",
+   "a": "mc_crystal",
+   "dx": 30,
+   "dy": -4
+  },
+  {
+   "key": "and",
+   "a": "editor:logic",
+   "dx": 0,
+   "dy": 20,
+   "logic": {
+    "op": "and"
+   }
+  },
+  {
+   "key": "gate",
+   "a": "mc_portcullis",
+   "dx": 0,
+   "dy": -34,
+   "label": "the vault gate"
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -50,
+   "dy": -36,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "c1",
+   "to": "and"
+  },
+  {
+   "from": "c2",
+   "to": "and"
+  },
+  {
+   "from": "and",
+   "when": "on",
+   "to": "gate",
+   "do": "open"
+  }
+ ],
+ "solve": [
+  {
+   "fire": "c1"
+  },
+  {
+   "expect": {
+    "gate": "closed"
+   }
+  },
+  {
+   "fire": "c2"
+  },
+  {
+   "expect": {
+    "gate": "open"
+   }
+  }
+ ],
+ "fails": []
+}

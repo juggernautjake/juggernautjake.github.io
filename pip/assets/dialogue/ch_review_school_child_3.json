@@ -1,0 +1,115 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_school_child_3",
+  "who": "ch_review_school_child_3",
+  "name": "Wren Alder",
+  "made": "2026-10-07T14:45:22.529Z",
+  "by": "claude",
+  "job": "j_20261007144441_236201",
+  "style": "Soft and careful, with lots of 'why' and 'I wonder'.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "books",
+      "when": "any",
+      "with": "",
+      "text": "Oh, hello Pip. I was reading.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "birds",
+      "when": "afternoon",
+      "with": "",
+      "text": "Good afternoon. Have you seen the swallows?",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "stars",
+      "when": "any",
+      "with": "",
+      "text": "I wonder how many stars there are. Miss Hollis says too many to count.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Tilly",
+      "when": "any",
+      "with": "",
+      "text": "Tilly and I share a table. She sweeps, I read.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "rain",
+      "with": "",
+      "text": "Rain makes the windows sing.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "I wonder why?",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh! Goodness.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Goodbye, Pip. Mind the puddles.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "A feather! It is perfect.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh. Thank you, I think.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

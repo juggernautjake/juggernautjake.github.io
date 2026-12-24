@@ -1,0 +1,101 @@
+{
+  "format": "pip-loot",
+  "version": 1,
+  "id": "pantry_common",
+  "name": "The pantry (everyday)",
+  "band": "plain",
+  "rolls": [
+    2,
+    4
+  ],
+  "entries": [
+    {
+      "kind": "apple",
+      "w": 10,
+      "n": [
+        1,
+        3
+      ]
+    },
+    {
+      "kind": "pear",
+      "w": 6,
+      "n": [
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "cookie",
+      "w": 6,
+      "n": [
+        1,
+        3
+      ]
+    },
+    {
+      "kind": "bread",
+      "w": 4,
+      "n": 1
+    },
+    {
+      "kind": "jam",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "cheese",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "honey",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "egg",
+      "w": 4,
+      "n": [
+        1,
+        3
+      ],
+      "if": {
+        "time": "morning"
+      }
+    },
+    {
+      "kind": "jarBeets",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "jarTomatoes",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "driedApples",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "pickle",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "gingerSnaps",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "pumpkin",
+      "w": 2,
+      "n": 1,
+      "if": {
+        "season": "autumn"
+      }
+    }
+  ]
+}

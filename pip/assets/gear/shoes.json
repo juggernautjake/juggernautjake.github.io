@@ -1,0 +1,135 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "shoes",
+  "name": "Sunday shoes",
+  "notes": "Polished leather shoes with laces, for church and visiting.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "ramp": ["#5d575d","#3a3440","#3a2d3d","#2f2134"]
+    },
+    "sole": {
+      "label": "Sole",
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "brown": {
+      "label": "brown",
+      "regions": {
+        "main": {"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":null}
+      }
+    },
+    "oxblood": {
+      "label": "oxblood",
+      "regions": {
+        "main": {"ramp":["#945964","#7a3446","#642d41","#472136"],"tex":null}
+      }
+    },
+    "tan": {
+      "label": "tan",
+      "regions": {
+        "main": {"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footL",
+      "r": [1.7,1.2,2.5],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footR",
+      "r": [1.7,1.2,2.5],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-1.15,1.15],
+      "bone": "footL",
+      "r": [1.75,0.35,2.55],
+      "region": "sole"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-1.15,1.15],
+      "bone": "footR",
+      "r": [1.75,0.35,2.55],
+      "region": "sole"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "value": 6,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

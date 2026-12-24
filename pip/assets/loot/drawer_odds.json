@@ -1,0 +1,82 @@
+{
+  "format": "pip-loot",
+  "version": 1,
+  "id": "drawer_odds",
+  "name": "Odds and ends (a drawer)",
+  "band": "good",
+  "rolls": [
+    1,
+    2
+  ],
+  "empty": 0.15,
+  "entries": [
+    {
+      "kind": "twineBall",
+      "w": 4,
+      "n": 1
+    },
+    {
+      "kind": "buttonJar",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "matches",
+      "w": 4,
+      "n": 1
+    },
+    {
+      "kind": "candleStub",
+      "w": 4,
+      "n": 1
+    },
+    {
+      "kind": "marbles",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "pressedFlower",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "pebble",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "riverGlass",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "gold",
+      "w": 2,
+      "n": [
+        1,
+        3
+      ]
+    },
+    {
+      "kind": "lockpickWire",
+      "w": 3,
+      "n": 1
+    },
+    {
+      "kind": "lockpickHairpin",
+      "w": 2,
+      "n": 1
+    },
+    {
+      "kind": "oldCoin",
+      "w": 1,
+      "n": 1
+    },
+    {
+      "kind": "fourLeafClover",
+      "w": 0.3,
+      "n": 1
+    }
+  ]
+}

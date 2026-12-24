@@ -1,0 +1,318 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_sheriff_sheriff_1",
+  "who": "ch_review_sheriff_sheriff_1",
+  "name": "Sheriff Hollis Barlow",
+  "made": "2026-10-07T15:21:21.710Z",
+  "by": "mock",
+  "job": "j_20261007152121_a4349b",
+  "style": "Slow and low, with long pauses and 'well now' in the middle of things.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, Pip. Kettle's on, if you've a mind.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon. Pull up a stool and sit a spell.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, Pip. Lamps are lit and all is calm.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well, look who's come by.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "maud",
+      "when": "any",
+      "with": "",
+      "text": "Maud keeps the ledgers straighter than I ever could.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "ezra",
+      "when": "any",
+      "with": "",
+      "text": "Ezra walks in each day whistling. Bless that boy.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "clem",
+      "when": "any",
+      "with": "",
+      "text": "Clem's no rogue. Just hungry, and handy with a pie tin.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "office",
+      "when": "any",
+      "with": "",
+      "text": "Sun comes through these windows by nine and warms the whole desk.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "I walk past the cells every two hours. Mostly I just say hello.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "pie",
+      "when": "any",
+      "with": "",
+      "text": "Rhubarb pie would tempt a saint, I reckon.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "clock",
+      "when": "any",
+      "with": "",
+      "text": "The lobby clock runs slow. I stopped fixing it years back.",
+      "mood": "tired",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain on the roof. Best sound for a quiet shift.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Fine sun today. Prop the door open.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Steady now.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "All quiet.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Mm, just so.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Round done. Cells snug.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Well, that warms me clean through.",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hm! Didn't see that coming.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "That's a sorry thing, that is.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Mind the road, Pip.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Sleep sound, now.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Pip, that's the finest thing I've held all year.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "Kind of you. Sits well with me.",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Well. Thank you kindly.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Ah. Not quite my sort, but I'll not say so twice.",
+      "mood": "sly",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Your Mom bakes a fair loaf. Tell her I said so.",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "That dog of yours sits like a proper deputy.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {
+    "keyGive": [
+      {
+        "text": "Take the ring, Pip. Gently with the old lock.",
+        "mood": "warm"
+      },
+      {
+        "text": "Here. Bring it back by supper, and we'll call it square.",
+        "mood": "neutral"
+      }
+    ],
+    "keyTake": [
+      {
+        "text": "Thank you. Back on my belt it goes.",
+        "mood": "happy"
+      }
+    ],
+    "keyNo": [
+      {
+        "text": "Not this time, Pip. Ask me again soon.",
+        "mood": "thoughtful"
+      }
+    ]
+  }
+}

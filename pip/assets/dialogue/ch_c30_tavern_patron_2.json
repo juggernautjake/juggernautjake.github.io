@@ -1,0 +1,95 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_c30_tavern_patron_2",
+  "who": "ch_c30_tavern_patron_2",
+  "name": "Ada Whitlow",
+  "made": "2026-10-07T13:28:15.873Z",
+  "by": "mock",
+  "job": "j_20261007132815_3fbdb8",
+  "style": "warm and chatty",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hello there!",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, little one.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "the place",
+      "when": "",
+      "with": "",
+      "text": "Best seat in The Merry Kettle, this.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "supper",
+      "when": "",
+      "with": "",
+      "text": "Nothing like a warm fire and a full bowl.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Mm, lovely.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Ahh…",
+      "mood": "warm",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Bye now!",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "",
+      "with": "",
+      "text": "Oh my!",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

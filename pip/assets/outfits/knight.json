@@ -1,0 +1,20 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "knight",
+  "name": "Knight",
+  "roles": [
+    "knight",
+    "champion",
+    "paladin"
+  ],
+  "notes": "A plumed sallet, full plate, gauntlets, sabatons and a heater shield with a brass sun (past Highmere: these pieces are B3 and up).",
+  "wear": {
+    "head": "sallet~white",
+    "armor": "fullPlate",
+    "hands": "gauntlets@steel",
+    "feet": "sabatons@steel",
+    "offhand": "heaterShield"
+  },
+  "wave": "G2"
+}

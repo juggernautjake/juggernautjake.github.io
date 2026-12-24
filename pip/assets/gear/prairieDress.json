@@ -1,0 +1,238 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "prairieDress",
+  "name": "Prairie dress",
+  "notes": "A full-skirted dress to the ankle with a fitted bodice, a lace collar, long sleeves puffed at the shoulder and a lace hem: Mom's kind of dress, for anyone.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {
+    "main": {
+      "label": "Calico",
+      "alt": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],
+      "ramp": ["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],
+      "tex": "fab_calico_sprig"
+    },
+    "stock": {
+      "label": "Stockings",
+      "ramp": ["#f4e9d0","#efe4c8","#b1a196","#746467"]
+    },
+    "trim": {
+      "label": "Lace",
+      "alt": ["#f4e9d0","#efe4c8","#b1a196","#746467"],
+      "ramp": ["#f7f1e3","#f4efe4","#b5a8a9","#766872"],
+      "tex": "fab_lace"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": ["legs"],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "c": "trim.1"
+  },
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "body",
+      "do": [
+        {"else":[{"else":[{"set":["tx0 + lean + tW - 3","top","pal.c"]},{"set":["tx0 + lean + tW - 4","top","pal.c"]}],"if":"back","then":[{"for":{"v":"x","do":[{"set":["x","top","pal.c"]}],"from":"tx0 + lean + 2","to":"tx0 + lean + tW - 3"}}]}],"if":"front","then":[{"let":[["mx","tx0 + lean + floor(tW / 2)"]]},{"set":["mx - 2","top","pal.c"]},{"set":["mx - 1","top + 1","pal.c"]},{"set":["mx + 1","top","pal.c"]},{"set":["mx + 2","top","pal.c"]}]}
+      ]
+    },
+    {
+      "layer": "body",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","FY - hipY - 1"],["bw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 2)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.trim, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "gingham": {
+      "label": "red gingham",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":"fab_gingham"}
+      }
+    },
+    "lilac": {
+      "label": "plain lilac",
+      "regions": {
+        "main": {"ramp":["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],"tex":null}
+      }
+    },
+    "mustard": {
+      "label": "mustard polka",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#d6b669","#c8a040","#98743d","#654a34"],"tex":"fab_polka"}
+      }
+    },
+    "rose": {
+      "label": "rosebud",
+      "regions": {
+        "main": {"alt":["#945964","#7a3446","#642d41","#472136"],"ramp":["#e8bab5","#e0a4a4","#a8767f","#6e4c5a"],"tex":"fab_calico_rose"}
+      }
+    },
+    "sprig": {
+      "label": "green sprig",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#b8c2a1","#9fb08a","#7d7e6d","#555150"],"tex":"fab_calico_sprig"}
+      }
+    },
+    "sunday": {
+      "label": "Sunday navy",
+      "regions": {
+        "main": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null},
+        "trim": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_lace"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":-11.6,"region":"trim","to":-11},
+        {"from":9.8,"region":"trim","to":10.6}
+      ],
+      "flare": "fit.skirt ? 0.02 : 0.32",
+      "from": -11.6,
+      "neck": 0.9,
+      "pad": 0.32,
+      "region": "main",
+      "to": 10.6
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.3,
+      "puff": 2.2,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.14,
+      "from": 0,
+      "pad": 0.24,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.95
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "L": "stock.1",
+      "T": "main.1",
+      "l": "stock.2"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "L": "stock.1",
+      "T": "main.1",
+      "l": "stock.2"
+    },
+    "mom": {
+      "d": "main.2",
+      "D": "main.1",
+      "o": "main.a1"
+    },
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "repaint2d": {
+    "any": {
+      "t": "main.2",
+      "K": "main.2",
+      "L": "main.1",
+      "T": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "v": "main.2",
+      "t": "main.2",
+      "L": "main.1",
+      "P": "main.1",
+      "T": "main.1",
+      "U": "main.1",
+      "V": "main.1",
+      "l": "main.2"
+    },
+    "mom": {
+      "d": "main.2",
+      "D": "main.1",
+      "o": "main.1"
+    },
+    "skirt": {
+      "t": "main.2",
+      "K": "main.2",
+      "T": "main.1"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "=main",
+      "burlapDk": "=main",
+      "cuff": "=stock",
+      "patch": "=stock",
+      "roll": "=main",
+      "rope": "=main",
+      "ropeDk": "=main",
+      "trousers": "=stock"
+    }
+  },
+  "set": null,
+  "skirt": true,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "oldTrousers": "=stock",
+      "shirt": "=main",
+      "suspender": "=main",
+      "vest": "=main",
+      "vestPatch": "=main"
+    },
+    "humanoid": {
+      "huBelt": "=main",
+      "huBottom": "=stock",
+      "huBottomDk": "=stock",
+      "huTop": "=main",
+      "huTopDk": "=trim"
+    },
+    "prairie": {
+      "dress": "=main",
+      "dressDot": "=main"
+    }
+  },
+  "value": 8,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

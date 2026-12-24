@@ -1,0 +1,99 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_sneaky_raider",
+  "name": "A sneaky raider (the fox)",
+  "tags": ["template"],
+  "about": "Creeps up on the hens while Pip isn't looking and dashes in, but never catches one (they flap off squawking); if Pip keeps watching it gets suspicious and slinks home; Shoo! sends it off. Keeps away from dogs.",
+  "actions": [
+    {
+      "id": "shoo",
+      "name": "Shoo it off",
+      "anim": "",
+      "cooldown": 3,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 80,
+      "prompt": "Shoo!",
+      "qte": null,
+      "result": {
+        "effect": "shoo",
+        "line": "",
+        "seconds": 12
+      },
+      "stand": "celebrate",
+      "while": {
+        "holding": null,
+        "rule": null,
+        "state": ["sneak","approach","eat","graze","idle","wander","rush"]
+      }
+    }
+  ],
+  "lists": {
+    "fears": [
+      {"match":"biscuit OR dog","strength":55}
+    ]
+  },
+  "params": {
+    "calm": 4,
+    "idle": "wander",
+    "spotted": {
+      "do": "giveup",
+      "ears": 1,
+      "retry": 12,
+      "wary": 1.4
+    }
+  },
+  "rules": [
+    {
+      "id": "raid",
+      "name": "Sneaks up on the hens",
+      "commit": 0.5,
+      "cooldown": 25,
+      "if": [
+        {"not":"watched-by:pip"},
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 55,
+      "then": {
+        "style": "sneak",
+        "after": {"do":"sequence","steps":[{"act":"pounce","do":"anim"},{"do":"emote","emote":"?"},{"do":"approach","to":"spot:home"}]},
+        "do": "approach",
+        "to": "$target"
+      },
+      "urgency": 0.6,
+      "when": {
+        "event": "perceives",
+        "target": "type:chicken",
+        "within": 240
+      }
+    },
+    {
+      "id": "sniff",
+      "name": "Sniffs about",
+      "commit": 0.1,
+      "cooldown": 10,
+      "if": [
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 6,
+      "then": {
+        "act": "sniff",
+        "do": "anim"
+      },
+      "urgency": 0.1,
+      "when": {
+        "event": "time",
+        "target": "",
+        "within": null
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

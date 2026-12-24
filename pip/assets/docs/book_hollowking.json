@@ -1,0 +1,92 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "book_hollowking",
+  "kind": "book",
+  "title": "The Hollow King",
+  "author": "Anonymous",
+  "hand": "print",
+  "look": {
+    "binding": "cloth",
+    "color": "#3a2e52",
+    "emblem": "crown",
+    "size": "octavo",
+    "paper": "cream",
+    "age": 0.5,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "*The Hollow King*"
+        },
+        {
+          "t": "center",
+          "text": "a scary one"
+        },
+        {
+          "t": "center",
+          "text": ""
+        },
+        {
+          "t": "center",
+          "text": "(GrandPip says it's just an old story.)"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "The Empty Crown"
+        },
+        {
+          "t": "p",
+          "text": "\"When the cold wind blows from the empty crown, bar the door and keep the fire lit.\""
+        },
+        {
+          "t": "p",
+          "text": "That is what grandmothers say on winter nights, when the wind moans under the eaves and the lamp flickers for no reason at all."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Hollow King was a king once, with a castle and a feast-hall and a crown of dark iron. But he wanted more than anyone could have, and the wanting ate him up from the inside, until there was nothing left of him but the crown and the cold."
+        },
+        {
+          "t": "p",
+          "text": "He is the wind that finds the gap under the door."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "What To Do"
+        },
+        {
+          "t": "p",
+          "text": "Keep your fire lit. Keep your friends near. Share your supper. The Hollow King cannot abide a warm house full of people who love each other."
+        },
+        {
+          "t": "p",
+          "text": "And if you ever find a piece of his crown, don't keep it in your pocket. Give it to somebody wise."
+        },
+        {
+          "t": "center",
+          "text": "*The End*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

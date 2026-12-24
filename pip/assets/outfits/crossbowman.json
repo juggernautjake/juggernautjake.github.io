@@ -1,0 +1,18 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "crossbowman",
+  "name": "Crossbowman",
+  "roles": [
+    "guard",
+    "hunter",
+    "soldier"
+  ],
+  "notes": "A crossbow cranked to the latch, a bolt case on the belt and a kettle hat.",
+  "wear": {
+    "weapon": "crossbow",
+    "waist": "boltCase",
+    "head": "kettleHat"
+  },
+  "wave": "G3"
+}

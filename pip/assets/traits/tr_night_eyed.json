@@ -1,0 +1,28 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_night_eyed",
+  "name": "Night-eyed",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "perk",
+  "anims": {},
+  "auras": [],
+  "desc": "Sees well in the dark.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "moon",
+  "immune": [],
+  "locomotion": null,
+  "resist": {},
+  "stats": {
+    "add": {
+      "perception": 5
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {},
+  "when": "night"
+}

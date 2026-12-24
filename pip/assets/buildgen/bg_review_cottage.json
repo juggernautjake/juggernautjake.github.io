@@ -1,0 +1,215 @@
+{
+  "format": "pip-buildgen",
+  "v": 1,
+  "id": "bg_review_cottage",
+  "name": "Review: a small cottage",
+  "status": "built",
+  "tags": [],
+  "cast": {
+    "answer": {
+      "notes": "Both are saved characters from review-store, placed here because the owner asked; they keep their own looks and lines, so no new lines were written.",
+      "people": [
+        {"name":"Marigold Pennywhistle","slot":"parent_1","age":"adult","catchphrase":"","dislikes":[],"from":"ch_review_store_shopkeeper_1","gifts":[],"hook":"","likes":[],"lines":[],"look":"","nickname":"","reason":"","relationships":[{"kind":"family","slot":"child_1","level":5,"note":"her daughter, the light of her evenings"}],"speech":"","summary":"The widowed shopkeeper, home from the store with her pencil still behind her ear and a pocketful of tidy plans.","topics":[],"traits":[],"type":"feminine"},
+        {"name":"Tilly Pennywhistle","slot":"child_1","age":"child","catchphrase":"","dislikes":[],"from":"ch_review_store_child_1","gifts":[],"hook":"","likes":[],"lines":[],"look":"","nickname":"","reason":"","relationships":[{"kind":"family","slot":"parent_1","level":5,"note":"her mother, who she helps and looks up to"}],"speech":"","summary":"Marigold's nine-year-old daughter, who sits at the kitchen table and takes even her supper very seriously.","topics":[],"traits":[],"type":"feminine"}
+      ]
+    },
+    "at": "2026-10-07T15:00:20.410Z",
+    "locked": [],
+    "model": "claude-sonnet-5-5",
+    "people": [
+      {"id":"ch_review_store_shopkeeper_1","name":"Marigold Pennywhistle","slot":"parent_1","from":"ch_review_store_shopkeeper_1","role":"parent","standIn":false},
+      {"id":"ch_review_store_child_1","name":"Tilly Pennywhistle","slot":"child_1","from":"ch_review_store_child_1","role":"child","standIn":true}
+    ],
+    "reroll": {},
+    "seed": 11,
+    "usd": 0.018294
+  },
+  "approved": {
+    "answers": [],
+    "at": "2026-10-07T15:01:39.599Z",
+    "conflicts": [],
+    "index": "1286n0l",
+    "seed": 11,
+    "ticked": [],
+    "total": {
+      "gen": 0,
+      "n": 0,
+      "usd": 0
+    }
+  },
+  "building": "review_cottage",
+  "cost": {
+    "usd": 0.018294
+  },
+  "created": "2026-10-07T14:59:49.465Z",
+  "declined": [],
+  "gaps": {
+    "areas": [
+      {"id":"layout","label":"The layout","items":[{"verdict":"strong","what":"2 rooms on 1 floor (ground)","why":"the game's three floor slots"},{"verdict":"strong","what":"a small footprint, up to 192 × 144 px","why":"the rooms need about 49% of it"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"structure","label":"Structure and textures","items":[{"id":"fl_pine_wide","label":"Wide pine boards","key":"floor:boards pine","rooms":["r1","r2"],"standIn":null,"verdict":"strong","what":"floor: boards pine","why":"matches “Wide pine boards”"},{"id":"wl_plaster_smooth","label":"Smooth plaster","key":"wall:plaster","rooms":["r1"],"standIn":null,"verdict":"strong","what":"wall: plaster","why":"matches “Smooth plaster”"},{"id":"wl_paper_ivy","label":"Wallpaper: ivy","key":"wall:wallpaper","rooms":["r2"],"standIn":null,"verdict":"strong","what":"wall: wallpaper","why":"matches “Wallpaper: ivy”"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"furnishing","label":"Furnishing, room by room","items":[{"id":"fp_brick","label":"Fireplace (brick, bracketed shelf)","must":false,"room":"kitchen and living room","verdict":"strong","what":"a hearth or a stove","why":"matches “Fireplace (brick, bracketed shelf)”"},{"id":"tb_sawbuck","label":"Sawbuck table","must":false,"room":"kitchen and living room","verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},{"id":"ch_captain","label":"Captain's chair","must":false,"room":"kitchen and living room","verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},{"id":"ck_drawers","label":"Drawer bank (base)","must":false,"room":"kitchen and living room","verdict":"strong","what":"a kitchen dresser","why":"matches “Drawer bank (base)”"},{"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","must":false,"room":"kitchen and living room","verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"kitchen and living room","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},{"id":"kw_frying_pan","label":"Frying pan (sheet iron)","must":false,"room":"kitchen and living room","verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},{"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","must":false,"room":"bedroom","verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},{"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","must":false,"room":"bedroom","verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},{"id":"armoire","label":"Armoire (oak wardrobe)","must":false,"room":"bedroom","verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},{"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","must":false,"room":"bedroom","verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},{"id":"cx_small_chest","label":"Small chest (pine, box lock)","must":false,"room":"bedroom","verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},{"id":"rug_hooked_m","label":"Hooked rug","must":false,"room":"bedroom","verdict":"strong","what":"a rug","why":"matches “Hooked rug”"}],"pips":4,"rooms":[{"id":"r1","label":"kitchen and living room","kind":"kitchen_living","floor":"ground","n":7,"pips":4,"share":1,"strong":7},{"id":"r2","label":"bedroom","kind":"bedroom","floor":"ground","n":6,"pips":4,"share":1,"strong":6}],"share":1,"word":"Confident"},
+      {"id":"lights","label":"Lights and atmosphere","items":[{"verdict":"strong","what":"the warm feel: 75 lights to choose from (flame only: candles, lamps, lanterns, chandeliers)","why":"lights are placed until each room meets its feel"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"kitchen and living room","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","room":"bedroom","verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},{"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","room":"kitchen and living room","verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"},{"verdict":"strong","what":"smoke and a glow at the hearth","why":"the effects library"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"mechanics","label":"Mechanics","items":[{"verdict":"strong","what":"locks: a few locks (private rooms, the office, a strongbox)","why":"Village.Locks has every kind it needs (pin, padlock, latch)"},{"verdict":"strong","what":"containers to stock (chests, drawers, barrels, crates)","why":"112 lockable containers in the library"},{"verdict":"strong","what":"a loot table for bedroom","why":"assets/loot/drawer_odds.json"}],"pips":4,"share":1,"word":"Confident"},
+      {"id":"people","label":"People","items":[{"label":"sundayBest","kind":"outfit","role":"parent","verdict":"strong","what":"parent: an outfit","why":"the sundayBest outfit"},{"kind":"act","act":"cook at the stove","role":"parent","verdict":"strong","what":"parent: cook at the stove","why":"an act the rig or the action library has"},{"role":"child","verdict":"strong","what":"child","why":"stand-in people (C18's base humanoid) unless you ask for real ones (O46)"}],"pips":4,"share":1,"word":"Confident"}
+    ],
+    "hash": "qnhuzo",
+    "index": "1286n0l",
+    "matches": [
+      {"id":"fp_brick","label":"Fireplace (brick, bracketed shelf)","asked":null,"key":"r1:hearth_or_stove","must":false,"n":1,"need":"hearth_or_stove","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a hearth or a stove","why":"matches “Fireplace (brick, bracketed shelf)”"},
+      {"id":"tb_sawbuck","label":"Sawbuck table","asked":null,"key":"r1:table","must":false,"n":1,"need":"table","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a table","why":"matches “Sawbuck table”"},
+      {"id":"ch_captain","label":"Captain's chair","asked":null,"key":"r1:chair","must":false,"n":4,"need":"chair","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"chairs","why":"matches “Captain's chair”"},
+      {"id":"ck_drawers","label":"Drawer bank (base)","asked":null,"key":"r1:dresser_kitchen","must":false,"n":1,"need":"dresser_kitchen","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a kitchen dresser","why":"matches “Drawer bank (base)”"},
+      {"id":"chair_armchair","label":"Armchair (GrandPip's, recolourable)","asked":null,"key":"r1:armchair","must":false,"n":1,"need":"armchair","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"an armchair","why":"matches “Armchair (GrandPip's, recolourable)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r1:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r1:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"kw_frying_pan","label":"Frying pan (sheet iron)","asked":null,"key":"r1:pots","must":false,"n":1,"need":"pots","opt":true,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"pots and pans","why":"matches “Frying pan (sheet iron)”"},
+      {"id":"bed_single","label":"Pip's bed (single, patchwork quilt)","asked":null,"key":"r2:bed","must":false,"n":1,"need":"bed","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a bed","why":"matches “Pip's bed (single, patchwork quilt)”"},
+      {"id":"table_nightstand","label":"Nightstand (walnut, drawer and shelf)","asked":null,"key":"r2:nightstand","must":false,"n":1,"need":"nightstand","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a nightstand","why":"matches “Nightstand (walnut, drawer and shelf)”"},
+      {"id":"armoire","label":"Armoire (oak wardrobe)","asked":null,"key":"r2:wardrobe","must":false,"n":1,"need":"wardrobe","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a wardrobe","why":"matches “Armoire (oak wardrobe)”"},
+      {"id":"dresser_bureau","label":"Dresser (walnut, lace runner)","asked":null,"key":"r2:dresser","must":false,"n":1,"need":"dresser","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a dresser","why":"matches “Dresser (walnut, lace runner)”"},
+      {"id":"cx_small_chest","label":"Small chest (pine, box lock)","asked":null,"key":"r2:chest","must":false,"n":1,"need":"chest","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a chest","why":"matches “Small chest (pine, box lock)”"},
+      {"id":"rug_hooked_m","label":"Hooked rug","asked":null,"key":"r2:rug","must":false,"n":1,"need":"rug","opt":true,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"a rug","why":"matches “Hooked rug”"},
+      {"id":"lt_lamp_banquet","label":"Banquet lamp (parlour)","asked":null,"key":"r2:lamp","must":false,"n":1,"need":"lamp","opt":false,"room":"r2","score":1,"standIn":null,"verdict":"strong","what":"lamps","why":"matches “Banquet lamp (parlour)”"},
+      {"id":"fp_stone","label":"Fireplace (stone; any surround, mantel and hearth)","asked":null,"key":"r1:hearth","must":false,"n":1,"need":"hearth","opt":false,"room":"r1","score":1,"standIn":null,"verdict":"strong","what":"a hearth","why":"matches “Fireplace (stone; any surround, mantel and hearth)”"}
+    ],
+    "rooms": [
+      {"id":"r1","label":"kitchen and living room","kind":"kitchen_living","floor":"ground","n":7,"pips":4,"share":1,"strong":7},
+      {"id":"r2","label":"bedroom","kind":"bedroom","floor":"ground","n":6,"pips":4,"share":1,"strong":6}
+    ]
+  },
+  "generated": [],
+  "jobs": [
+    {
+      "id": "j_20261007145949_a4affb",
+      "kind": "build.understand",
+      "at": "2026-10-07T14:59:49.878Z",
+      "model": null,
+      "tries": 1,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007145950_1ebca4",
+      "kind": "build.plan",
+      "at": "2026-10-07T14:59:50.151Z",
+      "est": 0,
+      "model": null,
+      "usd": 0
+    },
+    {
+      "id": "j_20261007150012_887c15",
+      "kind": "build.cast",
+      "at": "2026-10-07T15:00:20.383Z",
+      "est": 0.04083,
+      "model": "claude-sonnet-5-5",
+      "only": ["parent_1","child_1"],
+      "usd": 0.018294
+    }
+  ],
+  "locks": [],
+  "plan": {
+    "name": "Rose Cottage",
+    "notes": "the mock's plan (the matcher's picks; nothing was spent)",
+    "docs": [],
+    "keys": [],
+    "rooms": [
+      {"id":"r1","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"hearth_or_stove","pick":"fp_brick"},{"n":1,"need":"table","pick":"tb_sawbuck"},{"n":4,"need":"chair","pick":"ch_captain"},{"n":1,"need":"dresser_kitchen","pick":"ck_drawers"},{"n":1,"need":"armchair","pick":"chair_armchair"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"},{"n":1,"need":"pots","pick":"kw_frying_pan"},{"n":1,"need":"hearth","pick":"fp_stone"}],"lights":[],"smalls":{"density":"some","themes":["tw_honey_pot","st_herb_pots","tw_bowl","kw_bowl","pn_cookie_jar","lt_firefly_jar"]}},
+      {"id":"r2","label":null,"decor":{"rugs":1,"walls":"some"},"items":[{"n":1,"need":"bed","pick":"bed_single"},{"n":1,"need":"nightstand","pick":"table_nightstand"},{"n":1,"need":"wardrobe","pick":"armoire"},{"n":1,"need":"dresser","pick":"dresser_bureau"},{"n":1,"need":"chest","pick":"cx_small_chest"},{"n":1,"need":"rug","pick":"rug_hooked_m"},{"n":1,"need":"lamp","pick":"lt_lamp_banquet"}],"lights":[],"smalls":{"density":"some","themes":["st_book_open","st_book","ps_wash_set","lt_candle_hurricane","lt_tapers_bundle"]}}
+    ]
+  },
+  "proposals": [],
+  "request": {
+    "style": null,
+    "size": {
+      "cellar": null,
+      "floors": null,
+      "footprint": null,
+      "preset": null,
+      "rooms": null
+    },
+    "cast": {
+      "count": "auto",
+      "existing": ["Marigold Pennywhistle","Tilly Pennywhistle"],
+      "roles": [
+        {"details":"the widowed shopkeeper, home from the store","n":1,"role":"parent"},
+        {"details":"her daughter","n":1,"role":"child"}
+      ],
+      "voices": false,
+      "want": "auto"
+    },
+    "avoid": [],
+    "breakable": null,
+    "budget": {
+      "cents": null
+    },
+    "condition": null,
+    "details": "",
+    "difficulty": null,
+    "era": null,
+    "lighting": null,
+    "mood": null,
+    "must": [],
+    "security": null,
+    "seed": null,
+    "type": null,
+    "typeText": "a small cottage"
+  },
+  "understood": {
+    "notes": "A pretend read-back from the mock (no AI was asked; nothing was spent).",
+    "size": "small",
+    "cast": [
+      {"details":"the widowed shopkeeper, home from the store","n":1,"role":"parent","standIn":false},
+      {"details":"her daughter","n":1,"role":"child","standIn":true}
+    ],
+    "assumptions": [
+      {"confirmed":false,"field":"floors","guess":"of one floor","text":"of one floor","why":"the cottage's usual floors"},
+      {"confirmed":false,"field":"lighting","guess":"warm","text":"warm light","why":"the cottage's usual light"}
+    ],
+    "conflicts": [],
+    "defaults": [
+      {"field":"floors","from":"the cottage's usual floors","value":"one floor"},
+      {"field":"mood","from":"the cottage preset","value":"cosy"},
+      {"field":"condition","from":"the cottage preset","value":"lived-in"},
+      {"field":"lighting","from":"the cottage preset","value":"warm"},
+      {"field":"security","from":"the cottage preset","value":"some"},
+      {"field":"era","from":"the farm's 1890s","value":"1890s"}
+    ],
+    "floors": {
+      "cellar": false,
+      "upper": false
+    },
+    "judged": [],
+    "needs": [],
+    "program": [
+      {"id":"r1","label":"kitchen and living room","kind":"kitchen_living","area":[6400,14000],"floor":"ground","why":"","zone":"public"},
+      {"id":"r2","label":"bedroom","kind":"bedroom","area":[4800,10000],"floor":"ground","why":"","zone":"private"}
+    ],
+    "questions": [],
+    "summary": "A cosy cottage of one floor, about the farmhouse's size. A kitchen and living room and a bedroom. Two people: a parent and a child (stand-ins who come and go). Lived-in, warm light.",
+    "type": {
+      "id": "cottage",
+      "why": "from “cottage”"
+    },
+    "unknown": []
+  },
+  "updated": "2026-10-07T15:01:39.768Z",
+  "versions": [
+    {
+      "at": "2026-10-07T14:59:50.248Z",
+      "building": "buildings/review-cottage.json",
+      "cost": 0,
+      "n": 1,
+      "pieces": 18,
+      "seed": 11,
+      "what": "generate"
+    },
+    {
+      "at": "2026-10-07T15:01:39.743Z",
+      "building": "buildings/review-cottage.json",
+      "cost": 0.018294,
+      "n": 2,
+      "pieces": 18,
+      "seed": 11,
+      "what": "reroll"
+    }
+  ]
+}

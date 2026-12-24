@@ -1,0 +1,66 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "cs_demo_biscuit_jumps",
+  "name": "Demo: Pip and Biscuit",
+  "about": "A test scene (never triggered in play): Pip jumps up and down three times while Biscuit barks, then the camera pans to the window and back.",
+  "test": true,
+  "where": {
+    "map": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"},
+    {"role":"dog","who":"biscuit"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [],
+  "rules": {
+    "input": "locked",
+    "interruptible": false,
+    "letterbox": true,
+    "music": "duck",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": true,
+    "skip": "toEnd",
+    "world": "hush"
+  },
+  "steps": [
+    {"id":"s1","do":"teleport","who":"pip","to":{"x":-170,"y":-62},"face":"S"},
+    {"id":"s2","do":"teleport","who":"dog","to":{"x":-110,"y":-58},"face":"W"},
+    {"id":"s3","do":"trot","who":"dog","to":{"actor":"pip","offset":[20,4]},"face":"W","timeout":12},
+    {"id":"s4","do":"face","who":"pip","target":{"actor":"dog"}},
+    {
+      "id": "s5",
+      "do": "together",
+      "join": "all",
+      "steps": [
+        {"id":"s6","do":"jump","who":"pip","times":3},
+        {
+          "id": "s7",
+          "do": "loop",
+          "times": 3,
+          "steps": [
+            {"do":"act","who":"dog","act":"bark","dur":0.45},
+            {"do":"sound","name":"arf"},
+            {"do":"wait","dur":0.35}
+          ]
+        }
+      ]
+    },
+    {"id":"s8","do":"camera","to":{"spot":"window","floor":"yard"},"mode":"pan","dur":1.6},
+    {"id":"s9","do":"wait","dur":1},
+    {"id":"s10","do":"camera","mode":"pip","dur":1.2},
+    {"id":"s11","do":"say","who":"pip","text":"Did you see that, Biscuit?","mood":"excited"}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": []
+}

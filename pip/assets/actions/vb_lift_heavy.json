@@ -1,0 +1,882 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "vb_lift_heavy",
+ "name": "Lift something heavy",
+ "status": "approved",
+ "notes": [
+  "Wave A1 (creator C40.4): a core verb's animation made rig first (tools/creator/waves/a1-verbs.mjs); keyframes as data, 2D derived from the rig."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 220,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -4.6,
+    "x": 0.5,
+    "lean": 0.36,
+    "side": -0.04,
+    "head": [
+     0.15,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1.6,
+      -6.8,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1.6,
+      -6.8,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.9,
+      0,
+      1.4
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "neutral"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    1
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 165,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -4.8,
+    "x": 0.5,
+    "lean": 0.38,
+    "side": -0.04,
+    "head": [
+     0.075,
+     0,
+     0
+    ],
+    "armL": {
+     "hand": [
+      -1.7,
+      -6.5,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1.7,
+      -6.5,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.9,
+      0,
+      1.4
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "eyes": "wince"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    1
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 260,
+   "ease": "in",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -5,
+    "x": 0.5,
+    "lean": 0.4,
+    "side": -0.04,
+    "armL": {
+     "hand": [
+      -1.8,
+      -6.2,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1.8,
+      -6.2,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.9,
+      0,
+      1.4
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.9,
+      0,
+      -0.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "eyes": "wince"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    1
+   ]
+  },
+  {
+   "id": "f6",
+   "d": 195,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -4.15,
+    "x": 0.5,
+    "lean": 0.28,
+    "side": -0.04,
+    "head": [
+     0.005,
+     0.013,
+     0.015
+    ],
+    "armL": {
+     "hand": [
+      -1.9,
+      -5.5,
+      4.75
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -1.9,
+      -5.5,
+      4.75
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.875,
+      0,
+      1.35
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.875,
+      0,
+      -0.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "eyes": "wince"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    2
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 180,
+   "ease": "out",
+   "ev": [
+    {
+     "kind": "step"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.6,
+    "x": 0.5,
+    "lean": -0.08,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -2.2,
+      -3.4,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -2.2,
+      -3.4,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.8,
+      0,
+      1.2
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.8,
+      0,
+      -0.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "pickup",
+    2
+   ]
+  },
+  {
+   "id": "f7",
+   "d": 135,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.85,
+    "x": 0.5,
+    "lean": -0.11,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -2.275,
+      -3.1,
+      4.45
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -2.275,
+      -3.1,
+      4.45
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.725,
+      0,
+      1.275
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.275,
+      0,
+      -0.375
+     ],
+     "toe": 0,
+     "knee": 0
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "carryIdle",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 120,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.6,
+    "x": 0.5,
+    "lean": -0.12,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -2.3,
+      -3,
+      4.4
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -2.3,
+      -3,
+      4.4
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "carryIdle",
+    0
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "vb_lift_heavy",
+  "name": "Lift something heavy",
+  "who": "any",
+  "loop": false,
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "map2d": {
+   "pip": "pickup",
+   "npc": "stand"
+  },
+  "ms": 1275,
+  "track2d": "derived",
+  "frames": [
+   {
+    "p": {
+     "y": -4.6,
+     "x": 0.5,
+     "lean": 0.36,
+     "side": -0.04,
+     "head": [
+      0.15,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1.6,
+       -6.8,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1.6,
+       -6.8,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.9,
+       0,
+       1.4
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.9,
+       0,
+       -0.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "neutral"
+    },
+    "d": 220,
+    "m2d": [
+     "pickup",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -4.8,
+     "x": 0.5,
+     "lean": 0.38,
+     "side": -0.04,
+     "head": [
+      0.075,
+      0,
+      0
+     ],
+     "armL": {
+      "hand": [
+       -1.7,
+       -6.5,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1.7,
+       -6.5,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.9,
+       0,
+       1.4
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.9,
+       0,
+       -0.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "eyes": "wince"
+    },
+    "d": 165,
+    "m2d": [
+     "pickup",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -5,
+     "x": 0.5,
+     "lean": 0.4,
+     "side": -0.04,
+     "armL": {
+      "hand": [
+       -1.8,
+       -6.2,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1.8,
+       -6.2,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.9,
+       0,
+       1.4
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.9,
+       0,
+       -0.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "eyes": "wince"
+    },
+    "d": 260,
+    "m2d": [
+     "pickup",
+     1
+    ]
+   },
+   {
+    "p": {
+     "y": -4.15,
+     "x": 0.5,
+     "lean": 0.28,
+     "side": -0.04,
+     "head": [
+      0.005,
+      0.013,
+      0.015
+     ],
+     "armL": {
+      "hand": [
+       -1.9,
+       -5.5,
+       4.75
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -1.9,
+       -5.5,
+       4.75
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.875,
+       0,
+       1.35
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.875,
+       0,
+       -0.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "eyes": "wince"
+    },
+    "d": 195,
+    "m2d": [
+     "pickup",
+     2
+    ]
+   },
+   {
+    "p": {
+     "y": -1.6,
+     "x": 0.5,
+     "lean": -0.08,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -2.2,
+       -3.4,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -2.2,
+       -3.4,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.8,
+       0,
+       1.2
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.8,
+       0,
+       -0.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit"
+    },
+    "d": 180,
+    "ev": "step",
+    "m2d": [
+     "pickup",
+     2
+    ]
+   },
+   {
+    "p": {
+     "y": -0.85,
+     "x": 0.5,
+     "lean": -0.11,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -2.275,
+       -3.1,
+       4.45
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -2.275,
+       -3.1,
+       4.45
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.725,
+       0,
+       1.275
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.275,
+       0,
+       -0.375
+      ],
+      "toe": 0,
+      "knee": 0
+     }
+    },
+    "d": 135,
+    "m2d": [
+     "carryIdle",
+     0
+    ]
+   },
+   {
+    "p": {
+     "y": -0.6,
+     "x": 0.5,
+     "lean": -0.12,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -2.3,
+       -3,
+       4.4
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -2.3,
+       -3,
+       4.4
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     }
+    },
+    "d": 120,
+    "m2d": [
+     "carryIdle",
+     0
+    ]
+   }
+  ]
+ },
+ "iters": [],
+ "loop": false,
+ "map2d": {
+  "pip": "pickup",
+  "npc": "stand"
+ },
+ "mood": "",
+ "prompt": "",
+ "who": "any",
+ "track2d": "derived",
+ "wave": "A1"
+}

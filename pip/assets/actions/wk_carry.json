@@ -1,0 +1,869 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "wk_carry",
+ "name": "Carry and pour",
+ "status": "approved",
+ "notes": [
+  "Gear wave G4: the woodPail's work act (tools/creator/gear-waves/g4-work.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 700,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "x": 0.5,
+    "lean": 0.03,
+    "side": 0.06,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      1.9,
+      -8.1,
+      0.9
+     ],
+     "fist": 0,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      2.6,
+      -8,
+      0.8
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "woodPail",
+     "at": "hand",
+     "dir": [
+      0,
+      -1,
+      0.05
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 560,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.5,
+    "x": 0.5,
+    "lean": 0.165,
+    "side": 0.01,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      1.15,
+      -5.85,
+      2.65
+     ],
+     "fist": 0.5,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      2.1,
+      -5.5,
+      2.7
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "woodPail",
+     "at": "hand",
+     "dir": [
+      0.05,
+      -0.4,
+      0.5
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 500,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "pour"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1,
+    "x": 0.5,
+    "lean": 0.3,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.4,
+      -3.6,
+      4.4
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.6,
+      -3,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "woodPail",
+     "at": "hand",
+     "dir": [
+      0.1,
+      0.2,
+      0.95
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    1
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 400,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.05,
+    "x": 0.5,
+    "lean": 0.32,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.4,
+      -3.4,
+      4.5
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.6,
+      -2.7,
+      4.7
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "woodPail",
+     "at": "hand",
+     "dir": [
+      0.1,
+      0.35,
+      0.875
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    1
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 600,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.1,
+    "x": 0.5,
+    "lean": 0.34,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.4,
+      -3.2,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.6,
+      -2.4,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "woodPail",
+     "at": "hand",
+     "dir": [
+      0.1,
+      0.5,
+      0.8
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    1
+   ]
+  },
+  {
+   "id": "f6",
+   "d": 480,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.55,
+    "x": 0.5,
+    "lean": 0.185,
+    "side": 0.01,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      1.15,
+      -5.65,
+      2.75
+     ],
+     "fist": 0.5,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      2.1,
+      -5.2,
+      2.8
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "woodPail",
+     "at": "hand",
+     "dir": [
+      0.05,
+      -0.25,
+      0.425
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "idle",
+    1
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "wk_carry",
+  "name": "Carry and pour",
+  "frames": [
+   {
+    "d": 700,
+    "p": {
+     "x": 0.5,
+     "lean": 0.03,
+     "side": 0.06,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       1.9,
+       -8.1,
+       0.9
+      ],
+      "fist": 0,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       2.6,
+       -8,
+       0.8
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "woodPail",
+      "at": "hand",
+      "dir": [
+       0,
+       -1,
+       0.05
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 560,
+    "p": {
+     "y": -0.5,
+     "x": 0.5,
+     "lean": 0.165,
+     "side": 0.01,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       1.15,
+       -5.85,
+       2.65
+      ],
+      "fist": 0.5,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       2.1,
+       -5.5,
+       2.7
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "woodPail",
+      "at": "hand",
+      "dir": [
+       0.05,
+       -0.4,
+       0.5
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     0
+    ]
+   },
+   {
+    "d": 500,
+    "ev": "pour",
+    "p": {
+     "y": -1,
+     "x": 0.5,
+     "lean": 0.3,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.4,
+       -3.6,
+       4.4
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.6,
+       -3,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "woodPail",
+      "at": "hand",
+      "dir": [
+       0.1,
+       0.2,
+       0.95
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     1
+    ]
+   },
+   {
+    "d": 400,
+    "p": {
+     "y": -1.05,
+     "x": 0.5,
+     "lean": 0.32,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.4,
+       -3.4,
+       4.5
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.6,
+       -2.7,
+       4.7
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "woodPail",
+      "at": "hand",
+      "dir": [
+       0.1,
+       0.35,
+       0.875
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     1
+    ]
+   },
+   {
+    "d": 600,
+    "p": {
+     "y": -1.1,
+     "x": 0.5,
+     "lean": 0.34,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.4,
+       -3.2,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.6,
+       -2.4,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "woodPail",
+      "at": "hand",
+      "dir": [
+       0.1,
+       0.5,
+       0.8
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     1
+    ]
+   },
+   {
+    "d": 480,
+    "p": {
+     "y": -0.55,
+     "x": 0.5,
+     "lean": 0.185,
+     "side": 0.01,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       1.15,
+       -5.65,
+       2.75
+      ],
+      "fist": 0.5,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       2.1,
+       -5.2,
+       2.8
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "woodPail",
+      "at": "hand",
+      "dir": [
+       0.05,
+       -0.25,
+       0.425
+      ]
+     }
+    },
+    "m2d": [
+     "idle",
+     1
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": true,
+  "map2d": {
+   "pip": "idle",
+   "npc": "stand"
+  },
+  "ms": 3240,
+  "who": "any",
+  "tool": "woodPail",
+  "work": "carry"
+ },
+ "iters": [],
+ "loop": true,
+ "map2d": {
+  "pip": "idle",
+  "npc": "stand"
+ },
+ "mood": "content",
+ "prompt": "",
+ "who": "any",
+ "tool": "woodPail",
+ "wave": "G4",
+ "work": "carry"
+}

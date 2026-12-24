@@ -1,0 +1,205 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "holySymbol",
+  "name": "Holy symbol",
+  "notes": "A small silver sun on a loop of cord: the old prayer against the dark, held up in the off hand.",
+  "slot": "offhand",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B1",
+  "classAffinity": ["cleric"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": [],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "let": {
+              "x": "round(hL[0])"
+            }
+          },
+          {
+            "let": {
+              "y": "round(hL[1])"
+            }
+          },
+          {
+            "if": "side",
+            "then": [
+              {
+                "rows": [".m.","mMm",".m.",".c."],
+                "x": "x + -1",
+                "y": "y + -5",
+                "pal": "pal"
+              }
+            ],
+            "else": [
+              {
+                "rows": [
+                  "m.m.m",
+                  ".mMm.",
+                  "mMMMm",
+                  ".mMm.",
+                  "m.c.m",
+                  "..c.."
+                ],
+                "x": "x + -2",
+                "y": "y + -5",
+                "pal": "pal"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": [],
+  "letters2d": {
+    "m": "metal.1",
+    "M": "metal.0",
+    "c": "cord.1"
+  },
+  "material": "silver",
+  "materials": ["silver","gold"],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": [
+        ["Lw","sk.sides.L"],
+        ["fwd","norm(sub(Lw.wr,Lw.el))"],
+        ["h","add(Lw.wr,mulS(fwd,1.0))"],
+        ["oz","norm(mv(T.M,[0,0,1]))"],
+        ["ox","norm(sub(Lw.sh,sk.sides.R.sh))"],
+        ["up","norm(add(mv(T.M,[0,1,0]),add(mulS(ox,0.28),mulS(oz,0.32))))"]
+      ]
+    },
+    {
+      "capsule": {
+        "a": "add(h, add(mulS(up, 0.2), add(mulS(ox, 0), mulS(oz, 0.6))))",
+        "b": "add(h, add(mulS(up, 2), add(mulS(ox, 0), mulS(oz, 0.8))))",
+        "ra": 0.2,
+        "rb": 0.2,
+        "mat": "cord",
+        "g": "gear",
+        "front": "oz",
+        "o": {
+          "hi": 0.4,
+          "dbias": 1.2
+        }
+      }
+    },
+    {
+      "blob": {
+        "c": "add(h, add(mulS(up, 3.2), add(mulS(ox, 0), mulS(oz, 0.9))))",
+        "r": [1.4,1.4,0.35],
+        "M": "frame3(ox, up, oz)",
+        "shape": "1 + 0.28 * max(0, cos(atan2(u[1], u[0]) * 8))",
+        "mat": "=tone(TX[\"metal\"], u[0] * 6, u[1] * 6, \"metal\")",
+        "g": "gear",
+        "o": {
+          "hi": 0.5,
+          "dbias": 1.3
+        }
+      }
+    }
+  ],
+  "presets": {
+    "wood": {
+      "label": "carved wood",
+      "regions": {
+        "metal": {
+          "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+          "alt": ["#ad8356","#8d6238","#684325","#422813"],
+          "tex": "wd_oak"
+        }
+      }
+    }
+  },
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Sun",
+      "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+      "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+      "tex": "met_hammered",
+      "materials": {
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    },
+    "cord": {
+      "label": "Cord",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 1,
+    "resist": {
+      "shadow": 1
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "silver": {
+      "band": "B1",
+      "rarity": "rare",
+      "value": 20,
+      "stats": {
+        "armor": 0,
+        "luck": 0,
+        "magic": 1,
+        "resist": {
+          "shadow": 1
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "gold": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 60,
+      "stats": {
+        "armor": 0,
+        "luck": 0,
+        "magic": 1,
+        "resist": {
+          "shadow": 2
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 20,
+  "variants": ["colour presets","worn","golden"],
+  "wave": "G4"
+}

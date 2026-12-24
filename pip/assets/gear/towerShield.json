@@ -1,0 +1,139 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "towerShield",
+  "name": "Tower shield",
+  "notes": "A great oak board as tall as a man, bound with iron bands, a slot to look over: a wall to stand behind. Heavy.",
+  "slot": "offhand",
+  "layer": "held",
+  "regions": {
+    "band": {
+      "label": "Iron bands",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "met_iron"
+    },
+    "device": {
+      "label": "Device",
+      "ramp": ["#a45f55","#8e3a32","#713033","#4f242e"]
+    },
+    "main": {
+      "label": "Oak",
+      "alt": ["#967b65","#7a5a44","#64463f","#473035"],
+      "ramp": ["#c2976a","#b07a46","#885b41","#5c3c36"],
+      "tex": null
+    },
+    "seam": {
+      "label": "Plank seams",
+      "ramp": ["#967b65","#7a5a44","#64463f","#473035"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["block"],
+  "auto2d": false,
+  "band": "B4",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "gate": "highmere",
+  "held": {
+    "attacks": ["block","bash"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","behind":"side","do":[{"let":{"x":"round(hL[0])"}},{"let":{"y":"round(hL[1])"}},{"x":"x - (side ? 1 : 3)","y":"y - 5","rows":{"back":["bbbbbbB","mMmMmmB","mMmMmmB","bbbbbbB","mMmdmmB","mMdddmB","mMmdmmB","bbbbbbB","mMmMmmB","mMmMmmB","bbbbbbB"],"front":["bbbbbbB","mMmMmmB","mMmMmmB","bbbbbbB","mMmdmmB","mMdddmB","mMmdmmB","bbbbbbB","mMmMmmB","mMmMmmB","bbbbbbB"],"side":["bB","mM","mM","bB","mM","mM","mM","bB","mM","mM","bB"]},"pal":"pal"}]}
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "letters2d": {
+    "d": "device.1",
+    "B": "band.2",
+    "M": "main.2",
+    "b": "band.1",
+    "m": "main.1"
+  },
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": {
+        "Lw": "sk.sides.L"
+      }
+    },
+    {
+      "let": {
+        "cc": "add(add(Lw.wr, mulS(norm(sub(Lw.wr, Lw.el)), 0.4)), mv(T.M, [-2, -3.4, 2.3]))"
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "cc",
+        "g": "gear",
+        "mat": "=abs(u[0]) > 0.86 || abs(u[1]) > 0.9 ? null : abs(u[0]) > 0.76 || abs(u[1]) > 0.82 || abs(u[1] - 0.5) < 0.05 || abs(u[1] + 0.5) < 0.05 || u[2] < 0 ? 'band' : abs(sin(u[0] * 8.6)) < 0.12 ? 'seam' : hypot(u[0], u[1]) < 0.22 ? 'device' : tone(TX[\"main\"], u[0] * 8, u[1] * 14, \"main\")",
+        "o": {"dbias":1,"hi":0.5},
+        "pre": [],
+        "r": [5.2,10.6,0.9]
+      }
+    }
+  ],
+  "presets": {
+    "dark": {
+      "label": "dark oak",
+      "regions": {
+        "main": {"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":null}
+      }
+    },
+    "painted": {
+      "label": "painted red",
+      "regions": {
+        "device": {"ramp":["#eacf90","#e2c070","#a9895c","#6f5746"],"tex":null},
+        "main": {"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":null}
+      }
+    }
+  },
+  "rarity": "rare",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 4,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": -1,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "wood": {
+      "band": "B4",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 4,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": -1,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 280
+    }
+  },
+  "value": 280,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

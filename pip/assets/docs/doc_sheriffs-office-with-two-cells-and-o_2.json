@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_sheriffs-office-with-two-cells-and-o_2",
+  "kind": "note",
+  "title": "Office Hours",
+  "author": "A sheriff's office with two cells and one sleepy prisoner",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Open from sunup to supper."
+        },
+        {
+          "t": "p",
+          "text": "Knock before entering."
+        },
+        {
+          "t": "p",
+          "text": "The sheriff naps after lunch. Knock louder."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:sheriffs-office-with-two-cells-and-o"
+  ],
+  "gen": {
+    "building": "sheriffs-office-with-two-cells-and-o"
+  }
+}

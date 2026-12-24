@@ -1,0 +1,44 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_train_ticket",
+  "kind": "note",
+  "title": "A train ticket",
+  "author": "Atchison, Topeka & Santa Fe",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "white",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**A. T. & S. F. Railway**"
+        },
+        {
+          "t": "center",
+          "text": "ONE PASSAGE · Second Class"
+        },
+        {
+          "t": "center",
+          "text": "Good for this day only"
+        },
+        {
+          "t": "p",
+          "text": "*Punched twice. On the back, in pencil: \"for Pip, someday — to see the sea.\" It looks like GrandPip's writing.*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "format": "pip-sprite-asset",
+  "v": 1,
+  "id": "spr_watering_can",
+  "name": "Watering can",
+  "label": "Watering can",
+  "tags": ["garden","tools","water"],
+  "kind": "item",
+  "z": 30,
+  "ramps": {
+    "brass": {
+      "region": "metal",
+      "src": "mat.brass",
+      "tones": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"]
+    },
+    "can_green": {
+      "region": "paint",
+      "src": "rig.canGreen",
+      "tones": ["#a8e09a","#62b06a","#3c8050","#245238"]
+    },
+    "water": {
+      "region": "detail",
+      "src": "rig.water",
+      "tones": ["#e8f8ff","#a8e0ff","#6ab4e8","#3a7ab8"]
+    }
+  },
+  "regions": {
+    "detail": {
+      "label": "Detail",
+      "from": ["water"],
+      "primary": "water",
+      "std": "detail"
+    },
+    "metal": {
+      "label": "Metal",
+      "from": ["brass"],
+      "primary": "brass",
+      "std": "metal",
+      "tex": true
+    },
+    "metal2": {
+      "label": "Second metal",
+      "from": ["brass@metal2"],
+      "primary": "brass@metal2",
+      "std": "metal",
+      "tex": true
+    },
+    "paint": {
+      "label": "Paint",
+      "from": ["can_green"],
+      "primary": "can_green",
+      "std": "paint",
+      "tex": true
+    }
+  },
+  "states": [
+    {
+      "name": "default",
+      "label": "default (the views)",
+      "frames": {},
+      "fps": 8.33
+    }
+  ],
+  "meta": {
+    "h": 12,
+    "palettes": {
+      "barn red": {
+        "paint": "#a03a2a"
+      },
+      "blue enamel": {
+        "paint": "#4a6ab8"
+      }
+    }
+  },
+  "against": "free",
+  "cat": "Sprites/Garden",
+  "dirs": {
+    "S": {
+      "frames": [0]
+    }
+  },
+  "era": "1890s",
+  "foot": {
+    "w": 14,
+    "d": 9
+  },
+  "issues": [
+    {
+      "level": "warn",
+      "msg": "no SE view: it draws S (the nearest)"
+    },
+    {
+      "level": "warn",
+      "msg": "no E view: it draws S (the nearest)"
+    },
+    {
+      "level": "warn",
+      "msg": "no NE view: it draws S (the nearest)"
+    },
+    {
+      "level": "warn",
+      "msg": "no N view: it draws S (the nearest)"
+    },
+    {
+      "level": "warn",
+      "msg": "no NW view: it draws S (the nearest)"
+    },
+    {
+      "level": "warn",
+      "msg": "no W view: it draws S (the nearest)"
+    },
+    {
+      "level": "warn",
+      "msg": "no SW view: it draws S (the nearest)"
+    }
+  ],
+  "looks": {
+    "2d": {
+      "w": 14,
+      "h": 14,
+      "letters": {
+        "d": "brass.2",
+        "a": "ink",
+        "b": "can_green.2",
+        "c": "can_green.1",
+        "e": "brass.1"
+      },
+      "frames": [
+        ["..............",".......aaa....","......abbca...",".....acaaaca..",".....aa...aa..","aa...abaaaca..","aa..acccccca..","ada.acccccba..","accaeceecda...","aaccccccbba...","..accccbbba...","...acccbbba...","....aaaaaa....",".............."]
+      ],
+      "ax": 7,
+      "ay": 12,
+      "ink": "#2a1c24"
+    },
+    "3d": {
+      "w": 24,
+      "h": 24,
+      "letters": {
+        "h": "brass.1@metal2",
+        "d": "ink",
+        "a": "can_green.3",
+        "b": "can_green.0",
+        "c": "can_green.1",
+        "e": "can_green.2",
+        "f": "brass.3",
+        "g": "brass.0",
+        "i": "brass.2",
+        "j": "water.1",
+        "k": "brass.1",
+        "l": "water.0"
+      },
+      "frames": [
+        ["........................","........................","............aaaa........","..........aabbccda......",".........abbeeeeccd.....",".........abaddddccd.....","........abcd....dbcd....","........abed....abcd....","........abed....abed....","fff.....acedaaaaaced....","ghhd...abbbbccccdcad....","hhid..abbbbcccccccad....","hhid..abbbcccccccad.....","dcecd.abbbccccceead.....",".jcccdfgkfkkkkfiid......",".ldcccdccccccceeed......","j..dccbccccceeeeed......","..j.dcccccceeeeead......",".....dcccecececead......",".j....dcccceeeeaad......",".......dcceeeeaad.......","........dddddddd........","........................","........................"]
+      ],
+      "ax": 12,
+      "ay": 21,
+      "ink": "#1d1630"
+    }
+  },
+  "model": "ws_watering_can",
+  "mount": "floor",
+  "published": "2026-10-06T15:26:36.273Z",
+  "set": "sprites",
+  "source": {
+    "twin": "assets/sprites/sp_watering_can.2d.json",
+    "hash": "14be4on",
+    "path": "assets/sprites/sp_watering_can.json",
+    "sprite": "sp_watering_can",
+    "twinHash": "16zb50v",
+    "twinMade": "derived"
+  },
+  "version": 1
+}

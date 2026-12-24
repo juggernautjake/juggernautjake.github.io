@@ -1,0 +1,40 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_crossbow",
+  "name": "Crossbows: crank and loose",
+  "notes": ["Creator C42: the crossbow family as a document. Hold J to draw (its charged levels: a short draw, a full one), let go to shoot; bow.js and shared/village-ranged.js fly the shots with each weapon's own draw time, range, speed and spread.","Played by: Crossbow, Hand crossbow, Heavy crossbow."],
+  "defence": {
+    "dodge": "roll"
+  },
+  "draw": null,
+  "for": {
+    "types": ["crossbow"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": [],
+    "idle": null,
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "D1": {
+      "act": "bowShoot",
+      "charged": {
+        "act": "bowShoot",
+        "levels": [1.6]
+      }
+    },
+    "root": {
+      "heavy": "D1"
+    }
+  }
+}

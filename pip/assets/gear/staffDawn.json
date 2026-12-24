@@ -1,0 +1,300 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "staffDawn",
+  "name": "Staff of First Light",
+  "notes": "A Sunsteel staff crowned with a shard of the first dawn: the Hollow King's shadows back away from it.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "sweep",
+  "band": "B5",
+  "classAffinity": ["mage","cleric"],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "held": {
+    "attacks": ["sweep","sweep","overhead"],
+    "grip": 0,
+    "grip2": 4,
+    "slung": "back",
+    "tip": 15.2
+  },
+  "held2d": {
+    "at": "t < -7.44 || t > 17.36 ? null : pow(t - 11.86, 2) + pow(kk, 2) <= 1.49 ? (kk < -0.4 || t < 11.86 - 0.5 ? pal.h : pal.H) : pow(t - 11.86, 2) + pow(kk, 2) <= 1.12 || (abs(t - 11.86) < 0.6 && ak <= 2.42) || (ak < 0.6 && abs(t - 11.86) <= 2.42) ? (pow(t - 11.86, 2) + pow(kk, 2) > 1.12 ? pal.e : kk < 0 ? pal.m : pal.M) : abs(t - 10.61) < 0.55 && ak <= 0.94 ? (pal.M) : t >= -6.24 && t <= 10.92 && ak <= 0.5 ? (kk < 0 ? pal.m : pal.M) : null",
+    "len": 18,
+    "fore": true,
+    "pal": {
+      "m": "#fff8d8",
+      "M": "#f6dc8a",
+      "D": "#d0a048",
+      "h": "#ffffff",
+      "H": "#fff4c0",
+      "V": "#ffd870",
+      "e": "#fffced"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "staffDawn"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal"],
+  "light": {
+    "reach": 40,
+    "color": [1.25,1.15,0.8],
+    "k": 0.55,
+    "flicker": "glow",
+    "z": 30
+  },
+  "material": "sunsteel",
+  "materials": ["sunsteel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "gilded": {
+      "label": "gilded",
+      "regions": {
+        "metal": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    }
+  },
+  "rarity": "legendary",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#fff8d8","#f6dc8a","#d0a048","#8a6224"],
+      "alt": ["#ccc6ad","#c5b06e","#a6803a","#6e4e1d"],
+      "tex": "met_hammered"
+    },
+    "head": {
+      "label": "Crystal",
+      "ramp": ["#ffffff","#fff4c0","#ffd870","#e0a040"],
+      "alt": ["#d1d1d1","#d1c89d","#d1b15c","#b88334"],
+      "tex": null
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#fffced","#f9e8b3","#e0c188","#b39971"],
+      "alt": ["#fff9e0","#f8e3a1","#d9b36d","#a18150"],
+      "tex": null
+    }
+  },
+  "set": "dawn",
+  "src": "story",
+  "stats": {
+    "armor": 0,
+    "crit": 0.1,
+    "damage": 8,
+    "luck": 0,
+    "magic": 4,
+    "reach": 1.8,
+    "resist": {
+      "fire": 1,
+      "frost": 0,
+      "shadow": 3,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 34,
+    "warmth": 0
+  },
+  "tiers": {
+    "sunsteel": {
+      "band": "B5",
+      "gate": "highmere",
+      "rarity": "legendary",
+      "value": 0,
+      "stats": {
+        "armor": 0,
+        "crit": 0.1,
+        "damage": 8,
+        "luck": 0,
+        "magic": 4,
+        "reach": 1.8,
+        "resist": {
+          "fire": 1,
+          "frost": 0,
+          "shadow": 3,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 34,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 0,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "staffDawn",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 15.2))",
+          "r": [1.4,1.4,1.4],
+          "M": "I3",
+          "mat": "=tone(TX[\"head\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"head\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 15.2))",
+          "r": [1.1,1.1,1.1],
+          "M": "I3",
+          "mat": "=tone(TX[\"metal\"], atan2(u[0], u[2]) * 6, u[1] * 6, \"metal\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "for": {
+          "v": "j",
+          "from": 0,
+          "to": 6,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["fa","j / 6 * PI * 2 + 0.3"],
+                [
+                  "fo",
+                  "norm(add(add(mulS(side, cos(fa)), mulS(nrm, sin(fa))), mulS(axis, j % 2 ? 0.45 : -0.45)))"
+                ]
+              ]
+            },
+            {
+              "capsule": {
+                "a": "add(add(grip, mulS(axis, 15.2)), mulS(fo, 0.88))",
+                "b": "add(add(grip, mulS(axis, 15.2)), mulS(fo, 2.2))",
+                "ra": 0.42,
+                "rb": 0.08,
+                "mat": "edge",
+                "g": "=g",
+                "front": "nrm",
+                "o": {
+                  "hi": 0.55
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 16.08))",
+          "b": "add(grip, mulS(axis, 17.4))",
+          "ra": 0.42,
+          "rb": 0.08,
+          "mat": "edge",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.55
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 13.6))",
+          "r": [0.95,0.45,0.95],
+          "M": "M",
+          "mat": "metal",
+          "g": "=g",
+          "o": {
+            "hi": 0.5,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -8))",
+          "b": "add(grip, mulS(axis, 14))",
+          "ra": 0.55,
+          "rb": 0.55,
+          "mat": "=tone(TX[\"metal\"], ang * 2, t * 52.8, \"metal\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 17.8))"
+        }
+      }
+    ]
+  }
+}

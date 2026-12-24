@@ -1,0 +1,208 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_target_swing",
+ "name": "Swinging tin target",
+ "label": "Swinging tin target",
+ "era": "1890s",
+ "cat": "Mechanisms/Bells and targets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "floor",
+ "foot": {
+  "w": 14,
+  "d": 6
+ },
+ "meta": {
+  "h": 28
+ },
+ "regions": {
+  "post": {
+   "label": "Post",
+   "mat": "wood"
+  },
+  "tin": {
+   "label": "Tin",
+   "mat": "tin"
+  },
+  "mark": {
+   "label": "Mark",
+   "mat": "paintRed"
+  }
+ },
+ "parts": [
+  {
+   "id": "foot",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -5,
+    -3,
+    0.8
+   ],
+   "size": [
+    6,
+    6,
+    1.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "post"
+  },
+  {
+   "id": "post",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    -5,
+    -3,
+    13
+   ],
+   "size": [
+    1.8,
+    1.8,
+    26
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "post"
+  },
+  {
+   "id": "arm",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -3,
+    25.6
+   ],
+   "size": [
+    12,
+    1.4,
+    1.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "post"
+  },
+  {
+   "id": "chain",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    4,
+    -3,
+    22
+   ],
+   "size": [
+    0.4,
+    0.4,
+    6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "tin"
+  },
+  {
+   "id": "disc",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    4,
+    -3,
+    16
+   ],
+   "size": [
+    8,
+    8,
+    0.8
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "tin"
+  },
+  {
+   "id": "mark",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    4,
+    -2.4,
+    16
+   ],
+   "size": [
+    3,
+    3,
+    0.3
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "mark"
+  }
+ ],
+ "states": [
+  "still",
+  "swing"
+ ],
+ "stateDefs": {
+  "swing": {
+   "parts": {
+    "disc": {
+     "pos": [
+      5.4,
+      -3,
+      16.2
+     ],
+     "rot": [
+      90,
+      0,
+      14
+     ]
+    },
+    "mark": {
+     "pos": [
+      5.6,
+      -2.4,
+      16.2
+     ],
+     "rot": [
+      90,
+      0,
+      14
+     ]
+    },
+    "chain": {
+     "rot": [
+      0,
+      12,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

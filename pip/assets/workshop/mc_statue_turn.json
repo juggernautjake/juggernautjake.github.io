@@ -1,0 +1,186 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_statue_turn",
+ "name": "Turning statue",
+ "label": "Turning statue",
+ "era": "1890s",
+ "cat": "Mechanisms/Secrets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "floor",
+ "foot": {
+  "w": 10,
+  "d": 10
+ },
+ "meta": {
+  "h": 24
+ },
+ "regions": {
+  "base": {
+   "label": "Turntable",
+   "mat": "stone"
+  },
+  "statue": {
+   "label": "Statue",
+   "mat": "marble"
+  },
+  "hand": {
+   "label": "Hand",
+   "mat": "marble"
+  }
+ },
+ "parts": [
+  {
+   "id": "table",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -5,
+    1.4
+   ],
+   "size": [
+    10,
+    10,
+    2.8
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "base",
+   "pattern": "speckle"
+  },
+  {
+   "id": "body",
+   "name": "lathe",
+   "kind": "lathe",
+   "pos": [
+    0,
+    -5,
+    11
+   ],
+   "size": [
+    6,
+    6,
+    16
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "statue",
+   "profile": [
+    [
+     0,
+     0.9
+    ],
+    [
+     0.1,
+     1
+    ],
+    [
+     0.5,
+     0.7
+    ],
+    [
+     0.75,
+     0.6
+    ],
+    [
+     0.8,
+     0.9
+    ],
+    [
+     0.92,
+     0.85
+    ],
+    [
+     1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "arm",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -1.4,
+    13
+   ],
+   "size": [
+    1.4,
+    6,
+    1.4
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "hand"
+  }
+ ],
+ "states": [
+  "south",
+  "west",
+  "north",
+  "east"
+ ],
+ "stateDefs": {
+  "west": {
+   "parts": {
+    "arm": {
+     "pos": [
+      -3.6,
+      -5,
+      13
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   }
+  },
+  "north": {
+   "parts": {
+    "arm": {
+     "pos": [
+      0,
+      -8.6,
+      13
+     ]
+    }
+   }
+  },
+  "east": {
+   "parts": {
+    "arm": {
+     "pos": [
+      3.6,
+      -5,
+      13
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

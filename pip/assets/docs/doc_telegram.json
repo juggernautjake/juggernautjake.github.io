@@ -1,0 +1,40 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_telegram",
+  "kind": "note",
+  "title": "A telegram",
+  "author": "Western Union",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "white",
+    "age": 0.2,
+    "ink": "#2a2a2a"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**WESTERN UNION TELEGRAM**"
+        },
+        {
+          "t": "p",
+          "text": "ARRIVING THURSDAY NOON TRAIN STOP BRING THE WAGON STOP DO NOT LET GRANDPIP COOK STOP"
+        },
+        {
+          "t": "center",
+          "text": "— H."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "amulet",
+  "name": "Amulet",
+  "notes": "A gem in a metal setting on a fine chain: it hums a little against his chest when something magic is near.",
+  "slot": "neck",
+  "layer": "neck",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["mage","cleric"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": "bronze",
+  "materials": ["bronze","silver","gold"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {
+          "let": [
+            ["mx","tx0 + lean + floor(tW / 2)"]
+          ]
+        },
+        {
+          "if": "back",
+          "then": [
+            {
+              "for": {
+                "v": "x",
+                "from": "tx0 + 2 + lean",
+                "to": "tx0 + tW - 2 + lean",
+                "lt": true,
+                "do": [
+                  {
+                    "set": ["x","top","pc(rg.chain,x,top,1)"]
+                  }
+                ]
+              }
+            }
+          ],
+          "else": [
+            {
+              "if": "side",
+              "then": [
+                {
+                  "set": ["tx0 + lean + tW - 2","top + 2","pc(rg.gem,0,0,0)"]
+                }
+              ],
+              "else": [
+                {
+                  "set": ["mx - 2","top","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx + 1","top","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx - 1","top + 1","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx","top + 1","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx - 1","top + 2","pc(rg.setting,0,0,1)"]
+                },
+                {
+                  "set": ["mx","top + 2","pc(rg.gem,0,0,0)"]
+                },
+                {
+                  "set": ["mx - 1","top + 3","pc(rg.gem,0,0,1)"]
+                },
+                {
+                  "set": ["mx","top + 3","pc(rg.setting,0,0,2)"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "ruby": {
+      "label": "ruby",
+      "regions": {
+        "gem": {
+          "ramp": ["#ffc0c0","#e85060","#a83040","#6a1e2c"],
+          "alt": ["#d19d9d","#be424f","#8a2734","#571924"],
+          "tex": null
+        }
+      }
+    },
+    "sapphire": {
+      "label": "sapphire",
+      "regions": {
+        "gem": {
+          "ramp": ["#d0e4ff","#5a88e0","#3456a8","#203470"],
+          "alt": ["#abbbd1","#4a70b8","#2b478a","#1a2b5c"],
+          "tex": null
+        }
+      }
+    },
+    "emerald": {
+      "label": "emerald",
+      "regions": {
+        "gem": {
+          "ramp": ["#c8ffd8","#40c070","#24884a","#14562e"],
+          "alt": ["#a4d1b1","#349d5c","#1e703d","#104726"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["cy","9.9 * ky"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {
+          "v": "i",
+          "from": 0,
+          "to": 14,
+          "do": [
+            {
+              "let": [
+                ["a","-1.5 + i * 3.0 / 14"]
+              ]
+            },
+            {
+              "let": [
+                [
+                  "qq",
+                  "[sin(a) * (ringX(cy) + 0.45), cy + cos(a) * 0.3 - (1 - abs(sin(a))) * 2.31, -cos(a) * (ringZ(cy) + 0.45) - (1 - abs(sin(a))) * 0.4]"
+                ]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(T.o, mv(T.M, [qq[0], qq[1], -qq[2]]))",
+                "r": [0.32,0.32,0.32],
+                "M": "T.M",
+                "mat": "chain",
+                "g": "neck",
+                "o": {
+                  "hi": 0.55,
+                  "dbias": 0.5
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,5.7,"ringZ(5.7 * ky) / kz + 0.45"],
+      "r": [1.15,1.35,0.55],
+      "region": "setting",
+      "hi": 0.55,
+      "dbias": 0.7
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,5.7,"ringZ(5.7 * ky) / kz + 0.85"],
+      "r": [0.8,0.9,0.4],
+      "region": "gem",
+      "hi": 0.3,
+      "dbias": 0.9
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "chain": {
+      "label": "Chain",
+      "ramp": ["#f0c08a","#c88a4a","#8e5a2e","#5a3818"],
+      "alt": ["#d8a070","#a86e38","#744824","#4a2c14"],
+      "tex": "met_brass_tarnished",
+      "materials": {
+        "silver": {
+          "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+          "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+          "tex": "met_hammered"
+        },
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    },
+    "gem": {
+      "label": "Gem",
+      "ramp": ["#f8e0ff","#d8a0f0","#a868d0","#6e3a98"],
+      "alt": ["#cbb8d1","#b183c5","#8a55ab","#5a307d"],
+      "tex": null
+    },
+    "setting": {
+      "label": "Setting",
+      "ramp": ["#f0c08a","#c88a4a","#8e5a2e","#5a3818"],
+      "alt": ["#d8a070","#a86e38","#744824","#4a2c14"],
+      "tex": "met_brass_tarnished",
+      "materials": {
+        "silver": {
+          "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+          "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+          "tex": "met_hammered"
+        },
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    }
+  },
+  "set": "hedgeWizard",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "bronze": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 25,
+      "stats": {
+        "armor": 0,
+        "luck": 0,
+        "magic": 1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "silver": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 70,
+      "stats": {
+        "armor": 0,
+        "luck": 0,
+        "magic": 1,
+        "resist": {
+          "shadow": 2
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "gold": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 180,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 2,
+        "resist": {
+          "shadow": 1
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 25,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

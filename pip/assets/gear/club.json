@@ -1,0 +1,106 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "club",
+  "name": "Club",
+  "notes": "The cartoon caveman club (engine/rig.js Weapons.shapes.club, its numbers): a knob at the butt, a twine-wrapped grip, a big knobbly head. Held in the right hand or across the back. 2D: pip-art's drawClub (code).",
+  "slot": "weapon",
+  "layer": "held",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "band": "B0",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "held": {
+    "attacks": ["slash","overhead"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 11.9
+  },
+  "held2d": {
+    "at": "t < -1.5 || t > len + 0.7 ? null : t < 2 ? (ak <= 0.6 ? (round(t) % 2 ? pal.b : pal.g) : null) : t < len - 4.6 ? (ak <= 0.6 + (t - 2) * 0.25 ? (kk < 0 ? pal.w : pal.s) : null) : pow((t - (len - 2.3)) / 2.5, 2) + pow(kk / 2.45, 2) <= 1 ? (kk < -0.8 ? pal.w : pal.s) : null",
+    "len": "wl",
+    "pal": {
+      "w": "#bd8250",
+      "b": "#55402a",
+      "g": "#c09a64",
+      "s": "#8f5a33"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","do":[{"held2d":"club"}]}
+    ]
+  },
+  "kinds": ["wood"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "pal2d": {
+    "w": "#bd8250",
+    "W": "#e2b07a",
+    "b": "#55402a",
+    "g": "#c09a64",
+    "k": "#43261a",
+    "s": "#8f5a33"
+  },
+  "parts3d": [],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.03,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 8,
+    "warmth": 0
+  },
+  "value": 3,
+  "variants": [],
+  "weapon3d": {
+    "kind": "club",
+    "draw": [
+      {"let":{"T":"sk.T"}},
+      {"else":[{"let":{"sR":"sk.sides.R"}},{"let":{"fwd":"norm(sub(sR.wr, sR.el))"}},{"let":{"grip":"add(sR.wr, mulS(fwd, 1.5))"}},{"let":{"d":"w.dir ?? [0.15, -0.55, 1]"}},{"let":{"axis":"norm(mv(T.M, [d[0], d[1], d[2]]))"}}],"if":"w.at === 'back'","then":[{"let":{"grip":"add(T.o, mv(T.M, [-2.6, 3.6, -3.9]))"}},{"let":{"axis":"norm(mv(T.M, [0.55, 1, -0.12]))"}}]},
+      {"let":{"g":"w.at === 'back' ? 'torso' : 'gear'"}},
+      {"let":{"held":"w.at === 'back' ? 0 : -1.2"}},
+      {"let":{"rGrip":0.95}},
+      {"let":{"butt":-1.6}},
+      {"let":{"gripTo":2.3}},
+      {"let":{"flareTo":5.8}},
+      {"let":{"rFlare":1.6}},
+      {"let":{"headAt":8.6}},
+      {"let":{"rw":2.8}},
+      {"let":{"rl":3.3}},
+      {"blob":{"M":"I3","c":"add(grip, mulS(axis, butt))","g":"=g","mat":"club","o":{"dbias":"held","hi":0.4},"r":"[rGrip + 0.3, rGrip + 0.3, rGrip + 0.3]"}},
+      {"capsule":{"a":"add(grip, mulS(axis, butt + 0.3))","b":"add(grip, mulS(axis, gripTo))","front":[0,0,1],"g":"=g","mat":"=abs(t - 0.2) < 0.11 || abs(t - 0.55) < 0.11 || abs(t - 0.9) < 0.11 ? 'clubKnot' : 'clubGrip'","o":{"dbias":"held","hi":0.4},"ra":"rGrip","rb":"rGrip"}},
+      {"capsule":{"a":"add(grip, mulS(axis, gripTo))","b":"add(grip, mulS(axis, flareTo))","front":[0,0,1],"g":"=g","mat":"club","o":{"dbias":"held * 0.5","hi":0.4},"ra":"rGrip + 0.05","rb":"rFlare"}},
+      {"let":{"side0":"cross(axis, [0, 0, 1])"}},
+      {"let":{"side":"norm(len(side0) < 0.2 ? cross(axis, [1, 0, 0]) : side0)"}},
+      {"let":{"up2":"norm(cross(side, axis))"}},
+      {"let":{"M":"frame3(side, axis, up2)"}},
+      {"let":{"hc":"add(grip, mulS(axis, headAt))"}},
+      {"let":{"knots":"[norm([0.55, 0.1, 0.85]), norm([-0.75, -0.45, -0.5])]"}},
+      {"blob":{"M":"M","c":"hc","g":"=g","mat":"=near(knots, u, 0.94) ? 'clubKnot' : 'club'","o":{"hi":0.45},"r":"[rw, rl, rw]"}},
+      {"each":{"v":"kn","do":[{"let":{"uu":"norm([kn[1], kn[0], kn[2]])"}},{"blob":{"M":"I3","c":"add(hc, mv(M, [uu[0] * rw * 0.95, uu[1] * rl * 0.95, uu[2] * rw * 0.95]))","g":"=g","mat":"club","o":{"hi":0.4},"r":"[kn[3], kn[3], kn[3]]"}}],"in":"[[0.25, 1, 0.2, 1.05], [-0.3, -1, 0.35, 0.95], [0.5, 0.15, -1, 0.9], [-0.05, -0.2, 1, 0.85]]"}},
+      {"return":{"grip":"grip","tip":"add(grip, mulS(axis, 11.9))"}}
+    ]
+  }
+}

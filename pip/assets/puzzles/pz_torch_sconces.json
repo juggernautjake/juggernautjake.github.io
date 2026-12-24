@@ -1,0 +1,174 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_torch_sconces",
+ "name": "Torch sconces",
+ "about": "Turn the three sconces (E turns each a quarter) until every flame points at the stone lady: the left one east, the right one west, the middle one down.",
+ "difficulty": 4,
+ "size": {
+  "w": 120,
+  "d": 90
+ },
+ "tags": [
+  "sconce",
+  "turn",
+  "and",
+  "gate"
+ ],
+ "resets": "turn them again: any sconce turned off its mark drops the gate",
+ "hint": {
+  "text": "Light the way to the lady of stone: every flame must point at her.",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "s1",
+   "a": "mc_sconce_turn",
+   "dx": -40,
+   "dy": -30,
+   "wall": true,
+   "z": 24,
+   "label": "the left sconce",
+   "trigger": {
+    "want": "east"
+   }
+  },
+  {
+   "key": "s2",
+   "a": "mc_sconce_turn",
+   "dx": 0,
+   "dy": -30,
+   "wall": true,
+   "z": 24,
+   "label": "the middle sconce",
+   "state": "north",
+   "trigger": {
+    "cycle": [
+     "north",
+     "east",
+     "south",
+     "west"
+    ],
+    "want": "south"
+   }
+  },
+  {
+   "key": "s3",
+   "a": "mc_sconce_turn",
+   "dx": 40,
+   "dy": -30,
+   "wall": true,
+   "z": 24,
+   "label": "the right sconce",
+   "trigger": {
+    "want": "west"
+   }
+  },
+  {
+   "key": "lady",
+   "a": "mc_statue_turn",
+   "dx": 0,
+   "dy": 14,
+   "label": "the stone lady",
+   "state": "south",
+   "trigger": {
+    "on": false
+   }
+  },
+  {
+   "key": "and",
+   "a": "editor:logic",
+   "dx": -20,
+   "dy": 26,
+   "logic": {
+    "op": "and"
+   }
+  },
+  {
+   "key": "gate",
+   "a": "mc_portcullis",
+   "dx": 62,
+   "dy": -8,
+   "label": "the portcullis"
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -60,
+   "dy": -30,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "s1",
+   "to": "and"
+  },
+  {
+   "from": "s2",
+   "to": "and"
+  },
+  {
+   "from": "s3",
+   "to": "and"
+  },
+  {
+   "from": "and",
+   "when": "on",
+   "to": "gate",
+   "do": "open"
+  },
+  {
+   "from": "and",
+   "when": "off",
+   "to": "gate",
+   "do": "close"
+  }
+ ],
+ "solve": [
+  {
+   "use": "s1"
+  },
+  {
+   "wait": 0.5
+  },
+  {
+   "use": "s1"
+  },
+  {
+   "wait": 0.5
+  },
+  {
+   "use": "s1"
+  },
+  {
+   "wait": 0.5
+  },
+  {
+   "use": "s2"
+  },
+  {
+   "wait": 0.5
+  },
+  {
+   "use": "s2"
+  },
+  {
+   "wait": 0.5
+  },
+  {
+   "use": "s3"
+  },
+  {
+   "expect": {
+    "gate": "open",
+    "s1": "east",
+    "s2": "south",
+    "s3": "west"
+   }
+  }
+ ],
+ "fails": []
+}

@@ -1,0 +1,30 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "sundayBest",
+  "name": "Sunday best",
+  "roles": [
+    "preacher",
+    "musician",
+    "doctor",
+    "anyone"
+  ],
+  "notes": "A bowler, a white shirt, a black waistcoat and trousers, polished shoes; or the Sunday navy prairie dress and a bonnet.",
+  "wear": {
+    "head": "bowler",
+    "body": "shirt",
+    "armor": "waistcoat~black",
+    "legs": "trousers~black",
+    "feet": "shoes",
+    "neck": "neckerchief~black"
+  },
+  "alt": {
+    "label": "the Sunday dress and bonnet",
+    "wear": {
+      "head": "bonnet~white",
+      "body": "prairieDress~sunday",
+      "feet": "shoes"
+    }
+  },
+  "wave": "G1"
+}

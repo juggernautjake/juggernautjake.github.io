@@ -1,0 +1,72 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_morning",
+  "name": "The morning after (hand-made)",
+  "about": "A fade from black to the next morning: the storm's gone, the yard is full of puddles, a branch torn off a tree, the holes he dug full of rain and reflecting him; Pip comes out of the door with Dawnbringer on his back. GrandPip fixes the broken dummy later that day. Hand-made in letter.js and aftermath.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"},
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"legacyEnd","scene":"bedroomStorm","mirror":true,"note":"cutscene.js calls story.afterBedroom() when the bedroom storm ends (or is skipped); a reload part-way leads here too"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"out","do":"legacy","est":10,"from":"out","note":"out of the door into the puddles: “Whoa… look at the yard!”","scene":"morning","timeout":60}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": true,
+    "facts": [
+      {
+        "label": "Saved in",
+        "value": "localStorage pip-village-story (morning), pip-village-after"
+      }
+    ],
+    "file": "letter.js, aftermath.js",
+    "params": [
+      {
+        "label": "GrandPip fixes the dummy after",
+        "about": "seconds into the morning after (later that day)",
+        "def": 600,
+        "key": "fixAt",
+        "max": 3600,
+        "min": 30,
+        "type": "seconds"
+      }
+    ],
+    "replay": {
+      "id": "morning",
+      "name": "The morning after",
+      "about": "Out the door into a yard full of puddles and a broken branch.",
+      "order": 4
+    },
+    "rules": ["Once per save (the story remembers it).","The puddles, the branch and the filled holes are aftermath.js's, on the shared clock: both styles draw them."],
+    "scene": "morning",
+    "tune": {}
+  }
+}

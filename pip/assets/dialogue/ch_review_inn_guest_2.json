@@ -1,0 +1,95 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_inn_guest_2",
+  "who": "ch_review_inn_guest_2",
+  "name": "Lavinia Booth",
+  "made": "2026-10-07T15:03:41.664Z",
+  "by": "claude",
+  "job": "j_20261007150232_7e0707",
+  "style": "Quiet and tidy, with sentences as even as her stitches.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Good day, child. Your cuff is loose. Hold still a moment.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening. The fire's just right for darning.",
+      "mood": "neutral",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "verity",
+      "when": "any",
+      "with": "",
+      "text": "Verity has the neatest hand with a hem I've seen in years.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "mending",
+      "when": "any",
+      "with": "",
+      "text": "Every coat tells a story if you read its seams.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "snow",
+      "with": "",
+      "text": "Snow today. A good day to finish a quilt.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Needle, thread, patience.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "My, that did make me smile.",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Good night, dear. Mind the stairs.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

@@ -1,0 +1,105 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sword",
+  "name": "Dawnbringer",
+  "notes": "Dawnbringer (sword.js): a short hero's sword, a gold sun crossguard, an amber pommel gem; its scabbard across the back; w.glow the enchanted blade; w.over / w.scale for the overhead moment. 2D: pip-art's drawSword (code).",
+  "tags": ["trait:holy"],
+  "slot": "weapon",
+  "layer": "held",
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["dawnStrike"],
+  "band": "B2",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "held": {
+    "attacks": ["slash","rising","overhead"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 15
+  },
+  "held2d": {
+    "at": "t < -3.3 || t > len + 0.6 ? null : t < -2.2 ? (ak <= 1.05 ? (t < -2.8 && ak < 0.6 ? pal.m : pal.G) : null) : t < 1.3 ? (ak <= 0.6 ? (abs(t + 0.5) < 0.5 ? pal.G : pal.l) : null) : t < 2.3 ? (ak <= 2.7 ? (ak < 0.7 ? pal.m : ak > 2.1 ? pal.g : pal.G) : null) : ak > (t < len - 2.2 ? 1.0 : max(0, (len - t) / 2.2)) + 0.05 ? null : ak < 0.35 && t < len - 2.6 ? pal.f : kk < 0 ? pal.s : pal.S",
+    "len": "max(5, round(wl * 1.25))",
+    "pal": {
+      "G": "#f2c14a",
+      "S": "#b4c0d6",
+      "f": "#8d9ab4",
+      "g": "#b8862c",
+      "l": "#8a5a30",
+      "m": "#ff9a3c",
+      "s": "#eef3fb"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","do":[{"held2d":"sword"}]}
+    ]
+  },
+  "kinds": ["metal"],
+  "material": "steel",
+  "materials": ["steel","gold"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "rare",
+  "recipe": null,
+  "set": null,
+  "src": "story",
+  "stats": {
+    "armor": 0,
+    "crit": 0.06,
+    "damage": 4,
+    "luck": 0,
+    "magic": 1,
+    "reach": 1.3,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 1,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 30,
+    "warmth": 0
+  },
+  "value": 120,
+  "variants": [],
+  "weapon3d": {
+    "kind": "sword",
+    "draw": [
+      {"let":{"T":"sk.T"}},
+      {"let":{"back":"w.at === 'back'"}},
+      {"else":[{"let":{"sR":"sk.sides.R"}},{"let":{"fwd":"norm(sub(sR.wr, sR.el))"}},{"let":{"grip":"add(sR.wr, mulS(fwd, 1.2))"}},{"let":{"d":"w.dir ?? [0.25, -0.75, 0.6]"}},{"let":{"axis":"norm(mv(T.M, [d[0], d[1], d[2]]))"}}],"if":"back","then":[{"let":{"grip":"add(T.o, mv(T.M, [7.2, 12.2, -3.0]))"}},{"let":{"axis":"norm(mv(T.M, [-0.72, -1, 0.04]))"}}]},
+      {"let":{"ob":"back ? 0 : w.over > 0 ? w.over : 0"}},
+      {"let":{"S":"back ? 1 : w.scale > 0 ? w.scale : 1"}},
+      {"let":{"side0":"cross(axis, [0, 1, 0])"}},
+      {"let":{"side":"norm(len(side0) < 0.25 ? cross(axis, [0, 0, -1]) : side0)"}},
+      {"let":{"nrm":"norm(cross(side, axis))"}},
+      {"let":{"M":"frame3(side, axis, nrm)"}},
+      {"let":{"g":"back ? 'torso' : 'gear'"}},
+      {"let":{"held":"back ? 0 : -1.2 + ob"}},
+      {"let":{"glow":"w.glow ?? 0"}},
+      {"let":{"steel":"glow > 0.5 ? 'swGlow' : 'swSteel'"}},
+      {"let":{"fuller":"glow > 0.5 ? 'swGlow' : glow > 0.15 ? 'swEmber' : 'swFuller'"}},
+      {"let":{"edge":"glow > 0.5 ? 'swEmber' : 'swSteel'"}},
+      {"blob":{"M":"I3","c":"add(grip, mulS(axis, -2.5 * S))","g":"=g","mat":"swGem","o":{"dbias":"held","hi":0.6},"r":[0.95,0.95,0.95]}},
+      {"blob":{"M":"M","c":"add(grip, mulS(axis, -1.95 * S))","g":"=g","mat":"swGold","o":{"dbias":"held","hi":0.5},"r":[0.8,0.45,0.8]}},
+      {"capsule":{"a":"add(grip, mulS(axis, -1.7 * S))","b":"add(grip, mulS(axis, 1.0 * S))","front":"nrm","g":"=g","mat":"=abs(t - 0.33) < 0.1 || abs(t - 0.7) < 0.1 ? 'swGold' : 'swGrip'","o":{"dbias":"held","hi":0.4},"ra":0.62,"rb":0.62}},
+      {"capsule":{"a":"add(add(grip, mulS(axis, 1.45 * S)), mulS(side, -2.7 * S))","b":"add(add(grip, mulS(axis, 1.45 * S)), mulS(side, 2.7 * S))","front":"nrm","g":"=g","mat":"swGold","o":{"dbias":"ob","hi":0.5},"ra":"0.6 * S","rb":"0.6 * S"}},
+      {"each":{"v":"kq","do":[{"blob":{"M":"M","c":"add(add(grip, mulS(axis, 1.6 * S)), mulS(side, kq * 2.9 * S))","g":"=g","mat":"swGold","o":{"dbias":"ob","hi":0.5},"r":"[0.62 * S, 0.75 * S, 0.62 * S]"}}],"in":"[-1, 1]"}},
+      {"blob":{"M":"M","c":"add(grip, mulS(axis, 1.55 * S))","g":"=g","mat":"=abs(u[0]) < 0.4 && abs(u[1]) < 0.5 ? 'swGem' : 'swGold'","o":{"dbias":"ob","hi":0.55},"r":"[1.15 * S, 0.8 * S, 0.75]"}},
+      {"if":"back","then":[{"for":{"v":"i","do":[{"let":{"dd":"2.3 + i * 1.5"}},{"let":{"wdt":"1.25 - i * 0.04"}},{"blob":{"M":"M","c":"add(grip, mulS(axis, dd * S))","g":"=g","mat":"=i === 0 || i === 8 ? 'swGold' : 'swSheath'","o":{"hi":0.35},"r":"[wdt, 0.95, 0.55]"}}],"from":0,"to":8}},{"return":{"grip":"grip","tip":"add(grip, mulS(axis, 14.4 * S))"}}]},
+      {"let":{"L0":2}},
+      {"let":{"L1":14.6}},
+      {"let":{"n":11}},
+      {"for":{"v":"i","do":[{"let":{"k":"i / n"}},{"let":{"dd":"L0 + (L1 - L0) * k"}},{"let":{"wdt":"1.05 * (k < 0.8 ? 1 - 0.12 * k : (1 - k) * 4.4) + 0.12"}},{"blob":{"M":"M","c":"add(grip, mulS(axis, dd * S))","g":"=g","mat":"=abs(u[0]) < 0.32 && k < 0.78 ? fuller : abs(u[0]) > 0.82 ? edge : steel","o":{"dbias":"ob","hi":"glow > 0.5 ? 0.1 : 0.55"},"r":"[wdt * S, 0.85 * S, 0.32]"}}],"from":0,"to":"n"}},
+      {"return":{"grip":"grip","tip":"add(grip, mulS(axis, (L1 + 0.4) * S))"}}
+    ]
+  }
+}

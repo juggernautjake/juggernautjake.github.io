@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip's Homestead</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23141a1f'/%3E%3Ctext x='50' y='74' font-size='64' text-anchor='middle'%3E%F0%9F%8F%A1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen&family=Rubik:wght@400;500;700&display=swap">
+<style>
+/* One game, two looks: the stage on the left, the switch and the testing controls on the right. */
+:root{
+  --bg:#141a1f; --panel:#1d252c; --panel2:#24303a; --line:#33424e; --ink:#f1ead9; --ink2:#c2c8c4; --muted:#8a9792;
+  --accent:#f2b443; --accent2:#7fc8a9; --violet:#a78bfa;
+  --f-display:"Pixelify Sans","Courier New",monospace; --f-pixel:"Silkscreen","Courier New",monospace; --f-body:"Rubik",system-ui,sans-serif;
+  color-scheme:dark;
+  --vloc-bg:#1d252c; --vloc-line:#33424e; --vloc-acc:#f2b443; --vloc-font:"Pixelify Sans",monospace;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-body);margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding:18px 16px 40px;display:grid;gap:14px}
+header{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;justify-content:space-between}
+h1{font:700 clamp(1.7rem,4vw,2.5rem)/1 var(--f-display);margin:0}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin:4px 0 0;max-width:66ch}
+.switch{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px}
+.switch b{font:600 .8rem var(--f-pixel);color:var(--muted);padding:0 6px}
+.seg{display:flex;background:var(--panel2);border-radius:9px;padding:3px;gap:3px}
+.seg button{font:700 1rem var(--f-display);border:0;border-radius:7px;padding:8px 16px;background:transparent;color:var(--ink2);cursor:pointer;min-width:64px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#231a08}
+.seg button:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.play{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:14px;align-items:start}
+@media (max-width:960px){.play{grid-template-columns:1fr}}
+.stage{position:relative;background:#0c1013;border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:16/9;touch-action:none;user-select:none;outline:none}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;image-rendering:pixelated;image-rendering:crisp-edges}
+.stage:focus-visible{box-shadow:0 0 0 2px var(--accent2)}
+.ov{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+/* bubbles and prompts: persistent elements moved by transform (smooth, clamped inside the stage); long text scrolls */
+.v-bubble{position:absolute;left:0;top:0;will-change:transform;max-width:min(60%,260px);max-height:40%;overflow:auto;overscroll-behavior:contain;pointer-events:auto;
+  background:#fffaf0;color:#2a1c24;font:600 clamp(.7rem,1.35vw,.95rem)/1.2 var(--f-display);padding:5px 9px 6px;border-radius:10px;border:2px solid #2a1c24;box-shadow:0 3px 0 #2a1c24;white-space:pre-wrap;scrollbar-width:thin}
+.v-bubble::after{content:"";position:absolute;left:var(--tail,50%);bottom:-8px;transform:translateX(-50%);border:6px solid transparent;border-top-color:#2a1c24}
+.v-bubble.v-below::after{bottom:auto;top:-8px;border-top-color:transparent;border-bottom-color:#2a1c24}
+.stage[data-style="3d"] .v-bubble{background:#f4f2ff;border-color:#1d1630;box-shadow:0 3px 0 #1d1630;color:#1d1630;border-radius:12px}
+/* what the keys do right now: one dock in the bottom-right corner, right of the hotbar, never over anyone's words */
+.v-dock{position:absolute;right:8px;bottom:8px;z-index:7;display:flex;flex-direction:column;align-items:flex-end;gap:4px;max-width:calc(50% - 3 * clamp(26px,3.3vw,40px) - 30px);pointer-events:none}
+.v-dock[hidden]{display:none}
+.v-prompt{pointer-events:auto;cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;font:600 clamp(.6rem,1.15vw,.82rem) var(--f-display);background:#11161be8;color:#fff1a8;border:2px solid #2a1c24;border-radius:7px;padding:3px 8px;white-space:nowrap}
+.v-prompt kbd{font:.9em var(--f-pixel);background:#fff1a8;color:#231a08;border-radius:3px;padding:0 4px;margin-right:2px}
+.v-arrow{position:absolute;left:0;top:0;transform:translate(-50%,-50%);font-size:clamp(1rem,2.4vw,1.6rem);filter:drop-shadow(0 2px 0 #000);animation:pulse 1s ease-in-out infinite}
+.v-arrow::before{content:"➤";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(var(--a)) translateX(1.2em);color:var(--accent);font-size:.8em}
+@keyframes pulse{50%{opacity:.7}}
+@media (prefers-reduced-motion:reduce){.v-arrow{animation:none}}
+.startcard{position:absolute;inset:0;display:grid;place-items:center;background:#0c1013b0;cursor:pointer;z-index:5}
+.startcard div{font:700 clamp(1rem,2.6vw,1.6rem) var(--f-display);text-align:center}
+.startcard small{display:block;font:400 .6em var(--f-body);color:var(--ink2);margin-top:6px}
+.startcard .st-load{display:block;margin:12px auto 0;font:600 .55em var(--f-display)}
+/* the Saves card (shared/village-save.js, creator C61): the three slots, the autosave and the safety copies */
+.sv-list{display:grid;gap:6px}
+.sv-row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 9px;align-items:center;padding:6px;border:1px solid var(--line);border-radius:9px;background:var(--panel2)}
+.sv-row.empty .sv-th{background:repeating-linear-gradient(45deg,#1a2127 0 6px,#161c21 6px 12px)}
+.sv-th{width:64px;height:36px;border-radius:5px;background:#0c1013 center/cover no-repeat;border:1px solid var(--line)}
+.sv-t{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;min-width:0}.sv-t b{font:600 .9rem var(--f-display)}
+.sv-badge{font:600 .68rem var(--f-pixel);color:var(--violet);border:1px solid currentColor;border-radius:5px;padding:0 4px}
+.sv-line,.sv-when{font-size:.78rem;color:var(--ink2);margin:0;overflow-wrap:anywhere}.sv-when{color:var(--muted)}
+.sv-acts{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}.sv-acts .btn{padding:4px 9px;font-size:.8rem}
+.sv-acts .btn.arm{background:#f0a04b;color:#231a08}
+.sv-acts .sv-del{margin-left:auto}
+.sv-name{display:flex;gap:6px;align-items:center;min-width:0}.sv-name input{flex:1;min-width:0;font:600 .88rem var(--f-display);padding:3px 7px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}.sv-name .btn{padding:3px 9px;font-size:.78rem}
+/* Restart this episode / Reset the game (shared/village-save.js): each asks twice, says what goes and what's kept */
+.rs-sep{border-top:1px solid var(--line);padding-top:9px;display:grid;gap:7px}
+.rs-sep h3{margin:0;font:600 .9rem var(--f-display)}
+.rs-confirm{display:grid;gap:8px;padding:9px;border:1px solid #f0a04b88;border-radius:9px;background:var(--panel2)}
+.rs-confirm[hidden]{display:none}.rs-confirm p{margin:0}.rs-confirm label{display:flex;gap:7px;align-items:flex-start;cursor:pointer}.rs-confirm input{margin-top:3px;accent-color:#f0a04b}
+#resetcard .btn.arm{background:#f0a04b;color:#231a08}
+.sv-more{font-size:.82rem;color:var(--muted)}.sv-more summary{cursor:pointer}.sv-more .sv-list{margin-top:6px;color:var(--ink);font-size:15px}
+aside{display:grid;gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:9px}
+.card h2{font:600 1.05rem var(--f-display);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:600 .82rem var(--f-display);background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 9px;cursor:pointer}
+.chips button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+/* the captions' look, previewed (creator C73.5): the same choices the game's captions take */
+.cap-prev{margin-top:8px;padding:12px 8px;border-radius:8px;background:linear-gradient(#6f9c55,#4f7a3c);display:flex;flex-direction:column;align-items:center;gap:4px;font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
+.cap-prev .cp-l{padding:2px 9px;border-radius:5px;background:rgba(14,10,26,.66);color:#fbf8ff;font-size:15px}
+.cap-prev .cp-l.snd{font-style:italic;color:#ece6ff}.cap-prev .cp-n{color:#ffb3c8;font-weight:800;margin-right:4px}
+.cap-prev[data-bg="solid"] .cp-l{background:#000;color:#fff}.cap-prev[data-bg="none"] .cp-l{background:none;text-shadow:0 0 2px #000,1px 1px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000}
+.cap-prev[data-size="s"] .cp-l{font-size:12px}.cap-prev[data-size="l"] .cp-l{font-size:18px}.cap-prev[data-size="xl"] .cp-l{font-size:22px}
+.chips button:hover{border-color:var(--accent)}
+.small{font-size:.82rem;color:var(--muted);margin:0}
+/* Rooms & lighting (shared/village-options.js): each switch with its explanation and a live Off / On picture */
+.opt{display:grid;gap:5px;padding:8px 0;border-top:1px solid var(--line)}.opt:first-child{border-top:0;padding-top:0}
+.opt .opt-h{display:flex;align-items:center;justify-content:space-between;gap:8px}.opt .opt-h .chips{flex:none;flex-wrap:nowrap}.opt .opt-h b{font:600 .9rem var(--f-display)}
+.opt .opt-pics{display:flex;gap:8px}.opt figure{margin:0;display:grid;gap:2px;justify-items:center;cursor:pointer}
+.opt figure canvas{width:112px;height:60px;image-rendering:pixelated;border-radius:6px;border:2px solid transparent}
+.opt figure.on canvas{border-color:var(--accent)}.opt figcaption{font-size:.72rem;color:var(--muted)}.opt figure.on figcaption{color:var(--accent)}
+.opt .opt-src{font-size:.72rem;color:var(--muted);font-style:italic}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+input[type=range]{accent-color:var(--accent);flex:1;min-width:90px}
+.btn{font:600 .88rem var(--f-display);background:var(--accent);color:#231a08;border:0;border-radius:8px;padding:7px 12px;cursor:pointer}
+.btn.ghost{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+.status{font:.72rem/1.5 var(--f-pixel);color:var(--ink2);white-space:pre-line}
+.keys{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:.84rem;color:var(--ink2);margin:0}
+.keys dt{font:.7rem/1.9 var(--f-pixel);color:var(--ink);white-space:nowrap}.keys dd{margin:0}
+/* the pixel font joins "fi" into one glyph ("fire" read "Are"): no ligatures anywhere */
+html, body, body * { font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Pip's <span>Homestead</span></h1>
+    <p class="sub">One little world, two art styles. Switch between them any time: everyone stays exactly where they are, mid-step.</p>
+  </div>
+  <div class="switch" role="group" aria-label="Art style"><b>Style</b>
+    <div class="seg"><button type="button" data-style="2d" aria-pressed="false" title="The classic hand-drawn look (press T to switch)">2D</button><button type="button" data-style="3d" aria-pressed="false" title="The new Dayspring rig look (press T to switch)">3D</button></div>
+  </div>
+</header>
+<section class="play">
+  <div class="stage" id="stage" tabindex="0" role="application" aria-label="Pip's homestead. Arrow keys or WASD move, Space jumps, J attacks, E uses things, R eats or belly-rubs, T switches the art style.">
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <div class="ov" id="ov"></div>
+    <div class="startcard" id="start"><div>Click to wake Pip up<small>(turns on sound · press T to switch 2D / 3D)</small><small id="stcont" hidden>Your game carries on where you left it.</small><button class="btn ghost st-load" type="button" id="stload" hidden>Load a save…</button></div></div>
+  </div>
+  <aside>
+    <!-- saves v2 (shared/village-save.js, creator C61): the slots, the autosave, export / import -->
+    <div class="card" id="savescard" tabindex="-1">
+      <h2>Saves</h2>
+      <p class="small">Pip saves by himself now and then (never in the middle of a scene). Keep your own in a slot, or take one anywhere as a file.</p>
+      <div class="sv-list" id="svslots" role="list" aria-label="Your save slots"></div>
+      <details class="sv-more" id="svmore"><summary>Autosave and safety copies</summary><div class="sv-list" id="svextra" role="list" aria-label="The autosave and safety copies"></div></details>
+      <div class="row"><button class="btn ghost" type="button" id="svimport">Import a save file…</button><input type="file" id="svfile" accept=".pipsave,.json,application/json" hidden></div>
+      <p class="small" id="svmsg" role="status" aria-live="polite"></p>
+    </div>
+    <div class="card">
+      <h2>Sky &amp; weather</h2>
+      <div class="row" hidden style="display:none"><span class="small">Time</span><div class="chips" id="timemode" role="group" aria-label="How the farm keeps time"><button type="button" data-v="real">Real time (your sky)</button><button type="button" data-v="game">Game days</button></div></div>
+      <div class="row" id="daylenrow" style="display:none"><span class="small">A day lasts</span><div class="chips" id="daylen" role="group" aria-label="How long a game day lasts"><button type="button" data-v="15">15 min</button><button type="button" data-v="18">18 min</button><button type="button" data-v="20">20 min</button></div></div>
+      <p class="small" id="timehint">For now the story sets the time: each episode has its own day and night (Episode 1 stays daytime until the storm), and game days run between episodes.</p>
+      <div class="chips" id="sky"></div>
+      <div class="row"><label class="small" for="hour">Hour</label><input type="range" id="hour" min="0" max="24" step="0.25" aria-describedby="hourv"><span class="small" id="hourv"></span></div>
+      <div class="chips" id="wx"></div>
+      <div class="row"><span class="small" id="where"></span><button class="btn ghost" type="button" id="loc">Change location</button></div>
+    </div>
+    <div class="card">
+      <h2>Farm moments</h2>
+      <div class="chips" id="moments"></div>
+      <div class="row"><label class="small" for="spd">Farm speed</label><div class="seg" id="spd"><button type="button" data-v="1" aria-pressed="true">×1</button><button type="button" data-v="4" aria-pressed="false">×4</button></div></div>
+      <p class="small" id="msg" aria-live="polite"></p>
+    </div>
+    <div class="card">
+      <h2>Cutscenes</h2>
+      <p class="small">Watch any of them again, whenever you like. Your game isn't changed: nothing is unlocked, used up or saved.</p>
+      <div class="chips" id="cutscenes"></div>
+      <p class="small" id="cutmsg" aria-live="polite"></p>
+    </div>
+    <div class="card">
+      <h2>Pip</h2>
+      <div class="row"><button class="btn" type="button" id="around">What's around Pip?</button></div>
+      <!-- seeing Pip behind things (shared/village-seethrough.js): the mode, what it does, and the peek window's own options -->
+      <div class="seegrp" role="group" aria-labelledby="seeh" style="display:grid;gap:6px;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+        <span class="small" id="seeh"><b>Seeing Pip behind things</b> · trees, the house, a tall cupboard</span>
+        <div class="chips" id="treeview" role="group" aria-label="When Pip is behind something"><button type="button" data-v="peek" title="A soft, hazy window through what's in front of him">Peek window</button><button type="button" data-v="fade" title="The whole thing in front of him goes see-through">Fade</button><button type="button" data-v="outline" title="It stays solid; a light outline of him shows through">Outline</button><button type="button" data-v="off" title="Things hide him, like real life">Nothing</button></div>
+        <p class="small" id="seehint" aria-live="polite"></p>
+        <div id="peekopts" style="display:grid;gap:6px">
+          <div class="row"><span class="small">Window</span><div class="chips" id="peeksize" role="group" aria-label="How big the peek window is"><button type="button" data-v="small">Small</button><button type="button" data-v="medium">Medium</button><button type="button" data-v="large">Large</button></div></div>
+          <div class="row"><span class="small">Edge</span><div class="chips" id="peeksoft" role="group" aria-label="How soft the window's edge is"><button type="button" data-v="crisp">Crisp</button><button type="button" data-v="soft">Soft</button><button type="button" data-v="hazy">Hazy</button></div></div>
+          <div class="row"><span class="small">Opens for</span><div class="chips" id="peekwho" role="group" aria-label="Who opens a window"><button type="button" data-v="pip" title="Just Pip">Pip</button><button type="button" data-v="focus" title="Pip, and whoever's talking">Pip + who's talking</button><button type="button" data-v="all" title="Pip, the family and the animals">Everyone</button></div></div>
+          <div class="row"><span class="small">Things he can use</span><div class="chips" id="peekreveal" role="group" aria-label="Show what he can use behind things"><button type="button" data-v="on" title="A small window opens on what his E or F would use, when it's behind something too">Show them</button><button type="button" data-v="off">Don't</button></div></div>
+        </div>
+      </div>
+      <div class="row"><span class="small">Mana bar (testing)</span><div class="chips" id="manabar" role="group" aria-label="Show the mana bar in the HUD, for testing abilities"><button type="button" data-v="off" title="Hidden, as the game plays (the owner's rule: mana stays out of the HUD)">Hidden</button><button type="button" data-v="on" title="Show the mana bar under health and stamina, to test abilities that cost mana">Shown</button></div></div>
+      <div class="row"><span class="small">Tips</span><div class="chips" id="tips" role="group" aria-label="Little tip banners now and then"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div></div>
+      <div class="row"><span class="small">Quick-time events</span><div class="chips" id="qtemode" role="group" aria-label="Quick-time events in cutscenes"><button type="button" data-v="normal" title="As the scene was made (gentle by default)">Normal</button><button type="button" data-v="relaxed" title="Wider windows, fewer presses, slower needles and targets">Relaxed</button><button type="button" data-v="auto" title="They succeed on their own">Auto</button></div></div>
+      <div class="row"><span class="small">QTE options</span><div class="chips" id="qteopts" role="group" aria-label="Quick-time event options"><button type="button" data-k="qteHold" title="Keep the button down instead of pressing it over and over">Hold instead of mash</button><button type="button" data-k="qteLong" title="Half as much time again">Longer windows</button><button type="button" data-k="qteSound" title="A little sound with every prompt">Prompt sounds</button></div></div>
+      <dl class="keys">
+        <dt>WASD / arrows</dt><dd>Walk (double-tap: run)</dd><dt>Space</dt><dd>Jump</dd><dt>J / click</dt><dd>Use what's in his hand: attack with a weapon or fists (try the dummies… and the fruit trees) · dig with the shovel where you click (hold to keep digging) · eat food · throw a pebble where you click · open the map / letter</dd>
+        <dt>E</dt><dd>Use: sit, nap, pick up, pat, take food</dd><dt>R / hold E</dt><dd>Eat fruit · belly rub</dd><dt>F</dt><dd>Pocket it (arrows come back on their own)</dd><dt>E at a dummy</dt><dd>Pull out the arrows</dd><dt>1–6 / Tab / wheel</dt><dd>Pick a hotbar slot (the mouse wheel over the game, one notch a slot, or click it): that's what he holds</dd><dt>X / right-click</dt><dd>Use it: eat it, open a map, read the letter, put it on, equip, put away</dd><dt>Drag</dt><dd>Move between slots · drag out to throw</dd><dt>H</dt><dd>Put the weapon away / take it out</dd><dt>J held</dt><dd>With the bow out: draw, let go to shoot</dd><dt>I</dt><dd>Satchel &amp; crafting (C crafts)</dd><dt>Z · 7</dt><dd>Moods · sit</dd><dt>T</dt><dd>Switch 2D / 3D</dd><dt>M</dt><dd>Mute</dd>
+      </dl>
+    </div>
+    <div class="card" id="roomscard">
+      <h2>Rooms &amp; lighting</h2>
+      <p class="small">How the inside of the house is drawn. Each house sets its own defaults; your choice here wins, and it's the same in 2D and 3D.</p>
+      <div id="roomopts" role="group" aria-label="Rooms and lighting"></div>
+      <div class="row"><button class="btn ghost" type="button" id="roomreset">Use the house's defaults</button><span class="small" id="roommsg" aria-live="polite"></span></div>
+    </div>
+    <div class="card">
+      <h2>Sound</h2>
+      <div class="row"><label class="small" for="vol">Volume</label><input type="range" id="vol" min="0" max="1" step="0.05"><button class="btn ghost" type="button" id="mute">Mute</button></div>
+      <div class="row"><label class="small" for="music">Music</label><input type="range" id="music" min="0" max="1" step="0.05"><span class="small">soft, under the banjo</span></div>
+      <!-- the player's own mix (creator C73.5, D-C73-5: here and in Dayspring's game menu) -->
+      <div class="row"><label class="small" for="mixsfx">Sound effects</label><input type="range" id="mixsfx" min="0" max="1" step="0.05"></div>
+      <div class="row"><label class="small" for="mixamb">Ambience</label><input type="range" id="mixamb" min="0" max="1" step="0.05"><span class="small">the breeze, the rain, crickets, the fire</span></div>
+      <div class="row"><label class="small" for="mixvoice">Voices</label><input type="range" id="mixvoice" min="0" max="1" step="0.05"><span class="small">Mom's and GrandPip's lines</span></div>
+      <div class="row"><span class="small">Mono</span><div class="chips" id="mono" role="group" aria-label="Mono sound"><button type="button" data-v="off">Stereo</button><button type="button" data-v="on">Mono</button></div><span class="small">the same in both ears</span></div>
+      <div class="status" id="status"></div>
+    </div>
+    <!-- Captions (creator C73.5, O110): sound captions and who's speaking, off by default; how they look -->
+    <div class="card" id="capcard">
+      <h2>Captions</h2>
+      <p class="small">Lines for the sounds that matter ("[a door creaks]", "[Biscuit barks]") and for who's speaking. The bubbles always show what's said.</p>
+      <div class="row"><span class="small">Captions</span><div class="chips" id="capon" role="group" aria-label="Captions"><button type="button" data-v="off">Off</button><button type="button" data-v="on">On</button></div></div>
+      <div id="capopts">
+        <div class="row"><span class="small">Speech</span><div class="chips" id="capspeech" role="group" aria-label="Speech in the captions"><button type="button" data-v="always">Always</button><button type="button" data-v="offscreen" title="Only when the speaker is off-screen or behind a wall">Off-screen only</button><button type="button" data-v="off">Never</button></div></div>
+        <div class="row"><span class="small">Speaker names</span><div class="chips" id="capnames" role="group" aria-label="Speaker names"><button type="button" data-v="on">Shown</button><button type="button" data-v="off">Hidden</button></div></div>
+        <div class="row"><span class="small">Size</span><div class="chips" id="capsize" role="group" aria-label="Caption size"><button type="button" data-v="s">Small</button><button type="button" data-v="m">Medium</button><button type="button" data-v="l">Large</button><button type="button" data-v="xl">Extra large</button></div></div>
+        <div class="row"><span class="small">Background</span><div class="chips" id="capbg" role="group" aria-label="Caption background"><button type="button" data-v="none" title="An outline round the letters">None</button><button type="button" data-v="soft">Soft</button><button type="button" data-v="solid">Solid</button></div></div>
+        <div class="row"><span class="small">Where from</span><div class="chips" id="capdir" role="group" aria-label="Arrows for sounds off to one side"><button type="button" data-v="on">Arrows</button><button type="button" data-v="off">None</button></div></div>
+        <div class="cap-prev" id="capprev" aria-hidden="true"><div class="cp-l snd">[a door creaks]</div><div class="cp-l"><b class="cp-n">Mom:</b> Pip! Supper's ready!</div></div>
+      </div>
+    </div>
+    <!-- Start over (shared/village-save.js): Restart this episode (the main way: back to the episode's start) and, apart,
+         Reset the game (the story from the very beginning). Each keeps a safety copy first and asks twice. -->
+    <div class="card" id="resetcard">
+      <h2>Restart this episode</h2>
+      <p class="small" id="epabout"></p>
+      <div class="row"><button class="btn" type="button" id="epopen" aria-expanded="false" aria-controls="epconfirm">Restart this episode…</button></div>
+      <div class="rs-confirm" id="epconfirm" role="group" aria-label="Restart this episode?" hidden>
+        <p class="small" id="eplost"></p><p class="small" id="epnear" hidden></p><p class="small" id="epkept"></p><p class="small" id="epstay"></p>
+        <div class="row"><button class="btn arm" type="button" id="epgo">Yes, restart the episode</button><button class="btn ghost" type="button" id="epcancel">Keep playing</button></div>
+      </div>
+      <div class="rs-sep">
+        <h3>Reset the game</h3>
+        <p class="small" id="rsabout"></p>
+        <div class="row"><button class="btn ghost" type="button" id="rsopen" aria-expanded="false" aria-controls="rsconfirm">Reset the game…</button></div>
+        <div class="rs-confirm" id="rsconfirm" role="group" aria-label="Start a new game?" hidden>
+          <p class="small" id="rslost"></p><p class="small" id="rskept"></p><p class="small" id="rsstay"></p>
+          <label class="small"><input type="checkbox" id="rssaves"><span id="rssavesl"></span></label>
+          <label class="small"><input type="checkbox" id="rssettings"><span id="rssettingsl"></span></label>
+          <div class="row"><button class="btn arm" type="button" id="rsgo">Yes, start a new game</button><button class="btn ghost" type="button" id="rscancel">Keep playing</button></div>
+        </div>
+      </div>
+      <p class="small" id="rsmsg" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+</section>
+</div>
+<!-- crash records: the error catcher first, so it hears every script (creator PLAN §40.6, C77.3) -->
+<script src="shared/village-crash.js"></script>
+<!-- the engine (one controller, one animation library for both styles) -->
+<script src="engine/rig.js"></script>
+<script src="engine/anims.js"></script>
+<script src="engine/pip-village-anims.js"></script>
+<script src="engine/audio.js"></script>
+<script src="engine/input.js"></script>
+<script src="engine/interact.js"></script>
+<script src="engine/controller.js"></script>
+<!-- the unified scales: one set of numbers every system measures in (creator PLAN §23, C34) -->
+<script src="shared/village-scales-data.js"></script>
+<script src="shared/scales.js"></script>
+<!-- the registry: every thing's id and name (tools/dev-console.md) -->
+<script src="shared/registry-ids.js"></script>
+<script src="shared/registry.js"></script>
+<!-- the universal tags and types: one vocabulary every system reads (creator PLAN §30.1, C35) -->
+<script src="shared/village-tags-data.js"></script>
+<script src="shared/village-tags.js"></script>
+<!-- the homestead's shared brain -->
+<script src="shared/village-sky.js"></script>
+<script src="shared/village-weather.js"></script>
+<!-- the farm's year (creator PLAN §32.2–§32.7, C66): the calendar, weather per zone, light curves, timed events, and the seasons' looks -->
+<script src="shared/village-calendar-data.js"></script>
+<script src="shared/village-calendar.js"></script>
+<script src="shared/village-seasons.js"></script>
+<script src="shared/village-tunes.js"></script>
+<script src="shared/village-voices.js"></script>
+<script src="shared/village-audio.js"></script>
+<!-- sound events: the synth workshop's renderer, the events, surfaces and footwear (creator PLAN §38, C72) -->
+<script src="shared/village-synth.js"></script>
+<script src="shared/village-sfx-data.js"></script>
+<script src="shared/village-sfx.js"></script>
+<!-- the soundscape: the music's cues and stingers, the ambience zones from the Yard map, the mix (creator PLAN §38.5–§38.8, C73) -->
+<script src="shared/village-soundscape-data.js"></script>
+<script src="shared/village-music.js"></script>
+<script src="shared/village-ambience.js"></script>
+<!-- captions and audio accessibility: sound captions, who's speaking, mono; off until the player turns them on (creator PLAN §38.9, C73.5) -->
+<script src="shared/village-captions.js"></script>
+<script src="shared/village-location.js"></script>
+<script src="shared/village-nav.js"></script>
+<script src="shared/village-soot.js"></script>
+<script src="shared/village-patches.js"></script>
+<script src="shared/village-attention.js"></script>
+<!-- the farm's yard as data: the map (maps/homestead.json), the generated outsides of buildings placed on it (map editor P16) -->
+<script src="shared/village-maps-data.js"></script>
+<script src="shared/village-exterior.js"></script>
+<script src="shared/village-maps.js"></script>
+<script src="shared/village-water.js"></script>
+<script src="shared/village-terrain.js"></script>
+<script src="shared/village-core.js"></script>
+<script src="shared/village-homelife.js"></script>
+<script src="shared/village-kitchen.js"></script>
+<script src="shared/village-worms.js"></script>
+<!-- the two looks -->
+<script src="shared/knit-colors.js"></script>
+<script src="shared/yarn-catalogue.js"></script>
+<script src="shared/yarn-ball.js"></script>
+<script src="shared/basket-knits.js"></script>
+<script src="art3d/family-rig.js"></script>
+<script src="art3d/basket-rig.js"></script>
+<script src="art3d/held-rig.js"></script>
+<script src="art3d/family-anim.js"></script>
+<script src="art3d/family-anim-extra.js"></script>
+<script src="art3d/home-rig.js"></script>
+<script src="art3d/face-kit.js"></script>
+<script src="art3d/hair-kit.js"></script>
+<script src="art3d/humanoid-rig.js"></script>
+<script src="art3d/scenery3d.js"></script>
+<script src="shared/village-labels.js"></script>
+<script src="render3d.js"></script>
+<script src="render2d.js" onerror="console.info('2D renderer not built yet')"></script>
+<script src="wardrobe.js"></script>
+<script src="inventory.js"></script>
+<script src="crafting.js"></script>
+<script src="bow.js"></script>
+<script src="arms.js"></script>
+<script src="tailoring.js"></script>
+<script src="knit-wear.js"></script>
+<script src="sword.js"></script>
+<script src="steel.js"></script>
+<script src="treasure.js"></script>
+<script src="basket-art.js"></script>
+<script src="gifts.js"></script>
+<script src="letter.js"></script>
+<script src="aftermath.js"></script>
+<script src="cutscene-light.js"></script>
+<script src="cutscene.js"></script>
+<script src="replays.js"></script>
+<script src="item-stats.js"></script>
+<script src="held.js"></script>
+<script src="gum.js"></script>
+<script src="art3d/mannequin-rig.js"></script>
+<script src="art2d/mannequin2d.js"></script>
+<script src="mannequin.js"></script>
+<script src="shared/village-gear-data.js"></script>
+<script src="shared/village-gear.js"></script>
+<script src="storage.js"></script>
+<script src="knit-station.js"></script>
+<script src="art3d/interior3d.js"></script>
+<script src="art3d/interior3d-props.js"></script>
+<script src="art2d/interior2d.js"></script>
+<script src="art2d/interior2d-props.js"></script>
+<script src="art3d/interior3d-rooms.js"></script>
+<script src="art3d/furn-seating3d.js"></script>
+<script src="art2d/furn-seating2d.js"></script>
+<script src="art3d/furn-big3d.js"></script>
+<script src="art2d/furn-big2d.js"></script>
+<script src="art3d/furn-home3d.js"></script>
+<script src="art2d/furn-home2d.js"></script>
+<script src="art3d/world-lib3d.js"></script>
+<script src="art2d/world-lib2d.js"></script>
+<script src="art3d/cellar3d.js"></script>
+<script src="art2d/cellar2d.js"></script>
+<script src="art3d/remodel3d.js"></script>
+<script src="art3d/remodel-house3d.js"></script>
+<script src="art3d/remodel-props-a3d.js"></script>
+<script src="art3d/remodel-kitchen3d.js"></script>
+<script src="art3d/remodel-props-b3d.js"></script>
+<script src="art3d/remodel-items-a3d.js"></script>
+<script src="art3d/remodel-items-b3d.js"></script>
+<script src="shared/materials-lib.js"></script>
+<script src="art3d/lib-structure3d.js"></script>
+<script src="art2d/lib-structure2d.js"></script>
+<script src="art3d/lib-kit3d.js"></script>
+<script src="art3d/lib-tableware3d.js"></script>
+<script src="art2d/lib-tableware2d.js"></script>
+<script src="art3d/lib-pantry3d.js"></script>
+<script src="art2d/lib-pantry2d.js"></script>
+<script src="art3d/lib-workbox3d.js"></script>
+<script src="art2d/lib-workbox2d.js"></script>
+<script src="art3d/lib-study3d.js"></script>
+<script src="art2d/lib-study2d.js"></script>
+<script src="art3d/lib-lights3d.js"></script>
+<script src="art2d/lib-lights2d.js"></script>
+<script src="art3d/lib-serving3d.js"></script>
+<script src="art2d/lib-serving2d.js"></script>
+<script src="art3d/lib-personal3d.js"></script>
+<script src="art2d/lib-personal2d.js"></script>
+<script src="art3d/lib-toys3d.js"></script>
+<script src="art2d/lib-toys2d.js"></script>
+<script src="art3d/lib-walldecor3d.js"></script>
+<script src="art2d/lib-walldecor2d.js"></script>
+<script src="art3d/lib-lightfx3d.js"></script>
+<script src="art2d/lib-lightfx2d.js"></script>
+<script src="art3d/lib-famkit3d.js"></script>
+<script src="art3d/lib-cabinets3d.js"></script>
+<script src="art2d/lib-cabinets2d.js"></script>
+<script src="art3d/lib-bath3d.js"></script>
+<script src="art2d/lib-bath2d.js"></script>
+<script src="art3d/lib-chests3d.js"></script>
+<script src="art2d/lib-chests2d.js"></script>
+<script src="art3d/lib-prison3d.js"></script>
+<script src="art2d/lib-prison2d.js"></script>
+<script src="art3d/lib-hearths3d.js"></script>
+<script src="art2d/lib-hearths2d.js"></script>
+<script src="art3d/lib-music3d.js"></script>
+<script src="art2d/lib-music2d.js"></script>
+<script src="art3d/lib-wallart3d.js"></script>
+<script src="art2d/lib-wallart2d.js"></script>
+<script src="art3d/items-kit3d.js"></script>
+<script src="art3d/items-old-a3d.js"></script>
+<script src="art3d/items-old-b3d.js"></script>
+<script src="art3d/items-new-food3d.js"></script>
+<script src="art3d/items-new-tools3d.js"></script>
+<script src="art3d/items-yoyo3d.js"></script>
+<script src="art3d/items-new-arms3d.js"></script>
+<script src="art3d/items-new-finds3d.js"></script>
+<script src="art3d/items-new-docs3d.js"></script>
+<script src="art3d/lib-openings3d.js"></script>
+<script src="art3d/lib-wallhang3d.js"></script>
+<script src="art3d/lib-smalls3d.js"></script>
+<script src="art3d/lib-yard3d.js"></script>
+<script src="art3d/lib-farmwork3d.js"></script>
+<script src="art3d/lib-parlour3d.js"></script>
+<script src="art3d/lib-bedroom3d.js"></script>
+<script src="art3d/lib-soft3d.js"></script>
+<script src="art3d/lib-objkit3d.js"></script>
+<script src="art3d/lib-doors3d.js"></script>
+<script src="art2d/lib-doors2d.js"></script>
+<script src="art3d/lib-household3d.js"></script>
+<script src="art2d/lib-household2d.js"></script>
+<script src="art3d/lib-stores3d.js"></script>
+<script src="art2d/lib-stores2d.js"></script>
+<script src="art3d/lib-harvest3d.js"></script>
+<script src="art2d/lib-harvest2d.js"></script>
+<script src="art3d/lib-fruit3d.js"></script>
+<script src="art2d/lib-fruit2d.js"></script>
+<script src="art3d/lib-meats3d.js"></script>
+<script src="art2d/lib-meats2d.js"></script>
+<script src="art3d/lib-baked3d.js"></script>
+<script src="art2d/lib-baked2d.js"></script>
+<script src="art3d/lib-kitchenware3d.js"></script>
+<script src="art2d/lib-kitchenware2d.js"></script>
+<script src="art3d/lib-glowfx3d.js"></script>
+<script src="art2d/lib-glowfx2d.js"></script>
+<script src="art3d/lib-breakage3d.js"></script>
+<script src="art2d/lib-breakage2d.js"></script>
+<script src="shared/materials-lib2.js"></script>
+<script src="shared/materials-lib3.js"></script>
+<script src="shared/texmap.js"></script>
+<script src="art3d/lib-wear3d.js"></script>
+<script src="art3d/lib-broken3d.js"></script>
+<script src="shared/village-building.js"></script>
+<script src="shared/village-buildings.js"></script>
+<script src="shared/village-assets-custom.js"></script>
+<script src="shared/village-workshop.js"></script>
+<script src="shared/village-sprites-custom.js"></script>
+<script src="shared/village-sprites.js"></script>
+<script src="shared/village-docs.js"></script>
+<script src="shared/village-doc-layout.js"></script>
+<script src="shared/village-loot.js"></script>
+<script src="shared/village-building-art.js"></script>
+<script src="shared/village-building-run.js"></script>
+<script src="shared/village-locks.js"></script>
+<script src="shared/village-contents.js"></script>
+<script src="shared/village-falsewalls.js"></script>
+<script src="shared/village-cellar.js"></script>
+<script src="shared/village-house.js"></script>
+<script src="shared/village-house-occlude.js"></script>
+<script src="shared/village-seethrough.js"></script>
+<script src="shared/village-house-draw.js"></script>
+<script src="shared/village-options.js"></script>
+<script src="shared/village-effects.js"></script>
+<script src="shared/village-interact.js"></script>
+<script src="shared/village-combat-data.js"></script>
+<script src="shared/village-damage-art.js"></script>
+<script src="shared/village-damage.js"></script>
+<!-- triggers, mechanisms, wiring and puzzles; the special moves and the push / pull verbs (creator PLAN §25, C38, C40) -->
+<script src="shared/village-mech.js"></script>
+<script src="shared/village-moves.js"></script>
+<script src="shared/village-verbs.js"></script>
+<!-- the animation sets by family and the verbs on things: hide, peek, climb, rummage, knock, pry, the lock poses (creator C40.3–C40.4) -->
+<script src="shared/village-actsets-data.js"></script>
+<script src="shared/village-actsets.js"></script>
+<script src="shared/village-acts.js"></script>
+<!-- the combat runtime: frame data, hitboxes and hurtboxes, parry, the light NPC behaviours, the debug overlay (creator PLAN §27, C39) -->
+<script src="shared/village-combat-moves-data.js"></script>
+<script src="shared/village-combat.js"></script>
+<script src="shared/village-classes.js"></script>
+<script src="shared/village-house-items.js"></script>
+<script src="shared/village-hearing.js"></script>
+<script src="shared/village-time.js"></script>
+<script src="shared/village-episodes.js"></script>
+<script src="shared/village-scene-steps.js"></script>
+<script src="shared/village-cutscenes-data.js"></script>
+<script src="shared/village-scene-fx.js"></script>
+<script src="shared/village-scene-qte.js"></script>
+<script src="shared/village-scene-triggers.js"></script>
+<script src="shared/village-scene-player.js"></script>
+<script src="shared/village-scene-moments.js"></script>
+<script src="shared/village-actions-data.js"></script>
+<script src="shared/village-actions.js"></script>
+<script src="shared/village-group-scenes-data.js"></script>
+<script src="shared/village-group-scenes.js"></script>
+<script src="shared/village-interactions-data.js"></script>
+<script src="shared/village-interactions.js"></script>
+<script src="art3d/humanoid-paint.js"></script>
+<script src="art2d/humanoid2d.js"></script>
+<script src="art3d/cast-rig.js"></script>
+<script src="art2d/cast-art.js"></script>
+<script src="shared/village-cast-data.js"></script>
+<script src="shared/village-cast.js"></script>
+<script src="shared/village-dialogue.js"></script>
+<script src="shared/village-quests-data.js"></script>
+<script src="shared/village-quests.js"></script>
+<script src="shared/village-attacks.js"></script>
+<script src="shared/village-ranged.js"></script>
+<script src="shared/village-equip.js"></script>
+<!-- saves v2: one save envelope, the slots, the autosave, export / import (creator PLAN §37, C61) -->
+<script src="shared/village-save.js"></script>
+<!-- bug notes: F8 in dev mode, back to the spot with ?bug=<id> (creator PLAN §40.5, C77.2) -->
+<script src="shared/village-bugs.js"></script>
+<!-- wild rabbits in the back meadow at dawn and dusk, and Biscuit's chase (the owner, Oct 2026): the creature rig and its 2D twin, perception, the spawn rules, creature bodies, the behaviour rules runtime (creator C48-C52) and shared/village-wildlife.js -->
+<script src="engine/creature-rig.js"></script>
+<script src="art2d/creature2d.js"></script>
+<script src="shared/village-perceive.js"></script>
+<script src="shared/village-spawn.js"></script>
+<script src="shared/village-creatures.js"></script>
+<script src="shared/village-behave.js"></script>
+<script src="shared/village-wildlife-data.js"></script>
+<script src="shared/village-wildlife.js"></script>
+<!-- ambient life (creator PLAN §32.6, C66.5): the farm's spawn table and the beetles and yard birds it runs, decor agents that wake near Pip -->
+<script src="shared/village-ambient-data.js"></script>
+<script src="shared/village-ambient.js"></script>
+<!-- Pip's actions near the farm's critters (creator C58, CW1): the C53 player actions (Catch it!, Shoo!, Pet) over the meadow's and ambient life's runtimes -->
+<script src="shared/village-reactions.js"></script>
+<script src="shared/village-critter-acts.js"></script>
+<script src="tips.js"></script>
+<script src="dev-spawn.js"></script>
+<script src="devconsole.js"></script>
+<script src="game.js"></script>
+<script>
+(function () {
+  "use strict";
+  const V = window.Village, $ = (s) => document.querySelector(s);
+  const stage = $("#stage"), cv = $("#cv"), ov = $("#ov");
+  const params = new URLSearchParams(location.search);
+  let saved = "3d"; try { saved = JSON.parse(localStorage.getItem("pip-village-style") ?? '"3d"'); } catch { /* */ }
+  function boot() {
+    const style = params.get("style") ?? saved;
+    const game = V.Game.create({ stage, canvas: cv, overlay: ov, style, onEvent: (t, d) => { if (t === "style") syncStyle(d.id); if (t === "mute") $("#mute").textContent = d.muted ? "Unmute" : "Mute"; } });
+    window.pipGame = game;
+    // the style switch (button or T)
+    function syncStyle(id) { for (const b of document.querySelectorAll("[data-style]")) { b.setAttribute("aria-pressed", String(b.dataset.style === id)); b.disabled = !V.Renderers[b.dataset.style]; } }
+    syncStyle(game.style);
+    for (const b of document.querySelectorAll("[data-style]")) b.addEventListener("click", () => { game.setStyle(b.dataset.style); stage.focus(); });
+    addEventListener("keydown", (e) => { if (e.code === "KeyT" && !e.target.closest("input,textarea,.vloc") && !e.repeat) { const ids = Object.keys(V.Renderers); const next = ids[(ids.indexOf(game.style) + 1) % ids.length]; game.setStyle(next); } });
+    // focus: keys reach Pip only while the stage has the focus
+    stage.addEventListener("focus", () => { game.focused = true; }); stage.addEventListener("blur", () => { game.focused = false; game.input.clear?.(); });
+    stage.addEventListener("pointerdown", () => { stage.focus({ preventScroll: true }); game.unlock(); });
+    $("#start").addEventListener("click", () => { $("#start").remove(); stage.focus(); game.unlock(); });
+    // sky, weather, location
+    const skyModes = [["auto", "Auto"], ["dawn", "Dawn"], ["day", "Day"], ["dusk", "Dusk"], ["night", "Night"]];
+    $("#sky").innerHTML = skyModes.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${v === "auto"}">${l}</button>`).join("");
+    $("#sky").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.vil.setSky(b.dataset.v); for (const x of $("#sky").children) x.setAttribute("aria-pressed", String(x === b)); });
+    // any hour of the day (local time where you live): the sun, moon, light and the family's day all follow
+    const fmt = (h) => { const H = Math.floor(h) % 24, M = Math.round((h % 1) * 60); return new Date(2000, 0, 1, H, M).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); };
+    $("#hour").value = game.vil.clock.hourNow(); $("#hourv").textContent = fmt(+$("#hour").value);
+    $("#hour").addEventListener("input", (e) => { const h = +e.target.value; game.vil.setSky(h); $("#hourv").textContent = fmt(h); for (const x of $("#sky").children) x.setAttribute("aria-pressed", "false"); });
+    // how the farm keeps time: the real clock, or game days (shared/village-time.js); a story episode holds it meanwhile
+    const syncTime = () => { const t = game.time?.get?.() ?? { kind: "real", len: 18 }; for (const b of $("#timemode").children) b.setAttribute("aria-pressed", String(b.dataset.v === t.kind)); for (const b of $("#daylen").children) b.setAttribute("aria-pressed", String(+b.dataset.v === t.len)); $("#daylenrow").hidden = t.kind !== "game"; };
+    $("#timemode").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b || !game.time) return; game.time.set({ kind: b.dataset.v }); syncTime(); stage.focus(); });
+    $("#daylen").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b || !game.time) return; game.time.set({ len: +b.dataset.v }); syncTime(); stage.focus(); });
+    syncTime();
+    const wxModes = [["auto", "Live"], ["clear", "Clear"], ["cloudy", "Cloudy"], ["rain", "Rain"], ["storm", "Heavy rain"], ["snow", "Snow"], ["windy", "Windy"], ["fog", "Fog"]];
+    $("#wx").innerHTML = wxModes.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${v === "auto"}">${l}</button>`).join("");
+    $("#wx").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.vil.setWeather(b.dataset.v); for (const x of $("#wx").children) x.setAttribute("aria-pressed", String(x === b)); });
+    const showLoc = () => { const l = V.Location.get(); $("#where").textContent = l ? `📍 ${l.name || `${l.lat.toFixed(2)}, ${l.lon.toFixed(2)}`}` : "📍 not set"; };
+    const askLoc = (canCancel) => V.Location.ask(stage, { canCancel, onSet: (l) => { game.vil.setLocation(l); showLoc(); stage.focus(); } });
+    $("#loc").addEventListener("click", () => askLoc(Boolean(V.Location.get())));
+    showLoc(); if (!V.Location.get()) askLoc(false);
+    // moments and speed
+    $("#moments").innerHTML = game.vil.moments.map((m) => `<button type="button" data-id="${m.id}">${m.label}</button>`).join("");
+    $("#moments").addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (!b) return; const r = game.vil.trigger(b.dataset.id); $("#msg").textContent = r ?? `▶ ${b.textContent}`; stage.focus(); });
+    $("#spd").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.vil.speed = +b.dataset.v; for (const x of $("#spd").children) x.setAttribute("aria-pressed", String(x === b)); });
+    // sound
+    $("#vol").value = game.volume; $("#vol").addEventListener("input", (e) => game.setVolume(+e.target.value));
+    $("#music").value = game.music; $("#music").addEventListener("input", (e) => game.setMusic(+e.target.value));
+    $("#mute").textContent = game.muted ? "Unmute" : "Mute"; $("#mute").addEventListener("click", () => game.setMuted(!game.muted));
+    // the player's own mix and captions (creator C73.5): saved with the game's settings
+    const mixNow = game.mixLevels?.() ?? {};
+    for (const [id, k] of [["#mixsfx", "sfx"], ["#mixamb", "amb"], ["#mixvoice", "voice"]]) { $(id).value = mixNow[k] ?? 1; $(id).addEventListener("input", (e) => game.setMix?.(k, +e.target.value)); }
+    const CAPK = { capon: ["captions", (v) => v === "on", (s) => (s ? "on" : "off")], capspeech: ["captionSpeech"], capnames: ["captionNames", (v) => v === "on", (s) => (s === false ? "off" : "on")], capsize: ["captionSize"], capbg: ["captionBg"], capdir: ["captionDir", (v) => v === "on", (s) => (s === false ? "off" : "on")], mono: ["mono", (v) => v === "on", (s) => (s ? "on" : "off")] };
+    const syncCap = () => {
+      const C = V.Captions?.settingsOf(game.settings) ?? {};
+      for (const [id, [k, , show]] of Object.entries(CAPK)) { const v = show ? show(C[k]) : C[k]; for (const b of $("#" + id).children) b.setAttribute("aria-pressed", String(b.dataset.v === v)); }
+      $("#capopts").hidden = !C.captions;
+      const P = $("#capprev"); P.dataset.bg = C.captionBg; P.dataset.size = C.captionSize; P.querySelector(".cp-n").hidden = C.captionNames === false;
+    };
+    for (const [id, [k, parse]] of Object.entries(CAPK)) $("#" + id).addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.setSetting(k, parse ? parse(b.dataset.v) : b.dataset.v); syncCap(); stage.focus(); });
+    syncCap();
+    // what Pip knows about his surroundings, in his own words
+    $("#around").addEventListener("click", () => {
+      const a = game.vil.awareness(), near = a.npcs.filter((n) => n.outside && n.dist < 120).slice(0, 3).map((n) => `${n.name} ${n.side}`), inside = a.npcs.filter((n) => !n.outside).map((n) => n.name);
+      const sky = { day: "It's a sunny day", dawn: "The sun's just coming up", dusk: "The sun's going down", night: "It's night-time" }[a.time.phase] ?? "Hmm";
+      const wx = a.weather && a.weather.kind !== "clear" ? ` and it's ${a.weather.label.toLowerCase()}` : "";
+      const things = [...a.items.slice(0, 2).map((i) => i.name), ...a.scenery.slice(0, 2).map((s) => s.name)];
+      const line = `${sky}${wx}! ${near.length ? `I see ${near.join(", ")}. ` : ""}${inside.length ? `${inside.join(" and ")} ${inside.length > 1 ? "are" : "is"} inside. ` : ""}${things.length ? `Nearby: ${things.join(", ")}.` : ""}`;
+      game.pc.say(line, "happy"); stage.focus();
+    });
+    // the Cutscenes player (replays.js): any scene again, the save untouched
+    if (game.replays) {
+      $("#cutscenes").innerHTML = game.replays.list().map((c) => `<button type="button" data-id="${c.id}" title="${c.about.replace(/"/g, "&quot;")}">🎬 ${c.name}</button>`).join("");
+      $("#cutscenes").addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (!b) return; const ok = game.replays.play(b.dataset.id); $("#cutmsg").textContent = ok ? `▶ ${b.textContent.slice(3)} (a replay: Stop at the top ends it)` : game.replays.busy ?? "That one can't play right now."; stage.focus(); game.unlock?.(); });
+    }
+    // seeing Pip behind things (shared/village-seethrough.js): the mode, its explanation, the peek window's options
+    const SEE_HINT = { peek: "A soft, hazy window opens through whatever's in front of him, round him and what's near him, so you can still see and use things back there.", fade: "Whatever's in front of him goes see-through, all of it.", outline: "Things stay solid; a light outline of Pip shows through them.", off: "Things hide him, like real life." };
+    const syncTV = () => {
+      const S = V.SeeThrough?.settings(game) ?? { mode: game.settings.treeView, size: "medium", soft: "soft", who: "pip", reveal: true };
+      const mark = (id, v) => { for (const b of $(id).children) b.setAttribute("aria-pressed", String(b.dataset.v === v)); };
+      mark("#treeview", S.mode); mark("#peeksize", S.size); mark("#peeksoft", S.soft); mark("#peekwho", S.who); mark("#peekreveal", S.reveal ? "on" : "off");
+      $("#seehint").textContent = SEE_HINT[S.mode] ?? ""; $("#peekopts").hidden = S.mode !== "peek";
+    };
+    for (const [id, k] of [["#treeview", "treeView"], ["#peeksize", "peekSize"], ["#peeksoft", "peekSoft"], ["#peekwho", "peekWho"], ["#peekreveal", "peekReveal"]])
+      $(id).addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.setSetting(k, k === "peekReveal" ? b.dataset.v === "on" : b.dataset.v); syncTV(); stage.focus(); });
+    syncTV();
+    // quick-time events in cutscenes (creator C24): Normal / Relaxed / Auto, hold instead of mash, longer windows, sounds
+    const syncQte = () => { for (const b of $("#qtemode").children) b.setAttribute("aria-pressed", String(b.dataset.v === (game.settings.qte ?? "normal"))); for (const b of $("#qteopts").children) b.setAttribute("aria-pressed", String(b.dataset.k === "qteSound" ? game.settings.qteSound !== false : Boolean(game.settings[b.dataset.k]))); };
+    $("#qtemode").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.setSetting("qte", b.dataset.v); syncQte(); stage.focus(); });
+    $("#qteopts").addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (!b) return; const k = b.dataset.k, on = k === "qteSound" ? game.settings.qteSound !== false : Boolean(game.settings[k]); game.setSetting(k, !on); syncQte(); stage.focus(); }); syncQte();
+    // Rooms & lighting (shared/village-options.js): four switches, each with its explanation and a live Off / On picture
+    const VO = V.Options;
+    if (VO) {
+      const SRC = { you: "your choice", house: "this house's default", dev: "a developer switch", default: "the default" };
+      const drawOpts = () => {
+        $("#roomopts").innerHTML = VO.LIST.map((o) => { const on = VO.value(o.id, game); return `<div class="opt" data-opt="${o.id}"><div class="opt-h"><b>${o.label}</b><div class="chips" role="group" aria-label="${o.label}"><button type="button" data-k="${o.id}" data-v="on" aria-pressed="${on}">On</button><button type="button" data-k="${o.id}" data-v="off" aria-pressed="${!on}">Off</button></div></div><p class="small">${o.about} <span class="opt-src">(${SRC[VO.source(o.id, game)]})</span></p><div class="opt-pics"><figure data-k="${o.id}" data-v="off" class="${on ? "" : "on"}"><canvas width="112" height="60"></canvas><figcaption>Off</figcaption></figure><figure data-k="${o.id}" data-v="on" class="${on ? "on" : ""}"><canvas width="112" height="60"></canvas><figcaption>On</figcaption></figure></div></div>`; }).join("");
+        for (const f of $("#roomopts").querySelectorAll("figure")) VO.mount(f.querySelector("canvas"), f.dataset.k, f.dataset.v === "on");
+      };
+      $("#roomopts").addEventListener("click", (e) => { const b = e.target.closest("[data-k][data-v]"); if (!b) return; VO.set(b.dataset.k, b.dataset.v === "on", game); drawOpts(); $("#roommsg").textContent = "Saved"; stage.focus(); });
+      $("#roomreset").addEventListener("click", () => { VO.reset(game); drawOpts(); $("#roommsg").textContent = "Back to the house's defaults"; stage.focus(); });
+      drawOpts();
+    } else $("#roomscard").hidden = true;
+    // the little tip banners (tips.js): on or off
+    const syncMana = () => { for (const b of $("#manabar").children) b.setAttribute("aria-pressed", String((b.dataset.v === "on") === (game.settings.showMana === true))); };   // (C43: Mana bar (testing), off by default: O73)
+    $("#manabar").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.setSetting("showMana", b.dataset.v === "on"); syncMana(); stage.focus(); }); syncMana();
+    const syncTips = () => { for (const b of $("#tips").children) b.setAttribute("aria-pressed", String((b.dataset.v === "on") === (game.tips?.on !== false))); };
+    $("#tips").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; game.tips?.setOn(b.dataset.v === "on"); syncTips(); stage.focus(); }); syncTips();
+    // ---- Saves (shared/village-save.js): every row's words come from Village.Save.describe, as in Dayspring's menu
+    const SV = game.saves;
+    if (SV) {
+      const arm = { k: null, until: 0 };
+      let renaming = null;   // (the slot whose name is being typed: D-C61-1)
+      const svEsc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+      const rowHtml = (r) => {
+        const d = SV.describe(r), mine = V.Save.SLOTS.includes(r.slot), armed = (k) => arm.k === k && arm.until > performance.now();
+        const acts = [mine && r.state !== "newer" ? `<button class="btn${armed("save:" + r.slot) ? " arm" : ""}" type="button" data-sv="save" data-slot="${r.slot}">${armed("save:" + r.slot) ? "Save over it?" : "Save here"}</button>` : "",
+          r.state === "ok" ? `<button class="btn ghost${armed("load:" + r.slot) ? " arm" : ""}" type="button" data-sv="load" data-slot="${r.slot}">${armed("load:" + r.slot) ? "Load it?" : "Load"}</button>` : "",
+          r.state === "ok" || r.state === "newer" ? `<button class="btn ghost" type="button" data-sv="export" data-slot="${r.slot}" title="Save it as a file">Export</button>` : "",
+          mine && r.state === "ok" ? `<button class="btn ghost" type="button" data-sv="rename" data-slot="${r.slot}" title="Give this slot a name">Rename</button>` : "",
+          mine && r.state !== "empty" ? `<button class="btn ghost sv-del${armed("del:" + r.slot) ? " arm" : ""}" type="button" data-sv="del" data-slot="${r.slot}" title="Empty this slot (a copy is kept)">${armed("del:" + r.slot) ? "Delete it?" : "Delete"}</button>` : ""].join("");
+        const head = renaming === r.slot && r.state === "ok"
+          ? `<form class="sv-name" data-slot="${r.slot}"><input type="text" maxlength="${SV.TEXT.nameMax}" value="${svEsc(r.name ?? "")}" placeholder="${svEsc(SV.label(r.slot))}" aria-label="A name for ${svEsc(SV.label(r.slot))}"><button class="btn" type="submit">Done</button><button class="btn ghost" type="button" data-sv="unname" data-slot="${r.slot}">Cancel</button></form>`
+          : `<div class="sv-t"><b>${svEsc(d.title)}</b>${d.badge ? `<span class="sv-badge">${svEsc(d.badge)}</span>` : ""}</div>`;
+        return `<div class="sv-row ${r.state}" role="listitem" data-slot="${r.slot}"><div class="sv-th"${r.thumb ? ` style="background-image:url('${r.thumb}')"` : ""}></div><div>${head}<p class="sv-line">${svEsc(d.line)}</p>${d.when ? `<p class="sv-when">${svEsc(d.when)}</p>` : ""}</div>${acts ? `<div class="sv-acts">${acts}</div>` : ""}</div>`;
+      };
+      const drawSaves = () => {
+        if (document.activeElement?.closest?.(".sv-name")) return;   // (never under someone typing a name)
+        const all = SV.list();
+        $("#svslots").innerHTML = all.filter((r) => V.Save.SLOTS.includes(r.slot)).map(rowHtml).join("");
+        const extra = all.filter((r) => !V.Save.SLOTS.includes(r.slot));
+        $("#svextra").innerHTML = extra.length ? extra.map(rowHtml).join("") : `<p class="small">None yet: the first autosave comes after a scene, a door or a few minutes' play.</p>`;
+        const any = all.some((r) => r.state === "ok" && r.slot !== "episode");   // (the episode's start copy alone: still a brand-new game) $("#stload")?.toggleAttribute("hidden", !any); $("#stcont")?.toggleAttribute("hidden", !any && !SV.fresh);
+        if (SV.fresh && $("#stcont")) $("#stcont").textContent = "A brand-new game: Pip's story starts from the very beginning.";   // (just after Reset the game)
+      };
+      const say = (t) => { $("#svmsg").textContent = t ?? ""; };
+      $("#savescard").addEventListener("click", async (e) => {
+        const b = e.target.closest("[data-sv]"); if (!b) return;
+        const slot = b.dataset.slot, k = `${b.dataset.sv}:${slot}`, r = SV.read(slot);
+        if (b.dataset.sv === "export") { const x = await SV.exportFile(slot); say(x.ok ? `Saved as ${x.name}. ${SV.TEXT.moved}` : x.why); return; }
+        if (b.dataset.sv === "rename" || b.dataset.sv === "unname") { renaming = b.dataset.sv === "rename" ? slot : null; arm.k = null; say(renaming ? "Type a name, then press Done (leave it empty to go back to the slot's number)." : ""); drawSaves(); (renaming ? $(`.sv-name[data-slot="${slot}"] input`) : $(`[data-sv="rename"][data-slot="${slot}"]`))?.focus(); return; }
+        const needArm = b.dataset.sv === "load" || b.dataset.sv === "del" || r.state === "ok";
+        if (needArm && !(arm.k === k && arm.until > performance.now())) { arm.k = k; arm.until = performance.now() + 5000; say(b.dataset.sv === "load" ? SV.TEXT.loadArm : b.dataset.sv === "del" ? SV.TEXT.delArm : SV.TEXT.saveArm); drawSaves(); setTimeout(drawSaves, 5100); return; }
+        arm.k = null;
+        if (b.dataset.sv === "del") { const x = await SV.remove(slot); say(x.ok ? `${SV.describe(r).title} deleted. A copy is kept as “${SV.label("deleted")}” under Autosave and safety copies.` : x.why); drawSaves(); }
+        else if (b.dataset.sv === "save") { const x = await SV.saveTo(slot); say(x.ok ? `Saved to ${SV.label(slot)}.` : x.why); drawSaves(); }
+        else if (b.dataset.sv === "load") { say("Loading…"); const x = await SV.load(slot); if (!x.ok) { say(x.why); drawSaves(); } }
+      });
+      $("#savescard").addEventListener("submit", async (e) => {
+        const f = e.target.closest(".sv-name"); if (!f) return; e.preventDefault();
+        const slot = f.dataset.slot, val = f.querySelector("input").value; document.activeElement?.blur?.();
+        const x = await SV.rename(slot, val);
+        renaming = null; say(x.ok ? (x.name ? `${SV.label(slot)} is now “${x.name}”.` : `${SV.label(slot)} has no name now.`) : x.why); drawSaves();
+        $(`[data-sv="rename"][data-slot="${slot}"]`)?.focus();
+      });
+      $("#savescard").addEventListener("keydown", (e) => { if (e.key === "Escape" && e.target.closest(".sv-name")) { e.preventDefault(); e.stopPropagation(); e.target.blur(); const slot = renaming; renaming = null; say(""); drawSaves(); $(`[data-sv="rename"][data-slot="${slot}"]`)?.focus(); } });
+      $("#svimport").addEventListener("click", () => $("#svfile").click());
+      $("#svfile").addEventListener("change", async (e) => {
+        const f = e.target.files?.[0]; e.target.value = ""; if (!f) return;
+        const x = await SV.importFile(f);
+        if (x.ok) { $("#svmore").open = true; say(`Imported into “${SV.label("import")}”: press its Load to play it.`); } else say(x.why);
+        drawSaves();
+      });
+      $("#stload")?.addEventListener("click", (e) => { e.stopPropagation(); $("#start").remove(); game.unlock(); $("#savescard").scrollIntoView({ block: "start", behavior: "smooth" }); $("#savescard").focus({ preventScroll: true }); });
+      SV.onChange(drawSaves); drawSaves(); setInterval(() => { if (!document.hidden) drawSaves(); }, 30000);
+    } else $("#savescard").hidden = true;
+    // ---- Start over (shared/village-save.js): Restart this episode (S.restartEpisode, the main option) and Reset the game
+    // (S.newGame). The first press opens that one's confirm (what goes, what's kept; the nearest safe point said when there's
+    // no copy of the episode's start), the second does it; Keep playing or Esc only closes the confirm
+    if (SV?.newGame && SV.restartEpisode) {
+      const R = SV.TEXT.reset, RE = SV.TEXT.restart, msg = (t) => { $("#rsmsg").textContent = t ?? ""; };
+      const fold = (box, opener, focus) => { box.hidden = true; opener.hidden = false; opener.setAttribute("aria-expanded", "false"); if (focus) opener.focus(); };
+      const unfold = (box, opener, first) => { for (const [b, o] of [[$("#epconfirm"), $("#epopen")], [$("#rsconfirm"), $("#rsopen")]]) if (b !== box) fold(b, o, false); box.hidden = false; opener.hidden = true; opener.setAttribute("aria-expanded", "true"); first.focus(); };
+      // the episode part: what it would do, from the plan
+      let plan = null;
+      const drawEp = async () => {
+        plan = await SV.restartPlan().catch(() => null);
+        const ep = SV.episode();
+        $("#epabout").textContent = plan?.ok ? RE.about(plan.episode.name) : (plan?.why ?? RE.none);
+        $("#epopen").disabled = !plan?.ok;
+        $("#epnear").hidden = plan?.kind !== "save"; $("#epnear").textContent = plan?.note ?? "";
+        void ep;
+      };
+      $("#eplost").textContent = RE.lost; $("#epkept").textContent = RE.kept; $("#epstay").textContent = RE.stay; $("#epgo").textContent = RE.go; $("#epcancel").textContent = RE.cancel; $("#epopen").textContent = RE.button;
+      $("#epopen").addEventListener("click", async () => { await drawEp(); if (!plan?.ok) { msg(plan?.why ?? RE.none); return; } unfold($("#epconfirm"), $("#epopen"), $("#epcancel")); msg(RE.arm); });
+      $("#epcancel").addEventListener("click", () => { fold($("#epconfirm"), $("#epopen"), true); msg(""); });
+      $("#epgo").addEventListener("click", async () => {
+        $("#epgo").disabled = true; msg(RE.busy);
+        const x = await SV.restartEpisode();
+        if (!x.ok) { $("#epgo").disabled = false; fold($("#epconfirm"), $("#epopen"), true); msg(x.why); }
+      });
+      // the whole game
+      $("#rsabout").textContent = R.about; $("#rslost").textContent = R.lost; $("#rskept").textContent = R.kept; $("#rsstay").textContent = R.stay;
+      $("#rssavesl").textContent = R.saves; $("#rssettingsl").textContent = R.settings; $("#rsgo").textContent = R.go; $("#rscancel").textContent = R.cancel; $("#rsopen").textContent = R.button;
+      const shutRs = (t = "") => { fold($("#rsconfirm"), $("#rsopen"), true); $("#rssaves").checked = false; $("#rssettings").checked = false; msg(t); };
+      $("#rsopen").addEventListener("click", () => { unfold($("#rsconfirm"), $("#rsopen"), $("#rscancel")); msg(R.arm); });
+      $("#rscancel").addEventListener("click", () => shutRs());
+      $("#rsgo").addEventListener("click", async () => {
+        $("#rsgo").disabled = true; msg(R.busy);
+        const x = await SV.newGame({ clearSaves: $("#rssaves").checked, clearSettings: $("#rssettings").checked });
+        if (!x.ok) { $("#rsgo").disabled = false; shutRs(x.why); }
+      });
+      $("#resetcard").addEventListener("keydown", (e) => {
+        if (e.key !== "Escape") return;
+        if (!$("#epconfirm").hidden) { e.preventDefault(); e.stopPropagation(); fold($("#epconfirm"), $("#epopen"), true); msg(""); }
+        else if (!$("#rsconfirm").hidden) { e.preventDefault(); e.stopPropagation(); shutRs(); }
+      });
+      drawEp(); SV.onChange(() => { if ($("#epconfirm").hidden) drawEp(); }); setInterval(() => { if (!document.hidden && $("#epconfirm").hidden) drawEp(); }, 15000);
+    } else $("#resetcard").hidden = true;
+    // a little status line
+    setInterval(() => { const s = game.vil.status(), w = game.vil.weather?.st; $("#status").textContent = `${s.phase} · sun ${s.sun.toFixed(0)}° · ${s.moon.name}\n${w ? `${w.label}${w.temp != null ? ` ${Math.round(w.temp)}°F` : ""} (${w.source})` : ""}\n${s.scene ? `now: ${s.scene}` : `next moment in ${Math.round(s.next)}s`}\n${s.log.slice(-3).map((l) => "· " + l.m).join("\n")}`; }, 500);
+    game.start();
+  }
+  boot();
+})();
+</script>
+</body>
+</html>

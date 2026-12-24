@@ -1,0 +1,227 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_chapel_preacher_1",
+  "name": "Reverend Amos Fenwick",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_chapel",
+    "role:preacher"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.01,
+    "build": "slim",
+    "type": "masculine",
+    "skin": "skinOlive",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "square",
+    "eyes": "happy",
+    "eyeColour": "#3a2a1a",
+    "brows": "soft",
+    "nose": "hooked",
+    "mouth": "frown",
+    "ears": "small",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "cropped",
+    "colour": "#e8d090",
+    "mode": null
+  },
+  "palette": {
+    "top": "heather",
+    "bottom": "russet",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "gentle",
+        "tidy",
+        "quietly funny",
+        "patient"
+      ],
+      "sliders": {
+        "kind": 0.64,
+        "bold": 0.73,
+        "funny": 0.69,
+        "busy": 0.67,
+        "tidy": 0.66,
+        "cheerful": 0.6,
+        "brave": 0.38,
+        "curious": 0.58
+      },
+      "summary": "A soft-spoken preacher who keeps the little white chapel bright, tidy and full of kind words and humming."
+    },
+    "location": "The Little White Chapel",
+    "home": "a cottage down the road",
+    "role": "preacher",
+    "purpose": "the preacher at The Little White Chapel",
+    "interests": [
+      "quilting",
+      "fishing"
+    ],
+    "topics": [
+      "the chapel",
+      "hymns",
+      "the garden",
+      "the bell"
+    ],
+    "speech": {
+      "style": "Slow and warm, with small blessings and the odd gentle joke.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Peace on your porch, friend."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "up and about",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "nave",
+          "doing": "at work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "nave",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "nave",
+          "doing": "at work",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "the town",
+          "doing": "supper and the evening",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "21:30",
+          "to": "06:30",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "wildflowers",
+      "fresh candles",
+      "apple pie",
+      "hymn sheets"
+    ],
+    "dislikes": [
+      "muddy boots on the nave floor",
+      "slamming doors"
+    ],
+    "gifts": [
+      "a jar of wildflowers",
+      "a beeswax candle"
+    ],
+    "backstory": "Came to the general store years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Parson Amos",
+    "pronouns": "he / him",
+    "years": "51",
+    "look": "a preacher with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "name": "Liam",
+    "labels": {
+      "description": "young and clear",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "bowler",
+    "body": "shirt",
+    "armor": "waistcoat~black",
+    "legs": "trousers~black",
+    "feet": "shoes",
+    "neck": "neckerchief~black"
+  },
+  "gen": {
+    "building": "review-chapel",
+    "slot": "preacher_1",
+    "role": "preacher",
+    "from": "new",
+    "made": "claude"
+  }
+}

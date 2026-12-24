@@ -1,0 +1,247 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "ladle",
+  "name": "Ladle",
+  "notes": "Mom's long-handled ladle: for the stew, the jam and the soup.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "stab",
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["stab","stab","stab"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 8
+  },
+  "held2d": {
+    "at": "t < -2.45 || t > 7.74 ? null : pow(t - 6.24, 2) + pow(kk, 2) <= 1.11 ? (kk < -0.4 || t < 6.24 - 0.5 ? pal.m : pal.M) : t >= 2.34 && t <= 5.93 && ak <= 0.5 ? (kk < 0 ? pal.m : pal.M) : t >= -1.25 && t <= 2.34 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 8,
+    "fore": true,
+    "pal": {
+      "m": "#e8eaee",
+      "M": "#b8bcc6",
+      "D": "#868a98",
+      "w": "#b07a50",
+      "W": "#8a5a36",
+      "V": "#603c24",
+      "e": "#f5f6f7"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "ladle"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "tin",
+  "materials": ["tin"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "painted": {
+      "label": "red-painted handle",
+      "regions": {
+        "wood": {
+          "ramp": ["#e07060","#c04838","#8a3030","#5a2028"],
+          "alt": ["#b85c4f","#9d3b2e","#712727","#4a1a21"],
+          "tex": null
+        }
+      }
+    },
+    "dark": {
+      "label": "dark handle",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#e8eaee","#b8bcc6","#868a98","#5a5c6a"],
+      "alt": ["#bec0c3","#979aa2","#6e717d","#4a4b57"],
+      "tex": "met_iron"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+      "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+      "tex": "wd_walnut"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#f5f6f7","#d1d3da","#b0b3bc","#94959e"],
+      "alt": ["#edeef1","#c6c9d1","#9ea1ad","#7b7d88"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 0.8,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 8,
+    "warmth": 0
+  },
+  "tiers": {
+    "tin": {
+      "band": "B0",
+      "rarity": "common",
+      "value": 2,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 2,
+        "luck": 0,
+        "magic": 0,
+        "reach": 0.8,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 8,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 2,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "ladle",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 8))",
+          "r": [1.15,1.15,1.15],
+          "M": "I3",
+          "mat": "=tone(TX[\"metal\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"metal\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 3))",
+          "b": "add(grip, mulS(axis, 7.6))",
+          "ra": 0.28,
+          "rb": 0.28,
+          "mat": "=tone(TX[\"metal\"], ang * 2, t * 11.04, \"metal\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -1.6))",
+          "b": "add(grip, mulS(axis, 3))",
+          "ra": 0.42,
+          "rb": 0.42,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 11.04, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 8.4))"
+        }
+      }
+    ]
+  },
+  "work": {
+    "act": "wk_stir",
+    "label": "Stir"
+  }
+}

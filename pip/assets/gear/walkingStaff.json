@@ -1,0 +1,204 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "walkingStaff",
+  "name": "Walking staff",
+  "notes": "A traveller's staff, worn smooth at the grip: a gentle sweep, and a lighter step on long walks.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "sweep",
+  "band": "B0",
+  "classAffinity": ["cleric","ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["sweep","sweep","overhead"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 13
+  },
+  "held2d": {
+    "at": "t < -8.22 || t > 11.64 ? null : t >= -0.62 && t <= 1.09 && ak <= 0.5 ? (round(t) % 2 ? pal.G : pal.g) : t >= -7.02 && t <= 10.14 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 12,
+    "fore": true,
+    "pal": {
+      "w": "#d8a46c",
+      "W": "#b07a46",
+      "V": "#82542e",
+      "g": "#e8d8a8",
+      "G": "#c8b47c"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "walkingStaff"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","leather"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "common",
+  "recipe": {
+    "craft": {
+      "stick": 3
+    }
+  },
+  "regions": {
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+      "alt": ["#ad8356","#8d6238","#684325","#422813"],
+      "tex": "wd_oak"
+    },
+    "grip": {
+      "label": "Grip",
+      "ramp": ["#e8d8a8","#c8b47c","#9a8458","#6a5838"],
+      "alt": ["#baad86","#a09063","#7b6a46","#55462d"],
+      "tex": "fab_burlap"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.5,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 1,
+    "staminaCost": 10,
+    "warmth": 0
+  },
+  "tiers": {
+    "wood": {
+      "band": "B0",
+      "rarity": "common",
+      "value": 3,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 2,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.5,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 1,
+        "staminaCost": 10,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 3,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "walkingStaff",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -0.8))",
+          "b": "add(grip, mulS(axis, 1.4))",
+          "ra": 0.62,
+          "rb": 0.62,
+          "mat": "=tone(TX[\"grip\"], ang * 2, t * 5.28, \"grip\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -9))",
+          "b": "add(grip, mulS(axis, 13))",
+          "ra": 0.5,
+          "rb": 0.62,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 52.8, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 13.4))"
+        }
+      }
+    ]
+  }
+}

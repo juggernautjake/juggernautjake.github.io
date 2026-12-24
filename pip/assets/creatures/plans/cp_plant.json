@@ -1,0 +1,334 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_plant",
+  "name": "Plant creature",
+  "tags": ["plant"],
+  "size": {
+    "class": "small"
+  },
+  "face": {
+    "blush": true,
+    "mouth": "smile"
+  },
+  "about": "Grown, not born: a walking sapling, a mushroom folk, a vine thing. Waddles on its roots; its leaves rustle.",
+  "chains": [],
+  "gait": {
+    "style": "walk",
+    "kind": "legs",
+    "bob": 0.8,
+    "lift": 1.2,
+    "speed": {
+      "run": "walk",
+      "walk": "slow"
+    },
+    "stride": 3.4
+  },
+  "legs": [
+    {
+      "id": "rootL",
+      "bend": "front",
+      "foot": "rootL_ft",
+      "lift": 1.2,
+      "lower": "rootL_lo",
+      "phase": 0,
+      "side": "L",
+      "upper": "rootL_up"
+    },
+    {
+      "id": "rootR",
+      "bend": "front",
+      "foot": "rootR_ft",
+      "lift": 1.2,
+      "lower": "rootR_lo",
+      "phase": 0.5,
+      "side": "R",
+      "upper": "rootR_up"
+    }
+  ],
+  "mats": {
+    "petal": ["#ffe0f0","#ffb0d4","#e07aa8","#a04a74"]
+  },
+  "parts": [
+    {
+      "id": "trunk",
+      "tags": ["body","mouth"],
+      "at": [0,10,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": null,
+      "shape": {
+        "kind": "cylinder",
+        "size": [8,11,7],
+        "mat": "bark"
+      }
+    },
+    {
+      "id": "eyeL",
+      "at": [1.9,1.8,3.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "trunk",
+      "shape": {
+        "kind": "eye",
+        "size": [2.6,2.6,2.6]
+      }
+    },
+    {
+      "id": "eyeR",
+      "at": [-1.9,1.8,3.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "trunk",
+      "shape": {
+        "kind": "eye",
+        "size": [2.6,2.6,2.6]
+      }
+    },
+    {
+      "id": "crown",
+      "tags": ["head"],
+      "at": [0,7.6,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "rustle",
+        "amp": 4,
+        "axis": "z",
+        "hz": 1.2
+      },
+      "parent": "trunk",
+      "shape": {
+        "kind": "sphere",
+        "size": [12,9,11],
+        "mat": "leaf"
+      }
+    },
+    {
+      "id": "tuftL",
+      "at": [4.4,1,-0.6],
+      "blend": true,
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "rustle",
+        "amp": 6,
+        "axis": "x",
+        "hz": 1.4
+      },
+      "parent": "crown",
+      "shape": {
+        "kind": "sphere",
+        "size": [6,5.4,6],
+        "mat": "leaf"
+      }
+    },
+    {
+      "id": "tuftR",
+      "at": [-4.2,1.6,0.4],
+      "blend": true,
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "rustle",
+        "amp": 6,
+        "axis": "x",
+        "hz": 1.3,
+        "phase": 0.4
+      },
+      "parent": "crown",
+      "shape": {
+        "kind": "sphere",
+        "size": [6,5.4,6],
+        "mat": "leaf"
+      }
+    },
+    {
+      "id": "flower",
+      "at": [1.6,4.4,2.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "crown",
+      "shape": {
+        "kind": "sphere",
+        "size": [2.4,2.4,2.4],
+        "mat": "petal"
+      }
+    },
+    {
+      "id": "twigL",
+      "at": [4,1,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "sway",
+        "amp": 12,
+        "axis": "z",
+        "hz": 0.8
+      },
+      "parent": "trunk",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.4,1,1],
+        "mat": "bark",
+        "r2": 0.9,
+        "to": [3.4,2.4,0.6]
+      }
+    },
+    {
+      "id": "leafL",
+      "at": [3.4,2.6,0.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "twigL",
+      "shape": {
+        "kind": "disc",
+        "size": [3,0.6,2],
+        "mat": "leaf"
+      }
+    },
+    {
+      "id": "twigR",
+      "at": [-4,0,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "sway",
+        "amp": 12,
+        "axis": "z",
+        "hz": 0.8,
+        "phase": 0.5
+      },
+      "parent": "trunk",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.4,1,1],
+        "mat": "bark",
+        "r2": 0.9,
+        "to": [-3.2,2,0.4]
+      }
+    },
+    {
+      "id": "rootL_up",
+      "at": [2.2,-5,0],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "trunk",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.4,2.4,2.4],
+        "mat": "bark",
+        "r2": 2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "rootL_lo",
+      "at": [0,-2.6,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "rootL_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2,1,1],
+        "mat": "bark",
+        "r2": 1.6,
+        "to": [0,-2.4,0]
+      }
+    },
+    {
+      "id": "rootL_ft",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "rootL_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [3,1.2,3.6],
+        "mat": "bark",
+        "off": [0,0.54,0.9]
+      }
+    },
+    {
+      "id": "rootR_up",
+      "at": [-2.2,-5,0],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "trunk",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.4,2.4,2.4],
+        "mat": "bark",
+        "r2": 2,
+        "to": [0,-2.6,0]
+      }
+    },
+    {
+      "id": "rootR_lo",
+      "at": [0,-2.6,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "rootR_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2,1,1],
+        "mat": "bark",
+        "r2": 1.6,
+        "to": [0,-2.4,0]
+      }
+    },
+    {
+      "id": "rootR_ft",
+      "at": [0,-2.4,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "rootR_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [3,1.2,3.6],
+        "mat": "bark",
+        "off": [0,0.54,0.9]
+      }
+    }
+  ],
+  "plan": "plant",
+  "scale": 1.2
+}

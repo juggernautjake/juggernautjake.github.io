@@ -1,0 +1,144 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "squeakyBoots",
+  "name": "Squeaky Boots",
+  "notes": "Rubbery yellow boots knitted from squeaky yarn: SQUEAK SQUEAK SQUEAK (mandatory). A spring in his step.",
+  "slot": "feet",
+  "layer": "feet",
+  "abilities": ["squeak"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footL",
+      "r": [1.85,1.3,2.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footR",
+      "r": [1.85,1.3,2.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-1.2,1.15],
+      "bone": "footL",
+      "r": [1.9,0.4,2.65],
+      "region": "sole"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-1.2,1.15],
+      "bone": "footR",
+      "r": [1.9,0.4,2.65],
+      "region": "sole"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.68,
+      "pad": 0.32,
+      "region": "main",
+      "seg": "shin",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.68,
+      "pad": 0.4,
+      "region": "sole",
+      "seg": "shin",
+      "to": 0.74
+    }
+  ],
+  "rarity": "common",
+  "recipe": {
+    "knit": {
+      "squeakyYarn": 2,
+      "pages": 1,
+      "needles": 1
+    }
+  },
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Squeaky yarn",
+      "ramp": ["#fff4a0","#ffe040","#d8a810","#9a7208"],
+      "alt": ["#d1c883","#d1b834","#b18a0d","#7e5d07"],
+      "tex": null
+    },
+    "sole": {
+      "label": "Sole",
+      "ramp": ["#ffb090","#ff6a3a","#c84a2a","#8a2e1e"],
+      "alt": ["#d19076","#d15730","#a43d22","#712619"],
+      "tex": null
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": null,
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 1,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 16,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

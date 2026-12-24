@@ -1,0 +1,43 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "GrandPip",
+  "size": "medium",
+  "about": "Pip's grandfather: slow on his feet, quick with a story and his banjo. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 1,
+    "hp": 90,
+    "mana": 50,
+    "perception": 8,
+    "resist": {},
+    "speed": 38,
+    "stamina": 70,
+    "strength": 3
+  },
+  "danger": 0,
+  "diet": "anything",
+  "nature": "person",
+  "sentience": "sapient",
+  "talk": {
+    "words": "folksy and slow, with a chuckle"
+  },
+  "temperament": {
+    "aggression": 5,
+    "bravery": 60,
+    "curiosity": 55,
+    "friendly": 95,
+    "greedy": 15,
+    "loyalty": 100,
+    "pack": 70,
+    "sneaky": 20,
+    "tameable": 100,
+    "territoriality": 30
+  },
+  "weapons": [],
+  "who": "grandpip"
+}

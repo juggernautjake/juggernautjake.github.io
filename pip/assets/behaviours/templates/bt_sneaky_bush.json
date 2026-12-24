@@ -1,0 +1,45 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_sneaky_bush",
+  "name": "A sneaking bush (a mimic)",
+  "tags": ["template"],
+  "about": "Creeps up on Pip while he isn't looking and freezes the moment he turns round, hoping he didn't see it move; close enough, it pops up with a cheeky “Boo!”.",
+  "actions": [],
+  "lists": {},
+  "params": {
+    "idle": "idle",
+    "spotted": {
+      "do": "freeze",
+      "retry": 1.5
+    }
+  },
+  "rules": [
+    {
+      "id": "creep",
+      "name": "Creeps up on Pip",
+      "commit": 0.6,
+      "cooldown": 8,
+      "if": [
+        {"not":"watched-by:pip"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 50,
+      "then": {
+        "style": "sneak",
+        "after": {"do":"say","mood":"happy","text":"Boo!"},
+        "do": "approach",
+        "to": "$target"
+      },
+      "urgency": 0.6,
+      "when": {
+        "event": "perceives",
+        "target": "@char:pip",
+        "within": 220
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

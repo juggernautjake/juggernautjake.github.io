@@ -1,0 +1,109 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_fox_startle",
+  "name": "Startled (looks up, alert)",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its react; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 70,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,0]
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,18],
+        "root": {"y":1.4,"sx":0.95,"sy":1.08}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 500,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,18],
+        "root": {"y":0.4}
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 500,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [16,16],
+        "root": {"y":0.4}
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_fox_startle",
+    "name": "Startled (looks up, alert)",
+    "frames": [
+      {"d":70,"p":{"cr":1}},
+      {"d":90,"p":{"cr":1,"look":[0,18],"root":{"y":1.4,"sx":0.95,"sy":1.08}}},
+      {"d":500,"p":{"cr":1,"look":[0,18],"root":{"y":0.4}}},
+      {"d":500,"p":{"cr":1,"look":[16,16],"root":{"y":0.4}}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 1160,
+    "who": "cr:cr_fox"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "alert",
+  "prompt": "startled (looks up, alert)",
+  "track2d": "families",
+  "who": "cr:cr_fox"
+}

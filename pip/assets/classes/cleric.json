@@ -1,0 +1,44 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "cleric",
+  "name": "Cleric",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": ["ab_mend"],
+  "affinity": ["cleric"],
+  "anims": {},
+  "behaviour": "healer",
+  "desc": "Tends the hurt; the light is on their side.",
+  "equipment": {
+    "allow": [],
+    "deny": [],
+    "proficient": ["mace","staff"],
+    "require": []
+  },
+  "faction": null,
+  "icon": "sun",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {
+    "special": "ab_mend"
+  },
+  "movesets": [],
+  "resist": {
+    "shadow": 1
+  },
+  "speech": {
+    "style": "wise"
+  },
+  "stats": {
+    "add": {
+      "hp": 10,
+      "mana": 20
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

@@ -1,0 +1,19 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "swordAndShield",
+  "name": "Sword and shield",
+  "roles": [
+    "guard",
+    "knight",
+    "adventurer"
+  ],
+  "notes": "An arming sword and a round shield in the guard's blue, a belt to hang it from: the classic.",
+  "wear": {
+    "weapon": "armingSword",
+    "offhand": "roundShield~blue",
+    "waist": "belt",
+    "armor": "jerkin"
+  },
+  "wave": "G3"
+}

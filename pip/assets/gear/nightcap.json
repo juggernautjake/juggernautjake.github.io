@@ -1,0 +1,171 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "nightcap",
+  "name": "Nightcap",
+  "notes": "A long knitted nightcap that flops over to one side, with a pom-pom on the end.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Wool",
+      "alt": ["#7a86a9","#56689a","#4c4f78","#393556"],
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],
+      "tex": "fab_stripe"
+    },
+    "trim": {
+      "label": "Pom-pom",
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"]
+    }
+  },
+  "hair": "tucked",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "N": "main.2",
+      "P": "trim.2",
+      "n": "main.1",
+      "p": "trim.1"
+    },
+    "views": {
+      "back": {
+        "x": -2,
+        "y": -4,
+        "rows": [
+          "..pp........",
+          ".pP.Nn......",
+          "....Nnnnn...",
+          "....Nnnnnn..",
+          "...nnnnnnnn.",
+          "..nnnnnnnnnN"
+        ]
+      },
+      "front": {
+        "x": 0,
+        "y": -4,
+        "rows": [
+          "........pp..",
+          "......nN.pP.",
+          "....nnnN....",
+          "..nnnnnN....",
+          ".nnnnnnnn...",
+          "nnnnnnnnnN.."
+        ]
+      },
+      "side": {
+        "x": 0,
+        "y": -4,
+        "rows": [
+          "..pp.......",
+          ".pP.Nn.....",
+          "....Nnnnn..",
+          "...nnnnnnn.",
+          ".nnnnnnnnn.",
+          "nnnnnnnnnN."
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "green": {
+      "label": "green stripe",
+      "regions": {
+        "main": {"alt":["#728765","#4e6a44","#47503f","#363635"],"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":"fab_stripe"},
+        "trim": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    },
+    "plain": {
+      "label": "plain blue",
+      "regions": {
+        "main": {"ramp":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"tex":null},
+        "trim": {"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "red stripe",
+      "regions": {
+        "main": {"alt":["#ba605c","#a83a3a","#833039","#592431"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_stripe"},
+        "trim": {"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "shell",
+      "at": [0,0.8,-0.3],
+      "cut": 0.1,
+      "nape": -0.1,
+      "pad": [0.6,0.8,0.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [-0.5,"r[1] + 2.0",-1.2],
+      "bone": "head",
+      "r": [4.4,3.2,4.2],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [-2.4,"r[1] + 3.6",-3],
+      "bone": "head",
+      "r": [3,2.4,3],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [-4.6,"r[1] + 3.8",-4.6],
+      "bone": "head",
+      "r": [2.1,1.8,2.1],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [-6.4,"r[1] + 2.4",-5.6],
+      "bone": "head",
+      "r": [1.5,1.6,1.5],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [-7.3,"r[1] + 0.4",-6],
+      "bone": "head",
+      "r": [1.6,1.6,1.6],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "value": 3,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

@@ -1,0 +1,92 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_blob",
+  "name": "Blob",
+  "tags": ["slime"],
+  "size": {
+    "class": "small"
+  },
+  "face": {
+    "blush": true,
+    "mouth": "smile"
+  },
+  "about": "No bones at all: a slime, a jelly, a dough monster. Hops with a squash on landing and wobbles all the time.",
+  "chains": [],
+  "gait": {
+    "kind": "hop",
+    "lift": 6,
+    "speed": {
+      "run": "walk",
+      "walk": "slow"
+    },
+    "stride": 10
+  },
+  "legs": [],
+  "mats": {
+    "glint": ["#ffffff","#f4fff0","#d8f5c8","#a8d898"]
+  },
+  "parts": [
+    {
+      "id": "body",
+      "tags": ["body","head","mouth"],
+      "at": [0,5.4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "jiggle",
+        "amp": 10,
+        "hz": 1.4
+      },
+      "parent": null,
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [14,11,13],
+        "mat": "slime"
+      }
+    },
+    {
+      "id": "shine",
+      "at": [-2.6,3,3.4],
+      "blend": true,
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [2.6,1.8,1.2],
+        "mat": "glint"
+      }
+    },
+    {
+      "id": "eyeL",
+      "at": [2.8,1.4,5.7],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "eye",
+        "size": [3.2,3.2,3.2]
+      }
+    },
+    {
+      "id": "eyeR",
+      "at": [-2.8,1.4,5.7],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "eye",
+        "size": [3.2,3.2,3.2]
+      }
+    }
+  ],
+  "plan": "blob",
+  "scale": 1.45
+}

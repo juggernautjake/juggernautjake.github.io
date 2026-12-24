@@ -1,0 +1,180 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "blouse",
+  "name": "Blouse",
+  "notes": "A soft blouse with a lace collar, puffed sleeves to the wrist and lace cuffs.",
+  "slot": "body",
+  "layer": "body",
+  "regions": {
+    "main": {
+      "label": "Cotton",
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"]
+    },
+    "trim": {
+      "label": "Lace",
+      "alt": ["#f4e9d0","#efe4c8","#b1a196","#746467"],
+      "ramp": ["#f7f1e3","#f4efe4","#b5a8a9","#766872"],
+      "tex": "fab_lace"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "b": "trim.2",
+    "c": "trim.1"
+  },
+  "material": "cloth",
+  "materials": ["cloth"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "body",
+      "do": [
+        {"else":[{"else":[{"set":["tx0 + lean + tW - 3","top","pal.c"]},{"set":["tx0 + lean + tW - 4","top","pal.c"]}],"if":"back","then":[{"for":{"v":"x","do":[{"set":["x","top","pal.c"]}],"from":"tx0 + lean + 2","to":"tx0 + lean + tW - 3"}}]}],"if":"front","then":[{"let":[["mx","tx0 + lean + floor(tW / 2)"]]},{"set":["mx - 2","top","pal.c"]},{"set":["mx - 1","top + 1","pal.c"]},{"set":["mx + 1","top","pal.c"]},{"set":["mx + 2","top","pal.c"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "cream": {
+      "label": "cream",
+      "regions": {
+        "main": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    },
+    "lilac": {
+      "label": "lilac",
+      "regions": {
+        "main": {"ramp":["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],"tex":null}
+      }
+    },
+    "rose": {
+      "label": "rose calico",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#d5989c","#c87a86","#985b6b","#653c4e"],"tex":"fab_calico_sprig"}
+      }
+    },
+    "sky": {
+      "label": "sky eyelet",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"tex":"fab_eyelet"}
+      }
+    },
+    "stripe": {
+      "label": "blue pinstripe",
+      "regions": {
+        "main": {"alt":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_stripe"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":9.8,"region":"trim","to":10.6}
+      ],
+      "buttons": "trim",
+      "from": -1.6,
+      "fromSkirt": 0.3,
+      "neck": true,
+      "pad": 0.3,
+      "region": "main",
+      "to": 10.6
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.3,
+      "puff": 2.15,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.16,
+      "from": 0,
+      "pad": 0.24,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.95
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {}
+  },
+  "repaint2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {
+      "d": "main.2",
+      "A": "main.1",
+      "D": "main.1",
+      "a": "main.2",
+      "c": "main.a1",
+      "o": "main.1"
+    }
+  },
+  "rig": {
+    "swap": {
+      "burlap": "=main",
+      "burlapDk": "=main",
+      "roll": "=main"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "shirt": "=main"
+    },
+    "humanoid": {
+      "huTop": "=main",
+      "huTopDk": "=trim"
+    }
+  },
+  "value": 5,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

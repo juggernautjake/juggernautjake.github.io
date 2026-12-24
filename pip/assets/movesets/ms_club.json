@@ -1,0 +1,81 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_club",
+  "name": "The wooden club",
+  "notes": ["Creator C39: the controller's own moves as a document. Since C42 the game plays them from here (Village.Combat's resolver)."],
+  "defence": {
+    "dodge": "roll",
+    "parry": "cb_pip_parry"
+  },
+  "draw": null,
+  "for": {
+    "items": ["club"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": ["c_shoulder","c_lean","c_twirl","c_fumble","c_inspect","c_tap","lookAround"],
+    "idle": "c_idle",
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "A1": {
+      "act": "ac_swing",
+      "finisher": true
+    },
+    "L1": {
+      "act": "c_swing",
+      "charged": {
+        "act": "c_smash",
+        "levels": [0.6,1.2]
+      },
+      "next": {
+        "light": "L2"
+      }
+    },
+    "L2": {
+      "act": "c_back",
+      "next": {
+        "light": "L3"
+      }
+    },
+    "L3": {
+      "act": "c_smash",
+      "finisher": true
+    },
+    "R1": {
+      "act": "rc_swing",
+      "finisher": true
+    },
+    "W1": {
+      "act": "wc_swing",
+      "next": {
+        "light": "W2"
+      }
+    },
+    "W2": {
+      "act": "wc_back",
+      "next": {
+        "light": "W3"
+      }
+    },
+    "W3": {
+      "act": "c_smash",
+      "finisher": true
+    },
+    "root": {
+      "air:light": "A1",
+      "light": "L1",
+      "run:light": "R1",
+      "walk:light": "W1"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_review-tower_1",
+  "kind": "book",
+  "title": "A spellbook page",
+  "author": "Review: a wizard's tower in Highmere",
+  "hand": "script",
+  "look": {
+    "binding": "cloth",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**On the Growing of Glowcaps**"
+        },
+        {
+          "t": "p",
+          "text": "Water at moonrise. Hum softly."
+        },
+        {
+          "t": "p",
+          "text": "Never, ever, let them see you nervous."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:review-tower"
+  ],
+  "gen": {
+    "building": "review-tower"
+  }
+}

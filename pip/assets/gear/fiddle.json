@@ -1,0 +1,237 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "fiddle",
+  "name": "Fiddle",
+  "notes": "A fiddle for the barn dance: GrandPip says he used to play one.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "slash",
+  "band": "B0",
+  "classAffinity": ["bard"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["slash","rising","thrust"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 7.4
+  },
+  "held2d": {
+    "at": "t < -1.82 || t > 7.27 ? null : pow(t - 4.37, 2) + pow(kk, 2) <= 1.76 ? (kk < -0.4 || t < 4.37 - 0.5 ? pal.w : pal.W) : pow(t - 5.77, 2) + pow(kk, 2) <= 1.58 ? (kk < -0.4 || t < 5.77 - 0.5 ? pal.w : pal.W) : t >= -0.62 && t <= 3.59 && ak <= 0.5 ? (kk < 0 ? pal.f : pal.F) : null",
+    "len": 8,
+    "fore": true,
+    "pal": {
+      "w": "#e8946a",
+      "W": "#c0603a",
+      "V": "#8a3e26",
+      "f": "#b07a50",
+      "F": "#8a5a36"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "fiddle"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "pale": {
+      "label": "pale wood",
+      "regions": {
+        "wood": {
+          "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+          "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+          "tex": "wd_ash"
+        }
+      }
+    },
+    "dark": {
+      "label": "dark wood",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "wood": {
+      "label": "Body",
+      "ramp": ["#e8946a","#c0603a","#8a3e26","#5a2618"],
+      "alt": ["#be7957","#9d4f30","#71331f","#4a1f14"],
+      "tex": "wd_cherry"
+    },
+    "fit": {
+      "label": "Fittings",
+      "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+      "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+      "tex": "wd_walnut"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 1,
+    "luck": 1,
+    "magic": 0,
+    "reach": 0.9,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 6,
+    "warmth": 0
+  },
+  "tiers": {
+    "wood": {
+      "band": "B0",
+      "rarity": "uncommon",
+      "value": 10,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 1,
+        "luck": 1,
+        "magic": 0,
+        "reach": 0.9,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 6,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 10,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "fiddle",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 5.6))",
+          "r": [1.55,1.55,1.55],
+          "M": "I3",
+          "mat": "=tone(TX[\"wood\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"wood\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 7.4))",
+          "r": [1.45,1.45,1.45],
+          "M": "I3",
+          "mat": "=tone(TX[\"wood\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"wood\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -0.8))",
+          "b": "add(grip, mulS(axis, 4.6))",
+          "ra": 0.36,
+          "rb": 0.36,
+          "mat": "=tone(TX[\"fit\"], ang * 2, t * 12.96, \"fit\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 7.8))"
+        }
+      }
+    ]
+  },
+  "work": {
+    "act": "wk_play_fiddle",
+    "label": "Play"
+  }
+}

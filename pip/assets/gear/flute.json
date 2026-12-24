@@ -1,0 +1,228 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "flute",
+  "name": "Flute",
+  "notes": "A wooden flute: six holes and a happy tune.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "stab",
+  "band": "B0",
+  "classAffinity": ["bard"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["stab","stab","stab"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 6.2
+  },
+  "held2d": {
+    "at": "t < -3.23 || t > 6.34 ? null : abs(t - 4.37) < 0.55 && ak <= 0.9 ? (pal.F) : t >= -2.03 && t <= 4.84 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 7,
+    "fore": true,
+    "pal": {
+      "w": "#ecc894",
+      "W": "#d4a670",
+      "V": "#ac7e4c",
+      "f": "#ffe08a",
+      "F": "#e0aa4a"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "flute"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "pale": {
+      "label": "pale wood",
+      "regions": {
+        "wood": {
+          "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+          "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+          "tex": "wd_ash"
+        }
+      }
+    },
+    "dark": {
+      "label": "dark wood",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "common",
+  "recipe": {
+    "craft": {
+      "stick": 1
+    }
+  },
+  "regions": {
+    "wood": {
+      "label": "Body",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    },
+    "fit": {
+      "label": "Fittings",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 2,
+    "luck": 1,
+    "magic": 0,
+    "reach": 0.8,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 8,
+    "warmth": 0
+  },
+  "tiers": {
+    "wood": {
+      "band": "B0",
+      "rarity": "common",
+      "value": 4,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 2,
+        "luck": 1,
+        "magic": 0,
+        "reach": 0.8,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 8,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 4,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "flute",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 5.6))",
+          "r": [0.48,0.45,0.48],
+          "M": "M",
+          "mat": "fit",
+          "g": "=g",
+          "o": {
+            "hi": 0.5,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -2.6))",
+          "b": "add(grip, mulS(axis, 6.2))",
+          "ra": 0.36,
+          "rb": 0.36,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 21.12, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 6.6))"
+        }
+      }
+    ]
+  },
+  "work": {
+    "act": "wk_play_flute",
+    "label": "Play"
+  }
+}

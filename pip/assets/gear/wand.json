@@ -1,0 +1,296 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "wand",
+  "name": "Wand",
+  "notes": "A slim tapered wand with a glowing tip: a hedge wizard's first tool.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "stab",
+  "band": "B1",
+  "classAffinity": ["mage"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["stab","stab","stab"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 7.4
+  },
+  "held2d": {
+    "at": "t < -2.14 || t > 7.27 ? null : pow(t - 5.77, 2) + pow(kk, 2) <= 0.94 ? (kk < -0.4 || t < 5.77 - 0.5 ? pal.h : pal.H) : t >= -0.94 && t <= 5.46 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 8,
+    "fore": true,
+    "pal": {
+      "w": "#b07a50",
+      "W": "#8a5a36",
+      "V": "#603c24",
+      "h": "#f8e0ff",
+      "H": "#d8a0f0",
+      "e": "#fcf1ff"
+    },
+    "pals": {
+      "bone": {
+        "h": "#ffffff",
+        "H": "#f0eef8",
+        "e": "#fdfaf1"
+      },
+      "crystal": {
+        "h": "#ffffff",
+        "H": "#c8f0ff"
+      }
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "wand"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "material": "wood",
+  "materials": ["wood","bone","crystal"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "gilded": {
+      "label": "gilded",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+      "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+      "tex": "wd_walnut"
+    },
+    "head": {
+      "label": "Crystal",
+      "ramp": ["#f8e0ff","#d8a0f0","#a868d0","#6e3a98"],
+      "alt": ["#cbb8d1","#b183c5","#8a55ab","#5a307d"],
+      "tex": null,
+      "materials": {
+        "bone": {
+          "ramp": ["#ffffff","#f0eef8","#c8c4dc","#8a86a8"],
+          "alt": ["#d1d1d1","#c5c3cb","#a4a1b4","#716e8a"],
+          "tex": null
+        },
+        "crystal": {
+          "ramp": ["#ffffff","#c8f0ff","#80c8f0","#4a8ac0"],
+          "alt": ["#d1d1d1","#a4c5d1","#69a4c5","#3d719d"],
+          "tex": null
+        }
+      }
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#fcf1ff","#e6c1f5","#c69de0","#a17fbc"],
+      "alt": ["#f9e6ff","#e0b3f3","#b986d9","#8b61ad"],
+      "tex": null,
+      "materials": {
+        "bone": {
+          "ramp": ["#fdfaf1","#efe4ce","#d1c4ae","#ab9f8f"],
+          "alt": ["#fcf6e6","#ebdec3","#c6b69b","#988975"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "set": "hedgeWizard",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "crit": 0.03,
+    "damage": 3,
+    "luck": 0,
+    "magic": 1,
+    "reach": 0.9,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 18,
+    "warmth": 0
+  },
+  "tiers": {
+    "wood": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 22,
+      "stats": {
+        "armor": 0,
+        "crit": 0.03,
+        "damage": 3,
+        "luck": 0,
+        "magic": 1,
+        "reach": 0.9,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 18,
+        "warmth": 0
+      }
+    },
+    "bone": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "value": 60,
+      "stats": {
+        "armor": 0,
+        "crit": 0.04,
+        "damage": 4,
+        "luck": 0,
+        "magic": 2,
+        "reach": 0.9,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 1,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 27,
+        "warmth": 0
+      }
+    },
+    "crystal": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 160,
+      "stats": {
+        "armor": 0,
+        "crit": 0.05,
+        "damage": 6,
+        "luck": 0,
+        "magic": 3,
+        "reach": 0.9,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 42,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 22,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "wand",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 7.4))",
+          "r": [0.65,0.65,0.65],
+          "M": "I3",
+          "mat": "=tone(TX[\"head\"], atan2(u[0], u[2]) * 5, u[1] * 5, \"head\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -1.2))",
+          "b": "add(grip, mulS(axis, 7))",
+          "ra": 0.4,
+          "rb": 0.22,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 19.68, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 7.8))"
+        }
+      }
+    ]
+  }
+}

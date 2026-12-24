@@ -1,0 +1,204 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "circlet",
+  "name": "Circlet",
+  "notes": "A slim band of silver round the brow with a gem set over the eyes: a little magic, a lot of shine.",
+  "slot": "head",
+  "layer": "head",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B2",
+  "classAffinity": ["mage"],
+  "covers": [],
+  "gate": null,
+  "hair": "keep",
+  "kinds": [],
+  "material": "silver",
+  "materials": ["silver","gold"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "m": "main.1",
+      "M": "main.2",
+      "g": "gem.0",
+      "G": "gem.1"
+    },
+    "views": {
+      "front": {
+        "rows": ["mmmmgGmmmm"],
+        "x": 0,
+        "y": 3
+      },
+      "side": {
+        "rows": ["mmmmmmmmmG."],
+        "x": 0,
+        "y": 3
+      },
+      "back": {
+        "rows": ["MMMMMMMMMM"],
+        "x": 0,
+        "y": 3
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "ruby": {
+      "label": "ruby",
+      "regions": {
+        "gem": {
+          "ramp": ["#ffc0c0","#e85060","#a83040","#6a1e2c"],
+          "alt": ["#d19d9d","#be424f","#8a2734","#571924"],
+          "tex": null
+        }
+      }
+    },
+    "emerald": {
+      "label": "emerald",
+      "regions": {
+        "gem": {
+          "ramp": ["#c8ffd8","#40c070","#24884a","#14562e"],
+          "alt": ["#a4d1b1","#349d5c","#1e703d","#104726"],
+          "tex": null
+        }
+      }
+    },
+    "moon": {
+      "label": "moonstone",
+      "regions": {
+        "gem": {
+          "ramp": ["#ffffff","#f6f0e8","#dcd0c4","#a89a8e"],
+          "alt": ["#d1d1d1","#cac5be","#b4aba1","#8a7e74"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "for": {
+          "v": "j",
+          "from": 0,
+          "to": 40,
+          "lt": true,
+          "do": [
+            {
+              "let": [
+                ["aa","j / 40 * PI * 2"]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(Hd.c, mv(Hd.M, [sin(aa) * (r[0] * 0.93 + 0.9), r[1] * 0.38 - cos(aa) * 0.4, cos(aa) * (r[2] * 0.93 + 0.9) - 0.3]))",
+                "r": [0.48,0.48,0.48],
+                "M": "I3",
+                "mat": "main",
+                "g": "neck",
+                "o": {
+                  "hi": 0.55,
+                  "dbias": 0.8
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "blob",
+      "bone": "head",
+      "at": [0,"r[1] * 0.3","r[2] + 0.75"],
+      "r": [0.85,0.85,0.6],
+      "region": "gem",
+      "hi": 0.4,
+      "dbias": 1.8
+    }
+  ],
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "Band",
+      "ramp": ["#ffffff","#e6e8f0","#b0b4c8","#767a92"],
+      "alt": ["#d1d1d1","#bdbec5","#9094a4","#616478"],
+      "tex": "met_hammered",
+      "materials": {
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    },
+    "gem": {
+      "label": "Gem",
+      "ramp": ["#d0e4ff","#5a88e0","#3456a8","#203470"],
+      "alt": ["#abbbd1","#4a70b8","#2b478a","#1a2b5c"],
+      "tex": null
+    }
+  },
+  "set": "hedgeWizard",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 2,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "silver": {
+      "band": "B2",
+      "rarity": "rare",
+      "value": 60,
+      "stats": {
+        "armor": 0,
+        "luck": 0,
+        "magic": 2,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "gold": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 150,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 2,
+        "resist": {
+          "shadow": 1
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 60,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

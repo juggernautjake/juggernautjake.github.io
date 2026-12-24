@@ -1,0 +1,18 @@
+{
+ "format": "pip-arena-template",
+ "v": 1,
+ "id": "at_farmhouse",
+ "name": "The farmhouse",
+ "about": "The real farmhouse as it is, a sandbox copy: nothing done here reaches the game's save.",
+ "icon": "home",
+ "base": "farmhouse",
+ "start": { "floor": "ground", "x": 190, "y": 180, "dir": "S" },
+ "sky": "day",
+ "dummy": false,
+ "clear": [],
+ "add": [],
+ "wires": [],
+ "puzzle": null,
+ "cast": [],
+ "tags": ["indoors"]
+}

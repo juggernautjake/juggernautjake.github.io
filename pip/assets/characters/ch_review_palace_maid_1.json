@@ -1,0 +1,260 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_palace_maid_1",
+  "name": "Dilly Tumblewick",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_palace",
+    "role:maid"
+  ],
+  "body": {
+    "age": "teen",
+    "height": 0.93,
+    "build": "slim",
+    "type": "feminine",
+    "skin": "skinOlive",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "big",
+    "eyeColour": "#3a2a1a",
+    "brows": "straight",
+    "nose": "hooked",
+    "mouth": "smile",
+    "ears": "big",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "pigtails",
+    "colour": "#a0622e",
+    "mode": null
+  },
+  "palette": {
+    "top": "sage",
+    "bottom": "russet",
+    "under": "shift",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "cheerful",
+        "nimble",
+        "nosy"
+      ],
+      "sliders": {
+        "kind": 0.55,
+        "bold": 0.69,
+        "funny": 0.67,
+        "busy": 0.33,
+        "tidy": 0.48,
+        "cheerful": 0.6,
+        "brave": 0.51,
+        "curious": 0.45
+      },
+      "summary": "A cheerful, quick-footed maid who knows every nook of the palace and every bit of its gossip."
+    },
+    "location": "The Little Palace of Highmere",
+    "home": "The Little Palace of Highmere",
+    "role": "maid",
+    "purpose": "the maid at The Little Palace of Highmere",
+    "interests": [
+      "old maps",
+      "pie"
+    ],
+    "topics": [
+      "gossip",
+      "the kitchen",
+      "dusting",
+      "songs"
+    ],
+    "speech": {
+      "style": "Chatty and quick, with giggles and half-finished thoughts.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Oh, you will never guess!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "King Bertram Goldenbrook",
+        "kind": "friend",
+        "level": 4,
+        "note": "laughs at every joke, even the old ones"
+      },
+      {
+        "who": "Queen Rosalind Goldenbrook",
+        "kind": "friend",
+        "level": 3,
+        "note": ""
+      },
+      {
+        "who": "Princess Posy Larkmantle",
+        "kind": "friend",
+        "level": 5,
+        "note": "partners in mischief"
+      },
+      {
+        "who": "Cedric Pennyfeather",
+        "kind": "friend",
+        "level": 4,
+        "note": "evening tea together"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up early",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "throne room",
+          "doing": "making the beds",
+          "with": "",
+          "act": "",
+          "acts": [
+            "sweep",
+            "dust",
+            "foldQuilt"
+          ]
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "kitchen",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "throne room",
+          "doing": "sweeping and dusting",
+          "with": "",
+          "act": "",
+          "acts": [
+            "sweep",
+            "dust",
+            "foldQuilt"
+          ]
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "home",
+          "doing": "mending by the lamp",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "lavender polish",
+      "gossip",
+      "warm buns",
+      "songs"
+    ],
+    "dislikes": [
+      "muddy footprints",
+      "cobwebs"
+    ],
+    "gifts": [
+      "lavender sprig",
+      "warm bun"
+    ],
+    "backstory": "Came to Highmere years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Dil",
+    "pronouns": "she / her",
+    "years": "16",
+    "look": "a maid with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "name": "Jessica",
+    "labels": {
+      "description": "bright and expressive",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "bonnet~white",
+    "body": "prairieDress~sunday",
+    "armor": "waistcoat~black",
+    "legs": "trousers~black",
+    "feet": "shoes",
+    "neck": "neckerchief~black"
+  },
+  "gen": {
+    "building": "review-palace",
+    "slot": "maid_1",
+    "role": "maid",
+    "from": "new",
+    "made": "claude"
+  }
+}

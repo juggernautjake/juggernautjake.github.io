@@ -1,0 +1,881 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "wk_harvest",
+ "name": "Harvest",
+ "status": "approved",
+ "notes": [
+  "Gear wave G4: the sickle's work act (tools/creator/gear-waves/g4-work.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 240,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -2.2,
+    "sy": 0.96,
+    "x": 0.5,
+    "lean": 0.35,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.6,
+      -5.4,
+      4.4
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      2.4,
+      -4,
+      4.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "sickle",
+     "at": "hand",
+     "dir": [
+      -0.6,
+      0.1,
+      0.8
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 192,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -2.25,
+    "sy": 0.96,
+    "x": 0.5,
+    "lean": 0.355,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.6,
+      -5.3,
+      4.5
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.9,
+      -4.3,
+      4.4
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "sickle",
+     "at": "hand",
+     "dir": [
+      -0.75,
+      0,
+      0.6
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 140,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "cut"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -2.3,
+    "sy": 0.96,
+    "x": 0.5,
+    "lean": 0.36,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.6,
+      -5.2,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      -0.6,
+      -4.6,
+      4.6
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "sickle",
+     "at": "hand",
+     "dir": [
+      -0.9,
+      -0.1,
+      0.4
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    1
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 112,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.75,
+    "sy": 0.98,
+    "x": 0.5,
+    "lean": 0.28,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.7,
+      -4.4,
+      3.9
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.5,
+      -4.6,
+      3.8
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "sickle",
+     "at": "hand",
+     "dir": [
+      -0.4,
+      -0.35,
+      0.6
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    1
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 280,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.2,
+    "x": 0.5,
+    "lean": 0.2,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.8,
+      -3.6,
+      3.2
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.6,
+      -4.6,
+      3
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "sickle",
+     "at": "hand",
+     "dir": [
+      0.1,
+      -0.6,
+      0.8
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    2
+   ]
+  },
+  {
+   "id": "f6",
+   "d": 224,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.7,
+    "sy": 0.98,
+    "x": 0.5,
+    "lean": 0.275,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      0.7,
+      -4.5,
+      3.8
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      2,
+      -4.3,
+      3.6
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "sickle",
+     "at": "hand",
+     "dir": [
+      -0.25,
+      -0.25,
+      0.8
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkStab",
+    2
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "wk_harvest",
+  "name": "Harvest",
+  "frames": [
+   {
+    "d": 240,
+    "p": {
+     "y": -2.2,
+     "sy": 0.96,
+     "x": 0.5,
+     "lean": 0.35,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.6,
+       -5.4,
+       4.4
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       2.4,
+       -4,
+       4.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "sickle",
+      "at": "hand",
+      "dir": [
+       -0.6,
+       0.1,
+       0.8
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     0
+    ]
+   },
+   {
+    "d": 192,
+    "p": {
+     "y": -2.25,
+     "sy": 0.96,
+     "x": 0.5,
+     "lean": 0.355,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.6,
+       -5.3,
+       4.5
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.9,
+       -4.3,
+       4.4
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "sickle",
+      "at": "hand",
+      "dir": [
+       -0.75,
+       0,
+       0.6
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     0
+    ]
+   },
+   {
+    "d": 140,
+    "ev": "cut",
+    "p": {
+     "y": -2.3,
+     "sy": 0.96,
+     "x": 0.5,
+     "lean": 0.36,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.6,
+       -5.2,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       -0.6,
+       -4.6,
+       4.6
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "sickle",
+      "at": "hand",
+      "dir": [
+       -0.9,
+       -0.1,
+       0.4
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     1
+    ]
+   },
+   {
+    "d": 112,
+    "p": {
+     "y": -1.75,
+     "sy": 0.98,
+     "x": 0.5,
+     "lean": 0.28,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.7,
+       -4.4,
+       3.9
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.5,
+       -4.6,
+       3.8
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "sickle",
+      "at": "hand",
+      "dir": [
+       -0.4,
+       -0.35,
+       0.6
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     1
+    ]
+   },
+   {
+    "d": 280,
+    "p": {
+     "y": -1.2,
+     "x": 0.5,
+     "lean": 0.2,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.8,
+       -3.6,
+       3.2
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.6,
+       -4.6,
+       3
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "sickle",
+      "at": "hand",
+      "dir": [
+       0.1,
+       -0.6,
+       0.8
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     2
+    ]
+   },
+   {
+    "d": 224,
+    "p": {
+     "y": -1.7,
+     "sy": 0.98,
+     "x": 0.5,
+     "lean": 0.275,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       0.7,
+       -4.5,
+       3.8
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       2,
+       -4.3,
+       3.6
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "sickle",
+      "at": "hand",
+      "dir": [
+       -0.25,
+       -0.25,
+       0.8
+      ]
+     }
+    },
+    "m2d": [
+     "atkStab",
+     2
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": true,
+  "map2d": {
+   "pip": "atkStab",
+   "npc": "stand"
+  },
+  "ms": 1188,
+  "who": "any",
+  "tool": "sickle",
+  "work": "harvest"
+ },
+ "iters": [],
+ "loop": true,
+ "map2d": {
+  "pip": "atkStab",
+  "npc": "stand"
+ },
+ "mood": "content",
+ "prompt": "",
+ "who": "any",
+ "tool": "sickle",
+ "wave": "G4",
+ "work": "harvest"
+}

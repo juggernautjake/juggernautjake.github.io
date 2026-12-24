@@ -1,0 +1,117 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "slingPouch",
+  "name": "Sling pouch",
+  "notes": "A drawstring pouch for sling stones and shiny pebbles.",
+  "slot": "waist",
+  "layer": "waist",
+  "abilities": [],
+  "ai": [],
+  "auto2d": false,
+  "band": "B0",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": ["leather"],
+  "letters2d": {
+    "M": "main.1",
+    "m": "main.0",
+    "T": "trim.1",
+    "s": "main.2",
+    "f": "trim.0"
+  },
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "views": ["front","back"],
+      "do": [
+        {
+          "rows": ["TTT","MmM","MMM",".M."],
+          "x": "tx0 + tW - 2 + lean",
+          "y": "hipY - (1)",
+          "pal": "pal"
+        }
+      ]
+    },
+    {
+      "layer": "waist",
+      "views": ["side"],
+      "do": [
+        {
+          "rows": ["TT","Mm","MM"],
+          "x": "tx0 + 2",
+          "y": "hipY - (1)",
+          "pal": "pal"
+        }
+      ]
+    }
+  ],
+  "parts3d": [
+    {
+      "let": [
+        ["hc","add(T.o,mv(T.M,[3.4 * wx,0.4 * ky,1.6 * wz]))"],
+        ["ha","norm(mv(T.M,[0.15,1,0.05]))"]
+      ]
+    },
+    {
+      "capsule": {
+        "a": "add(hc, mulS(ha, -2.2))",
+        "b": "add(hc, mulS(ha, 0.4))",
+        "ra": 1.1,
+        "rb": 0.9,
+        "mat": "=t > 0.88 ? 'trim' : tone(TX['main'], ang * 3, t * 6, 'main')",
+        "g": "gear",
+        "front": [1,0,0],
+        "o": {
+          "hi": 0.45,
+          "dbias": 0.8
+        }
+      }
+    }
+  ],
+  "quiver": {
+    "ammo": "stone"
+  },
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "main": {
+      "label": "main",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "trim": {
+      "label": "trim",
+      "ramp": ["#e8d8a8","#c8b47c","#9a8458","#6a5838"],
+      "alt": ["#baad86","#a09063","#7b6a46","#55462d"],
+      "tex": "fab_burlap"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "twin": {},
+  "value": 4,
+  "variants": ["colour"],
+  "wave": "G3"
+}

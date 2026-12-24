@@ -1,0 +1,156 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "brooch",
+  "name": "Brooch",
+  "notes": "A cameo brooch pinned at the collar: a lady's profile in cream on a coral shell, in a brass frame.",
+  "slot": "neck",
+  "layer": "neck",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {
+          "let": [
+            ["mx","tx0 + lean + floor(tW / 2)"]
+          ]
+        },
+        {
+          "if": "back",
+          "then": [
+            {
+              "for": {
+                "v": "x",
+                "from": "tx0 + 2 + lean",
+                "to": "tx0 + tW - 2 + lean",
+                "lt": true,
+                "do": [
+                  {
+                    "set": ["x","top","pc(rg.chain,x,top,1)"]
+                  }
+                ]
+              }
+            }
+          ],
+          "else": [
+            {
+              "if": "side",
+              "then": [
+                {
+                  "set": ["tx0 + lean + tW - 2","top + 0","pc(rg.gem,0,0,0)"]
+                }
+              ],
+              "else": [
+                {
+                  "set": ["mx - 1","top + 0","pc(rg.setting,0,0,1)"]
+                },
+                {
+                  "set": ["mx","top + 0","pc(rg.gem,0,0,0)"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "jet": {
+      "label": "jet",
+      "regions": {
+        "gem": {
+          "ramp": ["#5d575d","#3a3440","#2e2834","#1e1824"],
+          "alt": ["#4c474c","#302b34","#26212b","#19141e"],
+          "tex": null
+        }
+      }
+    },
+    "coral": {
+      "label": "coral",
+      "regions": {
+        "gem": {
+          "ramp": ["#ffd8c8","#f0a088","#c06858","#8a4038"],
+          "alt": ["#d1b1a4","#c58370","#9d5548","#71342e"],
+          "tex": null
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,9.4,"ringZ(9.4 * ky) / kz + 0.45"],
+      "r": [1.21,1.42,0.55],
+      "region": "setting",
+      "hi": 0.55,
+      "dbias": 0.7
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,9.4,"ringZ(9.4 * ky) / kz + 0.85"],
+      "r": [0.84,0.95,0.4],
+      "region": "gem",
+      "hi": 0.3,
+      "dbias": 0.9
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "regions": {
+    "setting": {
+      "label": "Frame",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    },
+    "gem": {
+      "label": "Cameo",
+      "ramp": ["#ffffff","#f6f0e8","#dcd0c4","#a89a8e"],
+      "alt": ["#d1d1d1","#cac5be","#b4aba1","#8a7e74"],
+      "tex": null
+    },
+    "chain": {
+      "label": "Pin",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass"
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 9,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

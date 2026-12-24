@@ -1,0 +1,42 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "ranger",
+  "name": "Ranger",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": ["ab_aimed_shot"],
+  "affinity": ["ranger"],
+  "anims": {},
+  "behaviour": "skirmisher",
+  "desc": "Keen eyes, light feet, a bow.",
+  "equipment": {
+    "allow": [],
+    "deny": [],
+    "proficient": ["bow","crossbow","sling","dagger"],
+    "require": []
+  },
+  "faction": null,
+  "icon": "bow",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {
+    "special": "ab_aimed_shot"
+  },
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": "quiet"
+  },
+  "stats": {
+    "add": {
+      "perception": 4,
+      "speed": 5
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

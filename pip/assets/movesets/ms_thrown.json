@@ -1,0 +1,40 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_thrown",
+  "name": "Thrown weapons: aim and throw",
+  "notes": ["Creator C42: the thrown family as a document. Hold J to draw (its charged levels: a short draw, a full one), let go to shoot; bow.js and shared/village-ranged.js fly the shots with each weapon's own draw time, range, speed and spread.","Played by: Javelin, Throwing knives."],
+  "defence": {
+    "dodge": "roll"
+  },
+  "draw": null,
+  "for": {
+    "types": ["thrown"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": [],
+    "idle": null,
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "D1": {
+      "act": "bowShoot",
+      "charged": {
+        "act": "bowShoot",
+        "levels": [0.35,0.7]
+      }
+    },
+    "root": {
+      "heavy": "D1"
+    }
+  }
+}

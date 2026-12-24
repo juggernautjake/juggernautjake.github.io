@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_review-school_1",
+  "kind": "note",
+  "title": "Today's lesson",
+  "author": "Review: a schoolhouse",
+  "hand": "script",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Spelling**"
+        },
+        {
+          "t": "p",
+          "text": "barn, harvest, lantern, neighbour"
+        },
+        {
+          "t": "p",
+          "text": "*Homework: be kind.*"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:review-school"
+  ],
+  "gen": {
+    "building": "review-school"
+  }
+}

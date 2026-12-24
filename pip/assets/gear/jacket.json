@@ -1,0 +1,163 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "jacket",
+  "name": "Work jacket",
+  "notes": "A hip-length work jacket with lapels, a row of buttons and long sleeves, worn open over the clothes. The over layer (armour slot).",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "button": {
+      "label": "Buttons",
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"]
+    },
+    "main": {
+      "label": "Canvas",
+      "alt": ["#e3cc9e","#d8bc84","#a28669","#6b554d"],
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "tex": "fab_twill"
+    },
+    "trim": {
+      "label": "Lapels and cuffs",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["farmer","ranger"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "b": "button.1"
+  },
+  "material": "cloth",
+  "materials": ["cloth","wool"],
+  "over": true,
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","j < 2 ? 1.5 : 0.5"],["so","j < 2 ? 1 : 0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","(front && abs(i - mx) < ow + 1) || (side && i === tr.length - so - 1) ? pc(rg.trim, X, Y, 1) : pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","1"],["bw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 9)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.main, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "barn": {
+      "label": "barn red",
+      "regions": {
+        "main": {"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":null},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "cord": {
+      "label": "walnut corduroy",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_corduroy"},
+        "trim": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null}
+      }
+    },
+    "denim": {
+      "label": "denim",
+      "regions": {
+        "button": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null},
+        "main": {"alt":["#a7b6cc","#8aa0c4","#6f7494","#4d4a66"],"ramp":["#7483a4","#4f6494","#484c74","#373454"],"tex":"fab_twill"},
+        "trim": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    },
+    "moss": {
+      "label": "moss wool",
+      "regions": {
+        "main": {"alt":["#b8c2a1","#9fb08a","#7d7e6d","#555150"],"ramp":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":null}
+      }
+    },
+    "tweed": {
+      "label": "grey tweed",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#8e919a","#6e7486","#5c576b","#433a4e"],"tex":"fab_tweed"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":9.9,"region":"trim","to":10.5}
+      ],
+      "buttons": "button",
+      "edge": "trim",
+      "from": -2.6,
+      "fromSkirt": -0.6,
+      "neck": false,
+      "open": [0.05,0.26],
+      "pad": 0.6,
+      "region": "main",
+      "to": 10.5
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.45,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "cuff": "trim",
+      "cuffW": 0.14,
+      "from": 0,
+      "pad": 0.42,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.96
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {}
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 14,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

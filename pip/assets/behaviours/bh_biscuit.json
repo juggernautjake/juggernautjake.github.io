@@ -1,0 +1,18 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bh_biscuit",
+  "name": "Biscuit (the Test Arena)",
+  "tags": ["dog"],
+  "about": "Biscuit's rules in the Test Arena only: the game's own code still runs him (his port is the owner's call, O79). A guard dog who follows Pip and gives rabbits a cosy chase.",
+  "actions": [],
+  "lists": {
+    "prey": [
+      {"match":"type:rabbit","strength":55}
+    ]
+  },
+  "params": {},
+  "rules": [],
+  "spots": {},
+  "uses": ["bt_guard_dog","bt_pet_follows"]
+}

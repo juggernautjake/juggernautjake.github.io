@@ -1,0 +1,438 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_pip_happy_skip",
+  "name": "Happy skip",
+  "status": "full",
+  "notes": [],
+  "frames": [
+    {
+      "v": [],
+      "id": "f6",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [
+        {"kind":"step"},
+        {"name":"dust","kind":"fx"},
+        {"kind":"hit"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1.4,
+        "face": "happy",
+        "hair": [0,0.036,0],
+        "armL": {"elbow":0.4,"hand":[2.6,-6,1]},
+        "armR": {"elbow":0.4,"hand":[2.6,-6,-0.5]},
+        "blush": true,
+        "eyes": "happy",
+        "head": [0.05,0,0.05],
+        "lean": 0.1,
+        "legL": {"foot":[0.2,0,1.5]},
+        "legR": {"foot":[0.2,0,-1.5]},
+        "mouth": "grin",
+        "side": 0.04,
+        "sx": 1.05,
+        "sy": 0.93,
+        "tail": [0,0.04,0],
+        "twist": 0.1
+      }
+    },
+    {
+      "v": [],
+      "id": "f7",
+      "notes": [],
+      "d": 70,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "x": 0.3,
+        "y": 1.2,
+        "face": "excited",
+        "hair": [-0.239,-1.133,-0.06],
+        "armL": {"elbow":0.6,"hand":[3,-1.5,1.8]},
+        "armR": {"elbow":0.45,"hand":[2.8,-4,-1.2]},
+        "blush": true,
+        "eyes": "excited",
+        "head": [0,0.05,-0.05],
+        "hem": [-0.239,-0.072],
+        "lean": 0.12,
+        "legL": {"foot":[0.25,1.5,1.8],"toe":0.2},
+        "legR": {"foot":[0.25,0.6,-1.2],"toe":0.3},
+        "mouth": "grin",
+        "side": -0.03,
+        "sx": 0.98,
+        "sy": 1.03,
+        "tail": [-0.287,-1.259,-0.072],
+        "twist": -0.1
+      }
+    },
+    {
+      "v": [],
+      "id": "f8",
+      "notes": [],
+      "d": 140,
+      "ease": "io",
+      "ev": [
+        {"name":"whoosh","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "x": 0.5,
+        "y": 3.6,
+        "face": "excited",
+        "hair": [-0.234,-1.145,-0.089],
+        "armL": {"elbow":0.9,"hand":[3.5,3,2.5]},
+        "armR": {"elbow":0.5,"hand":[3,-1,-2]},
+        "blush": true,
+        "eyes": "excited",
+        "head": [-0.05,0.1,-0.1],
+        "hem": [-0.234,-0.107],
+        "lean": 0.15,
+        "legL": {"foot":[0.3,3,2],"toe":0.4},
+        "legR": {"foot":[0.3,1.5,-1],"toe":0.5},
+        "mouth": "grin",
+        "side": -0.08,
+        "sx": 0.95,
+        "sy": 1.06,
+        "tail": [-0.281,-1.272,-0.107],
+        "twist": -0.25
+      }
+    },
+    {
+      "v": [
+        {"d":110,"at":"2026-10-06T15:40:42.385Z","by":"ai","ev":[{"kind":"step"},{"name":"stepGrass","kind":"sound"}],"key":true,"p":{"y":-1.5,"face":"happy","hair":[0.473,2.313,0.149],"armL":{"elbow":0.4,"hand":[2.6,-6,-0.5]},"armR":{"elbow":0.4,"hand":[2.6,-6,1]},"blush":true,"eyes":"happy","head":[0.05,0,-0.05],"hem":[0.473,0.179],"lean":0.1,"legL":{"foot":[0.2,0,-1.5]},"legR":{"foot":[0.2,0,1.5]},"mouth":"smile","side":-0.04,"sx":1.06,"sy":0.92,"tail":[0.568,2.57,0.179],"twist":-0.1},"why":"reroll"},
+        {"d":110,"at":"2026-10-06T15:41:15.202Z","by":"ai","ev":[{"kind":"step"},{"name":"stepGrass","kind":"sound"},{"name":"dust","kind":"fx"}],"key":true,"p":{"y":-1.5,"face":"happy","hair":[0.473,2.313,0.149],"armL":{"elbow":0.4,"hand":[2.6,-6,-0.5]},"armR":{"elbow":0.4,"hand":[2.6,-6,1]},"blush":true,"eyes":"happy","head":[0.05,0,-0.05],"hem":[0.473,0.179],"lean":0.1,"legL":{"foot":[0.2,0,-1.5]},"legR":{"foot":[0.2,0,1.5]},"mouth":"grin","side":-0.04,"sx":1.06,"sy":0.92,"tail":[0.568,2.57,0.179],"twist":-0.1},"why":"reroll"}
+      ],
+      "id": "f9",
+      "notes": [
+        {"at":"2026-10-06T15:40:36.102Z","dislike":"the arms are too stiff here: swing them higher, a big happy arc","iter":2,"like":"the bounce and the happy face","with":[4,5]},
+        {"at":"2026-10-06T15:41:08.100Z","dislike":"the arms are too stiff here: swing them higher, a big happy arc","iter":2,"like":"the bounce and the happy face","with":[4,5]}
+      ],
+      "d": 110,
+      "ease": "io",
+      "ev": [
+        {"kind":"step"},
+        {"name":"stepGrass","kind":"sound"},
+        {"name":"dust","kind":"fx"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1.5,
+        "face": "happy",
+        "hair": [0.473,2.313,0.149],
+        "armL": {"elbow":0.9,"hand":[5.5,2,-0.5]},
+        "armR": {"elbow":0.7,"hand":[4.5,-3,1.5]},
+        "blush": true,
+        "eyes": "happy",
+        "head": [0.05,0,-0.05],
+        "hem": [0.473,0.179],
+        "lean": 0.1,
+        "legL": {"foot":[0.2,0,-1.5]},
+        "legR": {"foot":[0.2,0,1.5]},
+        "mouth": "grin",
+        "side": -0.04,
+        "sx": 1.06,
+        "sy": 0.92,
+        "tail": [0.568,2.57,0.179],
+        "twist": -0.1
+      }
+    },
+    {
+      "v": [
+        {"d":70,"at":"2026-10-06T15:40:42.386Z","by":"ai","ev":[],"key":false,"p":{"x":-0.3,"y":1.2,"face":"excited","hair":[0.061,-1.168,-0.06],"armL":{"elbow":0.45,"hand":[2.8,-4,-1.2]},"armR":{"elbow":0.6,"hand":[3,-1.5,1.8]},"blush":true,"eyes":"excited","head":[0,-0.05,0.05],"hem":[0.061,-0.072],"lean":0.12,"legL":{"foot":[0.25,0.6,-1.2],"toe":0.3},"legR":{"foot":[0.25,1.5,1.8],"toe":0.2},"mouth":"grin","side":0.03,"sx":0.98,"sy":1.03,"tail":[0.073,-1.298,-0.072],"twist":0.1},"why":"reroll"},
+        {"d":70,"at":"2026-10-06T15:41:15.203Z","by":"ai","ev":[],"key":false,"p":{"x":-0.3,"y":1.3,"face":"excited","hair":[0.061,-1.221,-0.06],"armL":{"elbow":0.45,"hand":[2.8,-4,-1.2]},"armR":{"elbow":0.6,"hand":[3,-1.5,1.8]},"blush":true,"eyes":"excited","head":[0,-0.05,0.05],"hem":[0.061,-0.072],"lean":0.12,"legL":{"foot":[0.25,0.6,-1.2],"toe":0.3},"legR":{"foot":[0.25,1.5,1.8],"toe":0.2},"mouth":"grin","side":0.03,"sx":0.98,"sy":1.04,"tail":[0.073,-1.356,-0.072],"twist":0.1},"why":"reroll"}
+      ],
+      "id": "f10",
+      "notes": [
+        {"at":"2026-10-06T15:40:36.102Z","dislike":"the arms are too stiff here: swing them higher, a big happy arc","iter":2,"like":"the bounce and the happy face","with":[4,5]},
+        {"at":"2026-10-06T15:41:08.100Z","dislike":"the arms are too stiff here: swing them higher, a big happy arc","iter":2,"like":"the bounce and the happy face","with":[4,5]}
+      ],
+      "d": 70,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "x": -0.3,
+        "y": 1.3,
+        "face": "excited",
+        "hair": [0.061,-1.221,-0.06],
+        "armL": {"elbow":0.6,"hand":[4,-2,-1.5]},
+        "armR": {"elbow":1,"hand":[5.5,5,1.8]},
+        "blush": true,
+        "eyes": "excited",
+        "head": [0,-0.05,0.05],
+        "hem": [0.061,-0.072],
+        "lean": 0.12,
+        "legL": {"foot":[0.25,0.6,-1.2],"toe":0.3},
+        "legR": {"foot":[0.25,1.5,1.8],"toe":0.2},
+        "mouth": "grin",
+        "side": 0.03,
+        "sx": 0.98,
+        "sy": 1.04,
+        "tail": [0.073,-1.356,-0.072],
+        "twist": 0.1
+      }
+    },
+    {
+      "v": [],
+      "id": "f11",
+      "notes": [],
+      "d": 140,
+      "ease": "io",
+      "ev": [
+        {"name":"notes","kind":"fx"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "x": -0.5,
+        "y": 3.6,
+        "face": "excited",
+        "hair": [-0.034,-1.145,-0.089],
+        "armL": {"elbow":0.5,"hand":[3,-1,-2]},
+        "armR": {"elbow":0.9,"hand":[3.5,3,2.5]},
+        "blush": true,
+        "eyes": "excited",
+        "head": [-0.05,-0.1,0.1],
+        "hem": [-0.034,-0.107],
+        "lean": 0.15,
+        "legL": {"foot":[0.3,1.5,-1],"toe":0.5},
+        "legR": {"foot":[0.3,3,2],"toe":0.4},
+        "mouth": "grin",
+        "side": 0.08,
+        "sx": 0.95,
+        "sy": 1.06,
+        "tail": [-0.041,-1.272,-0.107],
+        "twist": 0.25
+      }
+    },
+    {
+      "v": [],
+      "id": "f12",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "x": -0.2,
+        "y": 1,
+        "face": "happy",
+        "hair": [-0.016,1.242,0.089],
+        "armL": {"elbow":0.4,"hand":[2.8,-3,-1]},
+        "armR": {"elbow":0.6,"hand":[3,-2,1.5]},
+        "blush": true,
+        "eyes": "happy",
+        "head": [0,-0.05,0.05],
+        "hem": [-0.016,0.107],
+        "lean": 0.12,
+        "legL": {"foot":[0.25,0.8,-0.6],"toe":0.2},
+        "legR": {"foot":[0.25,1.5,1.2],"toe":0.2},
+        "mouth": "grin",
+        "side": 0.05,
+        "sy": 1.02,
+        "tail": [-0.019,1.38,0.107],
+        "twist": 0.15
+      }
+    },
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 100,
+      "ease": "io",
+      "ev": [
+        {"kind":"step"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "happy",
+        "hair": [0.079,0.792,0.119],
+        "armL": {"elbow":0.2,"hand":[2.2,-7,0.8]},
+        "armR": {"elbow":0.2,"hand":[2.2,-7,0.8]},
+        "blush": true,
+        "eyes": "open",
+        "head": [0.03,0,0],
+        "hem": [0.079,0.143],
+        "lean": 0.08,
+        "legL": {"foot":[0.2,0,0.8]},
+        "legR": {"foot":[0.2,0,-0.8]},
+        "mouth": "grin",
+        "sx": 1.03,
+        "sy": 0.97,
+        "tail": [0.095,0.88,0.143]
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1.2,
+        "face": "happy",
+        "hair": [-0.045,0.167,-0.03],
+        "armL": {"elbow":0.3,"hand":[2.4,-6.5,0.9]},
+        "armR": {"elbow":0.3,"hand":[2.4,-6.5,-0.2]},
+        "blush": true,
+        "eyes": "happy",
+        "head": [0.04,0,0.04],
+        "hem": [-0.045,-0.036],
+        "lean": 0.09,
+        "legL": {"foot":[0.2,0,1.2]},
+        "legR": {"foot":[0.2,0,-1.2]},
+        "mouth": "grin",
+        "side": 0.03,
+        "sx": 1.04,
+        "sy": 0.95,
+        "tail": [-0.054,0.186,-0.036],
+        "twist": 0.08
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": false,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1.3,
+        "face": "happy",
+        "hair": [-0.045,0.041,-0.03],
+        "armL": {"elbow":0.4,"hand":[2.6,-6,1]},
+        "armR": {"elbow":0.4,"hand":[2.6,-6,-0.4]},
+        "blush": true,
+        "eyes": "happy",
+        "head": [0.05,0,0.05],
+        "hem": [-0.045,-0.036],
+        "lean": 0.1,
+        "legL": {"foot":[0.2,0,1.4]},
+        "legR": {"foot":[0.2,0,-1.4]},
+        "mouth": "grin",
+        "side": 0.04,
+        "sx": 1.05,
+        "sy": 0.94,
+        "tail": [-0.054,0.045,-0.036],
+        "twist": 0.09
+      }
+    }
+  ],
+  "ai": [
+    {
+      "frames": 5,
+      "at": "2026-10-06T15:40:04.666Z",
+      "engine": "claude",
+      "job": "j_20261006153950_5ef175",
+      "mode": "preview",
+      "model": "claude-sonnet-5-5",
+      "prompt": "a happy skip",
+      "usd": 0.026672
+    },
+    {
+      "frames": 10,
+      "at": "2026-10-06T15:40:28.983Z",
+      "engine": "claude",
+      "job": "j_20261006154015_d17636",
+      "mode": "full",
+      "model": "claude-sonnet-5-5",
+      "prompt": "a happy skip",
+      "usd": 0.032806
+    },
+    {
+      "frames": 2,
+      "at": "2026-10-06T15:40:42.387Z",
+      "engine": "claude",
+      "indices": [3,4],
+      "job": "j_20261006154036_51c186",
+      "mode": "reroll",
+      "model": "claude-sonnet-5-5",
+      "prompt": "a happy skip",
+      "usd": 0.016316
+    },
+    {
+      "frames": 2,
+      "at": "2026-10-06T15:41:15.204Z",
+      "engine": "claude",
+      "indices": [3,4],
+      "job": "j_20261006154108_4452ac",
+      "mode": "reroll",
+      "model": "claude-sonnet-5-5",
+      "prompt": "a happy skip",
+      "usd": 0.016748
+    }
+  ],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_pip_happy_skip",
+    "name": "Happy skip",
+    "frames": [
+      {"d":110,"ev":"step","evs":["step","fx:dust","hit"],"p":{"y":-1.4,"face":"happy","hair":[0,0.036,0],"armL":{"elbow":0.4,"hand":[2.6,-6,1]},"armR":{"elbow":0.4,"hand":[2.6,-6,-0.5]},"blush":true,"eyes":"happy","head":[0.05,0,0.05],"lean":0.1,"legL":{"foot":[0.2,0,1.5]},"legR":{"foot":[0.2,0,-1.5]},"mouth":"grin","side":0.04,"sx":1.05,"sy":0.93,"tail":[0,0.04,0],"twist":0.1}},
+      {"d":70,"p":{"x":0.3,"y":1.2,"face":"excited","hair":[-0.239,-1.133,-0.06],"armL":{"elbow":0.6,"hand":[3,-1.5,1.8]},"armR":{"elbow":0.45,"hand":[2.8,-4,-1.2]},"blush":true,"eyes":"excited","head":[0,0.05,-0.05],"hem":[-0.239,-0.072],"lean":0.12,"legL":{"foot":[0.25,1.5,1.8],"toe":0.2},"legR":{"foot":[0.25,0.6,-1.2],"toe":0.3},"mouth":"grin","side":-0.03,"sx":0.98,"sy":1.03,"tail":[-0.287,-1.259,-0.072],"twist":-0.1}},
+      {"d":140,"ev":"sfx:whoosh","p":{"x":0.5,"y":3.6,"face":"excited","hair":[-0.234,-1.145,-0.089],"armL":{"elbow":0.9,"hand":[3.5,3,2.5]},"armR":{"elbow":0.5,"hand":[3,-1,-2]},"blush":true,"eyes":"excited","head":[-0.05,0.1,-0.1],"hem":[-0.234,-0.107],"lean":0.15,"legL":{"foot":[0.3,3,2],"toe":0.4},"legR":{"foot":[0.3,1.5,-1],"toe":0.5},"mouth":"grin","side":-0.08,"sx":0.95,"sy":1.06,"tail":[-0.281,-1.272,-0.107],"twist":-0.25}},
+      {"d":110,"ev":"step","evs":["step","sfx:stepGrass","fx:dust"],"p":{"y":-1.5,"face":"happy","hair":[0.473,2.313,0.149],"armL":{"elbow":0.9,"hand":[5.5,2,-0.5]},"armR":{"elbow":0.7,"hand":[4.5,-3,1.5]},"blush":true,"eyes":"happy","head":[0.05,0,-0.05],"hem":[0.473,0.179],"lean":0.1,"legL":{"foot":[0.2,0,-1.5]},"legR":{"foot":[0.2,0,1.5]},"mouth":"grin","side":-0.04,"sx":1.06,"sy":0.92,"tail":[0.568,2.57,0.179],"twist":-0.1}},
+      {"d":70,"p":{"x":-0.3,"y":1.3,"face":"excited","hair":[0.061,-1.221,-0.06],"armL":{"elbow":0.6,"hand":[4,-2,-1.5]},"armR":{"elbow":1,"hand":[5.5,5,1.8]},"blush":true,"eyes":"excited","head":[0,-0.05,0.05],"hem":[0.061,-0.072],"lean":0.12,"legL":{"foot":[0.25,0.6,-1.2],"toe":0.3},"legR":{"foot":[0.25,1.5,1.8],"toe":0.2},"mouth":"grin","side":0.03,"sx":0.98,"sy":1.04,"tail":[0.073,-1.356,-0.072],"twist":0.1}},
+      {"d":140,"ev":"fx:notes","p":{"x":-0.5,"y":3.6,"face":"excited","hair":[-0.034,-1.145,-0.089],"armL":{"elbow":0.5,"hand":[3,-1,-2]},"armR":{"elbow":0.9,"hand":[3.5,3,2.5]},"blush":true,"eyes":"excited","head":[-0.05,-0.1,0.1],"hem":[-0.034,-0.107],"lean":0.15,"legL":{"foot":[0.3,1.5,-1],"toe":0.5},"legR":{"foot":[0.3,3,2],"toe":0.4},"mouth":"grin","side":0.08,"sx":0.95,"sy":1.06,"tail":[-0.041,-1.272,-0.107],"twist":0.25}},
+      {"d":90,"p":{"x":-0.2,"y":1,"face":"happy","hair":[-0.016,1.242,0.089],"armL":{"elbow":0.4,"hand":[2.8,-3,-1]},"armR":{"elbow":0.6,"hand":[3,-2,1.5]},"blush":true,"eyes":"happy","head":[0,-0.05,0.05],"hem":[-0.016,0.107],"lean":0.12,"legL":{"foot":[0.25,0.8,-0.6],"toe":0.2},"legR":{"foot":[0.25,1.5,1.2],"toe":0.2},"mouth":"grin","side":0.05,"sy":1.02,"tail":[-0.019,1.38,0.107],"twist":0.15}},
+      {"d":100,"ev":"step","p":{"y":-0.8,"face":"happy","hair":[0.079,0.792,0.119],"armL":{"elbow":0.2,"hand":[2.2,-7,0.8]},"armR":{"elbow":0.2,"hand":[2.2,-7,0.8]},"blush":true,"eyes":"open","head":[0.03,0,0],"hem":[0.079,0.143],"lean":0.08,"legL":{"foot":[0.2,0,0.8]},"legR":{"foot":[0.2,0,-0.8]},"mouth":"grin","sx":1.03,"sy":0.97,"tail":[0.095,0.88,0.143]}},
+      {"d":80,"p":{"y":-1.2,"face":"happy","hair":[-0.045,0.167,-0.03],"armL":{"elbow":0.3,"hand":[2.4,-6.5,0.9]},"armR":{"elbow":0.3,"hand":[2.4,-6.5,-0.2]},"blush":true,"eyes":"happy","head":[0.04,0,0.04],"hem":[-0.045,-0.036],"lean":0.09,"legL":{"foot":[0.2,0,1.2]},"legR":{"foot":[0.2,0,-1.2]},"mouth":"grin","side":0.03,"sx":1.04,"sy":0.95,"tail":[-0.054,0.186,-0.036],"twist":0.08}},
+      {"d":80,"p":{"y":-1.3,"face":"happy","hair":[-0.045,0.041,-0.03],"armL":{"elbow":0.4,"hand":[2.6,-6,1]},"armR":{"elbow":0.4,"hand":[2.6,-6,-0.4]},"blush":true,"eyes":"happy","head":[0.05,0,0.05],"hem":[-0.045,-0.036],"lean":0.1,"legL":{"foot":[0.2,0,1.4]},"legR":{"foot":[0.2,0,-1.4]},"mouth":"grin","side":0.04,"sx":1.05,"sy":0.94,"tail":[-0.054,0.045,-0.036],"twist":0.09}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": true,
+    "map2d": {
+      "npc": "jig",
+      "pip": "f_jig"
+    },
+    "ms": 990,
+    "who": "pip"
+  },
+  "iters": [
+    {
+      "frames": [
+        {"id":"f1","d":110,"ease":"io","ev":[{"kind":"step"},{"name":"dust","kind":"fx"}],"key":true,"lock":false,"p":{"y":-1.4,"face":"happy","hair":[-0.09,0.244,-0.06],"armL":{"elbow":0.4,"hand":[2.6,-6,1]},"armR":{"elbow":0.4,"hand":[2.6,-6,-0.5]},"blush":true,"eyes":"happy","head":[0.05,0,0.05],"hem":[-0.09,-0.072],"lean":0.1,"legL":{"foot":[0.2,0,1.5]},"legR":{"foot":[0.2,0,-1.5]},"mouth":"grin","side":0.04,"sx":1.05,"sy":0.93,"tail":[-0.108,0.271,-0.072],"twist":0.1}},
+        {"id":"f2","d":140,"ease":"io","ev":[{"name":"whoosh","kind":"sound"}],"key":true,"lock":false,"p":{"x":0.5,"y":3.6,"face":"excited","hair":[-0.473,-2.278,-0.149],"armL":{"elbow":0.9,"hand":[3.5,3,2.5]},"armR":{"elbow":0.5,"hand":[3,-1,-2]},"blush":true,"eyes":"excited","head":[-0.05,0.1,-0.1],"hem":[-0.473,-0.179],"lean":0.15,"legL":{"foot":[0.3,3,2],"toe":0.4},"legR":{"foot":[0.3,1.5,-1],"toe":0.5},"mouth":"grin","side":-0.08,"sx":0.95,"sy":1.06,"tail":[-0.568,-2.531,-0.179],"twist":-0.25}},
+        {"id":"f3","d":110,"ease":"io","ev":[{"kind":"step"},{"name":"stepGrass","kind":"sound"}],"key":true,"lock":false,"p":{"y":-1.5,"face":"happy","hair":[0.473,2.313,0.149],"armL":{"elbow":0.4,"hand":[2.6,-6,-0.5]},"armR":{"elbow":0.4,"hand":[2.6,-6,1]},"blush":true,"eyes":"happy","head":[0.05,0,-0.05],"hem":[0.473,0.179],"lean":0.1,"legL":{"foot":[0.2,0,-1.5]},"legR":{"foot":[0.2,0,1.5]},"mouth":"smile","side":-0.04,"sx":1.06,"sy":0.92,"tail":[0.568,2.57,0.179],"twist":-0.1}},
+        {"id":"f4","d":140,"ease":"io","ev":[{"name":"notes","kind":"fx"}],"key":true,"lock":false,"p":{"x":-0.5,"y":3.6,"face":"excited","hair":[0.027,-2.313,-0.149],"armL":{"elbow":0.5,"hand":[3,-1,-2]},"armR":{"elbow":0.9,"hand":[3.5,3,2.5]},"blush":true,"eyes":"excited","head":[-0.05,-0.1,0.1],"hem":[0.027,-0.179],"lean":0.15,"legL":{"foot":[0.3,1.5,-1],"toe":0.5},"legR":{"foot":[0.3,3,2],"toe":0.4},"mouth":"grin","side":0.08,"sx":0.95,"sy":1.06,"tail":[0.032,-2.57,-0.179],"twist":0.25}},
+        {"id":"f5","d":100,"ease":"io","ev":[{"kind":"step"}],"key":true,"lock":false,"p":{"y":-0.8,"face":"happy","hair":[0.063,2.034,0.209],"armL":{"elbow":0.2,"hand":[2.2,-7,0.8]},"armR":{"elbow":0.2,"hand":[2.2,-7,0.8]},"blush":true,"eyes":"open","head":[0.03,0,0],"hem":[0.063,0.25],"lean":0.08,"legL":{"foot":[0.2,0,0.8]},"legR":{"foot":[0.2,0,-0.8]},"mouth":"grin","sx":1.03,"sy":0.97,"tail":[0.075,2.26,0.25]}}
+      ],
+      "at": "2026-10-06T15:40:28.974Z",
+      "why": "before the full set"
+    }
+  ],
+  "loop": true,
+  "map2d": {
+    "npc": "jig",
+    "pip": "f_jig"
+  },
+  "mood": "joyful",
+  "prompt": "a happy skip",
+  "who": "pip"
+}

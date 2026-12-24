@@ -1,0 +1,171 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "tabard",
+  "name": "Tabard",
+  "notes": "A cloth surcoat, front and back panels over the shoulders, belted, with a device on the chest: the guard's sun, the farm's wheat sheaf, a crescent moon. Worn over any armour (it goes on the waist, with its own belt).",
+  "slot": "waist",
+  "layer": "waist",
+  "regions": {
+    "belt": {
+      "label": "Belt",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    },
+    "device": {
+      "label": "Device",
+      "ramp": ["#eacf90","#e2c070","#a9895c","#6f5746"]
+    },
+    "main": {
+      "label": "Cloth",
+      "alt": ["#636d8d","#3e4c78","#3d3c62","#302b49"],
+      "ramp": ["#7a86a9","#56689a","#4c4f78","#393556"],
+      "tex": "fab_twill"
+    },
+    "trim": {
+      "label": "Edging",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "d": "device.1",
+    "D": "device.2",
+    "k": "belt.1"
+  },
+  "material": "cloth",
+  "materials": ["cloth"],
+  "over": true,
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (side ? i > 0 && i < tr.length - 1 : abs(i - mx) < tW / 2 - 1) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "waist",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","3"],["pw","side ? 3 : tW - 2"]]},{"for":{"v":"j","do":[{"let":[["w","pw + floor(j / 9)"],["xl","side ? tx0 + lean + tW - 2 - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.trim, xl + i, yy, 1 + md(i, 2)) : pc(rg.main, xl + i, yy, i === w - 1 ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    },
+    {
+      "layer": "waist",
+      "do": [
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","top + tH - 3","pal.k"]}],"from":1,"lt":true,"to":"tW - 1"}},
+        {"if":"!side","then":[{"let":[["mx","tx0 + lean + floor(tW / 2)"],["my","top + 2"]]},{"set":["mx - 1","my","pal.d"]},{"set":["mx","my","pal.d"]},{"set":["mx - 1","my + 1","pal.D"]},{"set":["mx","my + 1","pal.d"]},{"set":["mx - 2","my","pal.D"]},{"set":["mx + 1","my","pal.D"]},{"set":["mx - 1","my - 1","pal.D"]},{"set":["mx","my - 1","pal.D"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "farm": {
+      "label": "farm green, wheat",
+      "regions": {
+        "device": {"ramp":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"tex":null},
+        "main": {"alt":["#647965","#3e5a46","#3d4641","#303036"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"fab_twill"},
+        "trim": {"ramp":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"tex":null}
+      }
+    },
+    "moon": {
+      "label": "night and moon",
+      "regions": {
+        "device": {"ramp":["#eff0f1","#e8eef8","#ada7b6","#71687a"],"tex":null},
+        "main": {"alt":["#7a86a9","#56689a","#4c4f78","#393556"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_twill"},
+        "trim": {"ramp":["#dbdbde","#cdd0dc","#9b93a4","#675d6f"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "crimson and gold",
+      "regions": {
+        "device": {"ramp":["#eacf90","#e2c070","#a9895c","#6f5746"],"tex":null},
+        "main": {"alt":["#a45f55","#8e3a32","#713033","#4f242e"],"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":"fab_twill"},
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    },
+    "white": {
+      "label": "white and red",
+      "regions": {
+        "device": {"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":null},
+        "main": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_twill"},
+        "trim": {"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":-6,"region":"trim","to":-5.5}
+      ],
+      "from": -6,
+      "fromSkirt": -6,
+      "neck": false,
+      "pad": 1.55,
+      "panel": [0.45,"both"],
+      "region": "main",
+      "to": 10.3
+    },
+    {
+      "kind": "sweep",
+      "from": 8.8,
+      "neck": 0.8,
+      "pad": 1.55,
+      "region": "main",
+      "to": 10.5
+    },
+    {
+      "kind": "sweep",
+      "from": 0,
+      "neck": false,
+      "pad": 1.75,
+      "region": "belt",
+      "to": 0.8
+    },
+    {
+      "kind": "blob",
+      "at": [0,5.6,"ringZ(5.6 * ky) / kz + 1.75"],
+      "bone": "torso",
+      "r": [1.6,1.7,0.35],
+      "region": "device"
+    },
+    {
+      "kind": "blob",
+      "at": [0,5.6,"-(ringZ(5.6 * ky) / kz + 1.75)"],
+      "bone": "torso",
+      "r": [1.6,1.7,0.35],
+      "region": "device"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 6,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

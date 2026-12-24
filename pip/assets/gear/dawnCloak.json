@@ -1,0 +1,194 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "dawnCloak",
+  "name": "Cloak of First Light",
+  "notes": "A cloak the colour of the first light, its hem shading from rose to gold: a sunrise glow follows him.",
+  "slot": "back",
+  "layer": "backCloth",
+  "abilities": ["dawnGlow"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B5",
+  "classAffinity": [],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "backCloth",
+      "views": ["front","side"],
+      "do": [
+        {
+          "let": [
+            ["n","tH + 5"]
+          ]
+        },
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],
+                  ["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],
+                  ["yy","top + 1 + j"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "set": [
+                        "xl + i",
+                        "yy",
+                        "j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "w"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "n"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {
+          "let": [
+            ["n","tH + 5"]
+          ]
+        },
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],
+                  ["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],
+                  ["yy","top + 1 + j"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "set": [
+                        "xl + i",
+                        "yy",
+                        "j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "w"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "n"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {
+          "set": ["tx0 + lean + floor(tW / 2) - 1","top","pc(rg.clasp,0,0,1)"]
+        },
+        {
+          "set": ["tx0 + lean + floor(tW / 2)","top","pc(rg.clasp,0,0,2)"]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "cape",
+      "bottom": -6.5,
+      "region": "main",
+      "top": 9.8,
+      "trim": "trim",
+      "width": 1.05,
+      "hi": 0.2
+    },
+    {
+      "kind": "blob",
+      "at": [0,10.2,2.7],
+      "bone": "torso",
+      "r": [0.8,0.7,0.5],
+      "region": "clasp"
+    }
+  ],
+  "rarity": "legendary",
+  "recipe": {
+    "knit": {
+      "dawnthread": 2,
+      "sunbeamYarn": 1,
+      "cashmere": 1,
+      "pages": 3,
+      "needles": 4
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Dawnthread",
+      "ramp": ["#ffffff","#fff4c0","#ffd870","#e0a040"],
+      "alt": ["#d1d1d1","#d1c89d","#d1b15c","#b88334"],
+      "tex": null
+    },
+    "trim": {
+      "label": "Rose hem",
+      "ramp": ["#ffe0e8","#f8b0c0","#e07890","#a84a68"],
+      "alt": ["#d1b8be","#cb909d","#b86276","#8a3d55"],
+      "tex": null
+    },
+    "clasp": {
+      "label": "Sun clasp",
+      "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+      "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+      "tex": "met_brass"
+    }
+  },
+  "set": "dawn",
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 2,
+    "resist": {
+      "shadow": 3
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 4
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 0,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

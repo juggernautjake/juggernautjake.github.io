@@ -1,0 +1,109 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_fox_sniff",
+  "name": "Sniff about",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its sniff; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 260,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [-12,-24],
+        "root": {"pitch":5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 220,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [12,-26],
+        "root": {"pitch":5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 220,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [-6,-22],
+        "root": {"pitch":5}
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 300,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,0]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_fox_sniff",
+    "name": "Sniff about",
+    "frames": [
+      {"d":260,"p":{"cr":1,"look":[-12,-24],"root":{"pitch":5}}},
+      {"d":220,"p":{"cr":1,"look":[12,-26],"root":{"pitch":5}}},
+      {"d":220,"p":{"cr":1,"look":[-6,-22],"root":{"pitch":5}}},
+      {"d":300,"p":{"cr":1}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 1000,
+    "who": "cr:cr_fox"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "curious",
+  "prompt": "sniff about",
+  "track2d": "families",
+  "who": "cr:cr_fox"
+}

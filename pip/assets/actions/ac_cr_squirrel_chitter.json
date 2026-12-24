@@ -1,0 +1,142 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_squirrel_chitter",
+  "name": "Chitter crossly",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its chitter; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,10],
+        "root": {"y":0.6}
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,4],
+        "root": {"y":0}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,10],
+        "root": {"y":0.6}
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,4]
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,10],
+        "root": {"y":0.6}
+      }
+    },
+    {
+      "v": [],
+      "id": "f6",
+      "notes": [],
+      "d": 240,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [8,6]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_squirrel_chitter",
+    "name": "Chitter crossly",
+    "frames": [
+      {"d":80,"p":{"cr":1,"look":[0,10],"root":{"y":0.6}}},
+      {"d":80,"p":{"cr":1,"look":[0,4]}},
+      {"d":80,"p":{"cr":1,"look":[0,10],"root":{"y":0.6}}},
+      {"d":80,"p":{"cr":1,"look":[0,4]}},
+      {"d":80,"p":{"cr":1,"look":[0,10],"root":{"y":0.6}}},
+      {"d":240,"p":{"cr":1,"look":[8,6]}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 640,
+    "who": "cr:cr_squirrel"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "cross",
+  "prompt": "chitter crossly",
+  "track2d": "families",
+  "who": "cr:cr_squirrel"
+}

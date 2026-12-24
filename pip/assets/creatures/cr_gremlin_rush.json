@@ -1,0 +1,174 @@
+{
+  "format": "pip-creature",
+  "v": 3,
+  "id": "cr_gremlin_rush",
+  "name": "Gremlin (rush)",
+  "tags": ["creature","beast","steals:shiny","type:gremlin","metal"],
+  "registry": 14003,
+  "about": "The golden examples' gremlin, the rush variant: it dashes straight for anything shiny, cackling, even in front of Pip, and stashes it in its hoard (§30.10, 4).",
+  "actions": [],
+  "behaviours": [
+    {
+      "lists": {
+        "fears": [
+          {"match":"role:predator","strength":50}
+        ]
+      }
+    },
+    {
+      "id": "grab_shiny",
+      "name": "Rush for shiny things",
+      "commit": 0.8,
+      "cooldown": 20,
+      "if": [
+        {"has":"nothing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 70,
+      "then": {
+        "style": "rush",
+        "after": {"after":{"id":"qs_hoard_cackle","do":"quickscene"},"at":"spot:hoard","do":"hoard"},
+        "do": "steal",
+        "to": "$target"
+      },
+      "urgency": 0.9,
+      "when": {
+        "event": "perceives",
+        "target": "shiny AND NOT held-by:pip",
+        "within": null
+      }
+    },
+    {
+      "id": "offer",
+      "name": "Offer the shiny",
+      "anim": "",
+      "cooldown": 2,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 50,
+      "prompt": "Offer the shiny",
+      "qte": null,
+      "result": {
+        "effect": "distract",
+        "line": "Ooh! Shinier!",
+        "seconds": 10
+      },
+      "stand": "throwAway",
+      "while": {
+        "holding": "shiny",
+        "rule": null,
+        "state": ["steal"]
+      }
+    }
+  ],
+  "from": "cp_biped_beast",
+  "origin": {
+    "by": "ai",
+    "engine": "mock",
+    "prompt": "a little metal gremlin with big ears that rushes straight for shiny things, cackling"
+  },
+  "profile": {
+    "format": "pip-profile",
+    "v": 2,
+    "combat": {
+      "behaviour": null,
+      "hurt": null,
+      "moveset": null
+    },
+    "core": {
+      "armour": 0,
+      "hp": 40,
+      "mana": 50,
+      "perception": 10,
+      "resist": {},
+      "speed": 50,
+      "stamina": 100,
+      "strength": 3
+    },
+    "danger": 1,
+    "diet": "shiny things",
+    "loot": {
+      "beaten": "sparkles"
+    },
+    "nature": "construct",
+    "sentience": "animal",
+    "temperament": {
+      "aggression": 20,
+      "bravery": 50,
+      "curiosity": 50,
+      "friendly": 50,
+      "greedy": 90,
+      "loyalty": 50,
+      "pack": 50,
+      "sneaky": 30,
+      "tameable": 30,
+      "territoriality": 30
+    },
+    "weapons": []
+  },
+  "rig": {
+    "format": "pip-creature-rig",
+    "v": 1,
+    "id": "cr_gremlin_rush",
+    "name": "Gremlin (rush)",
+    "tags": ["beast"],
+    "size": {
+      "class": "medium"
+    },
+    "face": {
+      "drop": 2,
+      "mouth": "grin"
+    },
+    "about": "Two legs and two arms, no rig face: a bear cub, a goblin, a troll's shape. Waddles; its arms swing.",
+    "chains": [],
+    "gait": {
+      "style": "walk",
+      "kind": "legs",
+      "bob": 1,
+      "lift": 2,
+      "speed": {
+        "run": "brisk",
+        "walk": "slow"
+      },
+      "stride": 5
+    },
+    "legs": [
+      {"id":"legL","bend":"front","foot":"legL_ft","lower":"legL_lo","phase":0,"side":"L","upper":"legL_up"},
+      {"id":"legR","bend":"front","foot":"legR_ft","lower":"legR_lo","phase":0.5,"side":"R","upper":"legR_up"}
+    ],
+    "look": {
+      "part": "head",
+      "pitch": 20,
+      "yaw": 50
+    },
+    "mats": {
+      "belly": ["#f2ead2","#d8cba8","#ab9b7c","#726550"],
+      "hide": ["#c0c6d9","#959cad","#707786","#505459"]
+    },
+    "parts": [
+      {"id":"body","tags":["body"],"at":[0,12.6,0],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":null,"shape":{"kind":"ellipsoid","size":[11.4,11.4,9.6],"mat":"hide","mat2":"belly","split":-0.1}},
+      {"id":"head","tags":["head"],"at":[0,8.4,0.8],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"body","shape":{"kind":"ellipsoid","size":[11.6,10,9.6],"mat":"hide"}},
+      {"id":"muzzle","tags":["mouth"],"at":[0,-2.2,3.6],"blend":true,"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"head","shape":{"kind":"ellipsoid","size":[5.4,3.6,3.2],"mat":"belly"}},
+      {"id":"nose","at":[0,1.1,1.4],"joint":{"kind":"fixed"},"parent":"muzzle","shape":{"kind":"sphere","size":[2,1.4,1.2],"mat":"nose"}},
+      {"id":"eyeL","at":[2.4,1,4.2],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.6,2.6,2.6]}},
+      {"id":"eyeR","at":[-2.4,1,4.2],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.6,2.6,2.6]}},
+      {"id":"earL","at":[6.59,4.87,-0.57],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"spring","amp":4,"axis":"z","drive":"idle","hz":0.9},"parent":"head","rest":[0,0,-25],"shape":{"kind":"cone","size":[10.12,9.24,2.67],"mat":"hide","off":[0,3.23,0]}},
+      {"id":"earR","at":[-6.59,4.87,-0.57],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"spring","amp":4,"axis":"z","drive":"idle","hz":0.9,"phase":0.4},"parent":"head","rest":[0,0,25],"shape":{"kind":"cone","size":[10.12,9.24,2.67],"mat":"hide","off":[0,3.23,0]}},
+      {"id":"armL","at":[5.4,3.2,0.4],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"sway","amp":14,"axis":"x","drive":"speed","hz":1},"parent":"body","rest":[0,0,8],"shape":{"kind":"capsule","size":[3.4,1,1],"mat":"hide","r2":2.8,"to":[0.8,-5,0.6]}},
+      {"id":"handL","tags":["handL"],"at":[0.8,-5.2,0.6],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"armL","shape":{"kind":"sphere","size":[3.2,3,3.2],"mat":"hide"}},
+      {"id":"armR","at":[-5.4,3.2,0.4],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"sway","amp":14,"axis":"x","drive":"speed","hz":1,"phase":0.5},"parent":"body","rest":[0,0,-8],"shape":{"kind":"capsule","size":[3.4,1,1],"mat":"hide","r2":2.8,"to":[-0.8,-5,0.6]}},
+      {"id":"handR","tags":["handR"],"at":[-0.8,-5.2,0.6],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"armR","shape":{"kind":"sphere","size":[3.2,3,3.2],"mat":"hide"}},
+      {"id":"legL_up","at":[2.8,-3.6,0],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"body","shape":{"kind":"capsule","size":[3.8,3.8,3.8],"mat":"hide","r2":3.4,"to":[0,-4,0]}},
+      {"id":"legL_lo","at":[0,-4,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legL_up","shape":{"kind":"capsule","size":[3.4,1,1],"mat":"hide","r2":3,"to":[0,-3.8,0]}},
+      {"id":"legL_ft","at":[0,-3.8,0],"joint":{"kind":"fixed"},"parent":"legL_lo","shape":{"kind":"ellipsoid","size":[3.6,2,4.6],"mat":"hide","off":[0,0.9,1.15]}},
+      {"id":"legR_up","at":[-2.8,-3.6,0],"joint":{"kind":"ball","max":[80,30,80],"min":[-80,-30,-80]},"parent":"body","shape":{"kind":"capsule","size":[3.8,3.8,3.8],"mat":"hide","r2":3.4,"to":[0,-4,0]}},
+      {"id":"legR_lo","at":[0,-4,0],"joint":{"kind":"hinge","axis":"x","max":[150,0,0],"min":[-150,0,0]},"parent":"legR_up","shape":{"kind":"capsule","size":[3.4,1,1],"mat":"hide","r2":3,"to":[0,-3.8,0]}},
+      {"id":"legR_ft","at":[0,-3.8,0],"joint":{"kind":"fixed"},"parent":"legR_lo","shape":{"kind":"ellipsoid","size":[3.6,2,4.6],"mat":"hide","off":[0,0.9,1.15]}}
+    ],
+    "plan": "biped-beast",
+    "scale": 1.11
+  },
+  "version": 1
+}

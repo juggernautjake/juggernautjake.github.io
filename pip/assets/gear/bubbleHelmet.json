@@ -1,0 +1,178 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "bubbleHelmet",
+  "name": "Bubble Helmet",
+  "notes": "A big pink bubble round his head, knitted from bubblegum yarn: he can breathe under water in it. Boop.",
+  "slot": "head",
+  "layer": "head",
+  "abilities": ["breatheWater"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "keep",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "b": "main.1",
+      "B": "main.2",
+      "s": "shine.0"
+    },
+    "views": {
+      "front": {
+        "rows": [
+          "....bbbbbb....",
+          "..bb......bb..",
+          ".bs........Bb.",
+          ".b..........B.",
+          "b............B",
+          "b............B",
+          "b............B",
+          "b............B",
+          ".b..........B.",
+          ".B..........B.",
+          "..BB......BB..",
+          "....BBBBBB...."
+        ],
+        "x": -2,
+        "y": -3
+      },
+      "side": {
+        "rows": [
+          "....bbbbbb....",
+          "..bb......bb..",
+          ".bs........Bb.",
+          ".b..........B.",
+          "b............B",
+          "b............B",
+          "b............B",
+          "b............B",
+          ".b..........B.",
+          ".B..........B.",
+          "..BB......BB..",
+          "....BBBBBB...."
+        ],
+        "x": -2,
+        "y": -3
+      },
+      "back": {
+        "rows": [
+          "....bbbbbb....",
+          "..bbbbbbbbbb..",
+          ".bbbbbbbbbbBb.",
+          ".bbbbbbbbbbbB.",
+          "bbbbbbbbbbbbbB",
+          "b............B",
+          "b............B",
+          "b............B",
+          ".b..........B.",
+          ".B..........B.",
+          "..BB......BB..",
+          "....BBBBBB...."
+        ],
+        "x": -2,
+        "y": -3
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [0, 0.4, -0.2]))",
+          "r": "[r[0] + 2.6, r[1] + 2.6, r[2] + 2.6]",
+          "M": "Hd.M",
+          "mat": "=tone(TX[\"main\"], u[0] * 9, u[1] * 9, \"main\")",
+          "g": "neck",
+          "o": {
+            "hi": 0.35,
+            "dbias": -5.5
+          }
+        }
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [-(r[0] * 0.55), r[1] * 0.75, r[2] * 0.55]))",
+          "r": [1.2,0.8,0.5],
+          "M": "Hd.M",
+          "mat": "shine",
+          "g": "gear",
+          "o": {
+            "hi": -2,
+            "dbias": 2.5
+          }
+        }
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "blob": {
+          "c": "add(Hd.c, mv(Hd.M, [-(r[0] * 0.3), r[1] * 0.95, r[2] * 0.35]))",
+          "r": [0.55,0.45,0.35],
+          "M": "Hd.M",
+          "mat": "shine",
+          "g": "gear",
+          "o": {
+            "hi": -2,
+            "dbias": 2.5
+          }
+        }
+      }
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": {
+    "knit": {
+      "bubblegum": 2,
+      "waterYarn": 1,
+      "pages": 1,
+      "needles": 2
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Bubble",
+      "ramp": ["#fff4fa","#ffd0e8","#f0a0c8","#c070a0"],
+      "alt": ["#d1c8cd","#d1abbe","#c583a4","#9d5c83"],
+      "tex": null
+    },
+    "shine": {
+      "label": "Shine",
+      "ramp": ["#ffffff","#f0eef8","#c8c4dc","#8a86a8"],
+      "alt": ["#d1d1d1","#c5c3cb","#a4a1b4","#716e8a"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 0,
+    "resist": {
+      "water": 1
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 30,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

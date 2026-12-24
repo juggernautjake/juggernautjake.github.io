@@ -1,0 +1,153 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_floating",
+  "name": "Floating",
+  "tags": ["spirit"],
+  "size": {
+    "class": "small"
+  },
+  "face": {
+    "blush": true,
+    "mouth": "o"
+  },
+  "about": "No legs, no wings: an orb, a wisp, a ghost lantern. Hovers and bobs; its halo and motes turn.",
+  "chains": [],
+  "gait": {
+    "kind": "hover",
+    "bob": 1.6,
+    "hover": 9,
+    "hz": 0.6,
+    "speed": {
+      "run": "walk",
+      "walk": "slow"
+    }
+  },
+  "legs": [],
+  "mats": {},
+  "parts": [
+    {
+      "id": "core",
+      "tags": ["body","head"],
+      "at": [0,4,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": null,
+      "shape": {
+        "kind": "sphere",
+        "size": [10,10,10],
+        "mat": "wisp"
+      }
+    },
+    {
+      "id": "eyeL",
+      "at": [2,1.2,4.4],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "core",
+      "shape": {
+        "kind": "eye",
+        "size": [2.4,2.4,2.4]
+      }
+    },
+    {
+      "id": "eyeR",
+      "at": [-2,1.2,4.4],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "core",
+      "shape": {
+        "kind": "eye",
+        "size": [2.4,2.4,2.4]
+      }
+    },
+    {
+      "id": "halo",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "gear",
+        "axis": "y",
+        "hz": 0.25
+      },
+      "parent": "core",
+      "rest": [10,0,0],
+      "shape": {
+        "kind": "torus",
+        "size": [15,1,15],
+        "mat": "ember"
+      }
+    },
+    {
+      "id": "orbit",
+      "at": [0,0,0],
+      "hidden": true,
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "gear",
+        "axis": "y",
+        "hz": -0.4
+      },
+      "parent": "core",
+      "shape": {
+        "kind": "sphere",
+        "size": [0.1,0.1,0.1],
+        "mat": "wisp"
+      }
+    },
+    {
+      "id": "mote1",
+      "at": [7,1.5,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "orbit",
+      "shape": {
+        "kind": "sphere",
+        "size": [1.8,1.8,1.8],
+        "mat": "ember"
+      }
+    },
+    {
+      "id": "mote2",
+      "at": [-3.5,-1,6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "orbit",
+      "shape": {
+        "kind": "sphere",
+        "size": [1.4,1.4,1.4],
+        "mat": "ember"
+      }
+    },
+    {
+      "id": "mote3",
+      "at": [-3.5,2.5,-6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "orbit",
+      "shape": {
+        "kind": "sphere",
+        "size": [1.6,1.6,1.6],
+        "mat": "ember"
+      }
+    }
+  ],
+  "plan": "floating",
+  "scale": 1.4
+}

@@ -1,0 +1,244 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "hoe",
+  "name": "Hoe",
+  "notes": "A garden hoe: a flat iron blade on a long ash handle, for breaking ground and chopping weeds.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "overhead",
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["overhead","side","overhead"],
+    "grip": 0,
+    "grip2": 4,
+    "slung": "back",
+    "tip": 14
+  },
+  "held2d": {
+    "at": "t < -5.1 || t > 12.42 ? null : (kk * 1) >= 0.3 && (kk * 1) <= 1.96 && t >= 9.83 - (kk * 1) * 0.25 && t <= 10.92 + (kk * 1) * 0.2 ? ((kk * 1) > 1.06 ? pal.e : t < 10.38 ? pal.D : pal.M) : t >= -3.9 && t <= 10.61 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 13,
+    "fore": true,
+    "pal": {
+      "m": "#b7b8c2",
+      "M": "#8a8c98",
+      "D": "#5f5868",
+      "w": "#ecc894",
+      "W": "#d4a670",
+      "V": "#ac7e4c",
+      "e": "#dfdfe4"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "hoe"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "iron",
+  "materials": ["iron"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "painted": {
+      "label": "red-painted handle",
+      "regions": {
+        "wood": {
+          "ramp": ["#e07060","#c04838","#8a3030","#5a2028"],
+          "alt": ["#b85c4f","#9d3b2e","#712727","#4a1a21"],
+          "tex": null
+        }
+      }
+    },
+    "dark": {
+      "label": "dark handle",
+      "regions": {
+        "wood": {
+          "ramp": ["#b07a50","#8a5a36","#603c24","#3e2616"],
+          "alt": ["#8d6240","#6e482b","#4d301d","#321e12"],
+          "tex": "wd_walnut"
+        }
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "met_iron"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#dfdfe4","#b3b4bc","#97929d","#857f8b"],
+      "alt": ["#c5c6ce","#a1a3ad","#7f7986","#696170"],
+      "tex": null
+    }
+  },
+  "set": "farmhand",
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "crit": 0.02,
+    "damage": 1,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.6,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 7,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B0",
+      "rarity": "uncommon",
+      "value": 6,
+      "stats": {
+        "armor": 0,
+        "crit": 0.02,
+        "damage": 1,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.6,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 7,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": true,
+  "value": 6,
+  "variants": ["material","worn","golden"],
+  "wave": "G4",
+  "weapon3d": {
+    "kind": "hoe",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,0.8))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(add(grip, mulS(axis, 13.3)), mulS(side, 1.1))",
+          "r": [1.2,0.7,0.4],
+          "M": "M",
+          "mat": "=u[0] * 1 > 0.62 ? \"edge\" : tone(TX[\"metal\"], u[0] * 6, u[1] * 6, \"metal\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 13.3))",
+          "r": [0.75,0.49,0.7],
+          "M": "M",
+          "mat": "metal",
+          "g": "=g",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -5))",
+          "b": "add(grip, mulS(axis, 13.6))",
+          "ra": 0.45,
+          "rb": 0.45,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 44.64, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 14.4))"
+        }
+      }
+    ]
+  },
+  "work": {
+    "act": "wk_till",
+    "label": "Till"
+  }
+}

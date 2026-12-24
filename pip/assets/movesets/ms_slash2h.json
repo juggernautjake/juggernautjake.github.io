@@ -1,0 +1,80 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_slash2h",
+  "name": "Two-handed swords: cleave",
+  "notes": ["Creator C42: gear wave G3's \"slash2h\" attack set as a document (shared/village-attacks.js). Each weapon keeps its own numbers (power, reach, stamina, crit): the set only says which moves.","Played by: Longsword.","The specials (K: the spin for the sweeping sets, the dodge roll, the slide, the pound) are the controller's own, shared by every set."],
+  "defence": {
+    "dodge": "roll",
+    "parry": "cb_pip_parry"
+  },
+  "draw": null,
+  "for": {
+    "types": ["slash2h"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": ["lookAround","scratchQ"],
+    "idle": "atk_slash2h_idle",
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "A1": {
+      "act": "atk_slash2h_air"
+    },
+    "L1": {
+      "act": "atk_slash2h_1",
+      "charged": {
+        "act": "atk_slash2h_3",
+        "levels": [0.6,1.2]
+      },
+      "next": {
+        "light": "L2"
+      }
+    },
+    "L2": {
+      "act": "atk_slash2h_2",
+      "next": {
+        "light": "L3"
+      }
+    },
+    "L3": {
+      "act": "atk_slash2h_3",
+      "finisher": true
+    },
+    "R1": {
+      "act": "atk_slash2h_run",
+      "finisher": true
+    },
+    "W1": {
+      "act": "atk_slash2h_w1",
+      "next": {
+        "light": "W2"
+      }
+    },
+    "W2": {
+      "act": "atk_slash2h_w2",
+      "next": {
+        "light": "W3"
+      }
+    },
+    "W3": {
+      "act": "atk_slash2h_3",
+      "finisher": true
+    },
+    "root": {
+      "air:light": "A1",
+      "light": "L1",
+      "run:light": "R1",
+      "walk:light": "W1"
+    }
+  }
+}

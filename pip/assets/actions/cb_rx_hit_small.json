@@ -1,0 +1,105 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "cb_rx_hit_small",
+  "name": "Hurt: a flinch",
+  "status": "approved",
+  "notes": ["Creator C39: a starter for the combat runtime (shared/village-combat.js); hand-written frame data."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 90,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1,
+        "face": "oof",
+        "armL": {"elbow":0.5,"fist":0,"hand":[2.4,-4.6,1.6]},
+        "armR": {"elbow":0.5,"fist":0,"hand":[2.6,-4.2,1.2]},
+        "eyes": null,
+        "head": [-0.12,0,0.08],
+        "lean": -0.22,
+        "side": 0.06
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 130,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "oof",
+        "armL": {"elbow":0.3,"fist":0,"hand":[2,-6,1.2]},
+        "armR": {"elbow":0.3,"fist":0,"hand":[2.2,-5.8,0.8]},
+        "lean": -0.12
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 120,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["hurt"],
+    "role": "reaction"
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "cb_rx_hit_small",
+    "name": "Hurt: a flinch",
+    "frames": [
+      {"d":90,"p":{"y":-1,"face":"oof","armL":{"elbow":0.5,"hand":[2.4,-4.6,1.6]},"armR":{"elbow":0.5,"hand":[2.6,-4.2,1.2]},"head":[-0.12,0,0.08],"lean":-0.22,"side":0.06}},
+      {"d":130,"p":{"y":-0.8,"face":"oof","armL":{"elbow":0.3,"hand":[2,-6,1.2]},"armR":{"elbow":0.3,"hand":[2.2,-5.8,0.8]},"lean":-0.12}},
+      {"d":120,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["hurt"],
+      "role": "reaction"
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "flinch",
+      "pip": "huff"
+    },
+    "ms": 340,
+    "who": "any"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "flinch",
+    "pip": "huff"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "who": "any"
+}

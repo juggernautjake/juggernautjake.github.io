@@ -1,0 +1,56 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_pie",
+  "name": "The pie caper (hand-made)",
+  "about": "Mom sets a pie to cool on the sill; GrandPip smells it, tiptoes over and reaches for it; Mom catches him (“Oh no you don't, Pa! Not 'til supper!”) and he grumbles all the way back to his rocker. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"the story director's first meal beat, 10–15 minutes apart from the others (never twice within 5)","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"pie\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":60,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:pie","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "the story director's first meal beat, 10–15 minutes apart from the others (never twice within 5)"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": ["The pie caper and the meals keep Mom's rhythm: a meal or a round every 10–15 minutes, never two within 5 (the owner).","Written as data later only if the owner prefers it (C27.3): it leans on the house window, the sill and GrandPip's mutters on the way back."],
+    "scene": "moment:pie",
+    "tune": {}
+  }
+}

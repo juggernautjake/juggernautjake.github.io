@@ -1,0 +1,95 @@
+{
+  "format": "pip-behaviour",
+  "v": 1,
+  "id": "bt_yard_hen",
+  "name": "A yard hen",
+  "tags": ["template"],
+  "about": "Potters about pecking at seeds, clucks now and then, runs flapping from a fox or a dog (and from a loud noise), and likes a gentle pat from Pip.",
+  "actions": [
+    {
+      "id": "pet",
+      "name": "Pet her",
+      "anim": "",
+      "cooldown": 8,
+      "fail": null,
+      "hold": false,
+      "key": "interact",
+      "near": 22,
+      "prompt": "Pet",
+      "qte": null,
+      "result": {
+        "effect": "befriend",
+        "emote": "heart",
+        "line": "",
+        "seconds": 2
+      },
+      "stand": "pat",
+      "while": {
+        "holding": null,
+        "rule": null,
+        "state": ["graze","idle","wander","eat"]
+      }
+    }
+  ],
+  "lists": {
+    "food": [
+      {"match":"edible:seed OR edible:grain","strength":60}
+    ],
+    "predators": [
+      {"match":"role:predator OR biscuit","strength":75}
+    ]
+  },
+  "params": {
+    "calm": 4,
+    "idle": "graze"
+  },
+  "rules": [
+    {
+      "id": "startle",
+      "name": "Flaps at a loud noise",
+      "commit": 0.4,
+      "cooldown": 4,
+      "if": [
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 45,
+      "then": {
+        "after": {"do":"emote","emote":"!"},
+        "do": "flee",
+        "from": "$target"
+      },
+      "urgency": 1,
+      "when": {
+        "event": "hears",
+        "target": "",
+        "within": 100
+      }
+    },
+    {
+      "id": "cluck",
+      "name": "Clucks now and then",
+      "commit": 0.1,
+      "cooldown": 14,
+      "if": [
+        {"state":"!fleeing"}
+      ],
+      "interruptible": true,
+      "needs": [],
+      "priority": 8,
+      "then": {
+        "act": "cluck",
+        "do": "anim"
+      },
+      "urgency": 0.15,
+      "when": {
+        "event": "time",
+        "target": "",
+        "within": null
+      }
+    }
+  ],
+  "spots": {},
+  "uses": []
+}

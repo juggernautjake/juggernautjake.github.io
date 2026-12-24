@@ -1,0 +1,163 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "heaterShield",
+  "name": "Heater shield",
+  "notes": "A flat-topped steel shield like an iron's heel, a sun in brass on its face. The knight's shield.",
+  "slot": "offhand",
+  "layer": "held",
+  "regions": {
+    "device": {
+      "label": "Sun",
+      "alt": ["#c8b070","#9a8848","#6e6036","#4a3e2c"],
+      "ramp": ["#f2d690","#d8a84a","#a27943","#6b4d37"],
+      "tex": "met_brass_tarnished"
+    },
+    "main": {
+      "label": "Face",
+      "alt": ["#b4bccc","#7e869c","#545a72","#363a4e"],
+      "materials": {
+        "moonsteel": {"alt":["#ffffff","#dce8fa","#9fb4d8","#6a80aa"],"ramp":["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],"tex":"met_moonsteel"}
+      },
+      "ramp": ["#d6dce8","#9ea8bc","#666e88","#40445a"],
+      "tex": "met_hammered"
+    },
+    "rim": {
+      "label": "Rim",
+      "alt": ["#c8b070","#9a8848","#6e6036","#4a3e2c"],
+      "ramp": ["#f2d690","#d8a84a","#a27943","#6b4d37"],
+      "tex": "met_brass_tarnished"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["block"],
+  "auto2d": false,
+  "band": "B3",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "gate": "highmere",
+  "held": {
+    "attacks": ["block","bash"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","behind":"side","do":[{"let":{"x":"round(hL[0])"}},{"let":{"y":"round(hL[1])"}},{"x":"x - (side ? 1 : 3)","y":"y - 3","rows":{"back":["rrrrrR","rmdmmR","rdddmR","rmdmmR","rmmmmR",".rmmR.","..rR.."],"front":["rrrrrR","rmdmmR","rdddmR","rmdmmR","rmmmmR",".rmmR.","..rR.."],"side":["rr","mR","dR","mR","mR","mR","rR"]},"pal":"pal"}]}
+    ]
+  },
+  "kinds": ["metal"],
+  "letters2d": {
+    "d": "device.1",
+    "M": "main.2",
+    "R": "rim.2",
+    "m": "main.1",
+    "r": "rim.1"
+  },
+  "material": "steel",
+  "materials": ["steel","moonsteel"],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": {
+        "Lw": "sk.sides.L"
+      }
+    },
+    {
+      "let": {
+        "cc": "add(add(Lw.wr, mulS(norm(sub(Lw.wr, Lw.el)), 0.4)), mv(T.M, [-1.7, -0.8, 2]))"
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "cc",
+        "g": "gear",
+        "mat": "=u[1] > 0.82 || abs(u[0]) > w ? null : abs(u[0]) > w - 0.12 || u[1] > 0.72 || u[2] < 0 ? 'rim' : hypot(u[0], u[1] - 0.18) < 0.24 || hypot(u[0], u[1] - 0.18) < 0.42 && md(round(atan2(u[0], u[1] - 0.18) * 2.6), 2) === 0 ? 'device' : tone(TX[\"main\"], u[0] * 8, u[1] * 9, \"main\")",
+        "o": {"dbias":1,"hi":0.5},
+        "pre": [
+          ["w","u[1] > 0.0 ? 0.98 : max(0, (u[1] + 1) / 1.05)"]
+        ],
+        "r": [4.2,5.2,0.75]
+      }
+    }
+  ],
+  "presets": {
+    "blue": {
+      "label": "blue field",
+      "regions": {
+        "main": {"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":null}
+      }
+    },
+    "moon": {
+      "label": "silver moon",
+      "regions": {
+        "device": {"ramp":["#eff0f1","#e8eef8","#ada7b6","#71687a"],"tex":null},
+        "rim": {"ramp":["#dbdbde","#cdd0dc","#9b93a4","#675d6f"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "red field",
+      "regions": {
+        "main": {"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":null}
+      }
+    }
+  },
+  "rarity": "rare",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 3,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "moonsteel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":2,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 220
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 170
+    }
+  },
+  "value": 170,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

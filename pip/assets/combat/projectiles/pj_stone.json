@@ -1,0 +1,22 @@
+{
+  "format": "pip-projectile",
+  "v": 1,
+  "id": "pj_stone",
+  "name": "A sling stone",
+  "notes": ["Creator C39: bow.js flies these (its looks and landings kept); a v2 frame's spawn uses them."],
+  "tags": ["shot","stone"],
+  "band": [10,28],
+  "damage": 2,
+  "fx": null,
+  "gravity": 0,
+  "look": "stone",
+  "onHit": "drop",
+  "onMiss": "drop",
+  "pierce": 0,
+  "radius": 4,
+  "range": 120,
+  "sound": "tick",
+  "speed": 170,
+  "types": ["blunt"],
+  "words": ["Tok!","Bonk!"]
+}

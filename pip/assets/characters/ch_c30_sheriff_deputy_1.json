@@ -1,0 +1,280 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_c30_sheriff_deputy_1",
+  "name": "Nell Pickering",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:c30_sheriff",
+    "role:deputy"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.99,
+    "build": "slim",
+    "type": "feminine",
+    "skin": "skinOlive",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "round",
+    "eyes": "sharp",
+    "eyeColour": "#5a3a2a",
+    "brows": "arched",
+    "nose": "upturned",
+    "mouth": "grin",
+    "ears": "pointy",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "bald",
+    "colour": "#d8a858",
+    "mode": null
+  },
+  "palette": {
+    "top": "heather",
+    "bottom": "walnut",
+    "under": "shift",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "brisk",
+        "kind",
+        "tidy",
+        "curious"
+      ],
+      "sliders": {
+        "kind": 0.63,
+        "bold": 0.59,
+        "funny": 0.51,
+        "busy": 0.41,
+        "tidy": 0.41,
+        "cheerful": 0.6,
+        "brave": 0.45,
+        "curious": 0.74
+      },
+      "summary": "A brisk, cheerful deputy who keeps the jailhouse tidy and the lamps trimmed, and secretly loves a good riddle."
+    },
+    "location": "The County Jailhouse",
+    "home": "The County Jailhouse",
+    "role": "deputy",
+    "purpose": "the deputy at The County Jailhouse",
+    "interests": [
+      "birdsong",
+      "quilting"
+    ],
+    "topics": [
+      "the lamp rounds",
+      "Seth's riddles",
+      "Sheriff Ashby's patience",
+      "keeping the lobby tidy"
+    ],
+    "speech": {
+      "style": "Quick and friendly, with a little hum between sentences and a habit of saying 'right then'.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Right then, all in order!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Seth Tull",
+        "kind": "rival",
+        "level": 1,
+        "note": "he teases her, she out-riddles him"
+      },
+      {
+        "who": "Sheriff Ashby",
+        "kind": "mentor",
+        "level": 4,
+        "note": "she learns patience from him"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up and about",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "09:00",
+          "where": "guard_r2",
+          "doing": "the morning round",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "09:00",
+          "to": "11:00",
+          "where": "guard_r2",
+          "doing": "standing watch by the cells",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "11:00",
+          "to": "12:00",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "the sheriff's office",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "15:00",
+          "where": "guard_r2",
+          "doing": "standing watch",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "15:00",
+          "to": "16:00",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "16:00",
+          "to": "18:00",
+          "where": "guard_r2",
+          "doing": "standing watch",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "18:00",
+          "to": "21:00",
+          "where": "home",
+          "doing": "off duty",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:00",
+          "to": "06:30",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "apple pie",
+      "peppermint sticks",
+      "shiny buttons",
+      "riddles"
+    ],
+    "dislikes": [
+      "muddy boots on the lobby floor",
+      "squeaky hinges"
+    ],
+    "gifts": [
+      "peppermint sticks",
+      "a polished tin star"
+    ],
+    "backstory": "Came to Highmere smithy years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Deputy Nell",
+    "pronouns": "she / her",
+    "years": "28",
+    "look": "a deputy with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "name": "Sarah",
+    "labels": {
+      "description": "soft",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "kettleHat",
+    "body": "shirt",
+    "armor": "gambeson~blue",
+    "waist": "tabard",
+    "legs": "breeches",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "c30-sheriff",
+    "slot": "deputy_1",
+    "role": "deputy",
+    "from": "new",
+    "made": "claude"
+  }
+}

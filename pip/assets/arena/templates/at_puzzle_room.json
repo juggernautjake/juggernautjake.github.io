@@ -1,0 +1,18 @@
+{
+ "format": "pip-arena-template",
+ "v": 1,
+ "id": "at_puzzle_room",
+ "name": "The puzzle room",
+ "about": "The old cellar with a template puzzle stamped in: the ground-pound switch (a stone plate only a real Thunder-Stomp presses, and cracked boards beside it). Needs C38's puzzles.",
+ "icon": "story",
+ "base": "farmhouse",
+ "start": { "floor": "cellar", "x": 170, "y": 100, "dir": "E" },
+ "sky": "night",
+ "dummy": false,
+ "clear": [],
+ "add": [],
+ "wires": [],
+ "puzzle": { "id": "pz_pound_switch", "floor": "cellar", "at": { "x": 250, "y": 90 } },
+ "cast": [],
+ "tags": ["indoors", "puzzle", "mechanisms"]
+}

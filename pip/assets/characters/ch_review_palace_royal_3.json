@@ -1,0 +1,244 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_palace_royal_3",
+  "name": "Princess Posy Larkmantle",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_palace",
+    "role:royal"
+  ],
+  "body": {
+    "age": "child",
+    "height": 1.02,
+    "build": "average",
+    "type": "feminine",
+    "skin": "skinTan",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "round",
+    "eyeColour": "#3a2a1a",
+    "brows": "soft",
+    "nose": "round",
+    "mouth": "grin",
+    "ears": "big",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "braids",
+    "colour": "#a0622e",
+    "mode": null
+  },
+  "palette": {
+    "top": "slate",
+    "bottom": "moss",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "curious",
+        "bouncy",
+        "kind-hearted"
+      ],
+      "sliders": {
+        "kind": 0.44,
+        "bold": 0.56,
+        "funny": 0.39,
+        "busy": 0.79,
+        "tidy": 0.33,
+        "cheerful": 0.6,
+        "brave": 0.43,
+        "curious": 0.42
+      },
+      "summary": "A young princess full of questions who would rather explore the palace than sit up straight."
+    },
+    "location": "The Little Palace of Highmere",
+    "home": "The Little Palace of Highmere",
+    "role": "royal",
+    "purpose": "the royal at The Little Palace of Highmere",
+    "interests": [
+      "old maps",
+      "birdsong"
+    ],
+    "topics": [
+      "secret nooks",
+      "dragons",
+      "the terrace",
+      "questions"
+    ],
+    "speech": {
+      "style": "Quick and breathless, with lots of 'why' and 'what if'.",
+      "dialect": "light country",
+      "catchphrases": [
+        "What if we tried it?"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "King Bertram Goldenbrook",
+        "kind": "family",
+        "level": 5,
+        "note": "Papa lets her wear his crown"
+      },
+      {
+        "who": "Queen Rosalind Goldenbrook",
+        "kind": "family",
+        "level": 5,
+        "note": ""
+      },
+      {
+        "who": "Cedric Pennyfeather",
+        "kind": "friend",
+        "level": 2,
+        "note": "he keeps tidying her treasures"
+      },
+      {
+        "who": "Dilly Tumblewick",
+        "kind": "friend",
+        "level": 5,
+        "note": "Dilly is her best accomplice"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up and about",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "at": "r1_chair_armchair1"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "kitchen",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "at": "r1_chair_armchair1"
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "home",
+          "doing": "supper and the evening",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:30",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "pressed flowers",
+      "pebbles",
+      "sweet buns",
+      "secret passages"
+    ],
+    "dislikes": [
+      "sitting still",
+      "itchy collars"
+    ],
+    "gifts": [
+      "pretty pebble",
+      "pressed flower"
+    ],
+    "backstory": "Came to Highmere square years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Posy",
+    "pronouns": "she / her",
+    "years": "10",
+    "look": "a royal with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "name": "Jessica",
+    "labels": {
+      "description": "bright and expressive",
+      "gender": "female"
+    },
+    "age": "child",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1.4,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-palace",
+    "slot": "royal_3",
+    "role": "royal",
+    "from": "new",
+    "made": "claude"
+  }
+}

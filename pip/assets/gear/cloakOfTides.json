@@ -1,0 +1,193 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "cloakOfTides",
+  "name": "Cloak of Tides",
+  "notes": "A sea-green cloak whose hem ripples like a wave: he swims like a fish in it.",
+  "slot": "back",
+  "layer": "backCloth",
+  "abilities": ["swimFast"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B3",
+  "classAffinity": [],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "backCloth",
+      "views": ["front","side"],
+      "do": [
+        {
+          "let": [
+            ["n","tH + 5"]
+          ]
+        },
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],
+                  ["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],
+                  ["yy","top + 1 + j"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "set": [
+                        "xl + i",
+                        "yy",
+                        "j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "w"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "n"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {
+          "let": [
+            ["n","tH + 5"]
+          ]
+        },
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["w","side ? 3 + floor(j / 3) : tW + 2 + floor(j / 3)"],
+                  ["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],
+                  ["yy","top + 1 + j"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "set": [
+                        "xl + i",
+                        "yy",
+                        "j === n - 1 || i === 0 || i === w - 1 ? pc(rg.trim, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "w"
+                }
+              }
+            ],
+            "from": 0,
+            "lt": true,
+            "to": "n"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {
+          "set": ["tx0 + lean + floor(tW / 2) - 1","top","pc(rg.clasp,0,0,1)"]
+        },
+        {
+          "set": ["tx0 + lean + floor(tW / 2)","top","pc(rg.clasp,0,0,2)"]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "cape",
+      "bottom": -6.5,
+      "region": "main",
+      "top": 9.8,
+      "trim": "trim",
+      "width": 1.05
+    },
+    {
+      "kind": "blob",
+      "at": [0,10.2,2.7],
+      "bone": "torso",
+      "r": [0.8,0.7,0.5],
+      "region": "clasp"
+    }
+  ],
+  "rarity": "rare",
+  "recipe": {
+    "knit": {
+      "waterYarn": 2,
+      "coralYarn": 1,
+      "steelYarn": 1,
+      "pages": 2,
+      "needles": 3
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Wave-knit",
+      "ramp": ["#f0fff8","#a0f0d8","#50c8b0","#2a8a80"],
+      "alt": ["#c5d1cb","#83c5b1","#42a490","#227169"],
+      "tex": "fab_wool_knit"
+    },
+    "trim": {
+      "label": "Foam hem",
+      "ramp": ["#ffffff","#c8f0ff","#80c8f0","#4a8ac0"],
+      "alt": ["#d1d1d1","#a4c5d1","#69a4c5","#3d719d"],
+      "tex": null
+    },
+    "clasp": {
+      "label": "Coral clasp",
+      "ramp": ["#ffd8c8","#f0a088","#c06858","#8a4038"],
+      "alt": ["#d1b1a4","#c58370","#9d5548","#71342e"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "water": 3
+    },
+    "speed": 0,
+    "stamina": 1,
+    "warmth": 0
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 220,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

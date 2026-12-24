@@ -1,0 +1,236 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "mv_parry_riposte",
+  "name": "Parry → riposte",
+  "status": "approved",
+  "notes": ["Creator C117: designed (Parry) from cb_pip_parry's poses."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 50,
+      "ease": "io",
+      "ev": [
+        {"name":"swish","kind":"sound","role":"whoosh"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-1.6,3.2,5.2]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.2,2.6,5.8]},
+        "head": [0.08,0,0],
+        "lean": -0.04
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 60,
+      "box": {
+        "parry": {"dirs":"front","kinds":["melee"]}
+      },
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1,
+        "face": "shout",
+        "armL": {"elbow":0,"fist":1,"hand":[-1.8,3.6,6.2]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.4,3,6.6]},
+        "head": [0.1,0,0],
+        "lean": -0.08,
+        "sx": 1.03,
+        "sy": 0.97
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 60,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-1.6,3.2,5.2]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.2,2.6,5.8]},
+        "head": [0.08,0,0],
+        "lean": -0.04
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 60,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 240,
+      "box": null,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["parry","counter"],
+    "kind": "parry",
+    "cost": {
+      "stamina": 6
+    },
+    "counter": {
+      "bonus": 1.5,
+      "flourish": {
+        "hitstop": 120,
+        "shake": 1,
+        "slowmo": 0,
+        "spark": true,
+        "word": "Riposte!"
+      },
+      "input": "light",
+      "into": "mv_riposte",
+      "on": ["parry"],
+      "stun": 400,
+      "window": 300
+    },
+    "role": "parry"
+  },
+  "design": {
+    "v": 1,
+    "kind": "parry",
+    "cost": {
+      "stamina": 6
+    },
+    "counter": {
+      "bonus": 1.5,
+      "flourish": {
+        "hitstop": 120,
+        "shake": 1,
+        "slowmo": 0,
+        "spark": true,
+        "word": "Riposte!"
+      },
+      "input": "light",
+      "into": "mv_riposte",
+      "on": ["parry"],
+      "stun": 400,
+      "window": 300
+    },
+    "defence": {
+      "tags": [],
+      "chip": 0,
+      "dirs": "front",
+      "kinds": ["melee"],
+      "perfect": null,
+      "stamina": 6,
+      "state": "parry"
+    },
+    "fx": [],
+    "group": "defence",
+    "guard": {
+      "armour": null,
+      "iframes": null,
+      "superArmour": null
+    },
+    "hit": null,
+    "miss": null,
+    "move": null,
+    "proj": null,
+    "role": "parry",
+    "sfx": [
+      {"name":"swish","f":0,"role":"whoosh"}
+    ],
+    "timing": {
+      "active": 3,
+      "ms": [50,180,240],
+      "recovery": 1,
+      "startup": 1
+    }
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "mv_parry_riposte",
+    "name": "Parry → riposte",
+    "frames": [
+      {"d":50,"ev":"sfx:swish","p":{"y":-0.8,"face":"grit","armL":{"fist":1,"hand":[-1.6,3.2,5.2]},"armR":{"fist":1,"hand":[-1.2,2.6,5.8]},"head":[0.08,0,0],"lean":-0.04}},
+      {"d":60,"box":{"parry":{"dirs":"front","kinds":["melee"]}},"p":{"y":-1,"face":"shout","armL":{"fist":1,"hand":[-1.8,3.6,6.2]},"armR":{"fist":1,"hand":[-1.4,3,6.6]},"head":[0.1,0,0],"lean":-0.08,"sx":1.03,"sy":0.97}},
+      {"d":60,"p":{"y":-0.8,"face":"grit","armL":{"fist":1,"hand":[-1.6,3.2,5.2]},"armR":{"fist":1,"hand":[-1.2,2.6,5.8]},"head":[0.08,0,0],"lean":-0.04}},
+      {"d":60,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}},
+      {"d":240,"box":null,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["parry","counter"],
+      "kind": "parry",
+      "cost": {
+        "stamina": 6
+      },
+      "counter": {
+        "bonus": 1.5,
+        "flourish": {"hitstop":120,"shake":1,"slowmo":0,"spark":true,"word":"Riposte!"},
+        "input": "light",
+        "into": "mv_riposte",
+        "on": ["parry"],
+        "stun": 400,
+        "window": 300
+      },
+      "role": "parry"
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "stand",
+      "pip": "cross"
+    },
+    "ms": 470,
+    "who": "pip"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "stand",
+    "pip": "cross"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "wave": "C117",
+  "who": "pip"
+}

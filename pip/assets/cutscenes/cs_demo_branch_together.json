@@ -1,0 +1,69 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "cs_demo_branch_together",
+  "name": "Demo: a branch and a together group",
+  "about": "A test scene (never triggered in play): GrandPip greets Pip one way or another depending on a flag; Mom walks over while the camera frames the three of them and a caption shows, all at once.",
+  "test": true,
+  "where": {
+    "map": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"},
+    {"role":"gp","who":"grandpip"},
+    {"role":"mom","who":"mom"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [],
+  "rules": {
+    "input": "locked",
+    "interruptible": false,
+    "letterbox": true,
+    "music": "duck",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": true,
+    "skip": "toEnd",
+    "world": "hush"
+  },
+  "steps": [
+    {"id":"s1","do":"teleport","who":"pip","to":{"x":-60,"y":-30},"face":"E","fade":true},
+    {"id":"s2","do":"teleport","who":"gp","to":{"x":-30,"y":-34},"face":"W"},
+    {"id":"s3","do":"teleport","who":"mom","to":{"x":-150,"y":-40},"face":"E"},
+    {
+      "id": "s4",
+      "do": "branch",
+      "if": {"flag":"demoVisited"},
+      "else": [
+        {"id":"s6","do":"say","who":"gp","text":"Well, look who's here.","mood":"neutral"},
+        {"id":"s7","do":"emote","who":"gp","emote":"!"}
+      ],
+      "then": [
+        {"id":"s5","do":"say","who":"gp","text":"Back again, sprout?","mood":"happy"}
+      ]
+    },
+    {
+      "id": "s8",
+      "do": "together",
+      "join": "all",
+      "steps": [
+        {"id":"s9","do":"walk","who":"mom","to":{"actor":"pip","offset":[-22,2]},"face":"E","timeout":15},
+        {"id":"s10","do":"camera","who":["pip","gp","mom"],"mode":"frame","dur":1},
+        {"id":"s11","do":"title","text":"Meanwhile, on the farm…","after":0.3,"dur":2.5,"kind":"caption"}
+      ]
+    },
+    {"id":"s12","do":"conversation","lines":[{"who":"mom","text":"There you both are!"},{"who":"pip","text":"Hi, Mom!"}]},
+    {"id":"s13","do":"flag","flag":"demoVisited","saved":false},
+    {"id":"s14","do":"camera","mode":"pip","dur":0.8}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": []
+}

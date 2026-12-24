@@ -1,0 +1,931 @@
+{
+ "format": "pip-arena-session",
+ "v": 1,
+ "id": "as_golden_birds_scatter",
+ "name": "Birds scatter",
+ "notes": [],
+ "tags": [],
+ "cast": [
+  {
+   "label": "Yard bird",
+   "kind": "creature",
+   "x": 75,
+   "y": -10,
+   "ai": "rules",
+   "control": "ai",
+   "dir": "W",
+   "key": "k1_cryardbird",
+   "ref": "cr_yard_bird"
+  },
+  {
+   "label": "Yard bird",
+   "kind": "creature",
+   "x": 95,
+   "y": -22,
+   "ai": "rules",
+   "control": "ai",
+   "dir": "E",
+   "key": "k2_cryardbird",
+   "ref": "cr_yard_bird"
+  },
+  {
+   "label": "Beetle",
+   "kind": "creature",
+   "x": 125,
+   "y": 2,
+   "ai": "rules",
+   "control": "ai",
+   "dir": "W",
+   "key": "k3_crbeetle",
+   "ref": "cr_beetle"
+  },
+  {
+   "label": "Biscuit",
+   "kind": "npc",
+   "x": -160,
+   "y": 50,
+   "ai": "idle",
+   "control": "puppet",
+   "dir": "S",
+   "key": "c4_biscuit",
+   "ref": "biscuit"
+  }
+ ],
+ "tracks": {
+  "c4_biscuit": [
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -160,
+    50
+   ],
+   [
+    -159.6,
+    49.9
+   ],
+   [
+    -157.5,
+    49.5
+   ],
+   [
+    -155.4,
+    49
+   ],
+   [
+    -153.3,
+    48.6
+   ],
+   [
+    -151.1,
+    48.1
+   ],
+   [
+    -149,
+    47.7
+   ],
+   [
+    -146.9,
+    47.2
+   ],
+   [
+    -144.8,
+    46.8
+   ],
+   [
+    -142.6,
+    46.3
+   ],
+   [
+    -140.5,
+    45.9
+   ],
+   [
+    -138.4,
+    45.4
+   ],
+   [
+    -136.3,
+    45
+   ],
+   [
+    -134.1,
+    44.5
+   ],
+   [
+    -132,
+    44.1
+   ],
+   [
+    -129.9,
+    43.6
+   ],
+   [
+    -127.8,
+    43.1
+   ],
+   [
+    -125.6,
+    42.7
+   ],
+   [
+    -123.5,
+    42.2
+   ],
+   [
+    -121.4,
+    41.8
+   ],
+   [
+    -119.3,
+    41.3
+   ],
+   [
+    -117.1,
+    40.8
+   ],
+   [
+    -115,
+    40.4
+   ],
+   [
+    -112.9,
+    39.9
+   ],
+   [
+    -110.8,
+    39.4
+   ],
+   [
+    -108.7,
+    39
+   ],
+   [
+    -106.5,
+    38.5
+   ],
+   [
+    -104.4,
+    38
+   ],
+   [
+    -102.3,
+    37.6
+   ],
+   [
+    -100.2,
+    37.1
+   ],
+   [
+    -98.1,
+    36.6
+   ],
+   [
+    -95.9,
+    36.1
+   ],
+   [
+    -93.8,
+    35.7
+   ],
+   [
+    -91.7,
+    35.2
+   ],
+   [
+    -89.6,
+    34.7
+   ],
+   [
+    -87.5,
+    34.2
+   ],
+   [
+    -85.3,
+    33.8
+   ],
+   [
+    -83.2,
+    33.3
+   ],
+   [
+    -81.1,
+    32.8
+   ],
+   [
+    -79,
+    32.3
+   ],
+   [
+    -76.9,
+    31.8
+   ],
+   [
+    -74.8,
+    31.3
+   ],
+   [
+    -72.7,
+    30.9
+   ],
+   [
+    -70.5,
+    30.4
+   ],
+   [
+    -68.4,
+    29.9
+   ],
+   [
+    -66.3,
+    29.4
+   ],
+   [
+    -64.2,
+    28.9
+   ],
+   [
+    -62.1,
+    28.4
+   ],
+   [
+    -60,
+    27.9
+   ],
+   [
+    -57.9,
+    27.4
+   ],
+   [
+    -55.8,
+    26.9
+   ],
+   [
+    -53.6,
+    26.4
+   ],
+   [
+    -51.5,
+    25.9
+   ],
+   [
+    -49.4,
+    25.4
+   ],
+   [
+    -47.3,
+    24.9
+   ],
+   [
+    -45.2,
+    24.4
+   ],
+   [
+    -43.1,
+    23.9
+   ],
+   [
+    -41,
+    23.4
+   ],
+   [
+    -38.9,
+    22.9
+   ],
+   [
+    -36.8,
+    22.4
+   ],
+   [
+    -34.7,
+    21.8
+   ],
+   [
+    -32.6,
+    21.3
+   ],
+   [
+    -30.5,
+    20.8
+   ],
+   [
+    -28.4,
+    20.3
+   ],
+   [
+    -26.3,
+    19.8
+   ],
+   [
+    -24.2,
+    19.2
+   ],
+   [
+    -22.1,
+    18.7
+   ],
+   [
+    -20,
+    18.2
+   ],
+   [
+    -17.9,
+    17.6
+   ],
+   [
+    -15.8,
+    17.1
+   ],
+   [
+    -13.7,
+    16.6
+   ],
+   [
+    -11.6,
+    16
+   ],
+   [
+    -9.5,
+    15.5
+   ],
+   [
+    -7.4,
+    14.9
+   ],
+   [
+    -5.3,
+    14.4
+   ],
+   [
+    -3.2,
+    13.8
+   ],
+   [
+    -1.2,
+    13.3
+   ],
+   [
+    0.9,
+    12.7
+   ],
+   [
+    -82.5,
+    11.4
+   ],
+   [
+    -80.4,
+    9.2
+   ],
+   [
+    -78.2,
+    6.9
+   ]
+  ],
+  "k1_cryardbird": [],
+  "k2_cryardbird": [],
+  "k3_crbeetle": []
+ },
+ "base": "farmhouse",
+ "created": "2026-10-09T00:31:37.827Z",
+ "golden": {
+  "id": "as_golden_birds_scatter",
+  "expect": [
+   {
+    "kind": "never",
+    "agent": "k1_cryardbird",
+    "by": 372,
+    "rule": "",
+    "state": "flee",
+    "words": "The beetle trundles about near them: the birds keep pecking"
+   },
+   {
+    "kind": "never",
+    "agent": "k2_cryardbird",
+    "by": 372,
+    "rule": "",
+    "state": "flee",
+    "words": "(both of them)"
+   },
+   {
+    "kind": "rule",
+    "after": 372,
+    "agent": "k1_cryardbird",
+    "rule": "",
+    "state": "flee",
+    "words": "Biscuit comes: the first bird flies off"
+   },
+   {
+    "kind": "rule",
+    "after": 372,
+    "agent": "k2_cryardbird",
+    "rule": "",
+    "state": "flee",
+    "words": "and the second"
+   }
+  ],
+  "title": "Birds scatter"
+ },
+ "iters": null,
+ "metrics": {
+  "frames": 852,
+  "acts": {},
+  "broken": 0,
+  "damage": 0,
+  "dps": 0,
+  "errors": 0,
+  "fired": 0,
+  "hitRate": 0,
+  "hits": 0,
+  "kills": 0,
+  "misses": 0,
+  "seconds": 14.2,
+  "specials": 0,
+  "stamina": 0,
+  "swings": 0,
+  "ttk": {},
+  "warnings": 0
+ },
+ "pinned": true,
+ "player": "pip",
+ "rec": {
+  "frames": 852,
+  "cast": [],
+  "events": [
+   [
+    2,
+    "bl",
+    {}
+   ],
+   [
+    2,
+    "fo",
+    {}
+   ],
+   [
+    4,
+    "arena",
+    {
+     "c": {
+      "label": "Yard bird",
+      "kind": "creature",
+      "x": 75,
+      "y": -10,
+      "ai": "rules",
+      "control": "ai",
+      "dir": "W",
+      "key": "k1_cryardbird",
+      "ref": "cr_yard_bird"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    6,
+    "arena",
+    {
+     "c": {
+      "label": "Yard bird",
+      "kind": "creature",
+      "x": 95,
+      "y": -22,
+      "ai": "rules",
+      "control": "ai",
+      "dir": "E",
+      "key": "k2_cryardbird",
+      "ref": "cr_yard_bird"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    8,
+    "arena",
+    {
+     "c": {
+      "label": "Beetle",
+      "kind": "creature",
+      "x": 125,
+      "y": 2,
+      "ai": "rules",
+      "control": "ai",
+      "dir": "W",
+      "key": "k3_crbeetle",
+      "ref": "cr_beetle"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    10,
+    "arena",
+    {
+     "c": {
+      "label": "Biscuit",
+      "kind": "npc",
+      "x": -160,
+      "y": 50,
+      "ai": "idle",
+      "control": "puppet",
+      "dir": "S",
+      "key": "c4_biscuit",
+      "ref": "biscuit"
+     },
+     "op": "spawn"
+    }
+   ],
+   [
+    372,
+    "arena",
+    {
+     "x": 69,
+     "y": -10,
+     "key": "c4_biscuit",
+     "op": "goto"
+    }
+   ]
+  ],
+  "dt": 0.016666666666666666,
+  "trace": [
+   "56f9606f",
+   "714e727f",
+   "47009b99",
+   "96f6f9ba",
+   "9b5f0303",
+   "de1e029f",
+   "5096efa0",
+   "761fcc3a",
+   "f681d017",
+   "302044fb",
+   "2f4b50af",
+   "ab5107ca",
+   "8b9bf01e",
+   "362120d5",
+   "97597692"
+  ]
+ },
+ "seed": 7,
+ "sky": "day",
+ "subjects": [
+  {
+   "id": "move:jab",
+   "label": "Pip's jab",
+   "kind": "move",
+   "data": {
+    "pow": 1,
+    "rad": 9,
+    "reach": 13
+   }
+  },
+  {
+   "id": "rule:k1_cryardbird/bt_birds_scatter:fears:0",
+   "label": "Yard bird: Runs from creature but not bird or bug",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives creature but not bird or bug within 142 px, it runs away from it."
+   },
+   "data": {
+    "commit": 0.6,
+    "cooldown": 0,
+    "priority": 84,
+    "urgency": 1,
+    "within": 142
+   }
+  },
+  {
+   "id": "rule:k1_cryardbird/bt_birds_scatter:noise",
+   "label": "Yard bird: Scatters at a noise",
+   "kind": "rule",
+   "meta": {
+    "words": "When it hears a sound within 140 px, it runs away from it."
+   },
+   "data": {
+    "commit": 0.5,
+    "cooldown": 2,
+    "priority": 60,
+    "urgency": 1,
+    "within": 140
+   }
+  },
+  {
+   "id": "rule:k1_cryardbird/scatter_pip",
+   "label": "Yard bird: Scatter from Pip up close",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives Pip within 40 px, it runs away from it, then shows !."
+   },
+   "data": {
+    "commit": 0.8,
+    "cooldown": 4,
+    "priority": 78,
+    "urgency": 1,
+    "within": 40
+   }
+  },
+  {
+   "id": "rule:k2_cryardbird/bt_birds_scatter:fears:0",
+   "label": "Yard bird: Runs from creature but not bird or bug",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives creature but not bird or bug within 142 px, it runs away from it."
+   },
+   "data": {
+    "commit": 0.6,
+    "cooldown": 0,
+    "priority": 84,
+    "urgency": 1,
+    "within": 142
+   }
+  },
+  {
+   "id": "rule:k2_cryardbird/bt_birds_scatter:noise",
+   "label": "Yard bird: Scatters at a noise",
+   "kind": "rule",
+   "meta": {
+    "words": "When it hears a sound within 140 px, it runs away from it."
+   },
+   "data": {
+    "commit": 0.5,
+    "cooldown": 2,
+    "priority": 60,
+    "urgency": 1,
+    "within": 140
+   }
+  },
+  {
+   "id": "rule:k2_cryardbird/scatter_pip",
+   "label": "Yard bird: Scatter from Pip up close",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives Pip within 40 px, it runs away from it, then shows !."
+   },
+   "data": {
+    "commit": 0.8,
+    "cooldown": 4,
+    "priority": 78,
+    "urgency": 1,
+    "within": 40
+   }
+  },
+  {
+   "id": "rule:k3_crbeetle/bt_curious:poke",
+   "label": "Beetle: Sniffs new things",
+   "kind": "rule",
+   "meta": {
+    "words": "When it perceives thing or creature and it's new to it, it goes up to it, then does, in order: shows ?, then keeps away from it."
+   },
+   "data": {
+    "commit": 0.2,
+    "cooldown": 15,
+    "priority": 20,
+    "urgency": 0.4,
+    "within": 0
+   }
+  }
+ ],
+ "template": "at_open_field",
+ "text": "Two birds peck the yard; a beetle trundles up and they don't mind; Biscuit comes and they scatter (§30.10, 2).",
+ "updated": "2026-10-09T00:31:50.789Z",
+ "versions": {
+  "move:jab": "e8322b55",
+  "rule:k1_cryardbird/bt_birds_scatter:fears:0": "079faaef",
+  "rule:k1_cryardbird/bt_birds_scatter:noise": "e57245ba",
+  "rule:k1_cryardbird/scatter_pip": "e1de3891",
+  "rule:k2_cryardbird/bt_birds_scatter:fears:0": "079faaef",
+  "rule:k2_cryardbird/bt_birds_scatter:noise": "e57245ba",
+  "rule:k2_cryardbird/scatter_pip": "e1de3891",
+  "rule:k3_crbeetle/bt_curious:poke": "05d7105d"
+ }
+}

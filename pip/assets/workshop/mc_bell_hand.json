@@ -1,0 +1,166 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_bell_hand",
+ "name": "Bell on a post",
+ "label": "Bell on a post",
+ "era": "1890s",
+ "cat": "Mechanisms/Bells and targets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "free",
+ "mount": "floor",
+ "foot": {
+  "w": 8,
+  "d": 6
+ },
+ "meta": {
+  "h": 22
+ },
+ "regions": {
+  "post": {
+   "label": "Post",
+   "mat": "walnut"
+  },
+  "bell": {
+   "label": "Bell",
+   "mat": "brass"
+  }
+ },
+ "parts": [
+  {
+   "id": "foot",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -3,
+    0.8
+   ],
+   "size": [
+    8,
+    6,
+    1.6
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "post",
+   "bevel": 0.4
+  },
+  {
+   "id": "post",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -3,
+    9
+   ],
+   "size": [
+    1.6,
+    1.6,
+    15
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "post"
+  },
+  {
+   "id": "arm",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    2,
+    -3,
+    16.6
+   ],
+   "size": [
+    5,
+    1,
+    1
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "post"
+  },
+  {
+   "id": "bell",
+   "name": "lathe",
+   "kind": "lathe",
+   "pos": [
+    4,
+    -3,
+    13.4
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "bell",
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     0.15,
+     0.95
+    ],
+    [
+     0.5,
+     0.62
+    ],
+    [
+     0.85,
+     0.42
+    ],
+    [
+     1,
+     0.12
+    ]
+   ]
+  }
+ ],
+ "states": [
+  "still",
+  "ring"
+ ],
+ "stateDefs": {
+  "ring": {
+   "parts": {
+    "bell": {
+     "rot": [
+      0,
+      18,
+      0
+     ],
+     "pos": [
+      4.6,
+      -3,
+      13.6
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

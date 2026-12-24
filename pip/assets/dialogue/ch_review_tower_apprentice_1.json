@@ -1,0 +1,285 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_tower_apprentice_1",
+  "who": "ch_review_tower_apprentice_1",
+  "name": "Tam Hollowell",
+  "made": "2026-10-07T14:46:07.220Z",
+  "by": "claude",
+  "job": "j_20261007144523_ee934c",
+  "style": "Quick and polite, with a small sigh when he finds something lost, and lots of lists.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "list",
+      "when": "morning",
+      "with": "",
+      "text": "Good morning! I have the day's list ready. Item one: breakfast.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "Orlo",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, Pip! Master Orlo is somewhere. Probably.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "chores",
+      "when": "evening",
+      "with": "",
+      "text": "Evening! I'm just sweeping up the glowing bits.",
+      "mood": "tired",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "tower",
+      "when": "any",
+      "with": "",
+      "text": "Oh, hello! Welcome to the tower. Please mind the puddle.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Orlo",
+      "when": "any",
+      "with": "",
+      "text": "Orlo once lost his hat while wearing it. I found it. Eventually.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "lessons",
+      "when": "any",
+      "with": "",
+      "text": "I'm learning potions, but mostly I'm learning where Orlo leaves things.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "study",
+      "when": "any",
+      "with": "",
+      "text": "The study is my favourite room. The books smell of dust and adventure.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "labels",
+      "when": "any",
+      "with": "",
+      "text": "I label every bottle. Orlo says labels are cheating. I say they are safe.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "bedroom",
+      "when": "any",
+      "with": "",
+      "text": "The bedroom is cosy upstairs, though the stairs creak. Gently, though.",
+      "mood": "neutral",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "dreams",
+      "when": "any",
+      "with": "",
+      "text": "One day I'll brew a proper potion. Maybe one that cures forgetting.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "rain",
+      "when": "rain",
+      "with": "",
+      "text": "Rain's tapping on the roof. The glowcaps love it, and so do I.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "wind",
+      "when": "wind",
+      "with": "",
+      "text": "Wind's rattling the shutters. I'll fetch more candles.",
+      "mood": "neutral",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "list",
+      "when": "any",
+      "with": "",
+      "text": "I wrote it down!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "Orlo",
+      "when": "any",
+      "with": "",
+      "text": "Master, your hat!",
+      "mood": "surprised",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Third shelf, second jar.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "tower",
+      "when": "any",
+      "with": "",
+      "text": "Mind the puddle, please.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "joy",
+      "when": "any",
+      "with": "",
+      "text": "Brilliant! That's wonderful!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "surprise",
+      "when": "any",
+      "with": "",
+      "text": "Oh! Goodness, you startled me.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "Orlo",
+      "when": "any",
+      "with": "",
+      "text": "Ha! Wait till Orlo hears about this.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "goodbye",
+      "when": "any",
+      "with": "",
+      "text": "Goodbye, Pip! Come back soon, I'll save you a seat.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "goodnight",
+      "when": "evening",
+      "with": "",
+      "text": "Good night. I'll go and find Orlo's slippers.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "love",
+      "with": "",
+      "text": "A honey cake? For me? You're the best, Pip!",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "like",
+      "with": "",
+      "text": "Thank you! That's very useful.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "neutral",
+      "with": "",
+      "text": "Oh, thank you. I'll add it to my list.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "gift",
+      "when": "dislike",
+      "with": "",
+      "text": "Er... thanks. I'll keep it somewhere. Safe. Far away.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "mom",
+      "when": "any",
+      "with": "mom",
+      "text": "Your Mom sounds lovely. Do you think she'd like a potion for tidy shelves?",
+      "mood": "warm",
+      "key": false,
+      "id": "family_1"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Biscuit sounds splendid! Does he fetch lost hats?",
+      "mood": "happy",
+      "key": false,
+      "id": "family_2"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

@@ -1,0 +1,164 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "cloak",
+  "name": "Hooded cloak",
+  "notes": "A long travelling cloak that wraps round, open at the front, with its hood down on the shoulders and a clasp at the throat. Rain and road.",
+  "slot": "back",
+  "layer": "backCloth",
+  "regions": {
+    "clasp": {
+      "label": "Clasp",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Wool",
+      "alt": ["#b8c2a1","#9fb08a","#7d7e6d","#555150"],
+      "ramp": ["#8e996c","#6e7e4a","#5c5d43","#433e37"],
+      "tex": "fab_wool_felt"
+    },
+    "trim": {
+      "label": "Hood lining",
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "backCloth",
+      "views": ["front","side"],
+      "do": [
+        {"let":[["n","FY - top - 3"]]},
+        {"for":{"v":"j","do":[{"let":[["w","side ? 3 + floor(j / 4) : tW + 2 + floor(j / 4)"],["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],["yy","top + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 || i === 0 || i === w - 1 ? pc(rg.main, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {"let":[["n","FY - top - 3"]]},
+        {"for":{"v":"j","do":[{"let":[["w","side ? 3 + floor(j / 4) : tW + 2 + floor(j / 4)"],["xl","side ? tx0 + lean - 1 - floor(j / 3) : tx0 + lean + floor((tW - w) / 2)"],["yy","top + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 || i === 0 || i === w - 1 ? pc(rg.main, xl + i, yy, 1) : pc(rg.main, xl + i, yy, md(i, 3) === 0 ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front","side"],
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","tW / 2 - 1.5"],["so","tW - 3"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {"set":["tx0 + lean + floor(tW / 2) - 1","top","pc(rg.clasp, 0, 0, 1)"]},
+        {"set":["tx0 + lean + floor(tW / 2)","top","pc(rg.clasp, 0, 0, 2)"]}
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["back"],
+      "do": [
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","top - 1","pc(rg.main, tx0 + i, top, 1)"]},{"set":["tx0 + lean + i","top","pc(rg.trim, 0, 0, 1)"]}],"from":1,"lt":true,"to":"tW - 1"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "brown": {
+      "label": "brown",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"tex":null}
+      }
+    },
+    "grey": {
+      "label": "grey",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    },
+    "oilcloth": {
+      "label": "oilcloth",
+      "regions": {
+        "main": {"ramp":["#89885d","#6a6a3a","#5a5039","#413631"],"tex":null},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "red",
+      "regions": {
+        "main": {"alt":["#c8786b","#b8554a","#8d4243","#5f2e37"],"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "flare": "fit.skirt ? 0.03 : 0.12",
+      "from": -9,
+      "neck": false,
+      "open": [0.34,0.2],
+      "pad": 1.45,
+      "region": "main",
+      "to": 10.8
+    },
+    {
+      "kind": "blob",
+      "at": [0,10.4,-3.4],
+      "bone": "torso",
+      "r": [3.6,1.8,1.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,9.8,-4.4],
+      "bone": "torso",
+      "r": [2.8,1.2,0.8],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "at": [0,10.3,3.6],
+      "bone": "torso",
+      "r": [0.8,0.7,0.5],
+      "region": "clasp"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": "ranger",
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 1
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 16,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

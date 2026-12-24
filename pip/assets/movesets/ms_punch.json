@@ -1,0 +1,80 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_punch",
+  "name": "Brass knuckles: punch",
+  "notes": ["Creator C42: gear wave G3's \"punch\" set as a document: the fists' moves under their own names, so a hit counts the knuckles' power.","Played by: Brass knuckles."],
+  "defence": {
+    "dodge": "roll",
+    "parry": "cb_pip_parry"
+  },
+  "draw": null,
+  "for": {
+    "types": ["punch"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": ["lookAround","scratchQ"],
+    "idle": null,
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "A1": {
+      "act": "atk_punch_airPunch"
+    },
+    "L1": {
+      "act": "atk_punch_jab",
+      "charged": {
+        "act": "atk_punch_kick",
+        "levels": [0.6,1.2]
+      },
+      "next": {
+        "light": "L2"
+      }
+    },
+    "L2": {
+      "act": "atk_punch_cross",
+      "next": {
+        "light": "L3"
+      }
+    },
+    "L3": {
+      "act": "atk_punch_kick",
+      "finisher": true
+    },
+    "R1": {
+      "act": "atk_punch_runAtk",
+      "finisher": true
+    },
+    "W1": {
+      "act": "atk_punch_wjab",
+      "next": {
+        "light": "W2"
+      }
+    },
+    "W2": {
+      "act": "atk_punch_wcross",
+      "next": {
+        "light": "W3"
+      }
+    },
+    "W3": {
+      "act": "atk_punch_kick",
+      "finisher": true
+    },
+    "root": {
+      "air:light": "A1",
+      "light": "L1",
+      "run:light": "R1",
+      "walk:light": "W1"
+    }
+  }
+}

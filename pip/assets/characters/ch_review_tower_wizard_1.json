@@ -1,0 +1,227 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_tower_wizard_1",
+  "name": "Orlo Mossgrove",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_tower",
+    "role:wizard"
+  ],
+  "body": {
+    "age": "elder",
+    "height": 1.04,
+    "build": "slim",
+    "type": "masculine",
+    "skin": "skinBrown",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "heart",
+    "eyes": "round",
+    "eyeColour": "#5a3a2a",
+    "brows": "straight",
+    "nose": "hooked",
+    "mouth": "neutral",
+    "ears": "small",
+    "freckles": 0.5,
+    "scars": [],
+    "facialHair": "stubble",
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "balding",
+    "colour": "#d8d4cc",
+    "mode": null
+  },
+  "palette": {
+    "top": "heather",
+    "bottom": "russet",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "forgetful",
+        "gentle",
+        "curious",
+        "absent-minded"
+      ],
+      "sliders": {
+        "kind": 0.38,
+        "bold": 0.4,
+        "funny": 0.55,
+        "busy": 0.76,
+        "tidy": 0.68,
+        "cheerful": 0.6,
+        "brave": 0.61,
+        "curious": 0.56
+      },
+      "summary": "A kindly old wizard who brews wonderful potions and forgets where he put the cork, the spoon and sometimes his hat."
+    },
+    "location": "The Mushroom Wizard's Tower",
+    "home": "The Mushroom Wizard's Tower",
+    "role": "wizard",
+    "purpose": "the wizard at The Mushroom Wizard's Tower",
+    "interests": [
+      "birdsong",
+      "quilting"
+    ],
+    "topics": [
+      "potions",
+      "glowcap mushrooms",
+      "lost spectacles",
+      "the stars"
+    ],
+    "speech": {
+      "style": "Rambling and soft, trailing off mid-thought, then starting again with 'Now, where was I?'",
+      "dialect": "light country",
+      "catchphrases": [
+        "Now, where was I?"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Tam Hollowell",
+        "kind": "mentor",
+        "level": 4,
+        "note": "fond of Tam, though he forgets his name now and then"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up and about",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "at": "r3_kw_dutch_oven1"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "stair landing",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "at": "r3_kw_dutch_oven1"
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "home",
+          "doing": "supper and the evening",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:30",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "glowcaps",
+      "honey cake",
+      "warm tea",
+      "old books"
+    ],
+    "dislikes": [
+      "loud bangs",
+      "cold porridge"
+    ],
+    "gifts": [
+      "honey cake",
+      "glowcap mushrooms"
+    ],
+    "backstory": "Came to Highmere smithy years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Old Orlo",
+    "pronouns": "he / him",
+    "years": "77",
+    "look": "a wizard with silver hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "onwK4e9ZLuTAKqWW03F9",
+    "name": "Daniel",
+    "labels": {
+      "description": "British and steady",
+      "gender": "male"
+    },
+    "age": "old",
+    "accent": "plain prairie",
+    "rate": 0.92,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 0.8,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-tower",
+    "slot": "wizard_1",
+    "role": "wizard",
+    "from": "new",
+    "made": "claude"
+  }
+}

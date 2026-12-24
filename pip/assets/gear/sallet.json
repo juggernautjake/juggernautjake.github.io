@@ -1,0 +1,368 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sallet",
+  "name": "Sallet",
+  "notes": "An open sallet of steel: a rounded skull with a brass-edged brow over the eyes, sweeping down past the ears into a long flared tail over the neck, and a plume. The face shows.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {
+    "main": {
+      "label": "Helm",
+      "alt": ["#b4bccc","#7e869c","#545a72","#363a4e"],
+      "materials": {
+        "iron": {"alt":["#8e8e9c","#66687a","#4a4456","#33293c"],"ramp":["#b7b8c2","#8a8c98","#5f5868","#433a4c"],"tex":"met_iron"}
+      },
+      "ramp": ["#d6dce8","#9ea8bc","#666e88","#40445a"],
+      "tex": "met_hammered"
+    },
+    "plume": {
+      "label": "Plume",
+      "alt": ["#c8786b","#b8554a","#8d4243","#5f2e37"],
+      "ramp": ["#ba605c","#a83a3a","#833039","#592431"],
+      "tex": "fab_velvet"
+    },
+    "slit": {
+      "label": "Sights",
+      "ramp": ["#4a3a4a","#2a1c24","#1d1630","#140e1e"]
+    },
+    "trim": {
+      "label": "Visor edge",
+      "alt": ["#c8b070","#9a8848","#6e6036","#4a3e2c"],
+      "ramp": ["#f2d690","#d8a84a","#a27943","#6b4d37"],
+      "tex": "met_brass_tarnished"
+    }
+  },
+  "hair": "hidden",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B3",
+  "classAffinity": ["warrior","cleric"],
+  "covers": ["hair","ears"],
+  "gate": "highmere",
+  "held": null,
+  "kinds": ["metal"],
+  "material": "steel",
+  "materials": ["steel","iron"],
+  "overlay2d": {
+    "anchor": "head",
+    "letters": {
+      "h": "main.0",
+      "t": "trim.1",
+      "d": "main.3",
+      "M": "main.2",
+      "P": "plume.2",
+      "T": "trim.2",
+      "m": "main.1",
+      "p": "plume.1",
+      "s": "slit.1"
+    },
+    "views": {
+      "back": {
+        "x": -1,
+        "y": -6,
+        "rows": [
+          "....pp......",
+          "....pPp.....",
+          ".....pP.....",
+          "....hmmM....",
+          "..hmmmmmmM..",
+          ".hmmmmmmmmM.",
+          "hmmmmmmmmmmM",
+          "mmmmmmmmmmmM",
+          "mmmmmmmmmmmM",
+          "mmmmmmmmmmMM",
+          "mmmmmmmmmmMM",
+          "mmmmmmmmmmMM",
+          "mmmmmmmmmmMM",
+          "dmmmmmmmmmMd",
+          "dddddddddddd"
+        ]
+      },
+      "front": {
+        "x": -1,
+        "y": -6,
+        "rows": [
+          "........pp..",
+          ".......pPp..",
+          "......pP....",
+          "....hmmM....",
+          "..hmmmmmmM..",
+          ".hmmmmmmmmM.",
+          "hmmmmmmmmmmM",
+          "mmmmmmmmmmmM",
+          "tttttttttttT",
+          "mT........TM",
+          "mT........TM",
+          "mm........MM",
+          "Mm........MM",
+          "dM........Md",
+          ".d........d."
+        ]
+      },
+      "side": {
+        "x": 0,
+        "y": -6,
+        "rows": [
+          "..pp........",
+          ".pPpp.......",
+          "...pP.......",
+          "....hmmM....",
+          "..hmmmmmmM..",
+          ".hmmmmmmmmM.",
+          "hmmmmmmmmmmM",
+          "mmmmmmmmmmmM",
+          "mmmmmmttttTT",
+          "mmmmmmmT....",
+          "MmmmmmmT....",
+          "MMmmmmmT....",
+          "dMMmmmmT....",
+          "dddMmmm.....",
+          "...ddd......"
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "blue plume",
+      "regions": {
+        "plume": {"alt":["#b5c5d8","#9ab4d4","#79819e","#53526c"],"ramp":["#7a86a9","#56689a","#4c4f78","#393556"],"tex":"fab_velvet"}
+      }
+    },
+    "gold": {
+      "label": "gold plume",
+      "regions": {
+        "plume": {"alt":["#eacf90","#e2c070","#a9895c","#6f5746"],"ramp":["#d6b669","#c8a040","#98743d","#654a34"],"tex":"fab_velvet"}
+      }
+    },
+    "green": {
+      "label": "green plume",
+      "regions": {
+        "plume": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":"fab_velvet"}
+      }
+    },
+    "white": {
+      "label": "white plume",
+      "regions": {
+        "plume": {"alt":["#f4e9d0","#efe4c8","#b1a196","#746467"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_velvet"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",0],
+          ["R0","r[0] * 0.82 + 1.0"],
+          ["Y0","-(r[1] * 1.0)"],
+          ["R1","r[0] * 0.98 + 1.0"],
+          ["Y1","-(r[1] * 0.3)"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + ((ca < 0 ? -ca : 0) * max(0, r[1] * 0.1 - yy) * 0.3))"],["y2","yy + ((ca < 0 ? ca : 0) * max(0, -yy - r[1] * 0.5) * 0.25)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) ? null : yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) + 1.0 ? 'trim' : TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",1],
+          ["R0","r[0] * 0.98 + 1.0"],
+          ["Y0","-(r[1] * 0.3)"],
+          ["R1","r[0] + 1.0"],
+          ["Y1","r[1] * 0.25"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + ((ca < 0 ? -ca : 0) * max(0, r[1] * 0.1 - yy) * 0.3))"],["y2","yy + ((ca < 0 ? ca : 0) * max(0, -yy - r[1] * 0.5) * 0.25)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) ? null : yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) + 1.0 ? 'trim' : TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",2],
+          ["R0","r[0] + 1.0"],
+          ["Y0","r[1] * 0.25"],
+          ["R1","r[0] * 0.78 + 0.9"],
+          ["Y1","r[1] * 0.85"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + ((ca < 0 ? -ca : 0) * max(0, r[1] * 0.1 - yy) * 0.3))"],["y2","yy + ((ca < 0 ? ca : 0) * max(0, -yy - r[1] * 0.5) * 0.25)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) ? null : yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) + 1.0 ? 'trim' : TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",3],
+          ["R0","r[0] * 0.78 + 0.9"],
+          ["Y0","r[1] * 0.85"],
+          ["R1","r[0] * 0.4 + 0.5"],
+          ["Y1","r[1] + 1.5"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + ((ca < 0 ? -ca : 0) * max(0, r[1] * 0.1 - yy) * 0.3))"],["y2","yy + ((ca < 0 ? ca : 0) * max(0, -yy - r[1] * 0.5) * 0.25)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) ? null : yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) + 1.0 ? 'trim' : TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["sg",4],
+          ["R0","r[0] * 0.4 + 0.5"],
+          ["Y0","r[1] + 1.5"],
+          ["R1","0"],
+          ["Y1","r[1] + 1.9"],
+          ["dR","R1 - R0"],
+          ["dY","Y1 - Y0"],
+          ["sl","max(0.001, hypot(dR, dY))"],
+          ["nr","dY / sl"],
+          ["ny","-dR / sl"],
+          ["NS","max(1, ceil(sl / 0.3))"],
+          ["zk","(r[2] + 0.9) / (r[0] + 0.9)"],
+          ["cz","-0.3"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {"v":"it","do":[{"let":[["tt","it / NS"],["RR","R0 + dR * tt"],["yy","Y0 + dY * tt"],["fy","yy / r[1]"],["NA","max(8, ceil(2 * PI * max(RR, 0.3) / 0.3))"]]},{"for":{"v":"ja","do":[{"let":[["aa","2 * PI * ja / NA"],["af","aa < PI ? aa : aa - 2 * PI"],["ca","cos(aa)"],["sa","sin(aa)"],["R2","max(0, RR + ((ca < 0 ? -ca : 0) * max(0, r[1] * 0.1 - yy) * 0.3))"],["y2","yy + ((ca < 0 ? ca : 0) * max(0, -yy - r[1] * 0.5) * 0.25)"],["z2","0"]]},{"splat":{"g":"gear","mat":"=yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) ? null : yy < lerp(r[1] * 0.3, -(r[1] * 0.95), smooth(0.9, 2.4, abs(af))) + 1.0 ? 'trim' : TX[\"main\"] === \"met_iron_rust\" || TX[\"main\"] === \"met_moonsteel\" || TX[\"main\"] === \"arm_mail\" ? tone(TX[\"main\"], af * RR, yy, \"main\") : \"main\"","n":"mv(Hd.M, norm([sa * nr, ny, ca * nr / zk]))","o":{"dbias":0.3,"hi":0.55},"p":"add(Hd.c, mv(Hd.M, [sa * R2, y2, cz + z2 + ca * R2 * zk]))"}}],"from":0,"lt":true,"to":"NA"}}],"from":0,"to":"NS"}
+      }
+    },
+    {
+      "kind": "capsule",
+      "a": [0,"r[1] + 1.2",-1],
+      "b": [0,"r[1] + 1.2 + 3.12","-1 - 1.68"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [0.9,2.04],
+      "region": "plume"
+    },
+    {
+      "kind": "capsule",
+      "a": [0,"r[1] + 1.2 + 3.12","-1 - 1.68"],
+      "b": [0,"r[1] + 1.2 + 3.84","-1 - 5.04"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [2.04,1.7999999999999998],
+      "region": "plume"
+    },
+    {
+      "kind": "capsule",
+      "a": [0,"r[1] + 1.2 + 3.84","-1 - 5.04"],
+      "b": [0,"r[1] + 1.2 + 1.92","-1 - 7.919999999999999"],
+      "bone": "head",
+      "hi": 0.4,
+      "r": [1.7999999999999998,0.5],
+      "region": "plume"
+    }
+  ],
+  "rarity": "rare",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 4,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 120
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 4,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 180
+    }
+  },
+  "value": 180,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

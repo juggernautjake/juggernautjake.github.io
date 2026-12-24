@@ -1,0 +1,159 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "kilt",
+  "name": "Kilt",
+  "notes": "A pleated tartan wrap to the knee, belted, over knee stockings.",
+  "slot": "legs",
+  "layer": "legs",
+  "regions": {
+    "main": {
+      "label": "Tartan",
+      "alt": ["#a45f55","#8e3a32","#713033","#4f242e"],
+      "ramp": ["#728765","#4e6a44","#47503f","#363635"],
+      "tex": "fab_plaid"
+    },
+    "stock": {
+      "label": "Stockings",
+      "alt": ["#dbc9a9","#cdb894","#9b8474","#675454"],
+      "ramp": ["#f4e9d0","#efe4c8","#b1a196","#746467"],
+      "tex": "fab_wool_knit"
+    },
+    "trim": {
+      "label": "Belt",
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": ["legs"],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "do": [
+        {"let":[["n","min(4, FY - hipY - 2)"],["bw","side ? 8 : tW"]]},
+        {"for":{"v":"j","do":[{"let":[["w","bw + 0 + floor(j / 9)"],["xl","(side ? cx - 4 : tx0 + floor((tW - w) / 2)) + lean"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.main, xl + i, yy, md(i, 2) + 1) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blue": {
+      "label": "blue tartan",
+      "regions": {
+        "main": {"alt":["#728765","#4e6a44","#47503f","#363635"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_plaid"}
+      }
+    },
+    "brown": {
+      "label": "hunting brown",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_plaid"}
+      }
+    },
+    "grey": {
+      "label": "grey check",
+      "regions": {
+        "main": {"alt":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_madras"}
+      }
+    },
+    "red": {
+      "label": "red tartan",
+      "regions": {
+        "main": {"alt":["#636d8d","#3e4c78","#3d3c62","#302b49"],"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":"fab_plaid"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":0.3,"region":"trim","to":1.2}
+      ],
+      "flare": "fit.skirt ? 0.03 : 0.24",
+      "from": -6.4,
+      "neck": false,
+      "pad": 0.42,
+      "region": "main",
+      "to": 1.2
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.12,
+      "pad": 0.1,
+      "region": "stock",
+      "seg": "shin",
+      "to": 0.9
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "L": "stock.1",
+      "l": "stock.2"
+    },
+    "grandpip": {
+      "L": "stock.1",
+      "l": "stock.2"
+    },
+    "mom": {}
+  },
+  "repaint2d": {
+    "any": {
+      "K": "trim.1",
+      "L": "main.1",
+      "l": "main.2"
+    },
+    "grandpip": {
+      "L": "main.1",
+      "l": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "cuff": "=stock",
+      "patch": "=stock",
+      "trousers": "=stock"
+    }
+  },
+  "set": null,
+  "skirt": true,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "oldTrousers": "=stock"
+    },
+    "humanoid": {
+      "huBottom": "=stock",
+      "huBottomDk": "=stock"
+    }
+  },
+  "value": 7,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

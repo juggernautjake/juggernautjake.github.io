@@ -1,0 +1,52 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "cs_demo_mom_lamp",
+  "name": "Demo: Mom lights the lamp",
+  "about": "A test scene (never triggered in play): Mom walks from the kitchen counter, through the hall, to the hearth in the living room, lights the mantel lamp and says a line, while Pip watches.",
+  "test": true,
+  "where": {
+    "building": "farmhouse",
+    "floor": "ground",
+    "room": "living"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"pip","who":"pip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [],
+  "rules": {
+    "input": "locked",
+    "interruptible": false,
+    "letterbox": true,
+    "music": "duck",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": true,
+    "skip": "toEnd",
+    "world": "hush"
+  },
+  "steps": [
+    {"id":"s1","do":"teleport","who":"pip","to":{"x":112,"y":214,"floor":"ground"},"face":"NW"},
+    {"id":"s2","do":"teleport","who":"mom","to":{"spot":"counter","floor":"ground"}},
+    {"id":"s3","do":"face","who":"pip","target":{"actor":"mom"},"keep":true},
+    {"id":"s4","do":"camera","who":"mom","mode":"follow","dur":0.8},
+    {"id":"s5","do":"walk","who":"mom","to":{"spot":"hearthRug","floor":"ground"},"face":"NW","timeout":30},
+    {"id":"s6","do":"use","who":"mom","act":"lightLantern","dur":1.6,"lamp":"on","obj":"mantel"},
+    {"id":"s7","do":"face","who":"mom","target":{"actor":"pip"}},
+    {"id":"s8","do":"say","who":"mom","text":"There we are, sweetie. A little light by the fire.","mood":"happy"},
+    {"id":"s9","do":"say","who":"pip","text":"Thanks, Mom!","mood":"happy"},
+    {"id":"s10","do":"camera","mode":"pip","dur":1}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": []
+}

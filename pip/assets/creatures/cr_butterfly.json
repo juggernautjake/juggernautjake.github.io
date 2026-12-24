@@ -1,0 +1,128 @@
+{
+  "format": "pip-creature",
+  "v": 3,
+  "id": "cr_butterfly",
+  "name": "Butterfly",
+  "tags": ["creature","bug","type:butterfly"],
+  "registry": 14013,
+  "about": "A bright butterfly with spotted orange wings: it flutters from flower to flower by day and drifts off when Pip comes close.",
+  "actions": ["ac_cr_butterfly_idle","ac_cr_butterfly_startle"],
+  "behaviours": [
+    {
+      "template": "bt_flutter"
+    }
+  ],
+  "from": "cp_flyer",
+  "origin": {
+    "by": "hand"
+  },
+  "profile": {
+    "format": "pip-profile",
+    "v": 2,
+    "combat": {
+      "behaviour": null,
+      "hurt": null,
+      "moveset": null
+    },
+    "core": {
+      "armour": 0,
+      "hp": 2,
+      "mana": 50,
+      "perception": 10,
+      "resist": {},
+      "speed": 72,
+      "stamina": 100,
+      "strength": 3
+    },
+    "danger": 0,
+    "diet": "plants",
+    "loot": {
+      "beaten": "sparkles"
+    },
+    "nature": "bug",
+    "sentience": "instinct",
+    "spawn": {
+      "cap": 3,
+      "chance": 0.8,
+      "group": [1,2],
+      "season": ["spring","summer","autumn"],
+      "time": ["dawn","day"],
+      "weather": ["clear","cloud"],
+      "where": ["garden","flowerbed","meadow"]
+    },
+    "temperament": {
+      "aggression": 0,
+      "bravery": 30,
+      "curiosity": 55,
+      "friendly": 60,
+      "greedy": 10,
+      "loyalty": 50,
+      "pack": 50,
+      "sneaky": 30,
+      "tameable": 30,
+      "territoriality": 20
+    },
+    "weapons": []
+  },
+  "rig": {
+    "format": "pip-creature-rig",
+    "v": 1,
+    "id": "cr_butterfly",
+    "name": "Butterfly",
+    "tags": ["animal","bird"],
+    "size": {
+      "class": "tiny"
+    },
+    "face": {
+      "blush": true,
+      "mouth": "smile"
+    },
+    "about": "Wings: a bird, a bat, a moth. Flaps, glides now and then, bobs in the air; leans into its flight.",
+    "chains": [],
+    "gait": {
+      "kind": "flap",
+      "bob": 2.4,
+      "hover": 14,
+      "hz": 1.2,
+      "speed": {
+        "run": "walk",
+        "walk": "slow"
+      }
+    },
+    "legs": [],
+    "look": {
+      "part": "head",
+      "pitch": 25,
+      "yaw": 50
+    },
+    "mats": {
+      "beak": ["#ffd88a","#f2b04a","#c27e2c","#7a4c1c"],
+      "belly": ["#fff4e0","#f2dcb8","#c8ad88","#88725a"],
+      "edge": ["#9d524e","#5a3a3a","#2a1d1e","#000000"],
+      "feather": ["#885385","#4a3a4a","#1e191e","#000000"],
+      "spot": ["#ffffff","#fbefd0","#f2d18c","#e7a14b"],
+      "wing": ["#ffcf8a","#f6a03c","#d7700f","#8c3c0d"]
+    },
+    "parts": [
+      {"id":"body","tags":["body"],"at":[0,9,2],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":null,"shape":{"kind":"capsule","size":[2.6,1,1],"mat":"feather","r2":2,"to":[0,0,-6]}},
+      {"id":"head","tags":["head"],"at":[0,1,2],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"parent":"body","shape":{"kind":"ellipsoid","size":[5.6,5.4,5.2],"mat":"feather"}},
+      {"id":"eyeL","at":[1.6,0.6,2],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.2,2.2,2.2]}},
+      {"id":"eyeR","at":[-1.6,0.6,2],"joint":{"kind":"fixed"},"parent":"head","shape":{"kind":"eye","size":[2.2,2.2,2.2]}},
+      {"id":"wingL","tags":["wing"],"at":[0.8,0.6,-1.6],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"flap","amp":30,"axis":"z","bias":0,"hz":3},"parent":"body","rest":[0,0,48],"shape":{"kind":"disc","size":[13,0.6,12],"mat":"wing","off":[6,0,1]}},
+      {"id":"wingR","tags":["wing"],"at":[-0.8,0.6,-1.6],"joint":{"kind":"ball","max":[60,60,60],"min":[-60,-60,-60]},"motion":{"kind":"flap","amp":-30,"axis":"z","bias":0,"hz":3},"parent":"body","rest":[0,0,-48],"shape":{"kind":"disc","size":[13,0.6,12],"mat":"wing","off":[-6,0,1]}},
+      {"id":"hindL","at":[2.4,0,-6],"joint":{"kind":"fixed"},"parent":"wingL","shape":{"kind":"disc","size":[8,0.5,7],"mat":"wing","off":[2,0,0]}},
+      {"id":"hindR","at":[-2.4,0,-6],"joint":{"kind":"fixed"},"parent":"wingR","shape":{"kind":"disc","size":[8,0.5,7],"mat":"wing","off":[-2,0,0]}},
+      {"id":"spotAL","at":[8.6,0.4,2],"joint":{"kind":"fixed"},"parent":"wingL","shape":{"kind":"disc","size":[3.4,0.3,3.4],"mat":"spot"}},
+      {"id":"spotAR","at":[-8.6,0.4,2],"joint":{"kind":"fixed"},"parent":"wingR","shape":{"kind":"disc","size":[3.4,0.3,3.4],"mat":"spot"}},
+      {"id":"edgeL","at":[11,0.2,1.4],"joint":{"kind":"fixed"},"parent":"wingL","shape":{"kind":"disc","size":[3,0.3,7],"mat":"edge"}},
+      {"id":"edgeR","at":[-11,0.2,1.4],"joint":{"kind":"fixed"},"parent":"wingR","shape":{"kind":"disc","size":[3,0.3,7],"mat":"edge"}},
+      {"id":"antL","at":[1,2.2,1.2],"joint":{"kind":"ball","max":[45,45,45],"min":[-45,-45,-45]},"motion":{"kind":"spring","amp":8,"axis":"z","hz":2},"parent":"head","shape":{"kind":"capsule","size":[0.7,1,1],"mat":"feather","r2":0.7,"to":[1.6,3.4,2]}},
+      {"id":"antR","at":[-1,2.2,1.2],"joint":{"kind":"ball","max":[45,45,45],"min":[-45,-45,-45]},"motion":{"kind":"spring","amp":-8,"axis":"z","hz":2,"phase":0.5},"parent":"head","shape":{"kind":"capsule","size":[0.7,1,1],"mat":"feather","r2":0.7,"to":[-1.6,3.4,2]}},
+      {"id":"antTipL","at":[1.6,3.4,2],"joint":{"kind":"fixed"},"parent":"antL","shape":{"kind":"sphere","size":[1.4,1.4,1.4],"mat":"feather"}},
+      {"id":"antTipR","at":[-1.6,3.4,2],"joint":{"kind":"fixed"},"parent":"antR","shape":{"kind":"sphere","size":[1.4,1.4,1.4],"mat":"feather"}}
+    ],
+    "plan": "flyer",
+    "scale": 0.7
+  },
+  "version": 1
+}

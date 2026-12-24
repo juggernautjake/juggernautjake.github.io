@@ -1,0 +1,748 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "wk_chop",
+ "name": "Chop wood",
+ "status": "approved",
+ "notes": [
+  "Gear wave G4: the axe's work act (tools/creator/gear-waves/g4-work.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 320,
+   "ease": "out",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.3,
+    "x": 0.5,
+    "lean": -0.16,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -8.17,
+      5.63,
+      3.07
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.2,
+      7,
+      0
+     ],
+     "fist": 1,
+     "elbow": 0.2
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "weapon": {
+     "kind": "axe",
+     "at": "hand",
+     "dir": [
+      0.08,
+      0.4,
+      -0.92
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkChop",
+    0
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 256,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.65,
+    "sy": 0.955,
+    "x": 0.5,
+    "lean": 0.245,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -15.692,
+      -1.045,
+      10.413
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.2,
+      -0.65,
+      4.8
+     ],
+     "fist": 1,
+     "elbow": 0.725
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "shout",
+    "weapon": {
+     "kind": "axe",
+     "at": "hand",
+     "dir": [
+      0.02,
+      -0.65,
+      0.032
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkChop",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 80,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "hit"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -2.1,
+    "sy": 0.94,
+    "x": 0.5,
+    "lean": 0.38,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -18.2,
+      -3.27,
+      12.86
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.2,
+      -3.2,
+      6.4
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "shout",
+    "weapon": {
+     "kind": "axe",
+     "at": "hand",
+     "dir": [
+      0,
+      -1,
+      0.35
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkChop",
+    1
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 300,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -1.6,
+    "x": 0.5,
+    "lean": 0.3,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -8.55,
+      -0.63,
+      4.06
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.4,
+      -3.4,
+      5.2
+     ],
+     "fist": 1,
+     "elbow": 0.9
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "weapon": {
+     "kind": "axe",
+     "at": "hand",
+     "dir": [
+      0,
+      -0.9,
+      0.5
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkChop",
+    2
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 240,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "y": -0.95,
+    "x": 0.5,
+    "lean": 0.07,
+    "side": -0.04,
+    "head": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "armL": {
+     "hand": [
+      -8.36,
+      2.5,
+      3.565
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.3,
+      1.8,
+      2.6
+     ],
+     "fist": 1,
+     "elbow": 0.55
+    },
+    "legL": {
+     "foot": [
+      0.7,
+      0,
+      1.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.1,
+      0,
+      -0.3
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "weapon": {
+     "kind": "axe",
+     "at": "hand",
+     "dir": [
+      0.04,
+      -0.25,
+      -0.21
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "atkChop",
+    2
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "wk_chop",
+  "name": "Chop wood",
+  "frames": [
+   {
+    "d": 320,
+    "p": {
+     "y": -0.3,
+     "x": 0.5,
+     "lean": -0.16,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -8.17,
+       5.63,
+       3.07
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.2,
+       7,
+       0
+      ],
+      "fist": 1,
+      "elbow": 0.2
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "weapon": {
+      "kind": "axe",
+      "at": "hand",
+      "dir": [
+       0.08,
+       0.4,
+       -0.92
+      ]
+     }
+    },
+    "m2d": [
+     "atkChop",
+     0
+    ]
+   },
+   {
+    "d": 256,
+    "p": {
+     "y": -1.65,
+     "sy": 0.955,
+     "x": 0.5,
+     "lean": 0.245,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -15.692,
+       -1.045,
+       10.413
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.2,
+       -0.65,
+       4.8
+      ],
+      "fist": 1,
+      "elbow": 0.725
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "shout",
+     "weapon": {
+      "kind": "axe",
+      "at": "hand",
+      "dir": [
+       0.02,
+       -0.65,
+       0.032
+      ]
+     }
+    },
+    "m2d": [
+     "atkChop",
+     0
+    ]
+   },
+   {
+    "d": 80,
+    "ev": "hit",
+    "p": {
+     "y": -2.1,
+     "sy": 0.94,
+     "x": 0.5,
+     "lean": 0.38,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -18.2,
+       -3.27,
+       12.86
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.2,
+       -3.2,
+       6.4
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "shout",
+     "weapon": {
+      "kind": "axe",
+      "at": "hand",
+      "dir": [
+       0,
+       -1,
+       0.35
+      ]
+     }
+    },
+    "m2d": [
+     "atkChop",
+     1
+    ]
+   },
+   {
+    "d": 300,
+    "p": {
+     "y": -1.6,
+     "x": 0.5,
+     "lean": 0.3,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -8.55,
+       -0.63,
+       4.06
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.4,
+       -3.4,
+       5.2
+      ],
+      "fist": 1,
+      "elbow": 0.9
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "weapon": {
+      "kind": "axe",
+      "at": "hand",
+      "dir": [
+       0,
+       -0.9,
+       0.5
+      ]
+     }
+    },
+    "m2d": [
+     "atkChop",
+     2
+    ]
+   },
+   {
+    "d": 240,
+    "p": {
+     "y": -0.95,
+     "x": 0.5,
+     "lean": 0.07,
+     "side": -0.04,
+     "head": [
+      0.02,
+      0.05,
+      0.06
+     ],
+     "armL": {
+      "hand": [
+       -8.36,
+       2.5,
+       3.565
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.3,
+       1.8,
+       2.6
+      ],
+      "fist": 1,
+      "elbow": 0.55
+     },
+     "legL": {
+      "foot": [
+       0.7,
+       0,
+       1.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.1,
+       0,
+       -0.3
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "weapon": {
+      "kind": "axe",
+      "at": "hand",
+      "dir": [
+       0.04,
+       -0.25,
+       -0.21
+      ]
+     }
+    },
+    "m2d": [
+     "atkChop",
+     2
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": true,
+  "map2d": {
+   "pip": "atkChop",
+   "npc": "stand"
+  },
+  "ms": 1196,
+  "who": "any",
+  "tool": "axe",
+  "work": "chop"
+ },
+ "iters": [],
+ "loop": true,
+ "map2d": {
+  "pip": "atkChop",
+  "npc": "stand"
+ },
+ "mood": "content",
+ "prompt": "",
+ "who": "any",
+ "tool": "axe",
+ "wave": "G4",
+ "work": "chop"
+}

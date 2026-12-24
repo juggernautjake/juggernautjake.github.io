@@ -1,0 +1,141 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "moccasins",
+  "name": "Moccasins",
+  "notes": "Soft hide shoes with a beaded band and a fringed cuff. Quiet feet: good for sneaking.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Hide",
+      "alt": ["#e3cc9e","#d8bc84","#a28669","#6b554d"],
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "tex": "fab_leather"
+    },
+    "trim": {
+      "label": "Beads",
+      "alt": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],
+      "ramp": ["#7a86a9","#56689a","#4c4f78","#393556"],
+      "tex": "fab_polka"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "held": null,
+  "kinds": ["hide"],
+  "material": "hide",
+  "materials": ["hide"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "smoked",
+      "regions": {
+        "main": {"alt":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":"fab_leather"}
+      }
+    },
+    "red": {
+      "label": "red beads",
+      "regions": {
+        "trim": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":"fab_polka"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.4,1.05],
+      "bone": "footL",
+      "r": [1.8,1.2,2.5],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.4,1.05],
+      "bone": "footR",
+      "r": [1.8,1.2,2.5],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.2,2],
+      "bone": "footL",
+      "r": [0.9,0.4,0.6],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.2,2],
+      "bone": "footR",
+      "r": [0.9,0.4,0.6],
+      "region": "trim"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.8,
+      "pad": 0.38,
+      "region": "main",
+      "seg": "shin",
+      "to": 1
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 1,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "value": 7,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

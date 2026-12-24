@@ -1,0 +1,55 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_knit",
+  "name": "Mom knits (hand-made)",
+  "about": "Mom knits in her rocker on the porch. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"Mom's chores, at least every few minutes","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"knit\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":30,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:knit","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "Mom's chores, at least every few minutes"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:knit",
+    "tune": {}
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "locket",
+  "name": "Locket",
+  "notes": "A little heart-shaped locket that opens on a hinge: there's room inside for a picture.",
+  "slot": "neck",
+  "layer": "neck",
+  "abilities": [],
+  "ai": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "kinds": [],
+  "material": "brass",
+  "materials": ["brass","gold"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {
+          "let": [
+            ["mx","tx0 + lean + floor(tW / 2)"]
+          ]
+        },
+        {
+          "if": "back",
+          "then": [
+            {
+              "for": {
+                "v": "x",
+                "from": "tx0 + 2 + lean",
+                "to": "tx0 + tW - 2 + lean",
+                "lt": true,
+                "do": [
+                  {
+                    "set": ["x","top","pc(rg.chain,x,top,1)"]
+                  }
+                ]
+              }
+            }
+          ],
+          "else": [
+            {
+              "if": "side",
+              "then": [
+                {
+                  "set": ["tx0 + lean + tW - 2","top + 2","pc(rg.gem,0,0,0)"]
+                }
+              ],
+              "else": [
+                {
+                  "set": ["mx - 2","top","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx + 1","top","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx - 1","top + 1","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx","top + 1","pc(rg.chain,0,0,1)"]
+                },
+                {
+                  "set": ["mx - 1","top + 2","pc(rg.setting,0,0,1)"]
+                },
+                {
+                  "set": ["mx","top + 2","pc(rg.gem,0,0,0)"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "rose": {
+      "label": "rose gold",
+      "regions": {
+        "gem": {
+          "ramp": ["#f8c098","#d88850","#a05a34","#6a3824"],
+          "alt": ["#cb9d7d","#b17042","#834a2b","#572e1e"],
+          "tex": "met_brass"
+        },
+        "chain": {
+          "ramp": ["#f8c098","#d88850","#a05a34","#6a3824"],
+          "alt": ["#cb9d7d","#b17042","#834a2b","#572e1e"],
+          "tex": "met_brass"
+        },
+        "setting": {
+          "ramp": ["#f8c098","#d88850","#a05a34","#6a3824"],
+          "alt": ["#cb9d7d","#b17042","#834a2b","#572e1e"],
+          "tex": "met_brass"
+        }
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "op",
+      "op": {
+        "let": [
+          ["cy","9.9 * ky"]
+        ]
+      }
+    },
+    {
+      "kind": "op",
+      "op": {
+        "for": {
+          "v": "i",
+          "from": 0,
+          "to": 14,
+          "do": [
+            {
+              "let": [
+                ["a","-1.5 + i * 3.0 / 14"]
+              ]
+            },
+            {
+              "let": [
+                [
+                  "qq",
+                  "[sin(a) * (ringX(cy) + 0.45), cy + cos(a) * 0.3 - (1 - abs(sin(a))) * 1.98, -cos(a) * (ringZ(cy) + 0.45) - (1 - abs(sin(a))) * 0.4]"
+                ]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(T.o, mv(T.M, [qq[0], qq[1], -qq[2]]))",
+                "r": [0.32,0.32,0.32],
+                "M": "T.M",
+                "mat": "chain",
+                "g": "neck",
+                "o": {
+                  "hi": 0.55,
+                  "dbias": 0.5
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,6.300000000000001,"ringZ(6.300000000000001 * ky) / kz + 0.45"],
+      "r": [0.98,1.02,0.55],
+      "region": "setting",
+      "hi": 0.55,
+      "dbias": 0.7
+    },
+    {
+      "kind": "blob",
+      "bone": "torso",
+      "at": [0,6.300000000000001,"ringZ(6.300000000000001 * ky) / kz + 0.85"],
+      "r": [0.68,0.77,0.4],
+      "region": "gem",
+      "hi": 0.3,
+      "dbias": 0.9
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "chain": {
+      "label": "Chain",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass",
+      "materials": {
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    },
+    "gem": {
+      "label": "Locket",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass",
+      "materials": {
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    },
+    "setting": {
+      "label": "Hinge",
+      "ramp": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+      "alt": ["#ccb36e","#b3883b","#865e23","#553b16"],
+      "tex": "met_brass",
+      "materials": {
+        "gold": {
+          "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+          "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+          "tex": "met_brass"
+        }
+      }
+    }
+  },
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 1,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "story": {
+    "picture": true
+  },
+  "tiers": {
+    "brass": {
+      "band": "B0",
+      "rarity": "uncommon",
+      "value": 10,
+      "stats": {
+        "armor": 0,
+        "luck": 1,
+        "magic": 0,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    },
+    "gold": {
+      "band": "B1",
+      "rarity": "uncommon",
+      "value": 30,
+      "stats": {
+        "armor": 0,
+        "luck": 2,
+        "magic": 0,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "value": 10,
+  "variants": ["material","colour presets","golden"],
+  "wave": "G4"
+}

@@ -1,0 +1,52 @@
+{
+  "format": "pip-profile",
+  "v": 2,
+  "name": "The chickens",
+  "size": "small",
+  "about": "The hens: busy, social and easily startled. Described as they are (C50.2): the game's own code still runs them; nothing here changes what they do.",
+  "combat": {
+    "behaviour": null,
+    "hurt": null,
+    "moveset": null
+  },
+  "core": {
+    "armour": 0,
+    "hp": 10,
+    "mana": 0,
+    "perception": 8,
+    "resist": {},
+    "speed": 55,
+    "stamina": 60,
+    "strength": 1
+  },
+  "danger": 0,
+  "diet": "seeds",
+  "loot": {
+    "beaten": "flees"
+  },
+  "nature": "bird",
+  "sentience": "animal",
+  "spawn": {
+    "cap": 6,
+    "chance": 1,
+    "group": [2,5],
+    "season": [],
+    "time": ["dawn","day","dusk"],
+    "weather": [],
+    "where": ["coop","yard"]
+  },
+  "temperament": {
+    "aggression": 10,
+    "bravery": 30,
+    "curiosity": 60,
+    "friendly": 60,
+    "greedy": 50,
+    "loyalty": 50,
+    "pack": 85,
+    "sneaky": 10,
+    "tameable": 90,
+    "territoriality": 30
+  },
+  "weapons": [],
+  "who": "chicken"
+}

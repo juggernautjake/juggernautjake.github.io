@@ -1,0 +1,56 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_moment_chat",
+  "name": "Mom and GrandPip chat (hand-made)",
+  "about": "Mom comes out to the rocker and they chat (“Lovely day, Pa.” “Mm. Finest kind.”), then laugh together. Hand-made in shared/village-core.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"Mom's chores, now and then","mirror":true,"note":"shared/village-core.js (the dev console's moment buttons start it too: vil.trigger(\"chat\"))"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 1,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"m1","do":"legacy","est":20,"note":"the family's own code plays it (it waits its turn on the stage)","scene":"moment:chat","timeout":120}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": false,
+    "facts": [
+      {
+        "label": "Starts",
+        "value": "Mom's chores, now and then"
+      }
+    ],
+    "file": "shared/village-core.js",
+    "params": [],
+    "rules": [],
+    "scene": "moment:chat",
+    "tune": {}
+  }
+}

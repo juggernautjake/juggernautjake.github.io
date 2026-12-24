@@ -1,0 +1,231 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_forge_smith_1",
+  "name": "Bram Ironwood",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_forge",
+    "role:smith"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.1,
+    "build": "broad",
+    "type": "masculine",
+    "skin": "skinBrown"
+  },
+  "face": {
+    "head": "square",
+    "eyes": "sharp",
+    "eyeColour": "#3a2a1a",
+    "brows": "thick",
+    "nose": "round",
+    "mouth": "neutral",
+    "facialHair": "beard",
+    "scars": [
+      "brow"
+    ]
+  },
+  "hair": {
+    "style": "cropped",
+    "colour": "#2a1e1c"
+  },
+  "palette": {
+    "top": "heather",
+    "bottom": "russet",
+    "sleeves": "long",
+    "under": "tunic",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "patient",
+        "hardworking",
+        "dryly funny",
+        "generous"
+      ],
+      "sliders": {
+        "kind": 0.77,
+        "bold": 0.61,
+        "funny": 0.73,
+        "busy": 0.32,
+        "tidy": 0.7,
+        "cheerful": 0.6,
+        "brave": 0.38,
+        "curious": 0.45
+      },
+      "summary": "A broad, patient blacksmith who hums over the forge and mends every farm tool in the valley."
+    },
+    "location": "The Ringing Anvil",
+    "home": "a cottage down the road",
+    "role": "blacksmith",
+    "purpose": "the blacksmith at The Ringing Anvil",
+    "interests": [
+      "old maps",
+      "the fiddle"
+    ],
+    "topics": [
+      "the forge",
+      "horseshoes",
+      "mending tools",
+      "the road into town"
+    ],
+    "speech": {
+      "style": "Slow and steady, with a rumbling chuckle and a few forge sayings.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Strike while the iron's warm!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "up and about",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "acts": [
+            "wk_hammer",
+            "wipeBrow"
+          ],
+          "at": "r1_fp_iron1"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "forge",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "18:00",
+          "where": "work",
+          "doing": "at work",
+          "with": "",
+          "act": "",
+          "acts": [
+            "wk_hammer",
+            "wipeBrow"
+          ],
+          "at": "r1_fp_iron1"
+        },
+        {
+          "from": "18:00",
+          "to": "21:30",
+          "where": "the town",
+          "doing": "supper and the evening",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "21:30",
+          "to": "06:30",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "apple pie",
+      "fresh cider",
+      "honey cakes",
+      "good iron nails"
+    ],
+    "dislikes": [
+      "rust",
+      "being rushed",
+      "cold stew"
+    ],
+    "gifts": [
+      "honey cakes",
+      "apple pie"
+    ],
+    "backstory": "Came to Highmere bakery years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Old Bram",
+    "pronouns": "he / him",
+    "years": "42",
+    "look": "a smith with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "iP95p4xoKVk53GoZ742B",
+    "name": "Chris",
+    "labels": {
+      "description": "casual",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "leatherCap",
+    "body": "shirt~oatmeal",
+    "waist": "apron@leather",
+    "hands": "workGloves~sooty",
+    "legs": "trousers~black",
+    "feet": "clogs~dark"
+  },
+  "gen": {
+    "building": "review-forge",
+    "slot": "smith_1",
+    "role": "smith",
+    "from": "ch_sample_smith",
+    "made": "claude"
+  }
+}

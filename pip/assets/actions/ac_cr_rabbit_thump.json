@@ -1,0 +1,130 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "ac_cr_rabbit_thump",
+  "name": "Thump a warning",
+  "status": "full",
+  "notes": [
+    {
+      "at": "2026-10-09T00:00:00.000Z",
+      "text": "Keyed by hand for CW1 (C58): its thump; its move is its gait."
+    }
+  ],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,14],
+        "root": {"y":0.8,"pitch":-7}
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [
+        {"name":"tap","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,14],
+        "root": {"y":-0.3,"pitch":2}
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 110,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,14],
+        "root": {"y":0.8,"pitch":-7}
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 80,
+      "ease": "io",
+      "ev": [
+        {"name":"tap","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,14],
+        "root": {"y":-0.3,"pitch":2}
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 250,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "cr": 1,
+        "look": [0,16]
+      }
+    }
+  ],
+  "ai": [],
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "ac_cr_rabbit_thump",
+    "name": "Thump a warning",
+    "frames": [
+      {"d":110,"p":{"cr":1,"look":[0,14],"root":{"y":0.8,"pitch":-7}}},
+      {"d":80,"ev":"sfx:tap","p":{"cr":1,"look":[0,14],"root":{"y":-0.3,"pitch":2}}},
+      {"d":110,"p":{"cr":1,"look":[0,14],"root":{"y":0.8,"pitch":-7}}},
+      {"d":80,"ev":"sfx:tap","p":{"cr":1,"look":[0,14],"root":{"y":-0.3,"pitch":2}}},
+      {"d":250,"p":{"cr":1,"look":[0,16]}}
+    ],
+    "face": null,
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "",
+      "pip": ""
+    },
+    "ms": 630,
+    "who": "cr:cr_rabbit"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "",
+    "pip": ""
+  },
+  "mood": "alert",
+  "prompt": "thump a warning",
+  "track2d": "families",
+  "who": "cr:cr_rabbit"
+}

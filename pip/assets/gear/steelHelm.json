@@ -1,0 +1,114 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "steelHelm",
+  "name": "Moonsteel helm",
+  "notes": "A rounded steel cap down to the brow, a riveted band, a moon-blue crest, a nose guard and cheek plates; measures-relative (the head's own radii), so it fits every head.",
+  "slot": "head",
+  "layer": "head",
+  "regions": {},
+  "hair": "hidden",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "art2d": "steelHelm",
+  "band": "B2",
+  "classAffinity": ["warrior","cleric"],
+  "code3d": {
+    "hat/steelHelm": {
+      "draw": [
+        {"blob":{"M":"Hd.M","c":"add(Hd.c, mv(Hd.M, [0, 0.6, -0.3]))","g":"gear","mat":"=u[1] < low ? null : u[1] < low + 0.15 ? (abs(sin(atan2(u[0], u[2]) * 5)) > 0.93 ? 'moonsteel' : 'moonsteelRim') : abs(u[0]) < 0.11 && u[1] > 0.35 ? 'moonsteelRim' : 'moonsteel'","o":{"hi":0.55},"pre":[["A","abs(atan2(u[0], u[2]))"],["low","A < 1.3 ? 0.12 : lerp(0.12, -0.32, smooth(1.3, 2.4, A))"]],"r":"[r[0] + 1.3, r[1] + 0.9, r[2] + 1.3]"}},
+        {"for":{"v":"i","do":[{"let":{"a":"-0.95 + i * 0.32"}},{"let":{"q":"[0, 0.6 + cos(a) * (r[1] + 1.3), -0.3 + sin(a) * (r[2] + 1.6)]"}},{"blob":{"M":"Hd.M","c":"add(Hd.c, mv(Hd.M, q))","g":"gear","mat":"moonsteelRim","o":{"dbias":0.4,"hi":0.5},"r":[0.55,0.75,0.75]}}],"from":0,"to":6}},
+        {"capsule":{"a":"add(Hd.c, mv(Hd.M, [0, 2.2, r[2] + 0.9]))","b":"add(Hd.c, mv(Hd.M, [0, -1.5, r[2] + 0.7]))","front":[0,0,1],"g":"gear","mat":"moonsteel","o":{"dbias":1.2,"hi":0.5},"ra":0.7,"rb":0.55}},
+        {"each":{"v":"sx","do":[{"blob":{"M":"Hd.M","c":"add(Hd.c, mv(Hd.M, [sx * (r[0] + 0.4), -0.6, -0.6]))","g":"gear","mat":"=u[1] < -0.8 ? 'moonsteelRim' : 'moonsteelDk'","o":{"dbias":0.4,"hi":0.55},"r":[0.8,2.9,2.6]}}],"in":"[-1, 1]"}}
+      ]
+    }
+  },
+  "covers": ["hair","ears"],
+  "from": "Mom",
+  "held": null,
+  "human2d": {
+    "layer": "head",
+    "parts": [
+      {"layer":"head","do":[{"x":"hx - 1","y":"hy - 4","rows":{"back":[".....cc.....","...hhcchh...","..hhhcchhd..",".hhhhcchhhd.",".hhhhcchhhd.","bBbbBbbBbbBb","dddddddddddd","dhdhdhdhdhdd",".dddddddddd.","............"],"front":[".....cc.....","...hgcchh...","..hHhcchhd..",".hHhhcchhhd.",".hhhhcchhhd.","bBbbBbbBbbBb","dd...nn...dd","dd...nn...dd","dd...nn...dd","d..........d"],"side":["....cccc....","..hgHhhhh...",".hHhhhhhhh..","hHhhhhhhhhd.","hhhhhhhhhhd.","bBbbBbbBbbbb","dd........n.","dd........n.","dd..........","d..........."]}}]}
+    ]
+  },
+  "kinds": ["metal"],
+  "material": "moonsteel",
+  "materials": ["moonsteel"],
+  "overlay2d": null,
+  "pal2d": {
+    "h": "#a9b8d4",
+    "d": "#6f7e9f",
+    "B": "#e8f2ff",
+    "D": "#414a68",
+    "H": "#d6e2f4",
+    "b": "#8a99ba",
+    "c": "#86b6ec",
+    "g": "#ffffff",
+    "n": "#a4b4d4"
+  },
+  "parts3d": [],
+  "pip2d": {
+    "steelHelm": {
+      "slot": "head",
+      "colours": {
+        "h": "#a9b8d4",
+        "d": "#6f7e9f",
+        "B": "#e8f2ff",
+        "D": "#414a68",
+        "H": "#d6e2f4",
+        "b": "#8a99ba",
+        "c": "#86b6ec",
+        "g": "#ffffff",
+        "n": "#a4b4d4"
+      },
+      "draw": [
+        {"x":"hx - 1","y":"hy - 4","rows":{"back":[".....cc.....","...hhcchh...","..hhhcchhd..",".hhhhcchhhd.",".hhhhcchhhd.","bBbbBbbBbbBb","dddddddddddd","dhdhdhdhdhdd",".dddddddddd.","............"],"front":[".....cc.....","...hgcchh...","..hHhcchhd..",".hHhhcchhhd.",".hhhhcchhhd.","bBbbBbbBbbBb","dd...nn...dd","dd...nn...dd","dd...nn...dd","d..........d"],"side":["....cccc....","..hgHhhhh...",".hHhhhhhhh..","hHhhhhhhhhd.","hhhhhhhhhhd.","bBbbBbbBbbbb","dd........n.","dd........n.","dd..........","d..........."]}}
+      ]
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": {
+    "knit": {
+      "needles": 1,
+      "pages": 1,
+      "steelYarn": 1
+    }
+  },
+  "rig": {
+    "hair": null,
+    "hat": "steelHelm"
+  },
+  "set": "moonsteel",
+  "src": "knit",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 1,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 40,
+  "variants": [],
+  "wardrobe": {
+    "name": "Moonsteel helm",
+    "slot": "head",
+    "armor": 2,
+    "art2d": "steelHelm",
+    "from": "Mom",
+    "rig": {
+      "hair": null,
+      "hat": "steelHelm"
+    },
+    "set": "moonsteel"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "format": "pip-character",
+  "v": 2,
+  "id": "ch_sheriffs_office_with_two_cells_and_o_prisoner_1",
+  "name": "Fenwick Doolin",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:sheriffs_office_with_two_cells_and_o",
+    "role:prisoner"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 0.93,
+    "build": "average",
+    "type": "masculine",
+    "skin": "skinRose",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "heart",
+    "eyes": "kind",
+    "eyeColour": "#6a8ab0",
+    "brows": "stern",
+    "nose": "button",
+    "mouth": "grin",
+    "ears": "small",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "curly",
+    "colour": "#e8d090",
+    "mode": null
+  },
+  "palette": {
+    "top": "walnut",
+    "bottom": "slate",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "sleepy",
+        "gentle",
+        "honest",
+        "hungry"
+      ],
+      "sliders": {
+        "kind": 0.72,
+        "bold": 0.37,
+        "funny": 0.61,
+        "busy": 0.58,
+        "tidy": 0.47,
+        "cheerful": 0.6,
+        "brave": 0.5,
+        "curious": 0.37
+      },
+      "summary": "A drowsy, good-natured baker's cousin napping in cell 1 after helping himself to a cooling pie."
+    },
+    "location": "The Willow Creek Lockup",
+    "home": "The Willow Creek Lockup",
+    "role": "prisoner",
+    "purpose": "Pip could bake or fetch a fresh pie and carry it, with an apology, to Widow Harrow so Fen can make amends.",
+    "interests": [
+      "birdsong",
+      "quilting"
+    ],
+    "topics": [
+      "pie",
+      "naps",
+      "the cell's creaky cot",
+      "the lamplight"
+    ],
+    "speech": {
+      "style": "Slow and yawny, trailing off mid-thought, always polite.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Just five more winks."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 1,
+        "note": "the farm boy"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "07:00",
+          "to": "09:00",
+          "where": "cell_r2",
+          "doing": "a slow breakfast",
+          "with": "",
+          "act": "eat",
+          "confine": "r2"
+        },
+        {
+          "from": "09:00",
+          "to": "12:00",
+          "where": "cell_r2",
+          "doing": "pacing the cell",
+          "with": "",
+          "act": "pace",
+          "confine": "r2"
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "cell_r2",
+          "doing": "dinner on a tin plate",
+          "with": "",
+          "act": "eat",
+          "confine": "r2"
+        },
+        {
+          "from": "13:00",
+          "to": "16:00",
+          "where": "cell_r2",
+          "doing": "talking through the bars",
+          "with": "",
+          "act": "talk",
+          "confine": "r2"
+        },
+        {
+          "from": "16:00",
+          "to": "21:00",
+          "where": "cell_r2",
+          "doing": "sitting on the cot, humming",
+          "with": "",
+          "act": "sit",
+          "confine": "r2"
+        },
+        {
+          "from": "21:00",
+          "to": "07:00",
+          "where": "cell_r2",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep",
+          "confine": "r2"
+        }
+      ]
+    },
+    "likes": [
+      "blackberry pie",
+      "warm blankets",
+      "cocoa",
+      "soft pillows"
+    ],
+    "dislikes": [
+      "loud bells",
+      "cold porridge"
+    ],
+    "gifts": [
+      "a slice of blackberry pie",
+      "a patchwork pillow"
+    ],
+    "backstory": "In the cells at The Willow Creek Lockup: He took a cooling rhubarb pie from Widow Harrow's windowsill, meaning to pay once he woke up..",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "Quest hook (C14): Pip could bake or fetch a fresh pie and carry it, with an apology, to Widow Harrow so Fen can make amends.",
+    "nickname": "Fen",
+    "pronouns": "he / him",
+    "years": "39",
+    "look": "a prisoner with warm hair",
+    "carries": [
+      "key_sheriffs-office-with-two-cells-and-o_ground_d2"
+    ],
+    "reason": "He took a cooling rhubarb pie from Widow Harrow's windowsill, meaning to pay once he woke up."
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "cjVigY5qzO86Huf0OWal",
+    "name": "Eric",
+    "labels": {
+      "description": "smooth",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "strawHat",
+    "neck": "neckerchief",
+    "body": "shirt~flannel",
+    "legs": "overalls",
+    "hands": "workGloves",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "sheriffs-office-with-two-cells-and-o",
+    "slot": "prisoner_1",
+    "role": "prisoner",
+    "from": "new",
+    "made": "claude"
+  },
+  "classes": [
+    "rogue"
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_sheriff_deputy_1",
+  "name": "Deputy Maud Tilbury",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_sheriff",
+    "role:deputy"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.01,
+    "build": "average",
+    "type": "feminine",
+    "skin": "skinBrown",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "heart",
+    "eyes": "kind",
+    "eyeColour": "#7a5a2a",
+    "brows": "stern",
+    "nose": "round",
+    "mouth": "smile",
+    "ears": "big",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": true,
+    "accessories": []
+  },
+  "hair": {
+    "style": "braid",
+    "colour": "#7a4a2a",
+    "mode": null
+  },
+  "palette": {
+    "top": "russet",
+    "bottom": "walnut",
+    "under": "shift",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "organised",
+        "dry-witted",
+        "fair",
+        "fussy about paper"
+      ],
+      "sliders": {
+        "kind": 0.39,
+        "bold": 0.42,
+        "funny": 0.78,
+        "busy": 0.72,
+        "tidy": 0.34,
+        "cheerful": 0.6,
+        "brave": 0.66,
+        "curious": 0.66
+      },
+      "summary": "A tidy, brisk deputy who runs the ledgers and the sheriff's day with kindly firmness."
+    },
+    "location": "The Sheriff's Office",
+    "home": "The Sheriff's Office",
+    "role": "deputy",
+    "purpose": "the deputy at The Sheriff's Office",
+    "interests": [
+      "fishing",
+      "birdsong"
+    ],
+    "topics": [
+      "the ledgers",
+      "the lobby",
+      "her colleagues",
+      "the quarters upstairs window box"
+    ],
+    "speech": {
+      "style": "Crisp and quick, with a dry joke tucked at the end.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Everything in its place."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Sheriff Hollis Barlow",
+        "kind": "friend",
+        "level": 4,
+        "note": "she fusses over him and he lets her"
+      },
+      {
+        "who": "Ned Kettleby",
+        "kind": "mentor",
+        "level": 2,
+        "note": ""
+      },
+      {
+        "who": "Clem Dobbs",
+        "kind": "neighbour",
+        "level": 1,
+        "note": "fond of Clem but keeps count of the spoons"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "08:00",
+          "where": "home",
+          "doing": "up and about",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "08:00",
+          "to": "09:00",
+          "where": "guard_r2",
+          "doing": "the morning round",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "09:00",
+          "to": "11:00",
+          "where": "guard_r2",
+          "doing": "standing watch by the cells",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "11:00",
+          "to": "12:00",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "12:00",
+          "to": "13:00",
+          "where": "lobby",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:00",
+          "to": "15:00",
+          "where": "guard_r2",
+          "doing": "standing watch",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "15:00",
+          "to": "16:00",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "16:00",
+          "to": "18:00",
+          "where": "guard_r2",
+          "doing": "standing watch",
+          "with": "",
+          "act": "stand"
+        },
+        {
+          "from": "18:00",
+          "to": "21:00",
+          "where": "home",
+          "doing": "off duty",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:00",
+          "to": "06:30",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "fresh ink",
+      "button tins",
+      "ginger biscuits",
+      "neat handwriting"
+    ],
+    "dislikes": [
+      "muddy boots on the lobby floor",
+      "crooked ledgers"
+    ],
+    "gifts": [
+      "ginger biscuits",
+      "a bottle of ink"
+    ],
+    "backstory": "Came to the road years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Maud",
+    "pronouns": "she / her",
+    "years": "50",
+    "look": "a deputy with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "name": "Jessica",
+    "labels": {
+      "description": "bright and expressive",
+      "gender": "female"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "kettleHat",
+    "body": "shirt",
+    "armor": "gambeson~blue",
+    "waist": "tabard",
+    "legs": "breeches",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "review-sheriff",
+    "slot": "deputy_1",
+    "role": "deputy",
+    "from": "new",
+    "made": "claude"
+  }
+}

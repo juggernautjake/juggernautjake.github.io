@@ -1,0 +1,105 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_tavern_patron_1",
+  "who": "ch_review_tavern_patron_1",
+  "name": "Cyrus Pell",
+  "made": "2026-10-07T14:57:02.511Z",
+  "by": "claude",
+  "job": "j_20261007145545_76a905",
+  "style": "Slow and wandering, with tangents.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ah, young Pip. Sit, sit. Did I tell you about the goose?",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, lad. My stool's keeping the warm for me.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "goose",
+      "when": "any",
+      "with": "",
+      "text": "That goose chased the parson clean over the fence.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "pie",
+      "when": "any",
+      "with": "",
+      "text": "Hester's pie beats any I had in forty harvests.",
+      "mood": "happy",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "harvest",
+      "when": "any",
+      "with": "",
+      "text": "Where was I? Ah, the wheat was this high.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Pass the crust, please.",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ha ha! Just like the goose!",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Mind how you go, young Pip.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Warm socks! My toes will sing tonight.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

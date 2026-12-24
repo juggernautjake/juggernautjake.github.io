@@ -1,0 +1,123 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "buckler",
+  "name": "Buckler",
+  "notes": "A small round buckler, oak with an iron rim and boss (W4 keepsake), on the left hand, facing out from the body.",
+  "slot": "offhand",
+  "layer": "held",
+  "ramps": {
+    "gkAsh": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+    "gkBrass": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+    "gkIron": ["#a6a8b6","#7e8090","#5a5c6a","#3c3d48"],
+    "gkLeather": ["#c08458","#9a6038","#704024","#4a2816"],
+    "gkMoon": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+    "gkOak": ["#d8a46c","#b07a46","#82542e","#523218"],
+    "gkYew": ["#e8a070","#c0703e","#8e4c28","#5e2e18"]
+  },
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["block"],
+  "band": "B0",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "gate": null,
+  "held": {
+    "attacks": ["block","bash"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {"let":{"x":"round(hL[0])"}},
+          {"let":{"y":"round(hL[1])"}},
+          {
+            "x": "x - 2",
+            "y": "y - 2",
+            "rows": [
+              ".ooo.",
+              "oOOOo",
+              "oObOo",
+              "oOOOo",
+              ".ooo."
+            ],
+            "pal": "pal"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "material": "wood",
+  "materials": ["wood","iron"],
+  "overlay2d": null,
+  "pal2d": {
+    "O": "#b07a46",
+    "b": "#a6a8b6",
+    "o": "#5a5c6a"
+  },
+  "parts3d": [
+    {
+      "let": {
+        "Lw": "sk.sides.L"
+      }
+    },
+    {
+      "let": {
+        "cc": "add(add(Lw.wr, mulS(norm(sub(Lw.wr, Lw.el)), 0.4)), mv(T.M, [-1.3, 0.2, 1.6]))"
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "cc",
+        "g": "gear",
+        "mat": "=dd > 0.8 ? 'gkIron' : dd < 0.3 && u[2] > 0 ? 'gkIron' : u[2] < 0 ? 'gkOak' : 'gkOak'",
+        "o": {"dbias":1,"hi":0.5},
+        "pre": [
+          ["dd","sqrt(u[0] * u[0] + u[1] * u[1])"]
+        ],
+        "r": [4.1,4.1,0.8]
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "add(cc, mv(T.M, [0, 0, 0.7]))",
+        "g": "gear",
+        "mat": "gkIron",
+        "o": {"dbias":1.2,"hi":0.6},
+        "r": [1.1,1.1,0.55]
+      }
+    }
+  ],
+  "pip2d": {},
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "loot",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 12,
+  "variants": []
+}

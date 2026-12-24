@@ -1,0 +1,204 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_sconce_turn",
+ "name": "Turning torch sconce",
+ "label": "Turning torch sconce",
+ "era": "1890s",
+ "cat": "Mechanisms/Secrets",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "wall",
+ "mount": "wall",
+ "z": 22,
+ "foot": {
+  "w": 8,
+  "d": 4
+ },
+ "meta": {
+  "h": 14
+ },
+ "regions": {
+  "iron": {
+   "label": "Iron",
+   "mat": "iron"
+  },
+  "torch": {
+   "label": "Torch",
+   "mat": "wood"
+  },
+  "flame": {
+   "label": "Flame",
+   "mat": "flame",
+   "glow": true
+  }
+ },
+ "parts": [
+  {
+   "id": "collar",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -3.2,
+    5
+   ],
+   "size": [
+    5,
+    5,
+    1.2
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "region": "iron"
+  },
+  {
+   "id": "torch",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -2.2,
+    8
+   ],
+   "size": [
+    1.4,
+    1.4,
+    7
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "torch"
+  },
+  {
+   "id": "fire",
+   "name": "flame",
+   "kind": "flame",
+   "pos": [
+    0,
+    -2.2,
+    12.6
+   ],
+   "size": [
+    3,
+    3,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "flame"
+  },
+  {
+   "id": "pin",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -1.6,
+    5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "iron"
+  }
+ ],
+ "states": [
+  "south",
+  "west",
+  "north",
+  "east"
+ ],
+ "stateDefs": {
+  "south": {
+   "parts": {
+    "torch": {
+     "pos": [
+      0,
+      -2.2,
+      2
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ]
+    },
+    "fire": {
+     "pos": [
+      0,
+      -2.2,
+      -2.6
+     ]
+    }
+   }
+  },
+  "west": {
+   "parts": {
+    "torch": {
+     "pos": [
+      -3,
+      -2.2,
+      5
+     ],
+     "rot": [
+      0,
+      -90,
+      0
+     ]
+    },
+    "fire": {
+     "pos": [
+      -7.2,
+      -2.2,
+      5.6
+     ]
+    }
+   }
+  },
+  "east": {
+   "parts": {
+    "torch": {
+     "pos": [
+      3,
+      -2.2,
+      5
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    "fire": {
+     "pos": [
+      7.2,
+      -2.2,
+      5.6
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

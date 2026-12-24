@@ -1,0 +1,545 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_multi_headed",
+  "name": "Multi-headed",
+  "tags": ["dragon"],
+  "size": {
+    "class": "small"
+  },
+  "about": "More than one head on one body: a two-headed dragonling, a hydra. The heads sway on their own necks.",
+  "chains": [
+    {
+      "kind": "tail",
+      "amp": 12,
+      "axis": "y",
+      "hz": 0.9,
+      "parts": ["tail1","tail2","tail3"]
+    }
+  ],
+  "gait": {
+    "style": "walk",
+    "kind": "legs",
+    "bob": 0.4,
+    "lift": 1.6,
+    "speed": {
+      "run": "brisk",
+      "walk": "slow"
+    }
+  },
+  "legs": [
+    {
+      "id": "legFL",
+      "bend": "back",
+      "foot": "legFL_ft",
+      "lower": "legFL_lo",
+      "phase": 0.25,
+      "side": "L",
+      "upper": "legFL_up"
+    },
+    {
+      "id": "legFR",
+      "bend": "back",
+      "foot": "legFR_ft",
+      "lower": "legFR_lo",
+      "phase": 0.75,
+      "side": "R",
+      "upper": "legFR_up"
+    },
+    {
+      "id": "legBL",
+      "bend": "front",
+      "foot": "legBL_ft",
+      "lower": "legBL_lo",
+      "phase": 0,
+      "side": "L",
+      "upper": "legBL_up"
+    },
+    {
+      "id": "legBR",
+      "bend": "front",
+      "foot": "legBR_ft",
+      "lower": "legBR_lo",
+      "phase": 0.5,
+      "side": "R",
+      "upper": "legBR_up"
+    }
+  ],
+  "look": {
+    "part": "headL",
+    "pitch": 20,
+    "yaw": 40
+  },
+  "mats": {
+    "belly": ["#fff0c8","#f2d79a","#c4a872","#7e6a48"],
+    "scale": ["#c8b0ff","#9c84e0","#7058b4","#46367a"]
+  },
+  "parts": [
+    {
+      "id": "body",
+      "tags": ["body","back"],
+      "at": [0,7.2,0],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": null,
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [10,7.4,15],
+        "mat": "scale",
+        "mat2": "belly",
+        "split": -0.35
+      }
+    },
+    {
+      "id": "neckL",
+      "at": [2.2,2,6],
+      "blend": true,
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "sway",
+        "amp": 8,
+        "axis": "y",
+        "hz": 0.7,
+        "phase": 0
+      },
+      "parent": "body",
+      "rest": [0,14,-8],
+      "shape": {
+        "kind": "capsule",
+        "size": [3.2,1,1],
+        "mat": "scale",
+        "r2": 2.8,
+        "to": [0,4.4,2.4]
+      }
+    },
+    {
+      "id": "headL",
+      "tags": ["head"],
+      "at": [0,5,2.8],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "neckL",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [6.8,6,6.4],
+        "mat": "scale"
+      }
+    },
+    {
+      "id": "snoutL",
+      "tags": ["mouth"],
+      "at": [0,-1.2,3],
+      "blend": true,
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "headL",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [3.8,2.6,3.4],
+        "mat": "belly",
+        "off": [0,0,0.6]
+      }
+    },
+    {
+      "id": "eyeL1",
+      "at": [1.7,0.9,2.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "headL",
+      "shape": {
+        "kind": "eye",
+        "size": [1.9,1.9,1.9]
+      }
+    },
+    {
+      "id": "eyeL2",
+      "at": [-1.7,0.9,2.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "headL",
+      "shape": {
+        "kind": "eye",
+        "size": [1.9,1.9,1.9]
+      }
+    },
+    {
+      "id": "hornL",
+      "at": [0,2.6,-0.8],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "headL",
+      "rest": [-30,0,0],
+      "shape": {
+        "kind": "cone",
+        "size": [2,3.6,2],
+        "mat": "horn",
+        "off": [0,1.6,0]
+      }
+    },
+    {
+      "id": "neckR",
+      "at": [-2.2,2,6],
+      "blend": true,
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "sway",
+        "amp": 8,
+        "axis": "y",
+        "hz": 0.7,
+        "phase": 0.5
+      },
+      "parent": "body",
+      "rest": [0,-14,8],
+      "shape": {
+        "kind": "capsule",
+        "size": [3.2,1,1],
+        "mat": "scale",
+        "r2": 2.8,
+        "to": [0,4.4,2.4]
+      }
+    },
+    {
+      "id": "headR",
+      "tags": ["head2"],
+      "at": [0,5,2.8],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "neckR",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [6.8,6,6.4],
+        "mat": "scale"
+      }
+    },
+    {
+      "id": "snoutR",
+      "tags": [],
+      "at": [0,-1.2,3],
+      "blend": true,
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "headR",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [3.8,2.6,3.4],
+        "mat": "belly",
+        "off": [0,0,0.6]
+      }
+    },
+    {
+      "id": "eyeR1",
+      "at": [1.7,0.9,2.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "headR",
+      "shape": {
+        "kind": "eye",
+        "size": [1.9,1.9,1.9]
+      }
+    },
+    {
+      "id": "eyeR2",
+      "at": [-1.7,0.9,2.6],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "headR",
+      "shape": {
+        "kind": "eye",
+        "size": [1.9,1.9,1.9]
+      }
+    },
+    {
+      "id": "hornR",
+      "at": [0,2.6,-0.8],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "headR",
+      "rest": [-30,0,0],
+      "shape": {
+        "kind": "cone",
+        "size": [2,3.6,2],
+        "mat": "horn",
+        "off": [0,1.6,0]
+      }
+    },
+    {
+      "id": "tail1",
+      "tags": ["tail"],
+      "at": [0,1,-7.2],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "capsule",
+        "size": [3.6,1,1],
+        "mat": "scale",
+        "r2": 3,
+        "to": [0,-0.6,-3.4]
+      }
+    },
+    {
+      "id": "tail2",
+      "at": [0,-0.6,-3.4],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "tail1",
+      "shape": {
+        "kind": "capsule",
+        "size": [3,1,1],
+        "mat": "scale",
+        "r2": 2,
+        "to": [0,-0.8,-3.2]
+      }
+    },
+    {
+      "id": "tail3",
+      "at": [0,-0.8,-3.2],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "tail2",
+      "rest": [-90,0,0],
+      "shape": {
+        "kind": "cone",
+        "size": [2.4,3,1.2],
+        "mat": "horn",
+        "off": [0,0,-1]
+      }
+    },
+    {
+      "id": "legFL_up",
+      "at": [3.2,-1.8,4.2],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,2.6,2.6],
+        "mat": "scale",
+        "r2": 2.2,
+        "to": [0,-3,0]
+      }
+    },
+    {
+      "id": "legFL_lo",
+      "at": [0,-3,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legFL_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.2,1,1],
+        "mat": "scale",
+        "r2": 1.8,
+        "to": [0,-2.9,0]
+      }
+    },
+    {
+      "id": "legFL_ft",
+      "at": [0,-2.9,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legFL_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [2.2,1.4,2.8],
+        "mat": "scale",
+        "off": [0,0.63,0.7]
+      }
+    },
+    {
+      "id": "legFR_up",
+      "at": [-3.2,-1.8,4.2],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,2.6,2.6],
+        "mat": "scale",
+        "r2": 2.2,
+        "to": [0,-3,0]
+      }
+    },
+    {
+      "id": "legFR_lo",
+      "at": [0,-3,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legFR_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.2,1,1],
+        "mat": "scale",
+        "r2": 1.8,
+        "to": [0,-2.9,0]
+      }
+    },
+    {
+      "id": "legFR_ft",
+      "at": [0,-2.9,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legFR_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [2.2,1.4,2.8],
+        "mat": "scale",
+        "off": [0,0.63,0.7]
+      }
+    },
+    {
+      "id": "legBL_up",
+      "at": [3.2,-1.8,-4.2],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,2.6,2.6],
+        "mat": "scale",
+        "r2": 2.2,
+        "to": [0,-3,0]
+      }
+    },
+    {
+      "id": "legBL_lo",
+      "at": [0,-3,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legBL_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.2,1,1],
+        "mat": "scale",
+        "r2": 1.8,
+        "to": [0,-2.9,0]
+      }
+    },
+    {
+      "id": "legBL_ft",
+      "at": [0,-2.9,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legBL_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [2.2,1.4,2.8],
+        "mat": "scale",
+        "off": [0,0.63,0.7]
+      }
+    },
+    {
+      "id": "legBR_up",
+      "at": [-3.2,-1.8,-4.2],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "body",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.6,2.6,2.6],
+        "mat": "scale",
+        "r2": 2.2,
+        "to": [0,-3,0]
+      }
+    },
+    {
+      "id": "legBR_lo",
+      "at": [0,-3,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legBR_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [2.2,1,1],
+        "mat": "scale",
+        "r2": 1.8,
+        "to": [0,-2.9,0]
+      }
+    },
+    {
+      "id": "legBR_ft",
+      "at": [0,-2.9,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legBR_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [2.2,1.4,2.8],
+        "mat": "scale",
+        "off": [0,0.63,0.7]
+      }
+    }
+  ],
+  "plan": "multi-headed",
+  "scale": 1.3
+}

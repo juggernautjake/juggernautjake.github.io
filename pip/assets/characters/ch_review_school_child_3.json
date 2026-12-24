@@ -1,0 +1,214 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_school_child_3",
+  "name": "Wren Alder",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_school",
+    "role:child",
+    "stand-in"
+  ],
+  "body": {
+    "age": "child",
+    "height": 0.9,
+    "build": "average",
+    "type": "feminine",
+    "skin": "skinFair"
+  },
+  "face": {
+    "head": "round",
+    "eyes": "big",
+    "eyeColour": "#4a7aa8",
+    "brows": "soft",
+    "nose": "button",
+    "mouth": "grin",
+    "freckles": 0.75,
+    "blush": true
+  },
+  "hair": {
+    "style": "pigtails",
+    "colour": "#c8742c"
+  },
+  "palette": {
+    "top": "heather",
+    "under": "tunic",
+    "bottom": "slate",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "curious",
+        "shy",
+        "clever"
+      ],
+      "sliders": {
+        "kind": 0.72,
+        "bold": 0.63,
+        "funny": 0.44,
+        "busy": 0.54,
+        "tidy": 0.71,
+        "cheerful": 0.6,
+        "brave": 0.56,
+        "curious": 0.76
+      },
+      "summary": "A curious, quiet girl who asks the best questions."
+    },
+    "location": "Prairie Schoolhouse",
+    "home": "a cottage down the road",
+    "role": "child",
+    "purpose": "the child at Prairie Schoolhouse",
+    "interests": [
+      "birdsong",
+      "fishing"
+    ],
+    "topics": [
+      "stars",
+      "books",
+      "birds",
+      "Miss Hollis"
+    ],
+    "speech": {
+      "style": "Soft and careful, with lots of 'why' and 'I wonder'.",
+      "dialect": "light country",
+      "catchphrases": [
+        "I wonder why?"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Miss Hollis",
+        "kind": "mentor",
+        "level": 4,
+        "note": "loves her atlas"
+      },
+      {
+        "who": "Tilly Pennywhistle",
+        "kind": "friend",
+        "level": 4,
+        "note": "best friends with Tilly"
+      },
+      {
+        "who": "Jem Cooper",
+        "kind": "friend",
+        "level": 3,
+        "note": "Jem makes her giggle"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "08:00",
+          "to": "12:00",
+          "where": "seat_r1_school_desk4",
+          "doing": "lessons and play",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_school_desk4"
+        },
+        {
+          "from": "12:00",
+          "to": "18:00",
+          "where": "the town",
+          "doing": "playing outside",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "18:00",
+          "to": "20:00",
+          "where": "seat_r1_school_desk4",
+          "doing": "supper",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_school_desk4"
+        },
+        {
+          "from": "20:00",
+          "to": "08:00",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "books",
+      "feathers",
+      "pressed flowers",
+      "pears"
+    ],
+    "dislikes": [
+      "loud noises",
+      "being rushed"
+    ],
+    "gifts": [
+      "feathers",
+      "pears"
+    ],
+    "backstory": "Came to Highmere smithy years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Wren",
+    "pronouns": "she / her",
+    "years": "10",
+    "look": "a child with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+    "name": "Alice",
+    "labels": {
+      "description": "confident and British",
+      "gender": "female"
+    },
+    "age": "child",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1.4,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-school",
+    "slot": "child_3",
+    "role": "child",
+    "from": "ch_sample_child",
+    "made": "claude"
+  }
+}

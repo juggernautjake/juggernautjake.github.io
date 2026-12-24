@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-tavern_3",
+  "kind": "note",
+  "title": "Bar Tab Page",
+  "author": "A cosy tavern",
+  "hand": "script",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Old Tom: 3 ciders"
+        },
+        {
+          "t": "p",
+          "text": "Widow Hale: 1 milk"
+        },
+        {
+          "t": "p",
+          "text": "Biscuit: owes a bone"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-tavern"
+  ],
+  "gen": {
+    "building": "c29-tavern"
+  }
+}

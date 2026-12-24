@@ -1,0 +1,144 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sandals",
+  "name": "Sandals",
+  "notes": "Leather sandals: a sole and a few straps. Summer feet.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Straps",
+      "ramp": ["#c9a47b","#b88a5a","#8d654e","#5f423d"]
+    },
+    "sole": {
+      "label": "Sole",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "dark",
+      "regions": {
+        "main": {"ramp":["#986d51","#7e4a2c","#673b2f","#492a2c"],"tex":null},
+        "sole": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "red",
+      "regions": {
+        "main": {"ramp":["#c8786b","#b8554a","#8d4243","#5f2e37"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-1.1,1.1],
+      "bone": "footL",
+      "r": [1.8,0.4,2.6],
+      "region": "sole"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-1.1,1.1],
+      "bone": "footR",
+      "r": [1.8,0.4,2.6],
+      "region": "sole"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.2,2],
+      "bone": "footL",
+      "r": [1.75,0.5,0.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.2,2],
+      "bone": "footR",
+      "r": [1.75,0.5,0.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.4,0.2],
+      "bone": "footL",
+      "r": [1.7,0.45,0.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.4,0.2],
+      "bone": "footR",
+      "r": [1.7,0.45,0.6],
+      "region": "main"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 1,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "value": 4,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

@@ -1,0 +1,95 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "slingshot",
+  "name": "Slingshot",
+  "notes": "A forked-stick slingshot with a leather pouch (W4 keepsake). Pebbles make good shot.",
+  "slot": "weapon",
+  "layer": "held",
+  "ramps": {
+    "gkAsh": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+    "gkBrass": ["#ffe08a","#e0aa4a","#a8762c","#6a4a1c"],
+    "gkIron": ["#a6a8b6","#7e8090","#5a5c6a","#3c3d48"],
+    "gkLeather": ["#c08458","#9a6038","#704024","#4a2816"],
+    "gkMoon": ["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],
+    "gkOak": ["#d8a46c","#b07a46","#82542e","#523218"],
+    "gkYew": ["#e8a070","#c0703e","#8e4c28","#5e2e18"]
+  },
+  "regions": {},
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "ammo": "pebble",
+  "band": "B1",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "held": {
+    "attacks": ["shoot"],
+    "grip": 0,
+    "slung": "waist"
+  },
+  "held2d": {
+    "angle": -80,
+    "at": "t < -1 || t > 5.5 ? null : t < 2.5 ? (ak <= 0.5 ? (kk < 0 ? pal.a : pal.A) : null) : abs(ak - (t - 2.5) * 0.9) < 0.55 ? pal.a : abs(t - 4.5) < 0.5 && ak < 2.2 ? pal.l : null",
+    "len": 5,
+    "pal": {
+      "A": "#ac7e4c",
+      "a": "#d4a670",
+      "l": "#704024"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","do":[{"held2d":"slingshot"}]}
+    ]
+  },
+  "kinds": ["wood","leather"],
+  "material": "wood",
+  "materials": ["wood"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "loot",
+  "stats": {
+    "armor": 0,
+    "crit": 0.05,
+    "damage": 1,
+    "luck": 0,
+    "magic": 0,
+    "reach": 5,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 6,
+    "warmth": 0
+  },
+  "value": 3,
+  "variants": [],
+  "weapon3d": {
+    "kind": "slingshot",
+    "draw": [
+      {"let":{"T":"sk.T"}},
+      {"let":{"back":"w.at === 'back'"}},
+      {"else":[{"let":{"sR":"sk.sides.R"}},{"let":{"fwd":"norm(sub(sR.wr, sR.el))"}},{"let":{"grip":"add(sR.wr, mulS(fwd, 1.0))"}},{"let":{"d":"w.dir ?? [0.1, 0.9, 0.4]"}},{"let":{"axis":"norm(mv(T.M, [d[0], d[1], d[2]]))"}}],"if":"back","then":[{"let":{"grip":"add(T.o, mv(T.M, [-2.6 * kx, 3.6 * ky, -3.9 * kz]))"}},{"let":{"axis":"norm(mv(T.M, [0.55, 1, -0.12]))"}}]},
+      {"let":{"g":"back ? 'torso' : 'gear'"}},
+      {"let":{"held":"back ? 0 : -1.2"}},
+      {"capsule":{"a":"add(grip, mulS(axis, -1.6))","b":"add(grip, mulS(axis, 2.2))","front":[0,0,1],"g":"=g","mat":"gkAsh","o":{"dbias":"held","hi":0.45},"ra":0.55,"rb":0.55}},
+      {"let":{"side0":"cross(axis, [0, 0, 1])"}},
+      {"let":{"side":"norm(len(side0) < 0.2 ? cross(axis, [1, 0, 0]) : side0)"}},
+      {"each":{"v":"kq","do":[{"capsule":{"a":"add(grip, mulS(axis, 2.2))","b":"add(add(grip, mulS(axis, 4.6)), mulS(side, kq * 1.6))","front":[0,0,1],"g":"=g","mat":"gkAsh","o":{"hi":0.45},"ra":0.45,"rb":0.38}}],"in":"[-1, 1]"}},
+      {"capsule":{"a":"add(add(grip, mulS(axis, 4.4)), mulS(side, -1.5))","b":"add(add(grip, mulS(axis, 4.4)), mulS(side, 1.5))","front":[0,0,1],"g":"=g","mat":"gkLeather","o":{"dbias":0.3},"ra":0.22,"rb":0.22}},
+      {"return":{"grip":"grip","tip":"add(grip, mulS(axis, 4.6))"}}
+    ]
+  }
+}

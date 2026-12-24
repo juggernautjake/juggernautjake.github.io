@@ -1,0 +1,21 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "blacksmith",
+  "name": "Blacksmith",
+  "roles": [
+    "blacksmith",
+    "carpenter",
+    "farrier"
+  ],
+  "notes": "A leather cap, a shirt with the sleeves rolled, the smith's leather apron, black work gloves, dark trousers and clogs (the Smithy set).",
+  "wear": {
+    "head": "leatherCap",
+    "body": "shirt~oatmeal",
+    "waist": "apron@leather",
+    "hands": "workGloves~sooty",
+    "legs": "trousers~black",
+    "feet": "clogs~dark"
+  },
+  "wave": "G1"
+}

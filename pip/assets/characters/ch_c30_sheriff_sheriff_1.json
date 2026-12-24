@@ -1,0 +1,312 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_c30_sheriff_sheriff_1",
+  "name": "Sheriff Ashby",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:c30_sheriff",
+    "role:sheriff"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.04,
+    "build": "average",
+    "type": "masculine",
+    "skin": "skinDeep",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "kind",
+    "eyeColour": "#6a8ab0",
+    "brows": "arched",
+    "nose": "button",
+    "mouth": "grin",
+    "ears": "round",
+    "freckles": 0.5,
+    "scars": [],
+    "facialHair": null,
+    "blush": false,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "long",
+    "colour": "#1e1618",
+    "mode": null
+  },
+  "palette": {
+    "top": "slate",
+    "bottom": "russet",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "steady",
+        "patient",
+        "watchful"
+      ],
+      "sliders": {
+        "kind": 0.8,
+        "bold": 0.56,
+        "funny": 0.56,
+        "busy": 0.44,
+        "tidy": 0.64,
+        "cheerful": 0.6,
+        "brave": 0.41,
+        "curious": 0.38
+      },
+      "summary": "Patient sheriff at The County Jailhouse."
+    },
+    "location": "The County Jailhouse",
+    "home": "The County Jailhouse",
+    "role": "sheriff",
+    "purpose": "the sheriff at The County Jailhouse",
+    "interests": [
+      "the fiddle",
+      "old maps"
+    ],
+    "topics": [
+      "sheriff",
+      "The County Jailhouse"
+    ],
+    "speech": {
+      "style": "plain, slow and kindly",
+      "dialect": "light country",
+      "catchphrases": [
+        "All's well."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Deputy Rufus",
+        "kind": "friend",
+        "level": 2,
+        "note": "they work together"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "07:30",
+          "where": "home",
+          "doing": "up, boots on",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "07:30",
+          "to": "10:00",
+          "where": "work",
+          "doing": "at the desk, writing in the ledger",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "10:00",
+          "to": "10:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "10:30",
+          "to": "12:00",
+          "where": "work",
+          "doing": "at the desk, reading the notices",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "12:00",
+          "to": "12:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "12:30",
+          "to": "13:30",
+          "where": "the sheriff's office",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:30",
+          "to": "14:00",
+          "where": "work",
+          "doing": "at the desk",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "14:00",
+          "to": "14:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "14:30",
+          "to": "16:00",
+          "where": "work",
+          "doing": "at the desk, sorting the wanted posters",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "16:00",
+          "to": "16:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "16:30",
+          "to": "18:00",
+          "where": "work",
+          "doing": "at the desk",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "18:00",
+          "to": "18:30",
+          "where": "guard_r2",
+          "doing": "the evening round",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2"
+          ]
+        },
+        {
+          "from": "18:30",
+          "to": "21:30",
+          "where": "home",
+          "doing": "feet up, off duty",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "strong coffee",
+      "a quiet night"
+    ],
+    "dislikes": [
+      "mud on the floor"
+    ],
+    "gifts": [
+      "a shiny pebble"
+    ],
+    "backstory": "Came to Highmere years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "he / him",
+    "years": "57",
+    "look": "a sheriff with warm hair",
+    "carries": [
+      "key_c30-sheriff_cells"
+    ],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "iP95p4xoKVk53GoZ742B",
+    "name": "Chris",
+    "labels": {
+      "description": "casual",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "kettleHat",
+    "body": "shirt",
+    "armor": "gambeson~blue",
+    "waist": "tabard",
+    "legs": "breeches",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "c30-sheriff",
+    "slot": "sheriff_1",
+    "role": "sheriff",
+    "from": "new",
+    "made": "mock"
+  }
+}

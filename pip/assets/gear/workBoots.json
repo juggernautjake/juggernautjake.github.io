@@ -1,0 +1,153 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "workBoots",
+  "name": "Work boots",
+  "notes": "Laced leather boots to above the ankle, with a heavy sole. For the fields and the barn.",
+  "slot": "feet",
+  "layer": "feet",
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "alt": ["#7c5d49","#5e3a26","#52302b","#3d242a"],
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "tex": "fab_leather_worn"
+    },
+    "sole": {
+      "label": "Sole",
+      "ramp": ["#5d575d","#3a3440","#3a2d3d","#2f2134"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black",
+      "regions": {
+        "main": {"alt":["#6d686c","#4a4650","#453847","#35283a"],"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":"fab_leather"}
+      }
+    },
+    "muddy": {
+      "label": "muddy",
+      "regions": {
+        "main": {"alt":["#89885d","#6a6a3a","#5a5039","#413631"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_leather_worn"}
+      }
+    },
+    "tan": {
+      "label": "tan",
+      "regions": {
+        "main": {"alt":["#986d51","#7e4a2c","#673b2f","#492a2c"],"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":"fab_leather_worn"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footL",
+      "r": [1.85,1.3,2.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-0.35,1.1],
+      "bone": "footR",
+      "r": [1.85,1.3,2.6],
+      "region": "main"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-1.2,1.15],
+      "bone": "footL",
+      "r": [1.9,0.4,2.65],
+      "region": "sole"
+    },
+    {
+      "kind": "blob",
+      "at": [0,-1.2,1.15],
+      "bone": "footR",
+      "r": [1.9,0.4,2.65],
+      "region": "sole"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.68,
+      "pad": 0.32,
+      "region": "main",
+      "seg": "shin",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.68,
+      "pad": 0.4,
+      "region": "sole",
+      "seg": "shin",
+      "to": 0.74
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "grandpip": {
+      "F": "main.1",
+      "f": "main.2"
+    },
+    "mom": {
+      "F": "main.1",
+      "f": "main.2"
+    }
+  },
+  "rig": {
+    "swap": {
+      "shoes": "=main"
+    }
+  },
+  "set": "farmhand",
+  "src": "shop",
+  "stats": {
+    "armor": 1,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "swap3d": {
+    "elder": {
+      "boots": "=main"
+    },
+    "humanoid": {
+      "huShoes": "=main"
+    },
+    "prairie": {
+      "momShoes": "=main"
+    }
+  },
+  "value": 8,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

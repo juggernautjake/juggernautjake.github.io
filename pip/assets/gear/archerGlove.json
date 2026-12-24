@@ -1,0 +1,135 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "archerGlove",
+  "name": "Archer's glove and bracers",
+  "notes": "A three-finger shooting glove on the draw hand and leather bracers on both forearms.",
+  "slot": "hands",
+  "layer": "hands",
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "tex": "fab_leather_tooled"
+    },
+    "trim": {
+      "label": "Laces",
+      "ramp": ["#e3cc9e","#d8bc84","#a28669","#6b554d"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "hands2d": {
+    "S": "main.1",
+    "cuff": "main.2",
+    "s": "main.2"
+  },
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": {
+    "anchor": "hand",
+    "letters": {
+      "G": "main.2",
+      "c": "trim.1",
+      "g": "main.1"
+    },
+    "views": {
+      "back": {
+        "y": -2,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      },
+      "front": {
+        "y": -2,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      },
+      "side": {
+        "y": -2,
+        "rows": [
+          "cc",
+          "gg",
+          "GG"
+        ]
+      }
+    }
+  },
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "dark",
+      "regions": {
+        "main": {"alt":["#986d51","#7e4a2c","#673b2f","#492a2c"],"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":"fab_leather_tooled"}
+      }
+    },
+    "green": {
+      "label": "green-dyed",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":"fab_leather_tooled"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "blob",
+      "at": [0,1.25,0],
+      "bone": "handR",
+      "r": [1.95,1.9,1.95],
+      "region": "main"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.35,
+      "pad": 0.42,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.85
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.55,
+      "pad": 0.5,
+      "region": "trim",
+      "seg": "fore",
+      "to": 0.62
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": "ranger",
+  "src": "craft",
+  "stats": {
+    "armor": 1,
+    "crit": 0.02,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 16,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

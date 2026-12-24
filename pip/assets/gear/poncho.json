@@ -1,0 +1,129 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "poncho",
+  "name": "Poncho",
+  "notes": "A woven blanket with a hole for the head, draped over the shoulders and arms to the waist, a fringe at the edge. Keeps the rain off. The over layer (armour slot).",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "main": {
+      "label": "Wool",
+      "alt": ["#d6b669","#c8a040","#98743d","#654a34"],
+      "ramp": ["#b07b5e","#9a5a3a","#794639","#533031"],
+      "tex": "fab_stripe"
+    },
+    "trim": {
+      "label": "Fringe",
+      "ramp": ["#d6b669","#c8a040","#98743d","#654a34"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "over": true,
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 2"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","top + tH - 2","pc(rg.trim, tx0 + i, 0, 1 + md(i, 2))"]}],"from":-1,"to":"tW + 1"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "blanket": {
+      "label": "trade blanket",
+      "regions": {
+        "main": {"alt":["#a45f55","#8e3a32","#713033","#4f242e"],"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":"fab_madras"},
+        "trim": {"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":null}
+      }
+    },
+    "grey": {
+      "label": "grey wool",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#a6a4a4","#8a8a90","#6f6571","#4d4252"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    },
+    "oilcloth": {
+      "label": "oilcloth",
+      "regions": {
+        "main": {"ramp":["#89885d","#6a6a3a","#5a5039","#413631"],"tex":null},
+        "trim": {"ramp":["#89885d","#6a6a3a","#5a5039","#413631"],"tex":null}
+      }
+    },
+    "plaid": {
+      "label": "plaid",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_plaid"},
+        "trim": {"ramp":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":1.6,"region":"trim","to":2.3}
+      ],
+      "from": 1.6,
+      "hem": "scallop",
+      "neck": 0.8,
+      "pad": 3,
+      "padZ": 2,
+      "region": "main",
+      "to": 10.8
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {},
+    "skirt": {}
+  },
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 2
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 12,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

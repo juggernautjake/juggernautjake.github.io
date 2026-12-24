@@ -1,0 +1,372 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sling",
+  "name": "Shepherd's sling",
+  "notes": "Two leather cords and a pouch: whirl it round, let one cord go. Pebbles are its shot.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "ammo": "stone",
+  "band": "B1",
+  "bow2d": {
+    "kind": "sling",
+    "w": "#9a6038",
+    "d": "#704024",
+    "s": "#c08458",
+    "m": "#9a6038",
+    "h": 4
+  },
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["shoot"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "held2d": {
+    "angle": 90,
+    "at": "t < 0 || t > 5 ? null : t > 4 ? (ak <= 1.1 ? pal.p : null) : abs(kk) < 0.4 ? pal.c : null",
+    "len": 5,
+    "pal": {
+      "c": "#c08458",
+      "p": "#9a6038"
+    }
+  },
+  "heldProp": "slingCarry",
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "behind": "side",
+        "do": [
+          {
+            "held2d": "sling",
+            "hand": "hL"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather"],
+  "overlay2d": null,
+  "parts3d": [],
+  "props3d": {
+    "slingAim": [
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "dr": "pr.draw ?? 0"
+        }
+      },
+      {
+        "let": {
+          "h0": "add(Rs.wr, mv(T.M, [0, 0.6, 0]))"
+        }
+      },
+      {
+        "let": {
+          "sa": "dr * PI * 2 * 3 + 0.6"
+        }
+      },
+      {
+        "let": {
+          "pz": "dr > 0.02 ? add(h0, mv(T.M, [cos(sa) * 4.2, 2.2 + sin(sa) * 0.8, sin(sa) * 4.2])) : add(h0, mv(T.M, [0.3, -3.6, 0.6]))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "h0",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(h0, [0.25, 0, 0])",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "pz",
+          "r": [0.85,0.55,0.85],
+          "M": "I3",
+          "mat": "=tone(TX['pouch'], atan2(u[0], u[2]) * 3, u[1] * 3, 'pouch')",
+          "g": "gear",
+          "o": {
+            "dbias": 1.45,
+            "hi": 0.5
+          }
+        }
+      }
+    ],
+    "slingCarry": [
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "h0": "add(Rs.wr, mv(T.M, [0, 0.4, 0.3]))"
+        }
+      },
+      {
+        "let": {
+          "pz": "add(h0, mv(T.M, [0.4, -3.4, 0.5]))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "h0",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(h0, [0.25, 0, 0])",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "pz",
+          "r": [0.85,0.55,0.85],
+          "M": "I3",
+          "mat": "=tone(TX['pouch'], atan2(u[0], u[2]) * 3, u[1] * 3, 'pouch')",
+          "g": "gear",
+          "o": {
+            "dbias": 1.45,
+            "hi": 0.5
+          }
+        }
+      }
+    ],
+    "slingLow": [
+      {
+        "let": {
+          "Rs": "sk.sides.R"
+        }
+      },
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "h0": "add(Rs.wr, mv(T.M, [0, 0.4, 0.3]))"
+        }
+      },
+      {
+        "let": {
+          "pz": "add(h0, mv(T.M, [0.4, -3.4, 0.5]))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "h0",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(h0, [0.25, 0, 0])",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "gear",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "pz",
+          "r": [0.85,0.55,0.85],
+          "M": "I3",
+          "mat": "=tone(TX['pouch'], atan2(u[0], u[2]) * 3, u[1] * 3, 'pouch')",
+          "g": "gear",
+          "o": {
+            "dbias": 1.45,
+            "hi": 0.5
+          }
+        }
+      }
+    ],
+    "slingBack": [
+      {
+        "let": {
+          "T": "sk.T"
+        }
+      },
+      {
+        "let": {
+          "h0": "add(T.o, mv(T.M, [3.6 * kx, 1.2 * ky, 1.2 * kz]))"
+        }
+      },
+      {
+        "let": {
+          "pz": "add(h0, mv(T.M, [0.6 * kx, -2.4 * ky, 0.8 * kz]))"
+        }
+      },
+      {
+        "capsule": {
+          "a": "h0",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "torso",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(h0, [0.25, 0, 0])",
+          "b": "pz",
+          "ra": 0.13,
+          "rb": 0.13,
+          "mat": "cord",
+          "g": "torso",
+          "front": [0,0,1],
+          "o": {
+            "dbias": 1.4
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "pz",
+          "r": [0.85,0.55,0.85],
+          "M": "I3",
+          "mat": "=tone(TX['pouch'], atan2(u[0], u[2]) * 3, u[1] * 3, 'pouch')",
+          "g": "torso",
+          "o": {
+            "dbias": 1.45,
+            "hi": 0.5
+          }
+        }
+      }
+    ]
+  },
+  "ranged": {
+    "kind": "sling",
+    "draw": 0.9,
+    "range": 150,
+    "speed": 230,
+    "spread": 18
+  },
+  "rarity": "common",
+  "recipe": {
+    "craft": {
+      "yarn": 2
+    }
+  },
+  "regions": {
+    "cord": {
+      "label": "Cord",
+      "ramp": ["#c08458","#9a6038","#704024","#4a2816"],
+      "alt": ["#9a6a46","#7b4d2d","#5a331d","#3b2012"],
+      "tex": "lth_wrap"
+    },
+    "pouch": {
+      "label": "Pouch",
+      "ramp": ["#8a5a3c","#6a4028","#4a2a1a","#30180e"],
+      "alt": ["#6e4830","#553320","#3b2215","#26130b"],
+      "tex": "lth_wrap"
+    }
+  },
+  "set": null,
+  "src": "craft",
+  "stats": {
+    "armor": 0,
+    "crit": 0.04,
+    "damage": 2,
+    "luck": 0,
+    "magic": 0,
+    "reach": 6,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 10,
+    "warmth": 0
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 8,
+  "variants": ["worn","golden"],
+  "wave": "G3"
+}

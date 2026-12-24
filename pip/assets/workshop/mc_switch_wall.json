@@ -1,0 +1,103 @@
+{
+ "format": "pip-workshop",
+ "v": 1,
+ "version": 1,
+ "id": "mc_switch_wall",
+ "name": "Toggle switch (wall)",
+ "label": "Toggle switch (wall)",
+ "era": "1890s",
+ "cat": "Mechanisms/Levers and switches",
+ "tags": [
+  "mechanism"
+ ],
+ "against": "wall",
+ "mount": "wall",
+ "z": 26,
+ "foot": {
+  "w": 5,
+  "d": 2
+ },
+ "meta": {
+  "h": 7
+ },
+ "regions": {
+  "plate": {
+   "label": "Plate",
+   "mat": "brass"
+  },
+  "toggle": {
+   "label": "Toggle",
+   "mat": "walnut"
+  }
+ },
+ "parts": [
+  {
+   "id": "plate",
+   "name": "box",
+   "kind": "box",
+   "pos": [
+    0,
+    -1.6,
+    3.5
+   ],
+   "size": [
+    5,
+    0.8,
+    7
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "region": "plate",
+   "bevel": 0.3
+  },
+  {
+   "id": "tog",
+   "name": "cylinder",
+   "kind": "cylinder",
+   "pos": [
+    0,
+    -0.6,
+    4.8
+   ],
+   "size": [
+    1.6,
+    1.6,
+    3.4
+   ],
+   "rot": [
+    -35,
+    0,
+    0
+   ],
+   "region": "toggle"
+  }
+ ],
+ "states": [
+  "off",
+  "on"
+ ],
+ "stateDefs": {
+  "on": {
+   "parts": {
+    "tog": {
+     "pos": [
+      0,
+      -0.6,
+      2.2
+     ],
+     "rot": [
+      35,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "anim": {},
+ "created": "2026-10-07T00:00:00.000Z",
+ "updated": "2026-10-07T00:00:00.000Z"
+}

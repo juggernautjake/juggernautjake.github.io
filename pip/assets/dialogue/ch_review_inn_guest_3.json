@@ -1,0 +1,95 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_inn_guest_3",
+  "who": "ch_review_inn_guest_3",
+  "name": "Otis Greer",
+  "made": "2026-10-07T15:03:41.664Z",
+  "by": "claude",
+  "job": "j_20261007150232_7e0707",
+  "style": "Rumbly and slow, chuckling between words.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Mm? Oh, hello, little one. Try a nibble of this.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon, afternoon. Best hour for dozing.",
+      "mood": "tired",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cheese",
+      "when": "any",
+      "with": "",
+      "text": "Good cheese can't be rushed. Nor can good naps.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cows",
+      "when": "any",
+      "with": "",
+      "text": "My cows were named after my aunts. Never told the aunts.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain. Fine weather for cheese and a nap.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Mmm, a bit of cheddar.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Ho ho! That jiggled my whiskers.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Off to bed, then. Dream of cheese, Pip.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

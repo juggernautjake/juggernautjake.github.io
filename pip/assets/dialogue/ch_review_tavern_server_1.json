@@ -1,0 +1,285 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_tavern_server_1",
+  "who": "ch_review_tavern_server_1",
+  "name": "Lena Birch",
+  "made": "2026-10-07T14:57:02.511Z",
+  "by": "claude",
+  "job": "j_20261007145545_76a905",
+  "style": "Fast and bubbly, finishing sentences with a grin.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Pip! Table's yours, wherever you like.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Busy afternoon, but I've a minute for you.",
+      "mood": "excited",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, Pip! Stew's hot and so are the buns.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "There you are, I was hoping you'd come.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "work",
+      "when": "any",
+      "with": "",
+      "text": "Three bowls, two mugs, one plate. I count it like a song.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Gideon",
+      "when": "any",
+      "with": "",
+      "text": "Gideon never raises his voice. Not once, in all my days here.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Hester",
+      "when": "any",
+      "with": "",
+      "text": "Hester says I run too much. I say walking's slow.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_3"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Cyrus",
+      "when": "any",
+      "with": "",
+      "text": "Cyrus's tale gets longer each time. Last night a goose joined in.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "Nora",
+      "when": "any",
+      "with": "",
+      "text": "Nora's shawl pattern is all little stars. I'm trying to learn.",
+      "mood": "excited",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "lamps",
+      "when": "any",
+      "with": "",
+      "text": "The lamps make the whole room look like honey.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "tavern",
+      "when": "any",
+      "with": "",
+      "text": "Round tables are best. Nobody gets left in a corner.",
+      "mood": "warm",
+      "key": false,
+      "id": "smalltalk_7"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "rain",
+      "with": "",
+      "text": "Rain again! Wet boots all over my clean floor.",
+      "mood": "cross",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "weather",
+      "when": "sun",
+      "with": "",
+      "text": "Sun's out, so the doorway's the best seat in town.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Coming through, hot bowls!",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Who ordered the pie?",
+      "mood": "neutral",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Table four wants cider!",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Whoops, nearly tipped!",
+      "mood": "surprised",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Hee! You're a tease, Pip.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Wait, truly? Well, my boots!",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh, that's a sad one. I'll fetch you a bun.",
+      "mood": "sad",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "See you soon, Pip. Take a bun for the road!",
+      "mood": "happy",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Sleep well. I'll be sweeping up till the last lamp.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "A ribbon for my braid! I'll wear it tomorrow, truly.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "For me? That's ever so thoughtful.",
+      "mood": "happy",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Hm, I'll tuck it in my apron pocket.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Oh. It's a bit much for a small apron, Pip.",
+      "mood": "thoughtful",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "biscuit",
+      "when": "any",
+      "with": "biscuit",
+      "text": "Does Biscuit still chase his own tail? I'd love to see it.",
+      "mood": "laughing",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {}
+}

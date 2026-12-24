@@ -1,0 +1,167 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "apron",
+  "name": "Work apron",
+  "notes": "A bib apron to the knee, tied at the back: the baker's in white, the smith's in leather (apron@leather).",
+  "slot": "waist",
+  "layer": "waist",
+  "regions": {
+    "main": {
+      "label": "Canvas",
+      "materials": {
+        "leather": {"alt":["#7c5d49","#5e3a26","#52302b","#3d242a"],"ramp":["#b0815d","#9a6038","#794a37","#533231"],"tex":"fab_leather_worn"}
+      },
+      "ramp": ["#f9f3e8","#f6f2ea","#b6aaad","#766a74"]
+    },
+    "trim": {
+      "label": "Ties",
+      "materials": {
+        "leather": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null}
+      },
+      "ramp": ["#f7f1e3","#f4efe4","#b5a8a9","#766872"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth","leather"],
+  "material": "cloth",
+  "materials": ["cloth","leather"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "waist",
+      "views": ["front","side"],
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (abs(i - mx) < max(1.5, tW / 4)) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":2,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "waist",
+      "views": ["front","side"],
+      "do": [
+        {"let":[["n","min(5, FY - hipY - 2)"],["pw","side ? 2 : tW - 2"]]},
+        {"for":{"v":"j","do":[{"let":[["w","pw + floor(j / 9)"],["xl","side ? tx0 + lean + tW - 2 - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"set":["xl + i","yy","j === n - 1 ? pc(rg.main, xl + i, yy, 1 + md(i, 2)) : pc(rg.main, xl + i, yy, i === w - 1 ? 2 : 1)"]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "waist",
+      "views": ["back"],
+      "do": [
+        {"set":["tx0 + lean + floor(tW / 2) - 1","hipY - 2","pc(rg.trim, 0, 0, 1)"]},
+        {"set":["tx0 + lean + floor(tW / 2)","hipY - 2","pc(rg.trim, 0, 0, 2)"]},
+        {"set":["tx0 + lean + floor(tW / 2)","hipY - 1","pc(rg.trim, 0, 0, 1)"]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "canvas": {
+      "label": "canvas",
+      "regions": {
+        "main": {"ramp":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"tex":null},
+        "trim": {"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":null}
+      }
+    },
+    "gingham": {
+      "label": "red gingham",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":"fab_gingham"}
+      }
+    },
+    "soot": {
+      "label": "soot-black",
+      "regions": {
+        "main": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "ticking": {
+      "label": "blue ticking",
+      "regions": {
+        "main": {"alt":["#7a86a9","#56689a","#4c4f78","#393556"],"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":"fab_ticking"}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "flare": 0.06,
+      "from": -7.2,
+      "neck": false,
+      "pad": 0.55,
+      "panel": 0.62,
+      "region": "main",
+      "to": 1
+    },
+    {
+      "kind": "sweep",
+      "from": 1,
+      "neck": false,
+      "pad": 0.5,
+      "panel": 0.36,
+      "region": "main",
+      "to": 7.6
+    },
+    {
+      "kind": "sweep",
+      "from": 0.1,
+      "neck": false,
+      "pad": 0.6,
+      "region": "trim",
+      "to": 0.8
+    },
+    {
+      "kind": "capsule",
+      "a": [1.6,7.6,3.6],
+      "b": [1.9,10.2,0.6],
+      "bone": "torso",
+      "r": [0.35,0.35],
+      "region": "trim"
+    },
+    {
+      "kind": "capsule",
+      "a": [-1.6,7.6,3.6],
+      "b": [-1.9,10.2,0.6],
+      "bone": "torso",
+      "r": [0.35,0.35],
+      "region": "trim"
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.5,-4.4],
+      "bone": "torso",
+      "r": [1.2,0.7,0.5],
+      "region": "trim"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "value": 3,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

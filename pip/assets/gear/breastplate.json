@@ -1,0 +1,237 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "breastplate",
+  "name": "Breastplate",
+  "notes": "A cuirass of front and back plates with a centre ridge and rolled rims, on leather straps, with a short fauld over the hips. Worn over the clothes or a gambeson.",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "main": {
+      "label": "Plate",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "rusted": {"alt":["#d08a58","#a8582e","#7a3e2c","#4e2a24"],"ramp":["#a69a92","#7e7470","#5c4c52","#40323c"],"tex":"met_iron_rust"},
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"met_hammered"},
+        "sunsteel": {"alt":["#ffffff","#fff0b8","#e0bc70","#a8824a"],"ramp":["#fff6d6","#f0d890","#c8a058","#8a6a3c"],"tex":"met_hammered"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "met_iron"
+    },
+    "strap": {
+      "label": "Straps",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    },
+    "trim": {
+      "label": "Rims",
+      "alt": ["#c8b070","#9a8848","#6e6036","#4a3e2c"],
+      "ramp": ["#f2d690","#d8a84a","#a27943","#6b4d37"],
+      "tex": "met_brass_tarnished"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B3",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "gate": "highmere",
+  "held": null,
+  "kinds": ["metal"],
+  "material": "iron",
+  "materials": ["iron","rusted","steel","sunsteel"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":1,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"if":"front","then":[{"for":{"v":"y","do":[{"set":["tx0 + lean + floor(tW / 2) - 1","y","pc(rg.main, 0, y, 0)"]}],"from":"top + 1","lt":true,"to":"top + tH - 1"}}]},
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","top + 1","pc(rg.trim, i, 0, 1)"]}],"from":1,"lt":true,"to":"tW - 1"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"if":"!dress","then":[{"let":[["n","1"],["pw","side ? 8 : tW"]]},{"for":{"v":"j","do":[{"let":[["w","pw + floor(j / 9)"],["xl","side ? tx0 + lean - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"if":"!(j === n - 1 && md(i, 2) === 1)","then":[{"set":["xl + i","yy","j === n - 1 && 1 ? pc(rg.trim, xl + i, yy, 2) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "blackened",
+      "regions": {
+        "main": {"alt":["#8d888f","#6e6a78","#5c5062","#433649"],"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":"met_hammered"},
+        "trim": {"ramp":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"tex":null}
+      }
+    },
+    "plain": {
+      "label": "plain rims",
+      "regions": {
+        "trim": {"ramp":["#a6a5aa","#8a8c98","#6f6777","#4d4355"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":0.2,"region":"trim","to":0.75},
+        {"from":9.15,"region":"trim","to":9.7}
+      ],
+      "from": 0.2,
+      "hi": 0.65,
+      "neck": false,
+      "pad": 1,
+      "region": "main",
+      "to": 9.7
+    },
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":-1.1,"region":"trim","to":-0.85}
+      ],
+      "from": -2.2,
+      "hi": 0.65,
+      "neck": false,
+      "pad": 1.25,
+      "region": "main",
+      "to": 0.2
+    },
+    {
+      "kind": "blob",
+      "at": [0,5.2,"ringZ(5.2 * ky) / kz + 0.8"],
+      "bone": "torso",
+      "hi": 0.65,
+      "r": [0.55,3.9,0.55],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "a": [2.4,9.3,3.6],
+      "b": [2.6,10.5,0.2],
+      "bone": "torso",
+      "hi": 0.65,
+      "r": [0.42,0.42],
+      "region": "strap"
+    },
+    {
+      "kind": "capsule",
+      "a": [-2.4,9.3,3.6],
+      "b": [-2.6,10.5,0.2],
+      "bone": "torso",
+      "hi": 0.65,
+      "r": [0.42,0.42],
+      "region": "strap"
+    },
+    {
+      "kind": "capsule",
+      "a": [2.6,10.5,0.2],
+      "b": [2.4,9.3,-3.4],
+      "bone": "torso",
+      "hi": 0.65,
+      "r": [0.42,0.42],
+      "region": "strap"
+    },
+    {
+      "kind": "capsule",
+      "a": [-2.6,10.5,0.2],
+      "b": [-2.4,9.3,-3.4],
+      "bone": "torso",
+      "hi": 0.65,
+      "r": [0.42,0.42],
+      "region": "strap"
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 5,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "iron": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 5,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 180
+    },
+    "rusted": {
+      "band": "B2",
+      "rarity": "common",
+      "stats": {
+        "armor": 4,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 55
+    },
+    "steel": {
+      "band": "B4",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 6,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 320
+    },
+    "sunsteel": {
+      "band": "B4",
+      "gate": "highmere",
+      "rarity": "epic",
+      "stats": {
+        "armor": 7,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":1,"frost":0,"shadow":1,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 520
+    }
+  },
+  "value": 180,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

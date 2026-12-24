@@ -1,0 +1,131 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "waistcoat",
+  "name": "Waistcoat",
+  "notes": "A buttoned waistcoat cut in a V at the front, worn over a shirt. The over layer: it goes in the armour slot.",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "button": {
+      "label": "Buttons",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Wool",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "ramp": ["#967b65","#7a5a44","#64463f","#473035"],
+      "tex": "fab_wool_felt"
+    },
+    "trim": {
+      "label": "Edging",
+      "ramp": ["#7c5d49","#5e3a26","#52302b","#3d242a"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "letters2d": {
+    "b": "button.1"
+  },
+  "material": "wool",
+  "materials": ["wool"],
+  "over": true,
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","j < 3 ? 2 - j * 0.5 : 0.5"],["so","j < 3 ? 1 : 0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","(front && abs(i - mx) < ow + 1) || (side && i === tr.length - so - 1) ? pc(rg.trim, X, Y, 1) : pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "views": ["front"],
+      "do": [
+        {"for":{"v":"y","do":[{"set":["tx0 + lean + floor(tW / 2)","y","pal.b"]}],"from":"top + 3","step":2,"to":"top + tH - 3"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "Sunday black",
+      "regions": {
+        "main": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    },
+    "brocade": {
+      "label": "brocade",
+      "regions": {
+        "main": {"alt":["#e2bc72","#d8a84a","#a27943","#6b4d37"],"ramp":["#945964","#7a3446","#642d41","#472136"],"tex":"fab_paisley"},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "moss": {
+      "label": "moss",
+      "regions": {
+        "main": {"ramp":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"tex":null},
+        "trim": {"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":null}
+      }
+    },
+    "plum": {
+      "label": "plum velvet",
+      "regions": {
+        "main": {"alt":["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],"ramp":["#956d83","#7a4a6a","#643b58","#472a44"],"tex":"fab_velvet"},
+        "trim": {"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":null}
+      }
+    },
+    "tweed": {
+      "label": "grey tweed",
+      "regions": {
+        "main": {"alt":["#beb9ac","#a8a49a","#837678","#594c56"],"ramp":["#8e919a","#6e7486","#5c576b","#433a4e"],"tex":"fab_tweed"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "buttons": "button",
+      "edge": "trim",
+      "from": -0.4,
+      "fromSkirt": 0.3,
+      "neck": false,
+      "open": [0.07,0.36],
+      "pad": 0.5,
+      "region": "main",
+      "to": 9.9
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 1
+  },
+  "value": 9,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

@@ -1,0 +1,42 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "rogue",
+  "name": "Rogue",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": [],
+  "affinity": ["rogue"],
+  "anims": {},
+  "behaviour": "sneak",
+  "desc": "Quick and quiet; never where you left them.",
+  "equipment": {
+    "allow": [],
+    "deny": [],
+    "proficient": ["dagger"],
+    "require": []
+  },
+  "faction": null,
+  "icon": "dagger",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {},
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": "quiet"
+  },
+  "stats": {
+    "add": {
+      "perception": 2,
+      "speed": 6
+    },
+    "max": {},
+    "min": {},
+    "mult": {
+      "hp": 0.95
+    }
+  },
+  "traits": [],
+  "weak": {}
+}

@@ -1,0 +1,212 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "javelin",
+  "name": "Javelin",
+  "notes": "A light throwing spear: a few in the satchel, one in the hand. Walk over to get them back.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "ammo": "self",
+  "band": "B2",
+  "classAffinity": ["ranger"],
+  "covers": [],
+  "gate": null,
+  "hair": "shown",
+  "held": {
+    "attacks": ["throw"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 12.6
+  },
+  "held2d": {
+    "at": "t < -5.1 || t > 11.33 ? null : t >= 7.8 && t <= 9.83 && ak <= (t < 8.03 ? 0.7 : max(0, (9.83 - t) / 2)) + 0.05 ? (ak > 0.48 ? pal.e : kk < 0 ? pal.m : pal.M) : t >= -3.9 && t <= 7.96 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 12,
+    "fore": true,
+    "pal": {
+      "m": "#b7b8c2",
+      "M": "#8a8c98",
+      "D": "#5f5868",
+      "w": "#ecc894",
+      "W": "#d4a670",
+      "V": "#ac7e4c",
+      "e": "#dbdce1"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "javelin"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "iron",
+  "materials": ["iron"],
+  "overlay2d": null,
+  "parts3d": [],
+  "ranged": {
+    "kind": "thrown",
+    "draw": 0.7,
+    "range": 170,
+    "speed": 200,
+    "spread": 14,
+    "stack": 6
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "met_iron"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#ecc894","#d4a670","#ac7e4c","#7a5430"],
+      "alt": ["#bda076","#aa855a","#8a653d","#624326"],
+      "tex": "wd_ash"
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.05,
+    "damage": 4,
+    "luck": 0,
+    "magic": 0,
+    "reach": 5,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 20,
+    "warmth": 0
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 30,
+  "variants": ["worn","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "javelin",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,0.8))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "for": {
+          "v": "i",
+          "from": 0,
+          "to": 3,
+          "do": [
+            {
+              "let": [
+                ["kb","i / 3"],
+                ["dd","10 + 2.6 * kb"],
+                ["wdt","0.6 * (kb < 0.8 ? 1 - 0.12 * kb : (1 - kb) * 4.4) + 0.12"]
+              ]
+            },
+            {
+              "blob": {
+                "c": "add(grip, mulS(axis, dd))",
+                "r": "[wdt, 0.8, 0.42]",
+                "M": "M",
+                "mat": "=abs(u[0]) > 0.72 ? \"edge\" : tone(TX[\"metal\"], i * 2, u[0] * 4, \"metal\")",
+                "g": "=g",
+                "o": {
+                  "hi": 0.58
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, 10))",
+          "b": "add(grip, mulS(axis, 12))",
+          "ra": 0.4,
+          "rb": 0.22,
+          "mat": "metal",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.6,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -5))",
+          "b": "add(grip, mulS(axis, 10.2))",
+          "ra": 0.42,
+          "rb": 0.42,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 36.48, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 13))"
+        }
+      }
+    ]
+  }
+}

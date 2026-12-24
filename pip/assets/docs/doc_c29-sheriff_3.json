@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-sheriff_3",
+  "kind": "note",
+  "title": "WANTED: Loud Singer",
+  "author": "A two-floor sheriff's office with 3 cells, a sheriff and two deputies, one prisoner",
+  "hand": "print",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Sang far too loudly after midnight."
+        },
+        {
+          "t": "p",
+          "text": "Knows all the verses."
+        },
+        {
+          "t": "p",
+          "text": "Reward: peace and quiet."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-sheriff"
+  ],
+  "gen": {
+    "building": "c29-sheriff"
+  }
+}

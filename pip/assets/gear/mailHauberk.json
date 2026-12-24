@@ -1,0 +1,199 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "mailHauberk",
+  "name": "Hauberk",
+  "notes": "Long mail to the knee, split at the back for walking and riding, with full sleeves and a belt to take the weight off the shoulders.",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "buckle": {
+      "label": "Buckle",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Mail",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "moonsteel": {"alt":["#ffffff","#dce8fa","#9fb4d8","#6a80aa"],"ramp":["#f0f6ff","#b8cce8","#7e96c0","#4e6290"],"tex":"arm_mail"},
+        "rusted": {"alt":["#d08a58","#a8582e","#7a3e2c","#4e2a24"],"ramp":["#a69a92","#7e7470","#5c4c52","#40323c"],"tex":"arm_mail"},
+        "silver": {"alt":["#ffffff","#e4e6ee","#acb0c2","#7a7c92"],"ramp":["#f6f6fa","#cdd0dc","#9296aa","#62647c"],"tex":"arm_mail"},
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"arm_mail"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "arm_mail"
+    },
+    "trim": {
+      "label": "Belt",
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B3",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "gate": "highmere",
+  "held": null,
+  "kinds": ["metal"],
+  "letters2d": {
+    "b": "buckle.1",
+    "k": "trim.1"
+  },
+  "material": "chain",
+  "materials": ["chain","rusted","steel"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"let":[["n","min(6, FY - hipY - 3)"],["pw","side ? 8 : tW"]]},
+        {"for":{"v":"j","do":[{"let":[["w","pw + floor(j / 4)"],["xl","side ? tx0 + lean - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],["yy","hipY + 1 + j"]]},{"for":{"v":"i","do":[{"if":"!(j === n - 1 && md(i, 2) === 1) && !(front && abs(i - (w - 1) / 2) < 0.6 && j > 0)","then":[{"set":["xl + i","yy","j === n - 1 && 0 ? pc(rg.main, xl + i, yy, 2) : pc(rg.main, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"w"}}],"from":0,"lt":true,"to":"n"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"i","do":[{"set":["tx0 + lean + i","top + tH - 3","pal.k"]}],"from":0,"lt":true,"to":"tW"}},
+        {"if":"front","then":[{"set":["tx0 + lean + floor(tW / 2) - 1","top + tH - 3","pal.b"]}]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "prims": [
+    {
+      "kind": "sweep",
+      "back": -4,
+      "flare": "fit.skirt ? 0.03 : 0.1",
+      "from": -8.8,
+      "hem": "scallop",
+      "neck": true,
+      "pad": 0.6,
+      "region": "main",
+      "to": 10.7
+    },
+    {
+      "kind": "sweep",
+      "from": 0.2,
+      "neck": false,
+      "pad": 0.85,
+      "region": "trim",
+      "to": 1
+    },
+    {
+      "kind": "blob",
+      "at": [0,0.6,4.9],
+      "bone": "torso",
+      "r": [0.85,0.7,0.45],
+      "region": "buckle"
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.45,
+      "region": "main",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.42,
+      "region": "main",
+      "seg": "fore",
+      "to": 0.92
+    }
+  ],
+  "rarity": "uncommon",
+  "recipe": null,
+  "recolour2d": {
+    "any": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "grandpip": {
+      "t": "main.2",
+      "T": "main.1"
+    },
+    "mom": {},
+    "skirt": {
+      "t": "main.2",
+      "T": "main.1"
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 5,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": -1,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "chain": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 5,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": -1,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 150
+    },
+    "rusted": {
+      "band": "B2",
+      "rarity": "common",
+      "stats": {
+        "armor": 4,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": -1,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 45
+    },
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 6,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": -1,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 240
+    }
+  },
+  "value": 150,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

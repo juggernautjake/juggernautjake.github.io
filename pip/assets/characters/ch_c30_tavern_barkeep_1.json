@@ -1,0 +1,253 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_c30_tavern_barkeep_1",
+  "name": "Bess Thatcher",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:c30_tavern",
+    "role:barkeep"
+  ],
+  "body": {
+    "age": "elder",
+    "height": 0.99,
+    "build": "slim",
+    "type": "feminine",
+    "skin": "skinFair",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "long",
+    "eyes": "tired",
+    "eyeColour": "#6a8ab0",
+    "brows": "arched",
+    "nose": "round",
+    "mouth": "grin",
+    "ears": "big",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": false,
+    "accessories": [
+      "specs"
+    ]
+  },
+  "hair": {
+    "style": "wavy",
+    "colour": "#e8e4dc",
+    "mode": null
+  },
+  "palette": {
+    "top": "indigo",
+    "bottom": "russet",
+    "under": "shift",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "warm",
+        "hard-working",
+        "generous"
+      ],
+      "sliders": {
+        "kind": 0.79,
+        "bold": 0.76,
+        "funny": 0.58,
+        "busy": 0.45,
+        "tidy": 0.48,
+        "cheerful": 0.6,
+        "brave": 0.68,
+        "curious": 0.37
+      },
+      "summary": "Generous barkeep at The Merry Kettle."
+    },
+    "location": "The Merry Kettle",
+    "home": "a cottage down the road",
+    "role": "barkeep",
+    "purpose": "the barkeep at The Merry Kettle",
+    "interests": [
+      "birdsong",
+      "fishing"
+    ],
+    "topics": [
+      "barkeep",
+      "The Merry Kettle"
+    ],
+    "speech": {
+      "style": "warm and chatty",
+      "dialect": "light country",
+      "catchphrases": [
+        "Coming right up!"
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Clara Larkspur",
+        "kind": "friend",
+        "level": 3,
+        "note": "old friends"
+      },
+      {
+        "who": "Elias Ashby",
+        "kind": "friend",
+        "level": 3,
+        "note": "old friends"
+      },
+      {
+        "who": "Opal Pickett",
+        "kind": "customer",
+        "level": 1,
+        "note": "a regular"
+      },
+      {
+        "who": "Ada Whitlow",
+        "kind": "customer",
+        "level": 1,
+        "note": "a regular"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:30",
+          "to": "09:30",
+          "where": "the town",
+          "doing": "up and about, a mug of tea",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "09:30",
+          "to": "14:00",
+          "where": "work",
+          "doing": "behind the bar, wiping tankards",
+          "with": "",
+          "act": "",
+          "acts": [
+            "wipe",
+            "reach",
+            "sip",
+            "wipe",
+            "dust"
+          ],
+          "at": "r2_counter2"
+        },
+        {
+          "from": "14:00",
+          "to": "15:00",
+          "where": "kitchen",
+          "doing": "a bowl of stew",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "15:00",
+          "to": "23:00",
+          "where": "work",
+          "doing": "pulling cider for the regulars",
+          "with": "",
+          "act": "",
+          "acts": [
+            "wipe",
+            "reach",
+            "sip",
+            "wipe",
+            "dust"
+          ],
+          "at": "r2_counter2"
+        },
+        {
+          "from": "23:00",
+          "to": "06:30",
+          "where": "the town",
+          "doing": "gone home till morning",
+          "with": "",
+          "act": ""
+        }
+      ]
+    },
+    "likes": [
+      "apples",
+      "a clean tankard"
+    ],
+    "dislikes": [
+      "mud on the floor"
+    ],
+    "gifts": [
+      "a shiny pebble"
+    ],
+    "backstory": "Came to the creek years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "she / her",
+    "years": "83",
+    "look": "a barkeep with silver hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+    "name": "Alice",
+    "labels": {
+      "description": "confident and British",
+      "gender": "female"
+    },
+    "age": "old",
+    "accent": "plain prairie",
+    "rate": 0.92,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 0.8,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "body": "blouse",
+    "armor": "waistcoat~brocade",
+    "waist": "apron",
+    "legs": "skirt~russet",
+    "feet": "shoes~brown"
+  },
+  "gen": {
+    "building": "c30-tavern",
+    "slot": "barkeep_1",
+    "role": "barkeep",
+    "from": "new",
+    "made": "mock"
+  }
+}

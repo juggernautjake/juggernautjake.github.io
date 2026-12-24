@@ -1,0 +1,43 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "doc_c29-tower_4",
+  "kind": "note",
+  "title": "Spore Ledger",
+  "author": "A mushroom wizard's tower",
+  "hand": "script",
+  "look": {
+    "binding": "paper",
+    "color": "#d8c49c",
+    "emblem": "none",
+    "size": "octavo",
+    "paper": "plain",
+    "age": 0.2,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "Red caps: 12 jars"
+        },
+        {
+          "t": "p",
+          "text": "Blue caps: 4 jars"
+        },
+        {
+          "t": "p",
+          "text": "Giggling caps: 1 jar, lid tied down"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "generated",
+    "bg:c29-tower"
+  ],
+  "gen": {
+    "building": "c29-tower"
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "format": "pip-creature-rig",
+  "v": 1,
+  "id": "cp_insectoid",
+  "name": "Insectoid",
+  "tags": ["bug"],
+  "size": {
+    "class": "small"
+  },
+  "face": {
+    "mouth": "smile"
+  },
+  "about": "Six (or eight) legs: a beetle, an ant, a spider. Skitters on alternating tripods; antennae twitch.",
+  "chains": [],
+  "gait": {
+    "kind": "skitter",
+    "bob": 0.2,
+    "speed": {
+      "run": "run",
+      "walk": "slow"
+    },
+    "stride": 4
+  },
+  "legs": [
+    {
+      "id": "legFL",
+      "bend": "out",
+      "foot": "legFL_ft",
+      "lift": 1.6,
+      "lower": "legFL_lo",
+      "phase": 0,
+      "side": "L",
+      "upper": "legFL_up"
+    },
+    {
+      "id": "legFR",
+      "bend": "out",
+      "foot": "legFR_ft",
+      "lift": 1.6,
+      "lower": "legFR_lo",
+      "phase": 0.5,
+      "side": "R",
+      "upper": "legFR_up"
+    },
+    {
+      "id": "legML",
+      "bend": "out",
+      "foot": "legML_ft",
+      "lift": 1.6,
+      "lower": "legML_lo",
+      "phase": 0.5,
+      "side": "L",
+      "upper": "legML_up"
+    },
+    {
+      "id": "legMR",
+      "bend": "out",
+      "foot": "legMR_ft",
+      "lift": 1.6,
+      "lower": "legMR_lo",
+      "phase": 0,
+      "side": "R",
+      "upper": "legMR_up"
+    },
+    {
+      "id": "legBL",
+      "bend": "out",
+      "foot": "legBL_ft",
+      "lift": 1.6,
+      "lower": "legBL_lo",
+      "phase": 0,
+      "side": "L",
+      "upper": "legBL_up"
+    },
+    {
+      "id": "legBR",
+      "bend": "out",
+      "foot": "legBR_ft",
+      "lift": 1.6,
+      "lower": "legBR_lo",
+      "phase": 0.5,
+      "side": "R",
+      "upper": "legBR_up"
+    }
+  ],
+  "look": {
+    "part": "head",
+    "pitch": 15,
+    "yaw": 30
+  },
+  "mats": {
+    "face": ["#fbf3e2","#e6d8c0","#bba88e","#76665a"],
+    "chitin": ["#6a6280","#4a4460","#332e48","#1d1630"],
+    "shell": ["#ff9a8a","#e8584a","#b83a34","#762426"]
+  },
+  "parts": [
+    {
+      "id": "shell",
+      "tags": ["body","back"],
+      "at": [0,5,-0.6],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": null,
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [10,6.4,12],
+        "mat": "shell",
+        "mat2": "chitin",
+        "split": -0.5
+      }
+    },
+    {
+      "id": "head",
+      "tags": ["head","mouth"],
+      "at": [0,-0.6,6.6],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "parent": "shell",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [6.4,5.2,4.8],
+        "mat": "face"
+      }
+    },
+    {
+      "id": "eyeL",
+      "at": [1.6,0.6,2.2],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "eye",
+        "size": [1.8,1.8,1.8]
+      }
+    },
+    {
+      "id": "eyeR",
+      "at": [-1.6,0.6,2.2],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "eye",
+        "size": [1.8,1.8,1.8]
+      }
+    },
+    {
+      "id": "spot0",
+      "at": [2.4,2.6,1.2],
+      "blend": true,
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "shell",
+      "shape": {
+        "kind": "sphere",
+        "size": [2.2,1.2,2.2],
+        "mat": "chitin"
+      }
+    },
+    {
+      "id": "spot1",
+      "at": [-2.6,2.4,-2.2],
+      "blend": true,
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "shell",
+      "shape": {
+        "kind": "sphere",
+        "size": [2.2,1.2,2.2],
+        "mat": "chitin"
+      }
+    },
+    {
+      "id": "spot2",
+      "at": [2.2,2.2,-3.4],
+      "blend": true,
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "shell",
+      "shape": {
+        "kind": "sphere",
+        "size": [2.2,1.2,2.2],
+        "mat": "chitin"
+      }
+    },
+    {
+      "id": "spot3",
+      "at": [-1.8,2.8,1.6],
+      "blend": true,
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "shell",
+      "shape": {
+        "kind": "sphere",
+        "size": [2.2,1.2,2.2],
+        "mat": "chitin"
+      }
+    },
+    {
+      "id": "spot4",
+      "at": [0,3.1,-0.6],
+      "blend": true,
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "shell",
+      "shape": {
+        "kind": "sphere",
+        "size": [2.2,1.2,2.2],
+        "mat": "chitin"
+      }
+    },
+    {
+      "id": "antL",
+      "at": [1,1.6,1.4],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "spring",
+        "amp": 10,
+        "axis": "z",
+        "hz": 2
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "capsule",
+        "size": [0.8,1,1],
+        "mat": "chitin",
+        "r2": 0.7,
+        "to": [1.6,3.2,2.8]
+      }
+    },
+    {
+      "id": "antTipL",
+      "at": [1.6,3.4,2.8],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "antL",
+      "shape": {
+        "kind": "sphere",
+        "size": [1.6,1.6,1.6],
+        "mat": "chitin"
+      }
+    },
+    {
+      "id": "antR",
+      "at": [-1,1.6,1.4],
+      "joint": {
+        "kind": "ball",
+        "max": [60,60,60],
+        "min": [-60,-60,-60]
+      },
+      "motion": {
+        "kind": "spring",
+        "amp": 10,
+        "axis": "z",
+        "hz": 2,
+        "phase": 0.3
+      },
+      "parent": "head",
+      "shape": {
+        "kind": "capsule",
+        "size": [0.8,1,1],
+        "mat": "chitin",
+        "r2": 0.7,
+        "to": [-1.6,3.2,2.8]
+      }
+    },
+    {
+      "id": "antTipR",
+      "at": [-1.6,3.4,2.8],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "antR",
+      "shape": {
+        "kind": "sphere",
+        "size": [1.6,1.6,1.6],
+        "mat": "chitin"
+      }
+    },
+    {
+      "id": "legFL_up",
+      "at": [3.6,-1.6,3.4],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "shell",
+      "rest": [0,0,-55],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.2,1.2,1.2],
+        "mat": "chitin",
+        "r2": 1.05,
+        "to": [0,-3.4,0]
+      }
+    },
+    {
+      "id": "legFL_lo",
+      "at": [0,-3.4,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legFL_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.05,1,1],
+        "mat": "chitin",
+        "r2": 0.9,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legFL_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legFL_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [1,0.8,1.2],
+        "mat": "chitin",
+        "off": [0,0.36,0.3]
+      }
+    },
+    {
+      "id": "legFR_up",
+      "at": [-3.6,-1.6,3.4],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "shell",
+      "rest": [0,0,55],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.2,1.2,1.2],
+        "mat": "chitin",
+        "r2": 1.05,
+        "to": [0,-3.4,0]
+      }
+    },
+    {
+      "id": "legFR_lo",
+      "at": [0,-3.4,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legFR_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.05,1,1],
+        "mat": "chitin",
+        "r2": 0.9,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legFR_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legFR_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [1,0.8,1.2],
+        "mat": "chitin",
+        "off": [0,0.36,0.3]
+      }
+    },
+    {
+      "id": "legML_up",
+      "at": [3.6,-1.6,0],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "shell",
+      "rest": [0,0,-55],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.2,1.2,1.2],
+        "mat": "chitin",
+        "r2": 1.05,
+        "to": [0,-3.4,0]
+      }
+    },
+    {
+      "id": "legML_lo",
+      "at": [0,-3.4,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legML_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.05,1,1],
+        "mat": "chitin",
+        "r2": 0.9,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legML_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legML_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [1,0.8,1.2],
+        "mat": "chitin",
+        "off": [0,0.36,0.3]
+      }
+    },
+    {
+      "id": "legMR_up",
+      "at": [-3.6,-1.6,0],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "shell",
+      "rest": [0,0,55],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.2,1.2,1.2],
+        "mat": "chitin",
+        "r2": 1.05,
+        "to": [0,-3.4,0]
+      }
+    },
+    {
+      "id": "legMR_lo",
+      "at": [0,-3.4,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legMR_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.05,1,1],
+        "mat": "chitin",
+        "r2": 0.9,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legMR_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legMR_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [1,0.8,1.2],
+        "mat": "chitin",
+        "off": [0,0.36,0.3]
+      }
+    },
+    {
+      "id": "legBL_up",
+      "at": [3.6,-1.6,-3.4],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "shell",
+      "rest": [0,0,-55],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.2,1.2,1.2],
+        "mat": "chitin",
+        "r2": 1.05,
+        "to": [0,-3.4,0]
+      }
+    },
+    {
+      "id": "legBL_lo",
+      "at": [0,-3.4,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legBL_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.05,1,1],
+        "mat": "chitin",
+        "r2": 0.9,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legBL_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legBL_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [1,0.8,1.2],
+        "mat": "chitin",
+        "off": [0,0.36,0.3]
+      }
+    },
+    {
+      "id": "legBR_up",
+      "at": [-3.6,-1.6,-3.4],
+      "joint": {
+        "kind": "ball",
+        "max": [80,30,80],
+        "min": [-80,-30,-80]
+      },
+      "parent": "shell",
+      "rest": [0,0,55],
+      "shape": {
+        "kind": "capsule",
+        "size": [1.2,1.2,1.2],
+        "mat": "chitin",
+        "r2": 1.05,
+        "to": [0,-3.4,0]
+      }
+    },
+    {
+      "id": "legBR_lo",
+      "at": [0,-3.4,0],
+      "joint": {
+        "kind": "hinge",
+        "axis": "x",
+        "max": [150,0,0],
+        "min": [-150,0,0]
+      },
+      "parent": "legBR_up",
+      "shape": {
+        "kind": "capsule",
+        "size": [1.05,1,1],
+        "mat": "chitin",
+        "r2": 0.9,
+        "to": [0,-3.6,0]
+      }
+    },
+    {
+      "id": "legBR_ft",
+      "at": [0,-3.6,0],
+      "joint": {
+        "kind": "fixed"
+      },
+      "parent": "legBR_lo",
+      "shape": {
+        "kind": "ellipsoid",
+        "size": [1,0.8,1.2],
+        "mat": "chitin",
+        "off": [0,0.36,0.3]
+      }
+    }
+  ],
+  "plan": "insectoid",
+  "scale": 1.4
+}

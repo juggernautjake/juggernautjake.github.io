@@ -1,0 +1,19 @@
+{
+  "format": "pip-outfit",
+  "v": 1,
+  "id": "archer",
+  "name": "Archer",
+  "roles": [
+    "ranger",
+    "hunter",
+    "archer"
+  ],
+  "notes": "An ash hunting bow, a quiver on his back (it loads a sixth quicker), an archer's glove and a hood.",
+  "wear": {
+    "weapon": "huntingBow",
+    "back": "quiver",
+    "hands": "archerGlove",
+    "head": "hood"
+  },
+  "wave": "G3"
+}

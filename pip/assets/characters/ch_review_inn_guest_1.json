@@ -1,0 +1,220 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_inn_guest_1",
+  "name": "Alvin Quill",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_inn",
+    "role:guest",
+    "stand-in"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.05,
+    "build": "average",
+    "type": "masculine",
+    "skin": "skinBrown",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "heart",
+    "eyes": "tired",
+    "eyeColour": "#6a8ab0",
+    "brows": "soft",
+    "nose": "long",
+    "mouth": "grin",
+    "ears": "round",
+    "freckles": 0,
+    "scars": [],
+    "facialHair": null,
+    "blush": true,
+    "mole": true,
+    "accessories": []
+  },
+  "hair": {
+    "style": "wavy",
+    "colour": "#e8d090",
+    "mode": null
+  },
+  "palette": {
+    "top": "cream",
+    "bottom": "russet",
+    "under": "tunic",
+    "sleeves": "short",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "talkative",
+        "hopeful",
+        "a bit of a fibber"
+      ],
+      "sliders": {
+        "kind": 0.45,
+        "bold": 0.57,
+        "funny": 0.3,
+        "busy": 0.6,
+        "tidy": 0.47,
+        "cheerful": 0.6,
+        "brave": 0.34,
+        "curious": 0.39
+      },
+      "summary": "A travelling peddler with a tall tale for every pin and button in his pack."
+    },
+    "location": "The Golden Goose Inn",
+    "home": "The Golden Goose Inn",
+    "role": "guest",
+    "purpose": "the guest at The Golden Goose Inn",
+    "interests": [
+      "pie",
+      "old maps"
+    ],
+    "topics": [
+      "peddling",
+      "tall tales",
+      "the road"
+    ],
+    "speech": {
+      "style": "Grand and sing-song, like a fair-day crier.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Now that reminds me of a tale."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Dorothea Wimble",
+        "kind": "customer",
+        "level": 2,
+        "note": "she laughs at his tales"
+      },
+      {
+        "who": "Lavinia Booth",
+        "kind": "stranger",
+        "level": 0,
+        "note": "nods across the room"
+      },
+      {
+        "who": "Otis Greer",
+        "kind": "rival",
+        "level": -1,
+        "note": "both sell to the same folk"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "08:00",
+          "to": "10:00",
+          "where": "seat_r1_chair3",
+          "doing": "a slow breakfast",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair3"
+        },
+        {
+          "from": "10:00",
+          "to": "17:00",
+          "where": "the town",
+          "doing": "seeing the sights",
+          "with": "",
+          "act": ""
+        },
+        {
+          "from": "17:00",
+          "to": "21:00",
+          "where": "seat_r1_chair3",
+          "doing": "supper and stories",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_chair3"
+        },
+        {
+          "from": "21:00",
+          "to": "08:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "buttons",
+      "pie",
+      "good listeners"
+    ],
+    "dislikes": [
+      "rain on his wares"
+    ],
+    "gifts": [
+      "buttons",
+      "pie"
+    ],
+    "backstory": "Came to the chapel years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "",
+    "pronouns": "he / him",
+    "years": "47",
+    "look": "a guest with warm hair",
+    "carries": [],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "name": "Brian",
+    "labels": {
+      "description": "deep and calm",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "gen": {
+    "building": "review-inn",
+    "slot": "guest_1",
+    "role": "guest",
+    "from": "new",
+    "made": "claude"
+  }
+}

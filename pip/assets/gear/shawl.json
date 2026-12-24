@@ -1,0 +1,126 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "shawl",
+  "name": "Shawl",
+  "notes": "A knitted wool shawl round the shoulders, crossed in front and coming to a point at the back, with a fringe.",
+  "slot": "neck",
+  "layer": "neck",
+  "regions": {
+    "main": {
+      "label": "Wool",
+      "alt": ["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],
+      "ramp": ["#b2a1b3","#9a86a4","#79637f","#53415a"],
+      "tex": "fab_wool_knit"
+    },
+    "trim": {
+      "label": "Fringe",
+      "ramp": ["#f4e9d0","#efe4c8","#b1a196","#746467"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B0",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "neck",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","j < 1 ? 2 : 1"],["so","1"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - max(1, tH - 4)"}}
+      ]
+    },
+    {
+      "layer": "neck",
+      "views": ["back"],
+      "do": [
+        {"for":{"v":"j","do":[{"for":{"v":"i","do":[{"set":["tx0 + lean + i","top + max(1, tH - 4) + j","pc(rg.main, tx0 + i, top + j, 1)"]}],"from":"j + 1","lt":true,"to":"tW - j - 1"}}],"from":0,"lt":true,"to":3}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black",
+      "regions": {
+        "main": {"alt":["#6d686c","#4a4650","#453847","#35283a"],"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":"fab_wool_knit"},
+        "trim": {"ramp":["#6d686c","#4a4650","#453847","#35283a"],"tex":null}
+      }
+    },
+    "cream": {
+      "label": "cream lace",
+      "regions": {
+        "main": {"alt":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":"fab_lace"},
+        "trim": {"ramp":["#f4e9d0","#efe4c8","#b1a196","#746467"],"tex":null}
+      }
+    },
+    "paisley": {
+      "label": "paisley",
+      "regions": {
+        "main": {"alt":["#d6b669","#c8a040","#98743d","#654a34"],"ramp":["#bb7a55","#a8582e","#834431","#592f2d"],"tex":"fab_paisley"},
+        "trim": {"ramp":["#d6b669","#c8a040","#98743d","#654a34"],"tex":null}
+      }
+    },
+    "plaid": {
+      "label": "plaid",
+      "regions": {
+        "main": {"alt":["#636d8d","#3e4c78","#3d3c62","#302b49"],"ramp":["#a45f55","#8e3a32","#713033","#4f242e"],"tex":"fab_plaid"},
+        "trim": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":5.8,"region":"trim","to":6.4}
+      ],
+      "from": 5.8,
+      "neck": false,
+      "open": [0.12,0.36],
+      "pad": 1.05,
+      "region": "main",
+      "to": 10.9
+    },
+    {
+      "kind": "sweep",
+      "from": 2.6,
+      "hem": "scallop",
+      "neck": false,
+      "pad": 1,
+      "panel": [0.5,"back"],
+      "region": "main",
+      "to": 5.8
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "knit",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 7,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

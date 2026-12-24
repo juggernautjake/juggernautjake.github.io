@@ -1,0 +1,341 @@
+{
+  "format": "pip-character",
+  "v": 1,
+  "id": "ch_review_sheriff_sheriff_1",
+  "name": "Sheriff Hollis Barlow",
+  "status": "in-game",
+  "tags": [
+    "generated",
+    "bg:review_sheriff",
+    "role:sheriff"
+  ],
+  "body": {
+    "age": "adult",
+    "height": 1.01,
+    "build": "round",
+    "type": "masculine",
+    "skin": "skinTan",
+    "posture": null,
+    "proportions": {},
+    "measures": {}
+  },
+  "face": {
+    "head": "round",
+    "eyes": "tired",
+    "eyeColour": "#3a2a1a",
+    "brows": "arched",
+    "nose": "upturned",
+    "mouth": "neutral",
+    "ears": "pointy",
+    "freckles": 0.5,
+    "scars": [],
+    "facialHair": "moustache",
+    "blush": true,
+    "mole": false,
+    "accessories": []
+  },
+  "hair": {
+    "style": "balding",
+    "colour": "#b8b4ac",
+    "mode": null
+  },
+  "palette": {
+    "top": "cream",
+    "bottom": "russet",
+    "under": "tunic",
+    "sleeves": "long",
+    "shoes": "#6a4430",
+    "belt": "#6e4c34"
+  },
+  "outfit": {},
+  "decals": [],
+  "info": {
+    "personality": {
+      "traits": [
+        "broad and gentle",
+        "slow-spoken",
+        "soft-hearted",
+        "patient"
+      ],
+      "sliders": {
+        "kind": 0.75,
+        "bold": 0.49,
+        "funny": 0.48,
+        "busy": 0.57,
+        "tidy": 0.55,
+        "cheerful": 0.6,
+        "brave": 0.67,
+        "curious": 0.59
+      },
+      "summary": "A big, unhurried lawman who would rather share a pie than lock a door, and is far too soft on his prisoner."
+    },
+    "location": "The Sheriff's Office",
+    "home": "The Sheriff's Office",
+    "role": "sheriff",
+    "purpose": "the sheriff at The Sheriff's Office",
+    "interests": [
+      "the fiddle",
+      "pie"
+    ],
+    "topics": [
+      "the round past the cells",
+      "pie",
+      "the lobby clock",
+      "his deputies"
+    ],
+    "speech": {
+      "style": "Slow and low, with long pauses and 'well now' in the middle of things.",
+      "dialect": "light country",
+      "catchphrases": [
+        "Easy does it."
+      ],
+      "never": [
+        "okay"
+      ]
+    },
+    "relationships": [
+      {
+        "who": "Pip",
+        "kind": "neighbour",
+        "level": 0,
+        "note": "the farm boy"
+      },
+      {
+        "who": "Deputy Maud Tilbury",
+        "kind": "friend",
+        "level": 4,
+        "note": "he trusts her ledgers and her good sense"
+      },
+      {
+        "who": "Ned Kettleby",
+        "kind": "mentor",
+        "level": 3,
+        "note": "teaching the young one to slow down"
+      },
+      {
+        "who": "Clem Dobbs",
+        "kind": "friend",
+        "level": 3,
+        "note": "he keeps slipping Clem extra crusts"
+      }
+    ],
+    "schedule": {
+      "blocks": [
+        {
+          "from": "06:00",
+          "to": "07:30",
+          "where": "home",
+          "doing": "up, boots on",
+          "with": "",
+          "act": "idle"
+        },
+        {
+          "from": "07:30",
+          "to": "10:00",
+          "where": "work",
+          "doing": "at the desk, writing in the ledger",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "10:00",
+          "to": "10:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "10:30",
+          "to": "12:00",
+          "where": "work",
+          "doing": "at the desk, reading the notices",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "12:00",
+          "to": "12:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "12:30",
+          "to": "13:30",
+          "where": "lobby",
+          "doing": "dinner",
+          "with": "",
+          "act": "eat"
+        },
+        {
+          "from": "13:30",
+          "to": "14:00",
+          "where": "work",
+          "doing": "at the desk",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "14:00",
+          "to": "14:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "14:30",
+          "to": "16:00",
+          "where": "work",
+          "doing": "at the desk, sorting the wanted posters",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "16:00",
+          "to": "16:30",
+          "where": "guard_r2",
+          "doing": "a round past the cells",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "16:30",
+          "to": "18:00",
+          "where": "work",
+          "doing": "at the desk",
+          "with": "",
+          "act": "sit",
+          "seat": "seat_r1_deskchair2"
+        },
+        {
+          "from": "18:00",
+          "to": "18:30",
+          "where": "guard_r2",
+          "doing": "the evening round",
+          "with": "",
+          "act": "rounds",
+          "round": [
+            "guard_r2",
+            "guard_r4",
+            "guard_r3"
+          ]
+        },
+        {
+          "from": "18:30",
+          "to": "21:30",
+          "where": "home",
+          "doing": "feet up, off duty",
+          "with": "",
+          "act": "sit"
+        },
+        {
+          "from": "21:30",
+          "to": "06:00",
+          "where": "home",
+          "doing": "asleep",
+          "with": "",
+          "act": "sleep"
+        }
+      ]
+    },
+    "likes": [
+      "rhubarb pie",
+      "peppermint sticks",
+      "wool socks",
+      "checkers"
+    ],
+    "dislikes": [
+      "shouting",
+      "burnt coffee"
+    ],
+    "gifts": [
+      "peppermint sticks",
+      "wool socks"
+    ],
+    "backstory": "Came to the farmhouse years ago and stayed.",
+    "secrets": [
+      {
+        "text": "keeps a lucky button in a pocket",
+        "unlock": "friendship 3"
+      }
+    ],
+    "notes": "",
+    "nickname": "Sheriff Barlow",
+    "pronouns": "he / him",
+    "years": "45",
+    "look": "a sheriff with warm hair",
+    "carries": [
+      "key_review-sheriff_cells"
+    ],
+    "reason": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "N2lVS1w4EtoT3dr4eOWO",
+    "name": "Callum",
+    "labels": {
+      "description": "husky and intense",
+      "gender": "male"
+    },
+    "age": "adult",
+    "accent": "plain prairie",
+    "rate": 1.05,
+    "pitch": 0,
+    "settings": {
+      "stability": 0.5
+    },
+    "chirp": 1,
+    "line": "Morning! Lovely day for it."
+  },
+  "acts": {
+    "sets": [
+      "base"
+    ],
+    "custom": [],
+    "like": null
+  },
+  "locks": [],
+  "ai": [],
+  "wear": {
+    "head": "kettleHat",
+    "body": "shirt",
+    "armor": "gambeson~blue",
+    "waist": "tabard",
+    "legs": "breeches",
+    "feet": "workBoots"
+  },
+  "gen": {
+    "building": "review-sheriff",
+    "slot": "sheriff_1",
+    "role": "sheriff",
+    "from": "new",
+    "made": "mock"
+  }
+}

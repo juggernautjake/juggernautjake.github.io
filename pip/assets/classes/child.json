@@ -1,0 +1,41 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "child",
+  "name": "Child",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": [],
+  "affinity": [],
+  "anims": {},
+  "behaviour": "timid",
+  "desc": "Small, quick and curious; not one for fighting.",
+  "equipment": {
+    "allow": [],
+    "deny": ["armor:heavy"],
+    "proficient": [],
+    "require": []
+  },
+  "faction": null,
+  "icon": "star",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {},
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": "childlike"
+  },
+  "stats": {
+    "add": {
+      "hp": -10,
+      "speed": 2,
+      "strength": -1
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

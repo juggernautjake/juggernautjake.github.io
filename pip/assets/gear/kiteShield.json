@@ -1,0 +1,169 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "kiteShield",
+  "name": "Kite shield",
+  "notes": "A tall shield rounded at the top and drawn to a point below, that covers a rider's leg: wood faced with painted leather, a steel rim, a cross on its face.",
+  "slot": "offhand",
+  "layer": "held",
+  "regions": {
+    "device": {
+      "label": "Cross",
+      "ramp": ["#d6b669","#c8a040","#98743d","#654a34"]
+    },
+    "main": {
+      "label": "Face",
+      "materials": {
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"met_hammered"}
+      },
+      "ramp": ["#7a86a9","#56689a","#4c4f78","#393556"]
+    },
+    "rim": {
+      "label": "Rim",
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "materials": {
+        "steel": {"alt":["#b4bccc","#7e869c","#545a72","#363a4e"],"ramp":["#d6dce8","#9ea8bc","#666e88","#40445a"],"tex":"met_hammered"}
+      },
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "tex": "met_iron"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": ["block"],
+  "auto2d": false,
+  "band": "B2",
+  "classAffinity": ["warrior","cleric"],
+  "covers": [],
+  "held": {
+    "attacks": ["block","bash"],
+    "grip": 0,
+    "slung": "back"
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {"layer":"held","behind":"side","do":[{"let":{"x":"round(hL[0])"}},{"let":{"y":"round(hL[1])"}},{"x":"x - (side ? 1 : 3)","y":"y - 4","rows":{"back":[".rrrr.","rmddmR","rmddmR","rddddR","rmddmR",".rddR.",".rmmR.","..rR..","..R..."],"front":[".rrrr.","rmddmR","rmddmR","rddddR","rmddmR",".rddR.",".rmmR.","..rR..","..R..."],"side":["rr","mR","mR","mR","mR","mR","mR","rR","R."]},"pal":"pal"}]}
+    ]
+  },
+  "kinds": ["wood","metal"],
+  "letters2d": {
+    "d": "device.1",
+    "M": "main.2",
+    "R": "rim.2",
+    "m": "main.1",
+    "r": "rim.1"
+  },
+  "material": "wood",
+  "materials": ["wood","steel"],
+  "overlay2d": null,
+  "parts3d": [
+    {
+      "let": {
+        "Lw": "sk.sides.L"
+      }
+    },
+    {
+      "let": {
+        "cc": "add(add(Lw.wr, mulS(norm(sub(Lw.wr, Lw.el)), 0.4)), mv(T.M, [-1.7, -1.4, 2]))"
+      }
+    },
+    {
+      "blob": {
+        "M": "T.M",
+        "c": "cc",
+        "g": "gear",
+        "mat": "=abs(u[0]) > w ? null : abs(u[0]) > w - 0.13 || u[1] > 0.88 || u[2] < 0 ? 'rim' : abs(u[0]) < 0.11 && u[1] > -0.62 && u[1] < 0.72 || abs(u[1] - 0.32) < 0.08 && abs(u[0]) < 0.52 ? 'device' : tone(TX[\"main\"], u[0] * 7, u[1] * 10, \"main\")",
+        "o": {"dbias":1,"hi":0.5},
+        "pre": [
+          ["w","u[1] > 0.25 ? 1.05 : max(0, (u[1] + 1) / 1.2)"]
+        ],
+        "r": [3.8,6.4,0.75]
+      }
+    }
+  ],
+  "presets": {
+    "green": {
+      "label": "green, gold cross",
+      "regions": {
+        "device": {"ramp":["#eacf90","#e2c070","#a9895c","#6f5746"],"tex":null},
+        "main": {"ramp":["#728765","#4e6a44","#47503f","#363635"],"tex":null}
+      }
+    },
+    "moon": {
+      "label": "night, silver moon",
+      "regions": {
+        "device": {"ramp":["#eff0f1","#e8eef8","#ada7b6","#71687a"],"tex":null},
+        "main": {"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":null}
+      }
+    },
+    "red": {
+      "label": "red, white cross",
+      "regions": {
+        "device": {"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":null},
+        "main": {"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":null}
+      }
+    },
+    "white": {
+      "label": "white, red cross",
+      "regions": {
+        "device": {"ramp":["#ba605c","#a83a3a","#833039","#592431"],"tex":null},
+        "main": {"ramp":["#f9f3e8","#f6f2ea","#b6aaad","#766a74"],"tex":null}
+      }
+    }
+  },
+  "rarity": "uncommon",
+  "recipe": null,
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 0
+  },
+  "tiers": {
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "stats": {
+        "armor": 3,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 160
+    },
+    "wood": {
+      "band": "B2",
+      "rarity": "uncommon",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 0
+      },
+      "value": 50
+    }
+  },
+  "value": 50,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

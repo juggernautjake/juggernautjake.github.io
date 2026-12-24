@@ -1,0 +1,93 @@
+{
+ "format": "pip-puzzle",
+ "v": 1,
+ "id": "pz_weight_crate",
+ "name": "Weight plate with a crate",
+ "about": "A big plate wants 40 wt: Pip (30) isn't enough on his own, the crate (45) is. Push it on (walk into it); pull it off with E.",
+ "difficulty": 2,
+ "size": {
+  "w": 120,
+  "d": 70
+ },
+ "tags": [
+  "plate",
+  "weight",
+  "crate",
+  "gate"
+ ],
+ "resets": "by itself: take the crate off and the gate drops",
+ "hint": {
+  "text": "A big stone plate. Too heavy for one small boy… but a crate weighs plenty.",
+  "key": "notice"
+ },
+ "pieces": [
+  {
+   "key": "plate",
+   "a": "mc_plate_big",
+   "dx": -10,
+   "dy": 10
+  },
+  {
+   "key": "crate",
+   "a": "hh_crate",
+   "dx": -62,
+   "dy": 22,
+   "movable": {
+    "mass": 45
+   },
+   "weight": 45,
+   "label": "a heavy crate"
+  },
+  {
+   "key": "gate",
+   "a": "mc_portcullis",
+   "dx": 42,
+   "dy": -20,
+   "label": "the portcullis"
+  },
+  {
+   "key": "notice",
+   "a": "mc_notice",
+   "dx": -8,
+   "dy": -34,
+   "wall": true,
+   "z": 24,
+   "label": "the notice"
+  }
+ ],
+ "wires": [
+  {
+   "from": "plate",
+   "when": "on",
+   "to": "gate",
+   "do": "open"
+  },
+  {
+   "from": "plate",
+   "when": "off",
+   "to": "gate",
+   "do": "close"
+  }
+ ],
+ "solve": [
+  {
+   "weight": "plate",
+   "wt": 30
+  },
+  {
+   "expect": {
+    "gate": "closed"
+   }
+  },
+  {
+   "weight": "plate",
+   "wt": 45
+  },
+  {
+   "expect": {
+    "gate": "open"
+   }
+  }
+ ],
+ "fails": []
+}

@@ -1,0 +1,37 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "villager",
+  "name": "Villager",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": [],
+  "affinity": ["farmer"],
+  "anims": {},
+  "behaviour": "",
+  "desc": "Everyone's default: an ordinary farm or town body. It changes nothing.",
+  "equipment": {
+    "allow": [],
+    "deny": [],
+    "proficient": ["tool"],
+    "require": []
+  },
+  "faction": null,
+  "icon": "home",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {},
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": ""
+  },
+  "stats": {
+    "add": {},
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

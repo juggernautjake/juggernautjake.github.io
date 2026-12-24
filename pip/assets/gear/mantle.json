@@ -1,0 +1,132 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "mantle",
+  "name": "Mantle",
+  "notes": "A short shoulder cape to the elbow, with a fur-trimmed edge and a clasp: for chilly evenings and Sunday.",
+  "slot": "back",
+  "layer": "back",
+  "regions": {
+    "clasp": {
+      "label": "Clasp",
+      "ramp": ["#e2bc72","#d8a84a","#a27943","#6b4d37"]
+    },
+    "main": {
+      "label": "Velvet",
+      "alt": ["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],
+      "ramp": ["#956d83","#7a4a6a","#643b58","#472a44"],
+      "tex": "fab_velvet"
+    },
+    "trim": {
+      "label": "Fur trim",
+      "alt": ["#f7f1e3","#f4efe4","#b5a8a9","#766872"],
+      "ramp": ["#d7c6ad","#c8b49a","#988178","#655256"],
+      "tex": "fab_sheepskin"
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": [],
+  "covers": [],
+  "held": null,
+  "kinds": ["cloth"],
+  "material": "wool",
+  "materials": ["wool"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "back",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - max(2, tH - 4)"}}
+      ]
+    },
+    {
+      "layer": "back",
+      "do": [
+        {"for":{"v":"x","do":[{"set":["x","top + max(3, tH - 3) - 1","pc(rg.trim, x, top, 1 + md(x, 2))"]}],"from":"tx0 + lean - 1","lt":true,"to":"tx0 + lean + tW + 1"}}
+      ]
+    },
+    {
+      "layer": "back",
+      "views": ["front"],
+      "do": [
+        {"set":["tx0 + lean + floor(tW / 2) - 1","top","pc(rg.clasp, 0, 0, 1)"]},
+        {"set":["tx0 + lean + floor(tW / 2)","top","pc(rg.clasp, 0, 0, 2)"]}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "black": {
+      "label": "black",
+      "regions": {
+        "main": {"alt":["#6d686c","#4a4650","#453847","#35283a"],"ramp":["#5d575d","#3a3440","#3a2d3d","#2f2134"],"tex":"fab_velvet"}
+      }
+    },
+    "green": {
+      "label": "bottle green",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":"fab_velvet"}
+      }
+    },
+    "navy": {
+      "label": "navy",
+      "regions": {
+        "main": {"alt":["#7a86a9","#56689a","#4c4f78","#393556"],"ramp":["#636d8d","#3e4c78","#3d3c62","#302b49"],"tex":"fab_velvet"}
+      }
+    },
+    "wool": {
+      "label": "plain wool",
+      "regions": {
+        "main": {"alt":["#c8b6cf","#b4a0c8","#8b7496","#5d4a67"],"ramp":["#b2a1b3","#9a86a4","#79637f","#53415a"],"tex":"fab_wool_felt"},
+        "trim": {"ramp":["#b2a1b3","#9a86a4","#79637f","#53415a"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "bands": [
+        {"from":4.8,"region":"trim","to":5.6}
+      ],
+      "from": 4.8,
+      "neck": 0.6,
+      "pad": 1.7,
+      "region": "main",
+      "to": 10.9
+    },
+    {
+      "kind": "blob",
+      "at": [0,10,3.4],
+      "bone": "torso",
+      "r": [0.8,0.7,0.5],
+      "region": "clasp"
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": null,
+  "src": "shop",
+  "stats": {
+    "armor": 0,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "value": 14,
+  "variants": ["colour presets","worn","muddy"],
+  "wave": "G1"
+}

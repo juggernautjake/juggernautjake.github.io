@@ -1,0 +1,148 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "jerkin",
+  "name": "Leather jerkin",
+  "notes": "A sleeveless jerkin of thick leather to the hips, laced up the front, with shoulder caps. Light enough for a long day's walk.",
+  "slot": "armor",
+  "layer": "armor",
+  "regions": {
+    "main": {
+      "label": "Leather",
+      "alt": ["#c9a47b","#b88a5a","#8d654e","#5f423d"],
+      "materials": {
+        "hide": {"alt":["#d7c6ad","#c8b49a","#988178","#655256"],"ramp":["#967b65","#7a5a44","#64463f","#473035"],"tex":"fab_sheepskin"}
+      },
+      "ramp": ["#986d51","#7e4a2c","#673b2f","#492a2c"],
+      "tex": "fab_leather_worn"
+    },
+    "trim": {
+      "label": "Laces",
+      "ramp": ["#e3cc9e","#d8bc84","#a28669","#6b554d"]
+    }
+  },
+  "hair": "shown",
+  "twin": {},
+  "ai": [],
+  "abilities": [],
+  "auto2d": true,
+  "band": "B1",
+  "classAffinity": ["ranger","rogue"],
+  "covers": [],
+  "held": null,
+  "kinds": ["leather"],
+  "material": "leather",
+  "materials": ["leather","hide"],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {"for":{"v":"j","do":[{"let":[["tr","trows[j]"],["sh","j < tH / 2 ? lean : round(lean / 2)"],["mx","(tr.length - 1) / 2"],["ow","j < 2 ? 1 : 0"],["so","0"]]},{"for":{"v":"i","do":[{"let":[["ch","tr[i]"],["X","tx0 + i + sh"],["Y","top + j"]]},{"if":"(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)","then":[{"set":["X","Y","(front && abs(i - mx) < ow + 1) || (side && i === tr.length - so - 1) ? pc(rg.trim, X, Y, 1) : pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"]}]}],"from":0,"lt":true,"to":"tr.length"}}],"from":0,"lt":true,"to":"tH - 0"}}
+      ]
+    },
+    {
+      "layer": "armor",
+      "views": ["front"],
+      "do": [
+        {"for":{"v":"y","do":[{"set":["tx0 + lean + floor(tW / 2) - 1","y","pc(rg.trim, 0, 0, 1)"]},{"set":["tx0 + lean + floor(tW / 2)","y + 1","pc(rg.trim, 0, 0, 2)"]}],"from":"top + 2","step":2,"to":"top + tH - 2"}}
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {
+    "dark": {
+      "label": "dark",
+      "regions": {
+        "main": {"alt":["#986d51","#7e4a2c","#673b2f","#492a2c"],"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":"fab_leather_worn"}
+      }
+    },
+    "green": {
+      "label": "green-dyed",
+      "regions": {
+        "main": {"alt":["#8e996c","#6e7e4a","#5c5d43","#433e37"],"ramp":["#647965","#3e5a46","#3d4641","#303036"],"tex":"fab_leather_worn"}
+      }
+    },
+    "tan": {
+      "label": "tan",
+      "regions": {
+        "main": {"alt":["#e3cc9e","#d8bc84","#a28669","#6b554d"],"ramp":["#c9a47b","#b88a5a","#8d654e","#5f423d"],"tex":"fab_leather_worn"},
+        "trim": {"ramp":["#7c5d49","#5e3a26","#52302b","#3d242a"],"tex":null}
+      }
+    }
+  },
+  "prims": [
+    {
+      "kind": "sweep",
+      "buttons": "trim",
+      "edge": "trim",
+      "from": -3,
+      "fromSkirt": 0.2,
+      "neck": 1.4,
+      "open": [0.05,0.12],
+      "pad": 0.65,
+      "region": "main",
+      "to": 10.2
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "pad": 0.65,
+      "region": "main",
+      "seg": "upper",
+      "to": 0.22
+    }
+  ],
+  "rarity": "common",
+  "recipe": null,
+  "set": "ranger",
+  "src": "craft",
+  "stats": {
+    "armor": 2,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 1,
+    "warmth": 1
+  },
+  "tiers": {
+    "hide": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 1,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 0,
+        "warmth": 2
+      },
+      "value": 10
+    },
+    "leather": {
+      "band": "B1",
+      "rarity": "common",
+      "stats": {
+        "armor": 2,
+        "luck": 0,
+        "magic": 0,
+        "resist": {"fire":0,"frost":0,"shadow":0,"storm":0,"water":0},
+        "speed": 0,
+        "stamina": 1,
+        "warmth": 1
+      },
+      "value": 16
+    }
+  },
+  "value": 16,
+  "variants": ["material","colour presets","worn","rusted","golden"],
+  "wave": "G2"
+}

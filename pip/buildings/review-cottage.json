@@ -1,0 +1,142 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-cottage",
+  "name": "Rose Cottage",
+  "kind": "house",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:55:08.362Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 160
+  },
+  "exterior": {
+    "type": "cottage",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [160,0],
+      [160,112],
+      [0,112]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 160,
+      "D": 112,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_pine_wide","p":{"wear":0.18},"pal":{"wood":"#cc9f6c"}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[160,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":96},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_paper_ivy","z1":null}],"u0":96,"u1":160}]}}},
+        {"id":"wFront","a":[0,112],"b":[160,112],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":96},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_paper_ivy","z1":null}],"u0":96,"u1":160}]}}},
+        {"id":"wLeft","b":[0,112],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}},
+        {"id":"wRight","a":[160,0],"b":[160,112],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_paper_ivy","z1":null}]}}},
+        {"id":"wv1","a":[96,0],"b":[96,112],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_beadboard","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_plaster_smooth","z1":null}]},"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_wainscot_dado","z1":24},{"mat":"wl_trim_chair_rail","z1":26},{"mat":"wl_paper_ivy","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","label":"the door to bedroom","w":32,"u":68,"wall":"wv1","asset":"dr_panel","rooms":["r1","r2"],"hinge":"right","swing":"out"},
+        {"id":"frontDoor","label":"the front door","w":32,"u":32,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":28,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":108,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":108,"z0":22,"wall":"wFront","asset":"win_living","view":"front"}
+      ],
+      "rooms": [
+        {"id":"r1","label":"kitchen and living room","kind":"kitchen_living","area":{"rects":[[0,0,96,112]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]}},
+        {"id":"r2","label":"bedroom","kind":"bedroom","area":{"rects":[[96,0,160,112]]},"acoustics":{"muffle":1,"space":"room","wet":0.03},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"sleep":[{"bed":"r2_bed_single1","who":"ch_review_store_shopkeeper_1"}]}
+      ],
+      "objects": [
+        {"id":"r1_st_cookstove1","a":"st_cookstove","x":14,"y":56,"rot":"E","effects":{"smoke":{"rate":0.6}},"light":{"rule":"dusk"},"tags":["def:hearth_or_stove","gen:review-cottage","room:r1"]},
+        {"id":"r1_table8","a":"table_card","x":73,"y":50,"tags":["gen:table","def:table","gen:review-cottage","room:r1"]},
+        {"id":"r1_chair9","a":"ch_captain","x":73,"y":27,"tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_chair10","a":"ch_captain","x":73,"y":66,"rot":"N","tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_ck_drawers11","a":"ck_drawers","x":48,"y":18,"container":{"id":"c_r1_ck_drawers11","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":8,"title":"the drawer bank"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_lt_lamp_banque12","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_st_cookstove1","dx":-1,"dy":-5},"tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_kw_frying_pan13","a":"kw_frying_pan","x":null,"layer":"small-object","on":{"id":"r1_table8","dx":0,"dy":-3},"tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_rug14","a":"rug_hooked_m","x":65,"y":56,"layer":"floor-decal","tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_plant_fern15","a":"plant_fern","x":11,"y":96,"rot":"E","tags":["gen:cluster","cl:r1_147","gen:review-cottage","room:r1"]},
+        {"id":"r1_plant_fern25","a":"plant_fern","x":19,"y":16,"tags":["gen:cluster","cl:r1_293","gen:review-cottage","room:r1"]},
+        {"id":"r1_lt_firefly_jar26","a":"lt_firefly_jar","x":null,"layer":"small-object","on":{"id":"r1_ck_drawers11","dx":1,"dy":-3},"tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_decor27","a":"wd_frame_walnut","x":80,"z":38,"wall":{"u":80,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-cottage","room:r1"]},
+        {"id":"r1_wear28","a":"wear_mud_tracks","x":23,"y":58,"layer":"floor-decal","tags":["gen:review-cottage","room:r1"]},
+        {"id":"r2_bed_single1","a":"bed_single","x":116,"y":52,"tags":["def:bed","gen:review-cottage","room:r2"]},
+        {"id":"r2_table_nightsta2","a":"table_nightstand","x":143,"y":14,"tags":["gen:review-cottage","room:r2"]},
+        {"id":"r2_cx_small_chest3","a":"cx_small_chest","x":142,"y":108,"rot":"N","container":{"id":"c_r2_cx_small_chest3","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"drawer_odds"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"never","slots":12,"title":"the small chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-cottage","room:r2"]},
+        {"id":"r2_rug4","a":"rug_hooked_m","x":128,"y":68,"layer":"floor-decal","tags":["gen:review-cottage","room:r2"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":48,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:review-cottage"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":160,"h":112,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AJkCAQCgAgEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wDFAgEAAwIBAJwCAgCfAgEAAQIBAJ0CAQD/AEACAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AN8BAgD/AOgBAQD/AP8A9QECAJ0BAgCdAQMAggEBABsBAgB8AQEA/wA9AQEA/wD/AIMBAQD/AOQBAQCcAQEA/wD/AP8A/wD/AP8AtQ=="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.8,0.78,0.76],"night":[0.21,0.2,0.32]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"seat_r1_chair9","label":"Sit at the table","kind":"seat","x":73,"y":27,"attach":{"obj":"r1_chair9","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair10","label":"Sit at the table","kind":"seat","x":73,"y":66,"attach":{"obj":"r1_chair10","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"bed_r2_bed_single1","label":"Beside the bed","x":137,"y":44,"face":"N","tags":["gen","reserve:bed","bed:r2_bed_single1"]},
+        {"id":"start_door","label":"Just inside the front door","x":48,"y":84,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_parent_1_home","label":"Marigold Pennywhistle's bed","kind":"cast","x":137,"y":44,"attach":{"obj":"r2_bed_single1"},"tags":["home","gen","gen:cast","bed:r2_bed_single1"],"who":["ch_review_store_shopkeeper_1"]},
+        {"id":"cast_child_1_start","label":"Where Tilly Pennywhistle comes in","kind":"cast","x":48,"y":84,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_store_child_1"]}
+      ]
+    }
+  ],
+  "stairs": [],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 2,
+      "kind": null,
+      "type": "cottage",
+      "size": "small",
+      "cast": [
+        {"name":"Marigold Pennywhistle","from":"ch_review_store_shopkeeper_1","role":"parent","bed":{"floor":"ground","obj":"r2_bed_single1","room":"r2"},"carries":[],"cell":null,"character":"ch_review_store_shopkeeper_1","day":[{"from":"06:30","to":"08:00","act":"idle","doing":"up and about","where":"home","with":""},{"from":"08:00","to":"12:00","act":"","doing":"at work","where":"kitchen and living room","with":""},{"from":"12:00","to":"13:00","act":"eat","doing":"dinner","where":"kitchen and living room","with":""},{"from":"13:00","to":"18:00","act":"","doing":"at work","where":"kitchen and living room","with":""},{"from":"18:00","to":"21:30","act":"sit","doing":"supper and the evening","where":"home","with":""},{"from":"21:30","to":"06:30","act":"sleep","doing":"asleep","where":"home","with":""}],"guard":null,"home":"here","n":1,"seat":null,"standIn":false,"who":"role:parent#1","work":null},
+        {"name":"Tilly Pennywhistle","from":"ch_review_store_child_1","role":"child","bed":null,"carries":[],"cell":null,"character":"ch_review_store_child_1","day":[{"from":"08:00","to":"12:00","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"12:00","to":"13:00","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"dinner from a lunch pail","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"13:00","to":"15:30","act":"sit","bld":"review-school","bldName":"Prairie Schoolhouse","doing":"lessons","seat":"seat_r1_school_desk3","where":"seat_r1_school_desk3","with":""},{"from":"15:30","to":"08:00","act":"","bld":null,"doing":"home for chores and supper","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"ownDay":[{"from":"09:00","to":"12:00","act":"sit","doing":"helping out","seat":"seat_r1_chair9","where":"seat_r1_chair9","with":""},{"from":"12:00","to":"13:00","act":"","doing":"home for dinner","where":"the town","with":""},{"from":"13:00","to":"16:00","act":"sit","doing":"helping and playing","seat":"seat_r1_chair9","where":"seat_r1_chair9","with":""},{"from":"16:00","to":"09:00","act":"","doing":"home till morning","where":"the town","with":""}],"seat":{"floor":"ground","item":"r1_chair9","spot":"seat_r1_chair9"},"shared":["review-store","review-school","review-cottage"],"standIn":true,"who":"role:child#1","work":null}
+      ],
+      "castMade": 2,
+      "doc": "bg_review_cottage",
+      "index": "1286n0l",
+      "seed": 11,
+      "tries": {
+        "layout": 0,
+        "strategy": "columns"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_cottage. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-cottage","cottage"]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "beardedAxe",
+  "name": "Bearded axe",
+  "notes": "A northern axe whose blade hangs low below the haft (the beard), for hooking a shield.",
+  "slot": "weapon",
+  "layer": "held",
+  "abilities": [],
+  "ai": [],
+  "attack": "overhead",
+  "band": "B3",
+  "classAffinity": ["warrior"],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "held": {
+    "attacks": ["overhead","side","overhead"],
+    "grip": 0,
+    "slung": "back",
+    "tip": 8.8
+  },
+  "held2d": {
+    "at": "t < -2.6 || t > 8.36 ? null : (kk * 1) >= 0.3 && (kk * 1) <= 2.58 && t >= 4.99 - (kk * 1) * 0.73 && t <= 6.55 + (kk * 1) * 0.2 ? ((kk * 1) > 1.68 ? pal.e : t < 5.77 ? pal.D : pal.M) : t >= -1.4 && t <= 6.86 && ak <= 0.5 ? (kk < 0 ? pal.w : pal.W) : null",
+    "len": 9,
+    "fore": true,
+    "pal": {
+      "m": "#e4e8f0",
+      "M": "#aab2c4",
+      "D": "#6e768e",
+      "w": "#d8a46c",
+      "W": "#b07a46",
+      "V": "#82542e",
+      "e": "#f3f5f8"
+    }
+  },
+  "human2d": {
+    "layer": "held",
+    "parts": [
+      {
+        "layer": "held",
+        "do": [
+          {
+            "held2d": "beardedAxe"
+          }
+        ]
+      }
+    ]
+  },
+  "kinds": ["metal","wood"],
+  "material": "steel",
+  "materials": ["steel"],
+  "overlay2d": null,
+  "parts3d": [],
+  "rarity": "rare",
+  "recipe": null,
+  "regions": {
+    "metal": {
+      "label": "Metal",
+      "ramp": ["#e4e8f0","#aab2c4","#6e768e","#454a60"],
+      "alt": ["#c4ccdc","#8a94aa","#5a6078","#3a3e52"],
+      "tex": "met_hammered"
+    },
+    "wood": {
+      "label": "Wood",
+      "ramp": ["#d8a46c","#b07a46","#82542e","#523218"],
+      "alt": ["#ad8356","#8d6238","#684325","#422813"],
+      "tex": "wd_oak"
+    },
+    "edge": {
+      "label": "Edge",
+      "ramp": ["#f3f5f8","#c8cdd9","#a1a6b6","#868998"],
+      "alt": ["#e9edf3","#bbc1d0","#8b91a5","#6a6e80"],
+      "tex": null
+    }
+  },
+  "set": null,
+  "src": "smith",
+  "stats": {
+    "armor": 0,
+    "crit": 0.07,
+    "damage": 4,
+    "luck": 0,
+    "magic": 0,
+    "reach": 1.1,
+    "resist": {
+      "fire": 0,
+      "frost": 0,
+      "shadow": 0,
+      "storm": 0,
+      "water": 0
+    },
+    "speed": 0,
+    "stamina": 0,
+    "staminaCost": 24,
+    "warmth": 0
+  },
+  "tiers": {
+    "steel": {
+      "band": "B3",
+      "gate": "highmere",
+      "rarity": "rare",
+      "value": 150,
+      "stats": {
+        "armor": 0,
+        "crit": 0.07,
+        "damage": 4,
+        "luck": 0,
+        "magic": 0,
+        "reach": 1.1,
+        "resist": {
+          "fire": 0,
+          "frost": 0,
+          "shadow": 0,
+          "storm": 0,
+          "water": 0
+        },
+        "speed": 0,
+        "stamina": 0,
+        "staminaCost": 24,
+        "warmth": 0
+      }
+    }
+  },
+  "twin": {},
+  "twoHanded": false,
+  "value": 150,
+  "variants": ["material","worn","rusted","golden"],
+  "wave": "G3",
+  "weapon3d": {
+    "kind": "beardedAxe",
+    "draw": [
+      {
+        "let": [
+          ["T","sk.T"],
+          ["back","w.at === 'back'"]
+        ]
+      },
+      {
+        "if": "back",
+        "then": [
+          {
+            "let": [
+              ["grip","add(T.o,mv(T.M,[-2.6 * kx,3.6 * ky,-3.9 * kz]))"],
+              ["axis","norm(mv(T.M,[0.55,1,-0.12]))"]
+            ]
+          }
+        ],
+        "else": [
+          {
+            "let": [
+              ["sR","sk.sides.R"],
+              ["fwd","norm(sub(sR.wr,sR.el))"],
+              ["grip","add(sR.wr,mulS(fwd,1.2))"],
+              ["d","w.dir ?? [0.25,-0.75,0.6]"],
+              ["axis","norm(mv(T.M,[d[0],d[1],d[2]]))"]
+            ]
+          }
+        ]
+      },
+      {
+        "let": [
+          ["side0","cross(axis,[0,1,0])"],
+          ["side","norm(len(side0) < 0.25 ? cross(axis,[0,0,-1]) : side0)"],
+          ["nrm","norm(cross(side,axis))"],
+          ["M","frame3(side,axis,nrm)"],
+          ["g","back ? 'torso' : 'gear'"],
+          ["held","back ? 0 : -1.2"]
+        ]
+      },
+      {
+        "blob": {
+          "c": "add(add(grip, mulS(axis, 6.6)), mulS(side, 1.54))",
+          "r": [1.68,1.8,0.4],
+          "M": "M",
+          "mat": "=u[0] * 1 > 0.62 ? \"edge\" : tone(TX[\"metal\"], u[0] * 6, u[1] * 6, \"metal\")",
+          "g": "=g",
+          "o": {
+            "hi": 0.6
+          }
+        }
+      },
+      {
+        "blob": {
+          "c": "add(grip, mulS(axis, 7.4))",
+          "r": [0.75,0.7,0.7],
+          "M": "M",
+          "mat": "metal",
+          "g": "=g",
+          "o": {
+            "hi": 0.5
+          }
+        }
+      },
+      {
+        "capsule": {
+          "a": "add(grip, mulS(axis, -1.8))",
+          "b": "add(grip, mulS(axis, 8.8))",
+          "ra": 0.55,
+          "rb": 0.5,
+          "mat": "=tone(TX[\"wood\"], ang * 2, t * 25.44, \"wood\")",
+          "g": "=g",
+          "front": "nrm",
+          "o": {
+            "hi": 0.42,
+            "dbias": "held"
+          }
+        }
+      },
+      {
+        "return": {
+          "grip": "grip",
+          "tip": "add(grip, mulS(axis, 9.2))"
+        }
+      }
+    ]
+  }
+}

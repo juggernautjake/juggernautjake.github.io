@@ -1,0 +1,165 @@
+{
+  "format": "pip-action",
+  "v": 2,
+  "id": "cb_pip_parry",
+  "name": "Parry (Pip)",
+  "status": "approved",
+  "notes": ["Creator C39: a starter for the combat runtime (shared/village-combat.js); hand-written frame data."],
+  "frames": [
+    {
+      "v": [],
+      "id": "f1",
+      "notes": [],
+      "d": 50,
+      "ease": "io",
+      "ev": [
+        {"name":"swish","kind":"sound"}
+      ],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-1.6,3.2,5.2]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.2,2.6,5.8]},
+        "head": [0.08,0,0],
+        "lean": -0.04
+      }
+    },
+    {
+      "v": [],
+      "id": "f2",
+      "notes": [],
+      "d": 60,
+      "box": {
+        "parry": true
+      },
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -1,
+        "face": "shout",
+        "armL": {"elbow":0,"fist":1,"hand":[-1.8,3.6,6.2]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.4,3,6.6]},
+        "head": [0.1,0,0],
+        "lean": -0.08,
+        "sx": 1.03,
+        "sy": 0.97
+      }
+    },
+    {
+      "v": [],
+      "id": "f3",
+      "notes": [],
+      "d": 100,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.8,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-1.6,3.2,5.2]},
+        "armR": {"elbow":0,"fist":1,"hand":[-1.2,2.6,5.8]},
+        "head": [0.08,0,0],
+        "lean": -0.04
+      }
+    },
+    {
+      "v": [],
+      "id": "f4",
+      "notes": [],
+      "d": 140,
+      "box": null,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    },
+    {
+      "v": [],
+      "id": "f5",
+      "notes": [],
+      "d": 100,
+      "ease": "io",
+      "ev": [],
+      "key": true,
+      "lock": false,
+      "over": {},
+      "p": {
+        "y": -0.6,
+        "face": "grit",
+        "armL": {"elbow":0,"fist":1,"hand":[-0.6,-3.6,4.4]},
+        "armR": {"elbow":0,"fist":1,"hand":[-0.4,-4.4,3]},
+        "lean": 0.06
+      }
+    }
+  ],
+  "ai": [],
+  "combat": {
+    "tags": ["parry"],
+    "cancels": [
+      {"from":3,"into":["light"],"to":4,"when":"onHit"}
+    ],
+    "cost": {
+      "stamina": 6
+    },
+    "role": "parry",
+    "types": []
+  },
+  "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+  "game": {
+    "id": "cb_pip_parry",
+    "name": "Parry (Pip)",
+    "frames": [
+      {"d":50,"ev":"sfx:swish","p":{"y":-0.8,"face":"grit","armL":{"fist":1,"hand":[-1.6,3.2,5.2]},"armR":{"fist":1,"hand":[-1.2,2.6,5.8]},"head":[0.08,0,0],"lean":-0.04}},
+      {"d":60,"box":{"parry":true},"p":{"y":-1,"face":"shout","armL":{"fist":1,"hand":[-1.8,3.6,6.2]},"armR":{"fist":1,"hand":[-1.4,3,6.6]},"head":[0.1,0,0],"lean":-0.08,"sx":1.03,"sy":0.97}},
+      {"d":100,"p":{"y":-0.8,"face":"grit","armL":{"fist":1,"hand":[-1.6,3.2,5.2]},"armR":{"fist":1,"hand":[-1.2,2.6,5.8]},"head":[0.08,0,0],"lean":-0.04}},
+      {"d":140,"box":null,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}},
+      {"d":100,"p":{"y":-0.6,"face":"grit","armL":{"fist":1,"hand":[-0.6,-3.6,4.4]},"armR":{"fist":1,"hand":[-0.4,-4.4,3]},"lean":0.06}}
+    ],
+    "face": null,
+    "combat": {
+      "tags": ["parry"],
+      "cancels": [
+        {"from":3,"into":["light"],"to":4,"when":"onHit"}
+      ],
+      "cost": {
+        "stamina": 6
+      },
+      "role": "parry",
+      "types": []
+    },
+    "dirs": ["S","SE","E","NE","N","NW","W","SW"],
+    "loop": false,
+    "map2d": {
+      "npc": "stand",
+      "pip": "cross"
+    },
+    "ms": 450,
+    "who": "pip"
+  },
+  "iters": [],
+  "loop": false,
+  "map2d": {
+    "npc": "stand",
+    "pip": "cross"
+  },
+  "mood": "",
+  "prompt": "",
+  "track2d": "families",
+  "who": "pip"
+}

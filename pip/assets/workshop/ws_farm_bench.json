@@ -1,0 +1,151 @@
+{
+  "format": "pip-workshop",
+  "v": 1,
+  "version": 1,
+  "id": "ws_farm_bench",
+  "name": "Farm bench",
+  "label": "Farm bench",
+  "era": "1890s",
+  "updated": "2026-10-06T04:17:08.238Z",
+  "foot": {
+    "w": 32,
+    "d": 10
+  },
+  "meta": {
+    "h": 11,
+    "palettes": {
+      "painted": {
+        "fabric": "#e8d8b0",
+        "wood": "#6a8aa8"
+      },
+      "walnut": {
+        "wood": "#84502e"
+      }
+    },
+    "seat": {
+      "x": 0,
+      "y": -5,
+      "z": 11
+    }
+  },
+  "against": "free",
+  "anim": {},
+  "cat": "Furniture/Seating",
+  "created": "2026-10-06T04:17:08.237Z",
+  "mount": "floor",
+  "parts": [
+    {
+      "id": "seat",
+      "name": "seat board",
+      "kind": "plank",
+      "size": [32,10,1.6],
+      "rot": [0,0,0],
+      "grain": "x",
+      "pos": [0,-5,10.2],
+      "region": "wood"
+    },
+    {
+      "id": "legF",
+      "name": "front leg",
+      "kind": "lathe",
+      "size": [2.4,2.4,9.4],
+      "rot": [0,0,0],
+      "group": "legs",
+      "mirror": "x",
+      "pos": [-12,-2,4.7],
+      "profile": [
+        [0,0.55],
+        [0.06,0.8],
+        [0.12,0.55],
+        [0.35,0.7],
+        [0.6,0.5],
+        [0.8,0.62],
+        [0.86,1],
+        [1,1]
+      ],
+      "region": "wood"
+    },
+    {
+      "id": "legB",
+      "name": "back leg",
+      "kind": "lathe",
+      "size": [2.4,2.4,9.4],
+      "rot": [0,0,0],
+      "group": "legs",
+      "mirror": "x",
+      "pos": [-12,-8,4.7],
+      "profile": [
+        [0,0.55],
+        [0.06,0.8],
+        [0.12,0.55],
+        [0.35,0.7],
+        [0.6,0.5],
+        [0.8,0.62],
+        [0.86,1],
+        [1,1]
+      ],
+      "region": "wood"
+    },
+    {
+      "id": "str",
+      "name": "stretcher",
+      "kind": "cylinder",
+      "size": [1.2,1.2,23],
+      "rot": [0,90,0],
+      "group": "legs",
+      "pos": [0,-5,3],
+      "region": "wood"
+    },
+    {
+      "id": "apF",
+      "name": "front apron",
+      "kind": "plank",
+      "size": [26,0.8,1.8],
+      "rot": [0,0,0],
+      "grain": "x",
+      "pos": [0,-1.4,8.6],
+      "region": "wood"
+    },
+    {
+      "id": "apB",
+      "name": "back apron",
+      "kind": "plank",
+      "size": [26,0.8,1.8],
+      "rot": [0,0,0],
+      "grain": "x",
+      "pos": [0,-8.6,8.6],
+      "region": "wood"
+    },
+    {
+      "id": "cush",
+      "name": "cushion",
+      "kind": "box",
+      "size": [26,8,1.4],
+      "rot": [0,0,0],
+      "bevel": 0.6,
+      "hidden": true,
+      "pattern": "check",
+      "pos": [0,-5,11.6],
+      "region": "fabric"
+    }
+  ],
+  "regions": {
+    "fabric": {
+      "label": "Cushion",
+      "mat": "red"
+    },
+    "wood": {
+      "label": "Wood",
+      "mat": "pine"
+    }
+  },
+  "stateDefs": {
+    "cushion": {
+      "parts": {
+        "cush": {"hidden":false}
+      }
+    }
+  },
+  "states": ["plain","cushion"],
+  "tags": ["bench","pine","kitchen"]
+}

@@ -1,0 +1,104 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "book_knights",
+  "kind": "book",
+  "title": "Pip's Big Book of Knights",
+  "author": "Mrs. A. Bramwell",
+  "hand": "print",
+  "look": {
+    "binding": "board",
+    "color": "#a83a32",
+    "emblem": "crown",
+    "size": "folio",
+    "paper": "cream",
+    "age": 0.25,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**Pip's Big Book of Knights**"
+        },
+        {
+          "t": "center",
+          "text": "with pictures"
+        },
+        {
+          "t": "center",
+          "text": ""
+        },
+        {
+          "t": "center",
+          "text": "This book belongs to: *Pip*"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Sir Bramble and the Dragon of Dunmoor"
+        },
+        {
+          "t": "h2",
+          "text": "Chapter One"
+        },
+        {
+          "t": "p",
+          "text": "A good knight is brave, and kind, and always eats his vegetables."
+        },
+        {
+          "t": "p",
+          "text": "Sir Bramble was all three. He was also rather short, which nobody mentioned, because it wasn't polite."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "One morning a farmer came running up the hill. \"Sir Bramble! The Dragon of Dunmoor has stolen all our sheep!\""
+        },
+        {
+          "t": "p",
+          "text": "Sir Bramble finished his carrots, put on his helmet, and set off."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h2",
+          "text": "Chapter Two"
+        },
+        {
+          "t": "p",
+          "text": "The dragon was very big and very green and very, very sad. \"I only wanted someone to talk to,\" said the dragon, \"and the sheep were the only ones who would listen.\""
+        },
+        {
+          "t": "p",
+          "text": "So Sir Bramble sat down and listened too, all afternoon, and in the evening they walked the sheep home together."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "And that, children, is why a knight's best weapon is not his sword."
+        },
+        {
+          "t": "center",
+          "text": "*The End*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "format": "pip-arena-template",
+ "v": 1,
+ "id": "at_current_building",
+ "name": "The current building",
+ "about": "Whatever is open in the Map right now, as it is (unsaved changes too), as a sandbox copy.",
+ "icon": "builder",
+ "base": "current",
+ "start": { "floor": "ground", "x": 200, "y": 200, "dir": "S" },
+ "sky": "day",
+ "dummy": false,
+ "clear": [],
+ "add": [],
+ "wires": [],
+ "puzzle": null,
+ "cast": [],
+ "tags": ["indoors"]
+}

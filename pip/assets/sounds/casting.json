@@ -1,0 +1,31 @@
+{
+ "format": "pip-casting",
+ "v": 1,
+ "about": "Voice direction and the casting sheet (creator PLAN §38.7, C73.4): each character's voice bible (how they sound, their pace and range, the line to hear first, the words they never say) and the checks the casting sheet runs (Story → Casting). It directs the voices the game already has: the family's ElevenLabs line bank (sounds/voices.json) and the cast's voices on their own providers. Nothing here records a line.",
+ "bibles": {
+  "mom": {
+   "direction": "Warm and lively, a smile in it; a Southern prairie mother, sweet and quick. Calls across the yard carry but are never shrill.",
+   "pace": "easy",
+   "emotions": ["happy", "warm", "tender", "proud", "playful", "worried", "stern"],
+   "sample": "mom.proud",
+   "avoid": ["okay", "awesome", "cool", "guys", "kids"]
+  },
+  "grandpip": {
+   "direction": "A warm, seasoned old man with a gentle rasp; slow, never in a hurry, a chuckle never far off.",
+   "pace": "slow",
+   "emotions": ["warm", "playful", "proud", "tired", "calm", "solemn"],
+   "sample": "grandpip.heh",
+   "avoid": ["okay", "awesome", "cool", "guys"]
+  },
+  "pip": {
+   "direction": "A boy of about thirteen: clear and bright, played a little higher (1.15×). Reading the letter he slows and hushes, darker toward the end.",
+   "pace": "easy",
+   "emotions": ["excited", "happy", "playful", "worried", "scared", "solemn"],
+   "sample": "pip.letter_0",
+   "avoid": ["okay", "awesome", "guys"]
+  }
+ },
+ "check": { "loudness": 2, "tone": 1, "alike": { "rate": 0.06, "pitch": 1.5 } },
+ "locks": [],
+ "prov": { "by": "hand", "made": "2026-10-10" }
+}

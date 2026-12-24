@@ -1,0 +1,26 @@
+{
+  "format": "pip-trait",
+  "v": 1,
+  "id": "tr_fire_immune",
+  "name": "Fire-immune",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "kind": "perk",
+  "anims": {},
+  "auras": [],
+  "desc": "Fire doesn't touch them.",
+  "excludes": [],
+  "fears": [],
+  "fumble": 0,
+  "icon": "flame",
+  "immune": ["fire"],
+  "locomotion": null,
+  "resist": {},
+  "stats": {
+    "add": {},
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "weak": {},
+  "when": "always"
+}

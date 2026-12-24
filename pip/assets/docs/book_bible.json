@@ -1,0 +1,60 @@
+{
+  "format": "pip-doc",
+  "version": 1,
+  "id": "book_bible",
+  "kind": "book",
+  "title": "The Family Bible",
+  "author": "",
+  "hand": "print",
+  "look": {
+    "binding": "leather",
+    "color": "#3e3448",
+    "emblem": "star",
+    "size": "bible",
+    "paper": "cream",
+    "age": 0.6,
+    "ink": "#2a1c24"
+  },
+  "pages": [
+    {
+      "blocks": [
+        {
+          "t": "center",
+          "text": "**HOLY BIBLE**"
+        },
+        {
+          "t": "center",
+          "text": ""
+        },
+        {
+          "t": "center",
+          "text": "Family Record"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "t": "h1",
+          "text": "Births"
+        },
+        {
+          "t": "p",
+          "text": "*In Grandma's neat writing, and then Mom's:*"
+        },
+        {
+          "t": "p",
+          "text": "All our names, and the day each of us was born, one under the other, in brown ink going paler as it goes up the page."
+        },
+        {
+          "t": "p",
+          "text": "At the bottom, the newest line, with a little star drawn beside it: *Pip.*"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "onOpen": null,
+    "onFinish": null
+  }
+}

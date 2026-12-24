@@ -1,0 +1,28 @@
+{
+  "format": "pip-combat-behaviour",
+  "v": 1,
+  "id": "guard",
+  "name": "Guard a spot",
+  "notes": ["Creator C39: a light behaviour; §30's rules (C52) replace it, kept as a template."],
+  "calm": 4,
+  "keep": 14,
+  "leash": 40,
+  "lines": {
+    "calm": ["That's better."],
+    "hit": ["Back you go!"],
+    "warn": ["Hold it right there!","No one goes past here."]
+  },
+  "mode": "guard",
+  "moves": [
+    {
+      "act": "cb_guard_shove",
+      "cooldown": 2,
+      "range": [0,18],
+      "weight": 1
+    }
+  ],
+  "notice": 60,
+  "recover": 1.2,
+  "retreatAt": 0,
+  "speed": 1
+}

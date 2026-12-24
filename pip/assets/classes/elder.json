@@ -1,0 +1,40 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "elder",
+  "name": "Elder",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": [],
+  "affinity": [],
+  "anims": {},
+  "behaviour": "",
+  "desc": "Slower now, and wiser for it.",
+  "equipment": {
+    "allow": [],
+    "deny": [],
+    "proficient": [],
+    "require": []
+  },
+  "faction": null,
+  "icon": "cane",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {},
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": "folksy"
+  },
+  "stats": {
+    "add": {
+      "speed": -8,
+      "stamina": -20
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

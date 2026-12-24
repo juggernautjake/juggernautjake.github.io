@@ -1,0 +1,31 @@
+{
+  "format": "pip-loot",
+  "version": 1,
+  "id": "crate_small",
+  "name": "A smashed crate (a coin, a pebble, an apple)",
+  "about": "Creator C36: what an ownerless crate gives when it's broken (O61: a crate's table is small, never better than opening the same container).",
+  "band": "plain",
+  "empty": 0.15,
+  "rolls": [
+    1,
+    2
+  ],
+  "entries": [
+    {
+      "kind": "apple",
+      "w": 6,
+      "n": 1
+    },
+    {
+      "kind": "pebble",
+      "w": 5,
+      "n": 1
+    },
+    {
+      "kind": "oldCoin",
+      "w": 2,
+      "n": 1,
+      "max": 1
+    }
+  ]
+}

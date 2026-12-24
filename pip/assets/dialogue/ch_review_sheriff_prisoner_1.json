@@ -1,0 +1,272 @@
+{
+  "format": "pip-dialogue",
+  "v": 1,
+  "id": "ch_review_sheriff_prisoner_1",
+  "who": "ch_review_sheriff_prisoner_1",
+  "name": "Clem Dobbs",
+  "made": "2026-10-07T14:50:46.897Z",
+  "by": "claude",
+  "job": "j_20261007144938_a7ac84",
+  "style": "Chatty and apologetic, with a lot of 'honestly' and food comparisons.",
+  "lines": [
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "morning",
+      "with": "",
+      "text": "Morning, Pip! Smell that? Someone's making toast.",
+      "mood": "happy",
+      "key": true,
+      "id": "greeting_1"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "afternoon",
+      "with": "",
+      "text": "Afternoon. I've counted the bricks. Forty-one rows.",
+      "mood": "tired",
+      "key": true,
+      "id": "greeting_2"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Evening, friend. The cell's gone all golden.",
+      "mood": "warm",
+      "key": true,
+      "id": "greeting_3"
+    },
+    {
+      "cat": "greeting",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "A visitor! I'd stand, but I'm comfy.",
+      "mood": "laughing",
+      "key": true,
+      "id": "greeting_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "hollis",
+      "when": "any",
+      "with": "",
+      "text": "Hollis slides me his crusts. Don't tell Maud.",
+      "mood": "sly",
+      "key": false,
+      "id": "smalltalk_1"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "maud",
+      "when": "any",
+      "with": "",
+      "text": "Maud labels everything. I think I've got a tag on my sleeve.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_2"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "pie",
+      "when": "any",
+      "with": "",
+      "text": "I only meant to smell it. Then there was no pie left.",
+      "mood": "sad",
+      "key": false,
+      "id": "smalltalk_4"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "cell",
+      "when": "any",
+      "with": "",
+      "text": "Cell 1 has the best window. A sliver of sky, and a sparrow.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "smalltalk_5"
+    },
+    {
+      "cat": "smalltalk",
+      "topic": "riddles",
+      "when": "any",
+      "with": "",
+      "text": "What has a thousand teeth but never bites? A comb! Hah.",
+      "mood": "laughing",
+      "key": false,
+      "id": "smalltalk_6"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "rain",
+      "with": "",
+      "text": "Rain's pattering. Sounds like tiny cooks chopping.",
+      "mood": "warm",
+      "key": false,
+      "id": "weather_1"
+    },
+    {
+      "cat": "weather",
+      "topic": "",
+      "when": "sun",
+      "with": "",
+      "text": "Sunbeam on my blanket. I'm a cat now.",
+      "mood": "happy",
+      "key": false,
+      "id": "weather_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Is that cinnamon I smell?",
+      "mood": "excited",
+      "key": true,
+      "id": "bark_1"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Forty-one rows. Still forty-one.",
+      "mood": "tired",
+      "key": true,
+      "id": "bark_2"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Sorry, door. Sorry, bars.",
+      "mood": "sad",
+      "key": true,
+      "id": "bark_3"
+    },
+    {
+      "cat": "bark",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Humming a pie song.",
+      "mood": "happy",
+      "key": true,
+      "id": "bark_4"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Oh, that's brilliant, Pip!",
+      "mood": "happy",
+      "key": false,
+      "id": "reaction_1"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Crumbs! I mean, really? Crumbs.",
+      "mood": "surprised",
+      "key": false,
+      "id": "reaction_2"
+    },
+    {
+      "cat": "reaction",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Heh, you've made my whole week.",
+      "mood": "laughing",
+      "key": false,
+      "id": "reaction_3"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "any",
+      "with": "",
+      "text": "Come back soon. I'll save you a riddle.",
+      "mood": "warm",
+      "key": true,
+      "id": "farewell_1"
+    },
+    {
+      "cat": "farewell",
+      "topic": "",
+      "when": "evening",
+      "with": "",
+      "text": "Night, Pip. The hinges will hum me to sleep.",
+      "mood": "tired",
+      "key": true,
+      "id": "farewell_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "love",
+      "with": "",
+      "text": "Apple pie? I could weep into the crust.",
+      "mood": "excited",
+      "key": true,
+      "id": "gift_1"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "like",
+      "with": "",
+      "text": "That's lovely. It smells like home.",
+      "mood": "warm",
+      "key": true,
+      "id": "gift_2"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "neutral",
+      "with": "",
+      "text": "Thanks, Pip. I'll nibble on it later.",
+      "mood": "neutral",
+      "key": true,
+      "id": "gift_3"
+    },
+    {
+      "cat": "gift",
+      "topic": "",
+      "when": "dislike",
+      "with": "",
+      "text": "Hmm. Not quite pie, is it? Still, thanks.",
+      "mood": "sad",
+      "key": true,
+      "id": "gift_4"
+    },
+    {
+      "cat": "family",
+      "topic": "grandpip",
+      "when": "any",
+      "with": "grandpip",
+      "text": "Does your GrandPip bake? I'd hear about his crusts for hours.",
+      "mood": "thoughtful",
+      "key": false,
+      "id": "family_1"
+    }
+  ],
+  "notes": "",
+  "hooks": {
+    "doorOpen": [
+      {
+        "text": "Door's open, but I gave my word. I'll sit tight.",
+        "mood": "warm"
+      }
+    ]
+  }
+}

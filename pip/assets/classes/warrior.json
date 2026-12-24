@@ -1,0 +1,40 @@
+{
+  "format": "pip-class",
+  "v": 1,
+  "id": "warrior",
+  "name": "Warrior",
+  "notes": ["Creator C43: a starter (§27.6–§27.7); edit it in Characters → Classes."],
+  "abilities": ["ab_stand_firm"],
+  "affinity": ["warrior"],
+  "anims": {},
+  "behaviour": "brawler",
+  "desc": "Fights up close and keeps going.",
+  "equipment": {
+    "allow": [],
+    "deny": [],
+    "proficient": ["sword","axe","mace","club","hammer"],
+    "require": []
+  },
+  "faction": null,
+  "icon": "sword",
+  "immune": [],
+  "includes": [],
+  "itemActions": [],
+  "keys": {},
+  "movesets": [],
+  "resist": {},
+  "speech": {
+    "style": "plain"
+  },
+  "stats": {
+    "add": {
+      "hp": 20,
+      "stamina": 10
+    },
+    "max": {},
+    "min": {},
+    "mult": {}
+  },
+  "traits": [],
+  "weak": {}
+}

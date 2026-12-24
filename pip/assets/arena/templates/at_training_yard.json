@@ -1,0 +1,22 @@
+{
+ "format": "pip-arena-template",
+ "v": 1,
+ "id": "at_training_yard",
+ "name": "The training yard",
+ "about": "The yard with the practice dummy's HP on, a straw man and an armoured post to hit, and GrandPip ready to spar (he keeps his distance).",
+ "icon": "actions",
+ "base": "farmhouse",
+ "start": { "floor": "yard", "x": 40, "y": 110, "dir": "E" },
+ "sky": "day",
+ "dummy": true,
+ "clear": [],
+ "add": [],
+ "wires": [],
+ "puzzle": null,
+ "cast": [
+  { "key": "straw", "kind": "dummy", "ref": "straw", "label": "the straw man", "control": "puppet", "profile": { "label": "a straw man", "hp": 60, "armor": 0, "weak": [], "danger": 1 } },
+  { "key": "post", "kind": "dummy", "ref": "post", "label": "the armoured post", "control": "puppet", "profile": { "label": "an armoured post", "hp": 120, "armor": 4, "weak": [], "danger": 2 } },
+  { "key": "gp", "kind": "npc", "ref": "grandpip", "label": "GrandPip", "control": "ai", "ai": "defensive", "profile": { "label": "a sparring partner", "hp": 100, "armor": 1, "weak": [], "danger": 2 } }
+ ],
+ "tags": ["yard", "combat", "spar"]
+}

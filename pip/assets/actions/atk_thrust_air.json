@@ -1,0 +1,859 @@
+{
+ "format": "pip-action",
+ "v": 2,
+ "id": "atk_thrust_air",
+ "name": "Spear: Air hit",
+ "status": "approved",
+ "notes": [
+  "Gear wave G3: the spear attack set (tools/creator/gear-waves/g3-attacks.mjs)."
+ ],
+ "frames": [
+  {
+   "id": "f1",
+   "d": 94,
+   "ease": "out",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "windup"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": -0.04,
+    "twist": 0.25,
+    "armL": {
+     "hand": [
+      -23.13,
+      -8.31,
+      9.85
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1.6,
+      -2.8,
+      -1.8
+     ],
+     "fist": 1,
+     "elbow": 0.7
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "face": "grit",
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0.05,
+      0.1,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    0
+   ]
+  },
+  {
+   "id": "f5",
+   "d": 75,
+   "ease": "io",
+   "ev": [],
+   "key": false,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": 0.215,
+    "twist": -0.05,
+    "armL": {
+     "hand": [
+      -17.535,
+      -7.605,
+      19.413
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.925,
+      -2.35,
+      3.3
+     ],
+     "fist": 1,
+     "elbow": 0.55
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "hair": [
+     -1.14,
+     0.09,
+     -0.76
+    ],
+    "hem": [
+     -1.14,
+     -0.912
+    ],
+    "tail": [
+     -1.368,
+     0.1,
+     -0.912
+    ],
+    "face": "shout",
+    "smear": [
+     [
+      [
+       5.839,
+       19.115,
+       -3.809
+      ],
+      [
+       5.695,
+       18.836,
+       4.738
+      ],
+      2.6
+     ]
+    ],
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0.012,
+      0.055,
+      1
+     ]
+    },
+    "smearArm": "R"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    0
+   ]
+  },
+  {
+   "id": "f2",
+   "d": 38,
+   "ease": "io",
+   "ev": [
+    {
+     "kind": "cue",
+     "name": "active"
+    }
+   ],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": 0.3,
+    "twist": -0.15,
+    "armL": {
+     "hand": [
+      -15.67,
+      -7.37,
+      22.6
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.7,
+      -2.2,
+      5
+     ],
+     "fist": 1,
+     "elbow": 0.5
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "hair": [
+     -0.37,
+     0.088,
+     -0.247
+    ],
+    "hem": [
+     -0.37,
+     -0.296
+    ],
+    "tail": [
+     -0.444,
+     0.097,
+     -0.296
+    ],
+    "face": "shout",
+    "smear": [
+     [
+      [
+       5.695,
+       18.836,
+       4.738
+      ],
+      [
+       4.65,
+       18.078,
+       7.373
+      ],
+      2.6
+     ]
+    ],
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0,
+      0.04,
+      1
+     ]
+    },
+    "smearArm": "R"
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    1
+   ]
+  },
+  {
+   "id": "f3",
+   "d": 102,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": 0.32,
+    "twist": -0.17,
+    "armL": {
+     "hand": [
+      -15.49,
+      -7.37,
+      22.76
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      0.7,
+      -2.2,
+      5.2
+     ],
+     "fist": 1,
+     "elbow": 0.5
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "hair": [
+     -0.086,
+     0.025,
+     -0.057
+    ],
+    "hem": [
+     -0.086,
+     -0.069
+    ],
+    "tail": [
+     -0.103,
+     0.027,
+     -0.069
+    ],
+    "face": "shout",
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0,
+      0.04,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    2
+   ]
+  },
+  {
+   "id": "f4",
+   "d": 94,
+   "ease": "io",
+   "ev": [],
+   "key": true,
+   "lock": false,
+   "over": {},
+   "p": {
+    "lean": 0.12,
+    "armL": {
+     "hand": [
+      -20.46,
+      -6.97,
+      17.21
+     ],
+     "fist": 1,
+     "elbow": 0
+    },
+    "armR": {
+     "hand": [
+      1,
+      -3.2,
+      2
+     ],
+     "fist": 1,
+     "elbow": 0.5
+    },
+    "legL": {
+     "foot": [
+      0.3,
+      3.4,
+      1.6
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "legR": {
+     "foot": [
+      0.3,
+      2.6,
+      -0.8
+     ],
+     "toe": 0,
+     "knee": 0
+    },
+    "hair": [
+     0.877,
+     -0.176,
+     0.585
+    ],
+    "hem": [
+     0.877,
+     0.701
+    ],
+    "tail": [
+     1.052,
+     -0.196,
+     0.701
+    ],
+    "face": "grit",
+    "weapon": {
+     "kind": "club",
+     "at": "hand",
+     "dir": [
+      0.08,
+      0.14,
+      1
+     ]
+    }
+   },
+   "notes": [],
+   "v": [],
+   "m2d": [
+    "airClub",
+    3
+   ]
+  }
+ ],
+ "ai": [],
+ "dirs": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "game": {
+  "id": "atk_thrust_air",
+  "name": "Spear: Air hit",
+  "frames": [
+   {
+    "d": 94,
+    "ev": "windup",
+    "p": {
+     "lean": -0.04,
+     "twist": 0.25,
+     "armL": {
+      "hand": [
+       -23.13,
+       -8.31,
+       9.85
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1.6,
+       -2.8,
+       -1.8
+      ],
+      "fist": 1,
+      "elbow": 0.7
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "face": "grit",
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0.05,
+       0.1,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "airClub",
+     0
+    ]
+   },
+   {
+    "d": 75,
+    "p": {
+     "lean": 0.215,
+     "twist": -0.05,
+     "armL": {
+      "hand": [
+       -17.535,
+       -7.605,
+       19.413
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.925,
+       -2.35,
+       3.3
+      ],
+      "fist": 1,
+      "elbow": 0.55
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "hair": [
+      -1.14,
+      0.09,
+      -0.76
+     ],
+     "hem": [
+      -1.14,
+      -0.912
+     ],
+     "tail": [
+      -1.368,
+      0.1,
+      -0.912
+     ],
+     "face": "shout",
+     "smear": [
+      [
+       [
+        5.839,
+        19.115,
+        -3.809
+       ],
+       [
+        5.695,
+        18.836,
+        4.738
+       ],
+       2.6
+      ]
+     ],
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0.012,
+       0.055,
+       1
+      ]
+     },
+     "smearArm": "R"
+    },
+    "m2d": [
+     "airClub",
+     0
+    ]
+   },
+   {
+    "d": 38,
+    "ev": "active",
+    "p": {
+     "lean": 0.3,
+     "twist": -0.15,
+     "armL": {
+      "hand": [
+       -15.67,
+       -7.37,
+       22.6
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.7,
+       -2.2,
+       5
+      ],
+      "fist": 1,
+      "elbow": 0.5
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "hair": [
+      -0.37,
+      0.088,
+      -0.247
+     ],
+     "hem": [
+      -0.37,
+      -0.296
+     ],
+     "tail": [
+      -0.444,
+      0.097,
+      -0.296
+     ],
+     "face": "shout",
+     "smear": [
+      [
+       [
+        5.695,
+        18.836,
+        4.738
+       ],
+       [
+        4.65,
+        18.078,
+        7.373
+       ],
+       2.6
+      ]
+     ],
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0,
+       0.04,
+       1
+      ]
+     },
+     "smearArm": "R"
+    },
+    "m2d": [
+     "airClub",
+     1
+    ]
+   },
+   {
+    "d": 102,
+    "p": {
+     "lean": 0.32,
+     "twist": -0.17,
+     "armL": {
+      "hand": [
+       -15.49,
+       -7.37,
+       22.76
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       0.7,
+       -2.2,
+       5.2
+      ],
+      "fist": 1,
+      "elbow": 0.5
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "hair": [
+      -0.086,
+      0.025,
+      -0.057
+     ],
+     "hem": [
+      -0.086,
+      -0.069
+     ],
+     "tail": [
+      -0.103,
+      0.027,
+      -0.069
+     ],
+     "face": "shout",
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0,
+       0.04,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "airClub",
+     2
+    ]
+   },
+   {
+    "d": 94,
+    "p": {
+     "lean": 0.12,
+     "armL": {
+      "hand": [
+       -20.46,
+       -6.97,
+       17.21
+      ],
+      "fist": 1,
+      "elbow": 0
+     },
+     "armR": {
+      "hand": [
+       1,
+       -3.2,
+       2
+      ],
+      "fist": 1,
+      "elbow": 0.5
+     },
+     "legL": {
+      "foot": [
+       0.3,
+       3.4,
+       1.6
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "legR": {
+      "foot": [
+       0.3,
+       2.6,
+       -0.8
+      ],
+      "toe": 0,
+      "knee": 0
+     },
+     "hair": [
+      0.877,
+      -0.176,
+      0.585
+     ],
+     "hem": [
+      0.877,
+      0.701
+     ],
+     "tail": [
+      1.052,
+      -0.196,
+      0.701
+     ],
+     "face": "grit",
+     "weapon": {
+      "kind": "club",
+      "at": "hand",
+      "dir": [
+       0.08,
+       0.14,
+       1
+      ]
+     }
+    },
+    "m2d": [
+     "airClub",
+     3
+    ]
+   }
+  ],
+  "face": null,
+  "dirs": [
+   "S",
+   "SE",
+   "E",
+   "NE",
+   "N",
+   "NW",
+   "W",
+   "SW"
+  ],
+  "loop": false,
+  "map2d": {
+   "pip": "airClub",
+   "npc": "stand"
+  },
+  "ms": 403,
+  "who": "pip",
+  "set": "thrust",
+  "move": "air"
+ },
+ "iters": [],
+ "loop": false,
+ "map2d": {
+  "pip": "airClub",
+  "npc": "stand"
+ },
+ "mood": "excited",
+ "prompt": "",
+ "who": "pip",
+ "wave": "G3",
+ "attack": {
+  "set": "thrust",
+  "move": "air"
+ }
+}

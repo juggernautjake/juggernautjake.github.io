@@ -1,0 +1,20 @@
+{
+  "format": "pip-combat-behaviour",
+  "v": 1,
+  "id": "flee",
+  "name": "Flee from trouble",
+  "notes": ["Creator C39: a light behaviour; §30's rules (C52) replace it, kept as a template."],
+  "calm": 4,
+  "keep": 90,
+  "leash": 260,
+  "lines": {
+    "calm": ["Phew…","That was a fright."],
+    "flee": ["Eek!","Oh my!","Not me!"]
+  },
+  "mode": "flee",
+  "moves": [],
+  "notice": 70,
+  "recover": 0,
+  "retreatAt": 0,
+  "speed": 1.4
+}

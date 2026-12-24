@@ -1,0 +1,65 @@
+{
+  "format": "pip-moveset",
+  "v": 1,
+  "id": "ms_dawnbringer",
+  "name": "Dawnbringer: the hero's slashes",
+  "notes": ["Creator C42: Dawnbringer's combo (sword.js) as a document: three slashes (the third a finisher) standing or walking, the first one on the run, its air slash. Its power is the sword's own (≈3× the club, the finisher ≈5×).","Bound by its weapon type (type:sword), so a rule for one of its tags (it's tagged holy) can take its place."],
+  "defence": {
+    "dodge": "roll",
+    "parry": "cb_pip_parry"
+  },
+  "draw": null,
+  "for": {
+    "items": ["sword"],
+    "types": ["sword"]
+  },
+  "inputs": {
+    "block": "block",
+    "dodge": "dodge",
+    "heavy": "attack:hold",
+    "light": "attack",
+    "special": "special"
+  },
+  "sheathe": null,
+  "stance": {
+    "fidgets": [],
+    "idle": null,
+    "run": null,
+    "walk": null
+  },
+  "tree": {
+    "A1": {
+      "act": "swordAir"
+    },
+    "L1": {
+      "act": "swordSlash1",
+      "charged": {
+        "act": "swordSlash3",
+        "levels": [0.6,1.2]
+      },
+      "next": {
+        "light": "L2"
+      }
+    },
+    "L2": {
+      "act": "swordSlash2",
+      "next": {
+        "light": "L3"
+      }
+    },
+    "L3": {
+      "act": "swordSlash3",
+      "finisher": true
+    },
+    "R1": {
+      "act": "swordSlash1",
+      "finisher": true
+    },
+    "root": {
+      "air:light": "A1",
+      "light": "L1",
+      "run:light": "R1",
+      "walk:light": "L1"
+    }
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "format": "pip-gear",
+  "v": 1,
+  "id": "sunsteelPlateKnit",
+  "name": "Sunsteel Plate-knit",
+  "notes": "Mom's masterpiece of armour: Sunsteel yarn knitted into plates over an iron-yarn mail, gold-white and warm to the touch. With the Hollow-Bane Hood and the Cloak of First Light, Dawn's Champion.",
+  "slot": "armor",
+  "layer": "armor",
+  "abilities": ["dawnWard"],
+  "ai": [],
+  "auto2d": true,
+  "band": "B5",
+  "classAffinity": [],
+  "covers": [],
+  "gate": "highmere",
+  "hair": "shown",
+  "kinds": ["wool"],
+  "material": null,
+  "materials": [],
+  "overlay2d": null,
+  "parts2d": [
+    {
+      "layer": "armor",
+      "do": [
+        {
+          "for": {
+            "v": "j",
+            "do": [
+              {
+                "let": [
+                  ["tr","trows[j]"],
+                  ["sh","j < tH / 2 ? lean : round(lean / 2)"],
+                  ["mx","(tr.length - 1) / 2"],
+                  ["ow","0"],
+                  ["so","0"]
+                ]
+              },
+              {
+                "for": {
+                  "v": "i",
+                  "do": [
+                    {
+                      "let": [
+                        ["ch","tr[i]"],
+                        ["X","tx0 + i + sh"],
+                        ["Y","top + j"]
+                      ]
+                    },
+                    {
+                      "if": "(ch === 'T' || ch === 't' || ch === 'D' || ch === 'd' || ch === 'o' || ch === 'A' || ch === 'a' || ch === 'V' || ch === 'v' || ch === 'U' || ch === 'P' || ch === 'p' || ch === 'u' || ch === 'L' || ch === 'l' || ch === 'K') && (true) && !(front && abs(i - mx) < ow) && !(side && i >= tr.length - so)",
+                      "then": [
+                        {
+                          "set": [
+                            "X",
+                            "Y",
+                            "pc(rg.main, X, Y, i === tr.length - 1 || (front && i === 0) ? 2 : 1)"
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "from": 0,
+                  "lt": true,
+                  "to": "tr.length"
+                }
+              }
+            ],
+            "from": 1,
+            "lt": true,
+            "to": "tH - 0"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {
+          "if": "front",
+          "then": [
+            {
+              "for": {
+                "v": "y",
+                "do": [
+                  {
+                    "set": ["tx0 + lean + floor(tW / 2) - 1","y","pc(rg.main,0,y,0)"]
+                  }
+                ],
+                "from": "top + 1",
+                "lt": true,
+                "to": "top + tH - 1"
+              }
+            }
+          ]
+        },
+        {
+          "for": {
+            "v": "i",
+            "do": [
+              {
+                "set": ["tx0 + lean + i","top + 1","pc(rg.trim,i,0,1)"]
+              }
+            ],
+            "from": 1,
+            "lt": true,
+            "to": "tW - 1"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {
+          "if": "!dress",
+          "then": [
+            {
+              "let": [
+                ["n","2"],
+                ["pw","side ? 8 : tW"]
+              ]
+            },
+            {
+              "for": {
+                "v": "j",
+                "do": [
+                  {
+                    "let": [
+                      ["w","pw + floor(j / 9)"],
+                      ["xl","side ? tx0 + lean - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],
+                      ["yy","hipY + 1 + j"]
+                    ]
+                  },
+                  {
+                    "for": {
+                      "v": "i",
+                      "do": [
+                        {
+                          "if": "!(j === n - 1 && md(i, 2) === 1)",
+                          "then": [
+                            {
+                              "set": [
+                                "xl + i",
+                                "yy",
+                                "j === n - 1 && 0 ? pc(rg.mail, xl + i, yy, 2) : pc(rg.mail, xl + i, yy, i === w - 1 || (side && i === 0) ? 2 : 1)"
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "from": 0,
+                      "lt": true,
+                      "to": "w"
+                    }
+                  }
+                ],
+                "from": 0,
+                "lt": true,
+                "to": "n"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "armor",
+      "do": [
+        {
+          "if": "!dress",
+          "then": [
+            {
+              "let": [
+                ["n","2"],
+                ["pw","side ? 3 : tW - 2"]
+              ]
+            },
+            {
+              "for": {
+                "v": "j",
+                "do": [
+                  {
+                    "let": [
+                      ["w","pw + floor(j / 9)"],
+                      ["xl","side ? tx0 + lean + tW - 2 - (w - pw) : tx0 + lean + floor((tW - w) / 2)"],
+                      ["yy","hipY + 1 + j"]
+                    ]
+                  },
+                  {
+                    "for": {
+                      "v": "i",
+                      "do": [
+                        {
+                          "set": [
+                            "xl + i",
+                            "yy",
+                            "j === n - 1 ? pc(rg.trim, xl + i, yy, 1 + md(i, 2)) : pc(rg.main, xl + i, yy, i === w - 1 ? 2 : 1)"
+                          ]
+                        }
+                      ],
+                      "from": 0,
+                      "lt": true,
+                      "to": "w"
+                    }
+                  }
+                ],
+                "from": 0,
+                "lt": true,
+                "to": "n"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "hands",
+      "do": [
+        {
+          "let": [
+            ["x0","tx0 + lean"],
+            ["x1","tx0 + lean + tW - 1"]
+          ]
+        },
+        {
+          "else": [
+            {
+              "each": {
+                "v": "sx",
+                "do": [
+                  {
+                    "set": ["sx + 1","top - 1","pc(rg.main,sx,top,0)"]
+                  },
+                  {
+                    "set": ["sx + 2","top - 1","pc(rg.main,sx,top,1)"]
+                  },
+                  {
+                    "for": {
+                      "v": "i",
+                      "do": [
+                        {
+                          "set": [
+                            "sx + i",
+                            "top",
+                            "pc(rg.main, sx + i, top, i === 0 || i === 3 ? 2 : 1)"
+                          ]
+                        },
+                        {
+                          "set": ["sx + i","top + 1","pc(rg.main,sx + i,top,1)"]
+                        },
+                        {
+                          "set": ["sx + i","top + 2","pc(rg.trim,sx + i,top,2)"]
+                        }
+                      ],
+                      "from": 0,
+                      "lt": true,
+                      "to": 4
+                    }
+                  }
+                ],
+                "in": "[x0 - 2, x1 - 1]"
+              }
+            }
+          ],
+          "if": "side",
+          "then": [
+            {
+              "for": {
+                "v": "i",
+                "do": [
+                  {
+                    "set": ["x0 + i","top - 1","pc(rg.main,x0 + i,top,0)"]
+                  },
+                  {
+                    "set": ["x0 + i","top","pc(rg.main,x0 + i,top,1)"]
+                  },
+                  {
+                    "set": ["x0 + i","top + 1","pc(rg.main,x0 + i,top,1)"]
+                  },
+                  {
+                    "set": ["x0 + i","top + 2","pc(rg.trim,x0 + i,top,2)"]
+                  }
+                ],
+                "from": 1,
+                "lt": true,
+                "to": 5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parts3d": [],
+  "presets": {},
+  "prims": [
+    {
+      "kind": "sweep",
+      "from": -4.6,
+      "fromSkirt": 0.2,
+      "hem": "scallop",
+      "hi": 0.6,
+      "neck": false,
+      "pad": 0.6,
+      "region": "mail",
+      "to": 0.4
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.3,
+      "hi": 0.6,
+      "pad": 0.4,
+      "region": "mail",
+      "seg": "upper",
+      "to": 1
+    },
+    {
+      "kind": "sweep",
+      "bands": [
+        {
+          "from": 0.2,
+          "region": "trim",
+          "to": 0.75
+        },
+        {
+          "from": 9.15,
+          "region": "trim",
+          "to": 9.7
+        }
+      ],
+      "from": 0.2,
+      "hi": 0.6,
+      "neck": false,
+      "pad": 1,
+      "region": "main",
+      "to": 9.7
+    },
+    {
+      "kind": "sweep",
+      "bands": [
+        {
+          "from": -1.1,
+          "region": "trim",
+          "to": -0.85
+        }
+      ],
+      "from": -2.2,
+      "hi": 0.6,
+      "neck": false,
+      "pad": 1.25,
+      "region": "main",
+      "to": 0.2
+    },
+    {
+      "kind": "blob",
+      "at": [0,5.2,"ringZ(5.2 * ky) / kz + 0.8"],
+      "bone": "torso",
+      "hi": 0.6,
+      "r": [0.55,3.9,0.55],
+      "region": "main"
+    },
+    {
+      "kind": "capsule",
+      "a": [2.4,9.3,3.6],
+      "b": [2.6,10.5,0.2],
+      "bone": "torso",
+      "hi": 0.6,
+      "r": [0.42,0.42],
+      "region": "strap"
+    },
+    {
+      "kind": "capsule",
+      "a": [-2.4,9.3,3.6],
+      "b": [-2.6,10.5,0.2],
+      "bone": "torso",
+      "hi": 0.6,
+      "r": [0.42,0.42],
+      "region": "strap"
+    },
+    {
+      "kind": "capsule",
+      "a": [2.6,10.5,0.2],
+      "b": [2.4,9.3,-3.4],
+      "bone": "torso",
+      "hi": 0.6,
+      "r": [0.42,0.42],
+      "region": "strap"
+    },
+    {
+      "kind": "capsule",
+      "a": [-2.6,10.5,0.2],
+      "b": [-2.4,9.3,-3.4],
+      "bone": "torso",
+      "hi": 0.6,
+      "r": [0.42,0.42],
+      "region": "strap"
+    },
+    {
+      "kind": "sweep",
+      "bands": [
+        {
+          "from": -3.2,
+          "region": "trim",
+          "to": -3
+        }
+      ],
+      "from": -4.4,
+      "fromSkirt": -1,
+      "hi": 0.6,
+      "neck": false,
+      "pad": 1.4,
+      "panel": [0.5,"both"],
+      "region": "main",
+      "to": -1.8
+    },
+    {
+      "kind": "sleeve",
+      "from": 0,
+      "hi": 0.6,
+      "pad": 1.3,
+      "region": "main",
+      "seg": "upper",
+      "to": 0.34
+    },
+    {
+      "kind": "sleeve",
+      "from": 0.3,
+      "hi": 0.6,
+      "pad": 1,
+      "region": "trim",
+      "seg": "upper",
+      "to": 0.5
+    }
+  ],
+  "rarity": "legendary",
+  "recipe": {
+    "knit": {
+      "sunsteel": 3,
+      "ironYarn": 1,
+      "pages": 3,
+      "needles": 6
+    }
+  },
+  "recolour2d": {
+    "any": {
+      "t": "mail.2",
+      "T": "mail.1"
+    },
+    "grandpip": {
+      "t": "mail.2",
+      "T": "mail.1"
+    },
+    "mom": {},
+    "skirt": {
+      "t": "mail.2",
+      "T": "mail.1"
+    }
+  },
+  "regions": {
+    "main": {
+      "label": "Sunsteel plates",
+      "ramp": ["#fff8d8","#f6dc8a","#d0a048","#8a6224"],
+      "alt": ["#ccc6ad","#c5b06e","#a6803a","#6e4e1d"],
+      "tex": "met_hammered"
+    },
+    "mail": {
+      "label": "Iron-yarn mail",
+      "ramp": ["#b7b8c2","#8a8c98","#5f5868","#433a4c"],
+      "alt": ["#8e8e9c","#66687a","#4a4456","#33293c"],
+      "tex": "fab_wool_knit"
+    },
+    "trim": {
+      "label": "Gilded edges",
+      "ramp": ["#fff0a0","#f2c14a","#b8862c","#7a561c"],
+      "alt": ["#ccc080","#c29a3b","#936b23","#624516"],
+      "tex": "met_brass"
+    },
+    "strap": {
+      "label": "Straps",
+      "ramp": ["#fffaf0","#f4ead2","#cdbd9c","#8e7e66"],
+      "alt": ["#d1cdc5","#c8c0ac","#a89b80","#746754"],
+      "tex": null
+    }
+  },
+  "set": "dawn",
+  "special": true,
+  "src": "knit",
+  "stats": {
+    "armor": 9,
+    "luck": 0,
+    "magic": 0,
+    "resist": {
+      "fire": 3,
+      "shadow": 3
+    },
+    "speed": -1,
+    "stamina": 0,
+    "warmth": 2
+  },
+  "tiers": {},
+  "twin": {},
+  "value": 0,
+  "variants": ["colour presets"],
+  "wave": "G4"
+}

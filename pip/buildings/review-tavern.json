@@ -1,0 +1,313 @@
+{
+  "format": "pip-building",
+  "version": 1,
+  "id": "review-tavern",
+  "name": "The Rusty Tankard",
+  "kind": "custom",
+  "era": "1890s",
+  "author": "the Builder (creator C29)",
+  "updated": "2026-10-07T15:01:41.409Z",
+  "units": {
+    "snap": 2,
+    "grid": 8,
+    "px": 1,
+    "tile": 16
+  },
+  "size": {
+    "w": 256
+  },
+  "exterior": {
+    "type": "tavern",
+    "anchor": null,
+    "footprint": [
+      [0,0],
+      [256,0],
+      [256,184],
+      [0,184]
+    ],
+    "front": "S",
+    "map": null
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground floor",
+      "kind": "living",
+      "level": 0,
+      "gameIndex": 0,
+      "W": 256,
+      "D": 184,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_oak","p":{"wear":0.18},"pal":{"wood":"#c18d52"}},
+        "layers": [
+          {"id":"fl_r3","area":[[12,0,15],[13,0,15],[14,0,15],[15,0,15],[16,0,15],[17,0,15],[18,0,15],[19,0,15],[20,0,15],[21,0,15],[22,0,15]],"mat":"fl_pine_wide","p":{"wear":0.18},"pal":{"wood":"#deae76"}}
+        ],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_panel_flat","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_panel_flat","z1":null}],"u0":0,"u1":128},{"bands":[{"mat":"wall_upstairs","z1":null}],"u0":128,"u1":256}]}}},
+        {"id":"wFront","a":[0,184],"b":[256,184],"role":"front","faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":0,"u1":128},{"bands":[{"mat":"wall_upstairs","z1":null}],"u0":128,"u1":256}]}}},
+        {"id":"wLeft","b":[0,184],"t":8,"faces":{"e":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_panel_flat","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_panel_flat","z1":null}],"u0":0,"u1":96},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":96,"u1":184}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,184],"t":8,"faces":{"w":{"bands":[{"mat":"wall_upstairs","z1":null}]}}},
+        {"id":"wv1","a":[128,0],"b":[128,184],"t":8,"faces":{"w":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_panel_flat","z1":null}],"runs":[{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_panel_flat","z1":null}],"u0":0,"u1":96},{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}],"u0":96,"u1":184}]},"e":{"bands":[{"mat":"wall_upstairs","z1":null}]}}},
+        {"id":"wh2","kind":"knee","a":[0,96],"b":[128,96],"faces":{"n":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_panel_flat","z1":null}]},"s":{"bands":[{"mat":"wl_trim_baseboard","z1":4},{"mat":"wl_plaster_smooth","z1":null}]}}}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":40,"u":28,"wall":"wv1","asset":"op_cased_arch","rooms":["r2","r1"]},
+        {"id":"d2","type":"opening","w":32,"u":36,"wall":"wh2","rooms":["r2","r3"]},
+        {"id":"d3","type":"opening","w":32,"u":130,"wall":"wv1","rooms":["r3","r1"]},
+        {"id":"frontDoor","label":"the front door","w":32,"u":176,"wall":"wFront","asset":"front_door","link":{"to":"outside","at":"frontDoor"}},
+        {"id":"win1","type":"window","w":40,"h":30,"u":12,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win2","type":"window","w":40,"h":30,"u":76,"z0":22,"wall":"wFront","asset":"win_living","view":"front"},
+        {"id":"win3","type":"window","w":40,"h":30,"u":140,"z0":34,"wall":"wBack","asset":"win_sash","view":"back"}
+      ],
+      "rooms": [
+        {"id":"r2","label":"bar","kind":"bar","area":{"rects":[[0,0,128,96]]},"acoustics":{"muffle":1,"space":"room","wet":0.06},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true},
+        {"id":"r3","label":"kitchen","kind":"kitchen","area":{"rects":[[0,96,128,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]}},
+        {"id":"r1","label":"common room","kind":"common_room","area":{"rects":[[128,0,256,184]]},"acoustics":{"muffle":1,"space":"room","wet":0.06},"ambient":{"day":[0.74,0.68,0.6],"night":[0.2,0.17,0.24]},"dog":true,"sound":[{"at":"r1_fp_stone1","bed":"fireCrackle"}]}
+      ],
+      "objects": [
+        {"id":"r2_counter1","a":"ck_base","x":81.5,"y":34,"rot":"W","params":{"w":32,"top":"none"},"run":{"id":"run_r2","leg":0},"tags":["def:bar_counter","gen:review-tavern","room:r2"]},
+        {"id":"r2_counter2","a":"ck_base","x":81.5,"y":58,"rot":"W","interact":{"actions":[],"npc":{"as":"barkeep","use":true,"who":["ch_review_tavern_barkeep_1"]}},"params":{"w":24,"top":"none"},"run":{"id":"run_r2","leg":0},"tags":["def:bar_counter","gen:review-tavern","room:r2"]},
+        {"id":"r2_countertop3","a":"ck_counter_top","x":81.5,"y":58,"rot":"W","overlap":true,"params":{"w":56,"top":"oak"},"run":{"id":"run_r2","leg":0},"tags":["def:bar_counter","gen:review-tavern","room:r2"]},
+        {"id":"r2_barstool4","a":"ch_milking_stool","x":67.5,"y":20,"rot":"E","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_barstool5","a":"ch_milking_stool","x":67.5,"y":50,"rot":"E","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_hh_cider_keg6","a":"hh_cider_keg","x":37,"y":14,"breakable":{"on":true,"respawn":"daily"},"tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_sv_tankard7","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r2_countertop3","dx":0,"dy":-12},"tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_sv_tankard8","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r2_countertop3","dx":0,"dy":-28},"tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_sv_tankard9","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r2_countertop3","dx":0,"dy":-4},"tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_sv_tankard10","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r2_countertop3","dx":0,"dy":-38},"tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_light11","a":"lt_sconce_candle","x":60.5,"z":28,"wall":{"u":60.5,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_light12","a":"lt_betty_lamp","x":36,"z":28,"wall":{"u":36,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_rug13","a":"rug_turkey","x":64,"y":69.5,"layer":"floor-decal","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_decor14","a":"wd_frame_rustic","x":107,"z":38,"wall":{"u":107,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_decor15","a":"picture_flowers","x":56,"z":44,"wall":{"u":56,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_decor16","a":"picture_flowers","x":20,"z":44,"wall":{"u":20,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_wear17","a":"wear_mud_tracks","x":115,"y":78,"layer":"floor-decal","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r2_wear18","a":"wear_scuffs_wall","x":60,"z":9,"wall":{"u":60,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r2"]},
+        {"id":"r3_counter1","a":"ck_base","x":12.5,"y":124,"rot":"E","params":{"w":24,"top":"none"},"run":{"id":"run_r3","leg":0},"tags":["def:counter","gen:review-tavern","room:r3"]},
+        {"id":"r3_counter2","a":"ck_base","x":12.5,"y":148,"rot":"E","params":{"w":24,"top":"none"},"run":{"id":"run_r3","leg":0},"tags":["def:counter","gen:review-tavern","room:r3"]},
+        {"id":"r3_counter3","a":"ck_base","x":12.5,"y":172,"rot":"E","params":{"w":24,"top":"none"},"run":{"id":"run_r3","leg":0},"tags":["def:counter","gen:review-tavern","room:r3"]},
+        {"id":"r3_countertop4","a":"ck_counter_top","x":12.5,"y":172,"rot":"E","overlap":true,"params":{"w":72,"top":"butcher"},"run":{"id":"run_r3","leg":0},"tags":["def:counter","gen:review-tavern","room:r3"]},
+        {"id":"r3_st_cookstove5","a":"st_cookstove","x":91,"y":119,"effects":{"smoke":{"rate":0.6}},"interact":{"actions":[],"npc":{"as":"cook","use":true,"who":["ch_review_tavern_cook_1"]}},"light":{"rule":"dusk"},"tags":["def:cookstove","gen:review-tavern","room:r3"]},
+        {"id":"r3_lt_lamp_banque6","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r3_st_cookstove5","dx":-2,"dy":-5},"tags":["gen:review-tavern","room:r3"]},
+        {"id":"r3_rug7","a":"rug_hooked","x":64,"y":153.5,"layer":"floor-decal","tags":["gen:review-tavern","room:r3"]},
+        {"id":"r3_wear8","a":"wear_water_rings","x":36,"y":171,"layer":"floor-decal","tags":["gen:review-tavern","room:r3"]},
+        {"id":"r1_fp_stone1","a":"fp_stone","x":217,"y":26,"effects":{"embers":{"rate":0.5},"smoke":{"rate":1}},"light":{"rule":"dusk"},"tags":["def:hearth","gen:review-tavern","room:r1"]},
+        {"id":"r1_table2","a":"tb_pedestal_round","x":188,"y":108,"interact":{"actions":[],"npc":{"as":"server","use":true,"who":["ch_review_tavern_server_1"]}},"tags":["gen:table","def:table_round","gen:review-tavern","room:r1"]},
+        {"id":"r1_chair3","a":"ch_captain","x":188,"y":79,"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_chair4","a":"ch_captain","x":188,"y":124,"rot":"N","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_chair5","a":"ch_captain","x":210.5,"y":103,"rot":"W","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_table6","a":"tb_pedestal_round","x":228,"y":156,"tags":["gen:table","def:table_round","gen:review-tavern","room:r1"]},
+        {"id":"r1_chair7","a":"ch_captain","x":228,"y":127,"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_chair8","a":"ch_captain","x":228,"y":172,"rot":"N","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_picture9","a":"picture_landscape_farm","x":205,"z":44,"wall":{"u":205,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_lt_lamp_banque10","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_fp_stone1","dx":16,"dy":-5},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_lt_lamp_banque11","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table2","dx":3,"dy":-7},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_lt_lamp_banque12","a":"lt_lamp_banquet","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table6","dx":3,"dy":-7},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_sv_tankard13","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r1_fp_stone1","dx":-1,"dy":-12},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_sv_tankard14","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r1_fp_stone1","dx":-17,"dy":-6},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_sv_tankard15","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r1_fp_stone1","dx":-3,"dy":-4},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_sv_tankard16","a":"sv_tankard","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r1_fp_stone1","dx":-13,"dy":-14},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_rug17","a":"rug_hooked_m","x":188,"y":114,"layer":"floor-decal","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_firechair18","a":"ch_captain","x":242,"y":59,"rot":"N","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_chair_armchair21","a":"chair_armchair","x":162,"y":20,"tags":["gen:cluster","cl:r1_3","gen:review-tavern","room:r1"]},
+        {"id":"r1_table_side_rou22","a":"table_side_round","x":143,"y":16,"tags":["gen:cluster","cl:r1_3","gen:review-tavern","room:r1"]},
+        {"id":"r1_lt_candlestick23","a":"lt_candlestick_pewter","x":null,"layer":"small-object","light":{"rule":"dusk"},"on":{"id":"r1_table_side_rou22","dx":-0.5,"dy":-2},"tags":["cl:r1_3","gen:review-tavern","room:r1"]},
+        {"id":"r1_plant_fern24","a":"plant_fern","x":245,"y":172,"rot":"W","tags":["gen:cluster","cl:r1_54","gen:review-tavern","room:r1"]},
+        {"id":"r1_tw_mug29","a":"tw_mug","x":null,"breakable":{"by":"anyone","hp":6,"on":true,"respawn":"daily","threshold":5},"layer":"small-object","on":{"id":"r1_table6","dx":1,"dy":-20},"tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_decor30","a":"picture_landscape_hills","x":235,"z":44,"wall":{"u":235,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_wear31","a":"wear_mud_tracks","x":139,"y":94,"layer":"floor-decal","tags":["gen:review-tavern","room:r1"]},
+        {"id":"r1_doc1","label":"Today at Review: a cosy tavern","a":"wd_calendar","x":185,"z":40,"wall":{"u":185,"wall":"wBack","face":"s"},"interact":{"actions":[{"id":"read","label":"Read Today at Review: a cosy tavern","type":"document","doc":"doc_review-tavern_1"}]},"layer":"wall-mount","tags":["gen:review-tavern","room:r1","doc:doc_review-tavern_1"]},
+        {"id":"r1_docp2","label":"A notice","a":"st_papers","x":null,"interact":{"actions":[{"id":"read","label":"Read the notice","type":"document","doc":"doc_review-tavern_2"}]},"layer":"small-object","on":{"id":"r1_table2","dx":0,"dy":-2},"tags":["gen:review-tavern","room:r1","doc:doc_review-tavern_2"]},
+        {"id":"fx_motes_ground","a":"editor:effect","x":160,"y":34,"z":0,"effects":{"motes":{"area":{"w":30,"h":24},"rate":1.38,"when":"day"}},"tags":["gen:effect","gen:review-tavern"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":184,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD1AwEA+QMCAAIDAQD7AwEAAQMDAAEDAQD6AwIAAQMBAAIDAQABAwEA9QMBAAMDAwADAwEA9gMFAAEDAQD5AwEAAQMCAAEDAwD4AwEAAQMEAPwDAQADAwEAAQMBAPcDAgABAwIAAQMBAPwDAQD/AAEDAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AYwEBAP8BAQD+AQEA/wD/AAIBAQD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AZgEBAP8A/wA9AQEA/wD/AP8A8AEBADMCAQD/AAECAQDKAQEA/wD/AP8A/wD/AP8A/wD/AAcBAQD/AP8A/wAZAQEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/ADUBAQD+AQMA/QECAP8BAQD/AP8A/wD/AP8AYgIBAP8A/wD/AP8A/wD/AP8A/wD3"}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.7,0.66,0.62],"night":[0.18,0.16,0.24]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "low",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": [
+        {"id":"seat_r2_barstool4","label":"Sit at the bar","kind":"seat","x":67.5,"y":20,"attach":{"obj":"r2_barstool4","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r2_barstool5","label":"Sit at the bar","kind":"seat","x":67.5,"y":50,"attach":{"obj":"r2_barstool5","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair3","label":"Sit at the table","kind":"seat","x":188,"y":79,"attach":{"obj":"r1_chair3","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair4","label":"Sit at the table","kind":"seat","x":188,"y":124,"attach":{"obj":"r1_chair4","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair5","label":"Sit at the table","kind":"seat","x":210.5,"y":103,"attach":{"obj":"r1_chair5","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair7","label":"Sit at the table","kind":"seat","x":228,"y":127,"attach":{"obj":"r1_chair7","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair8","label":"Sit at the table","kind":"seat","x":228,"y":172,"attach":{"obj":"r1_chair8","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_firechair18","label":"Sit by the fire","kind":"seat","x":242,"y":59,"attach":{"obj":"r1_firechair18","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"seat_r1_chair_armchair21","label":"Sit down","kind":"seat","x":162,"y":20,"attach":{"obj":"r1_chair_armchair21","side":"seat"},"seat":true,"tags":["gen"]},
+        {"id":"work_barkeep_1","label":"Barkeep's work","x":108,"y":30,"tags":["gen","reserve:work","role:barkeep","behind"]},
+        {"id":"work_server_1","label":"Server's work","x":188,"y":126,"tags":["gen","reserve:work","role:server"]},
+        {"id":"work_cook_1","label":"Cook's work","x":91,"y":129,"tags":["gen","reserve:work","role:cook"]},
+        {"id":"start_door","label":"Just inside the front door","x":192,"y":156,"face":"N","tags":["gen","reserve:start"]},
+        {"id":"cast_barkeep_1_work","label":"Gideon Marlow's work","kind":"cast","x":108,"y":30,"tags":["work","gen","gen:cast","obj:r2_counter2"],"who":["ch_review_tavern_barkeep_1"]},
+        {"id":"cast_barkeep_1_start","label":"Where Gideon Marlow comes in","kind":"cast","x":192,"y":156,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_tavern_barkeep_1"]},
+        {"id":"cast_server_1_work","label":"Lena Birch's work","kind":"cast","x":188,"y":126,"tags":["work","gen","gen:cast","obj:r1_table2"],"who":["ch_review_tavern_server_1"]},
+        {"id":"cast_server_1_start","label":"Where Lena Birch comes in","kind":"cast","x":192,"y":156,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_tavern_server_1"]},
+        {"id":"cast_cook_1_work","label":"Hester Plum's work","kind":"cast","x":91,"y":129,"tags":["work","gen","gen:cast","obj:r3_st_cookstove5"],"who":["ch_review_tavern_cook_1"]},
+        {"id":"cast_cook_1_start","label":"Where Hester Plum comes in","kind":"cast","x":192,"y":156,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_tavern_cook_1"]},
+        {"id":"cast_patron_1_start","label":"Where Cyrus Pell comes in","kind":"cast","x":192,"y":156,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_tavern_patron_1"]},
+        {"id":"cast_patron_2_start","label":"Where Nora Fitch comes in","kind":"cast","x":192,"y":156,"face":"N","tags":["start","gen","gen:cast"],"who":["ch_review_tavern_patron_2"]}
+      ]
+    },
+    {
+      "id": "cellar",
+      "name": "The cellar",
+      "kind": "cellar",
+      "level": -1,
+      "gameIndex": 2,
+      "W": 256,
+      "D": 144,
+      "ceiling": 70,
+      "wallZ": 64,
+      "origin": null,
+      "cells": {
+        "base": {"mat":"fl_flagstone","p":{},"pal":{}},
+        "layers": [],
+        "void": []
+      },
+      "walls": [
+        {"id":"wBack","b":[256,0],"role":"back","faces":{"s":{"bands":[{"mat":"wl_fieldstone","z1":null}],"runs":[{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":72,"u1":256}]}}},
+        {"id":"wFront","a":[0,144],"b":[256,144],"role":"front","faces":{"n":{"bands":[{"mat":"wl_fieldstone","z1":null}],"runs":[{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":0,"u1":72},{"bands":[{"mat":"wl_fieldstone","z1":null}],"u0":72,"u1":256}]}}},
+        {"id":"wLeft","b":[0,144],"t":8,"faces":{"e":{"bands":[{"mat":"wl_fieldstone","z1":null}]}}},
+        {"id":"wRight","a":[256,0],"b":[256,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_fieldstone","z1":null}]}}},
+        {"id":"wv1","a":[72,0],"b":[72,144],"t":8,"faces":{"w":{"bands":[{"mat":"wl_fieldstone","z1":null}]},"e":{"bands":[{"mat":"wl_fieldstone","z1":null}]}}},
+        {"id":"wsb1","kind":"invisible","a":[5,12],"b":[5,56.5],"t":2},
+        {"id":"wsb2","kind":"invisible","a":[27,12],"b":[27,56.5],"t":2},
+        {"id":"wsb3","kind":"invisible","a":[5,56.5],"b":[27,56.5],"t":2}
+      ],
+      "openings": [
+        {"id":"d1","type":"opening","w":32,"u":56,"wall":"wv1","rooms":["r4","hall_cellar"]}
+      ],
+      "rooms": [
+        {"id":"r4","label":"keg cellar","kind":"keg_cellar","area":{"rects":[[72,0,256,144]]},"acoustics":{"muffle":1,"space":"cellar","wet":0.22},"ambient":{"day":[0.42,0.42,0.5],"night":[0.12,0.12,0.18]},"dog":true},
+        {"id":"hall_cellar","label":"the cellar passage","kind":"hall","area":{"rects":[[0,0,72,144]]},"acoustics":{"muffle":1,"space":"room","wet":0.07},"ambient":{"day":[0.82,0.77,0.7],"night":[0.25,0.21,0.28]},"dog":true}
+      ],
+      "objects": [
+        {"id":"r4_hh_cider_keg1","a":"hh_cider_keg","x":89,"y":14,"breakable":{"on":true,"respawn":"daily"},"tags":["def:keg","gen:review-tavern","room:r4"]},
+        {"id":"r4_hh_cider_keg2","a":"hh_cider_keg","x":241,"y":14,"breakable":{"on":true,"respawn":"daily"},"tags":["def:keg","gen:review-tavern","room:r4"]},
+        {"id":"r4_hh_cider_keg3","a":"hh_cider_keg","x":205,"y":14,"breakable":{"on":true,"respawn":"daily"},"tags":["def:keg","gen:review-tavern","room:r4"]},
+        {"id":"r4_hh_cider_keg4","a":"hh_cider_keg","x":109,"y":14,"breakable":{"on":true,"respawn":"daily"},"tags":["def:keg","gen:review-tavern","room:r4"]},
+        {"id":"r4_hh_cider_keg5","a":"hh_cider_keg","x":129,"y":14,"breakable":{"on":true,"respawn":"daily"},"tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_water_barrel6","a":"water_barrel","x":185,"y":20,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_water_barrel6","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_water_barrel7","a":"water_barrel","x":85,"y":140,"rot":"E","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_water_barrel7","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_crates8","a":"crates","x":159,"y":20,"breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_crates8","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_crates9","a":"crates","x":243,"y":128,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_crates9","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_water_barrel14","a":"water_barrel","x":243,"y":100,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_water_barrel14","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r4_32","gen:review-tavern","room:r4"]},
+        {"id":"r4_crates15","a":"crates","x":243,"y":80,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_crates15","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the old crates"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r4_32","gen:review-tavern","room:r4"]},
+        {"id":"r4_pn_flour_sack16","a":"pn_flour_sack","x":247.5,"y":56,"rot":"W","breakable":{"on":true,"respawn":"daily"},"tags":["gen:cluster","cl:r4_32","gen:review-tavern","room:r4"]},
+        {"id":"r4_water_barrel17","a":"water_barrel","x":243,"y":42,"rot":"W","breakable":{"on":true,"respawn":"daily"},"container":{"id":"c_r4_water_barrel17","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the water barrel"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r4_32","gen:review-tavern","room:r4"]},
+        {"id":"r4_cx_blanket25","a":"cx_blanket","x":84,"y":54,"rot":"E","container":{"id":"c_r4_cx_blanket25","cols":4,"contents":{"fixed":[],"loot":{"rolls":null,"table":"pantry_common"}},"filter":null,"lock":null,"owner":null,"quest":false,"respawn":"daily","slots":8,"title":"the blanket chest"},"interact":{"actions":[{"id":"open","label":"Open","type":"container"}]},"tags":["gen:cluster","cl:r4_156","gen:review-tavern","room:r4"]},
+        {"id":"r4_light30","a":"lt_chandelier_brass","x":164,"y":92,"z":40,"layer":"overhead","light":{"rule":"always"},"tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_light31","a":"ln_carriage","x":157,"z":28,"wall":{"u":157,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"always"},"tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_decor32","a":"wd_frame_walnut","x":196,"z":38,"wall":{"u":196,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_decor33","a":"picture_landscape_farm","x":161,"z":44,"wall":{"u":161,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_decor34","a":"picture_landscape_farm","x":125,"z":44,"wall":{"u":125,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_decor35","a":"picture_landscape_farm","x":233,"z":44,"wall":{"u":233,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_wear36","a":"wear_mud_tracks","x":87,"y":138,"layer":"floor-decal","tags":["gen:review-tavern","room:r4"]},
+        {"id":"r4_wear37","a":"wear_scuffs_wall","x":136,"z":19,"wall":{"u":136,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:r4"]},
+        {"id":"hall_cellar_coat_rack1","a":"coat_rack","x":60,"y":18,"tags":["gen:review-tavern","room:hall_cellar"]},
+        {"id":"hall_cellar_plant_fern2","a":"plant_fern","x":61,"y":48,"rot":"W","tags":["gen:cluster","cl:hall_cellar_31","gen:review-tavern","room:hall_cellar"]},
+        {"id":"hall_cellar_light7","a":"ln_carriage","x":49,"z":28,"wall":{"u":49,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tavern","room:hall_cellar"]},
+        {"id":"hall_cellar_light8","a":"lt_sconce_oil","x":14,"z":28,"wall":{"u":14,"wall":"wBack","face":"s"},"layer":"wall-mount","light":{"rule":"dusk"},"tags":["gen:review-tavern","room:hall_cellar"]},
+        {"id":"hall_cellar_wear9","a":"wear_mud_tracks","x":51,"y":78,"layer":"floor-decal","tags":["gen:review-tavern","room:hall_cellar"]},
+        {"id":"hall_cellar_wear10","a":"wear_scuffs_wall","x":28,"z":12,"wall":{"u":28,"wall":"wBack","face":"s"},"layer":"wall-mount","tags":["gen:review-tavern","room:hall_cellar"]},
+        {"id":"fx_drips_cellar","a":"editor:effect","x":164,"y":71,"z":0,"effects":{"drips":{"area":{"w":40,"h":20},"rate":0.8}},"tags":["gen:effect","gen:review-tavern"]}
+      ],
+      "shapes": [],
+      "paint": {
+        "layers": [
+          {"id":"wear","name":"wear","w":256,"h":144,"opacity":0.55,"ox":0,"oy":0,"pal":["#b8a284","#6e5038","#2e2630","#5e7a3a","#8a7a64"],"rle":"AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wBGAgEA/QIBAP8AAgIBAP0CAgD+AgEA/wD/AP8A/wC+AgEA/wABAgIA/wABAgEA+wICAP4CAQABAgIA/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/ADEBAQD/AQEA/wEBAP8ANQEBAN4BAQD+AQEAAQEBAP8A/gEBAP8A+AEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8AQgIBAP4CAQD/AgEA/wABAgEA/wD/AP8A/wD/AP8A/wD/AP8A/wD/APgBAgDqAQEA/wD/AP8A/wD/AP8A/wD/AP8A9wEBAP8AAQEBAP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/ABM="}
+        ]
+      },
+      "lights": {
+        "ambient": {"day":[0.7,0.66,0.62],"night":[0.18,0.16,0.24]},
+        "at": {}
+      },
+      "cutaway": {
+        "capV": null,
+        "front": "stub",
+        "inner": "full",
+        "innerZ": 16,
+        "post": null,
+        "stub": null
+      },
+      "spots": []
+    }
+  ],
+  "stairs": [
+    {
+      "id": "stairsDown",
+      "from": "ground",
+      "to": "cellar",
+      "foot": {
+        "x": 16,
+        "y": 6
+      },
+      "dir": "S",
+      "parts": {
+        "baluster": "iron",
+        "newel": "square",
+        "rail": "iron",
+        "riser": "stone",
+        "stringer": "stone",
+        "tread": "stone"
+      },
+      "rise": 6.4,
+      "sides": {
+        "left": "banister",
+        "right": "wall"
+      },
+      "steps": 11,
+      "tread": 4.5,
+      "width": 20
+    }
+  ],
+  "palettes": {},
+  "assets": [],
+  "keys": [],
+  "lists": [],
+  "meta": {
+    "gen": {
+      "version": 2,
+      "kind": null,
+      "type": "tavern",
+      "size": "medium",
+      "cast": [
+        {"name":"Gideon Marlow","from":"ch_sample_smith","role":"barkeep","bed":null,"carries":[],"cell":null,"character":"ch_review_tavern_barkeep_1","day":[{"from":"06:30","to":"09:30","act":"","doing":"up and about, a mug of tea","where":"the town","with":""},{"from":"09:30","to":"14:00","act":"","acts":["wipe","reach","sip","wipe","dust"],"at":"r2_counter2","doing":"behind the bar, wiping tankards","where":"work","with":""},{"from":"14:00","to":"15:00","act":"eat","doing":"a bowl of stew","where":"kitchen","with":""},{"from":"15:00","to":"23:00","act":"","acts":["wipe","reach","sip","wipe","dust"],"at":"r2_counter2","doing":"pulling cider for the regulars","where":"work","with":""},{"from":"23:00","to":"06:30","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:barkeep#1","work":{"floor":"ground","obj":"r2_counter2","seat":null,"spot":"work_barkeep_1"}},
+        {"name":"Lena Birch","from":"new","role":"server","bed":null,"carries":[],"cell":null,"character":"ch_review_tavern_server_1","day":[{"from":"07:00","to":"10:00","act":"","doing":"up and about","where":"the town","with":""},{"from":"10:00","to":"14:00","act":"","acts":["give","wipe","reach"],"at":"r1_table2","doing":"taking orders round the tables","where":"work","with":""},{"from":"14:00","to":"15:00","act":"eat","doing":"a quick bite","where":"kitchen","with":""},{"from":"15:00","to":"22:30","act":"","acts":["give","wipe","reach"],"at":"r1_table2","doing":"carrying trays and wiping tables","where":"work","with":""},{"from":"22:30","to":"07:00","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:server#1","work":{"floor":"ground","obj":"r1_table2","seat":null,"spot":"work_server_1"}},
+        {"name":"Hester Plum","from":"ch_sample_elder","role":"cook","bed":null,"carries":[],"cell":null,"character":"ch_review_tavern_cook_1","day":[{"from":"06:00","to":"08:00","act":"","doing":"up early","where":"the town","with":""},{"from":"08:00","to":"13:30","act":"","acts":["stir","taste","stir","wash"],"at":"r3_st_cookstove5","doing":"stirring the stew","where":"work","with":""},{"from":"13:30","to":"14:30","act":"eat","doing":"dinner, feet up","where":"kitchen","with":""},{"from":"14:30","to":"21:00","act":"","acts":["stir","taste","stir","wash"],"at":"r3_st_cookstove5","doing":"baking pies for the evening","where":"work","with":""},{"from":"21:00","to":"06:00","act":"","doing":"gone home till morning","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":null,"standIn":false,"who":"role:cook#1","work":{"floor":"ground","obj":"r3_st_cookstove5","seat":null,"spot":"work_cook_1"}},
+        {"name":"Cyrus Pell","from":"ch_sample_farmer","role":"patron","bed":null,"carries":[],"cell":null,"character":"ch_review_tavern_patron_1","day":[{"from":"06:00","to":"11:30","act":"","doing":"at work about town","where":"the town","with":""},{"from":"11:30","to":"13:30","act":"sit","doing":"a bite and a cider","seat":"seat_r1_chair3","where":"seat_r1_chair3","with":""},{"from":"13:30","to":"17:00","act":"","doing":"back to work","where":"the town","with":""},{"from":"17:00","to":"22:00","act":"sit","doing":"an evening by the fire","seat":"seat_r1_chair3","where":"seat_r1_chair3","with":""},{"from":"22:00","to":"06:00","act":"","doing":"gone home","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":1,"seat":{"floor":"ground","item":"r1_chair3","spot":"seat_r1_chair3"},"standIn":true,"who":"role:patron#1","work":null},
+        {"name":"Nora Fitch","from":"new","role":"patron","bed":null,"carries":[],"cell":null,"character":"ch_review_tavern_patron_2","day":[{"from":"06:00","to":"11:30","act":"","doing":"at work about town","where":"the town","with":""},{"from":"11:30","to":"13:30","act":"sit","doing":"a bite and a cider","seat":"seat_r1_chair5","where":"seat_r1_chair5","with":""},{"from":"13:30","to":"17:00","act":"","doing":"back to work","where":"the town","with":""},{"from":"17:00","to":"22:00","act":"sit","doing":"an evening by the fire","seat":"seat_r1_chair5","where":"seat_r1_chair5","with":""},{"from":"22:00","to":"06:00","act":"","doing":"gone home","where":"the town","with":""}],"guard":null,"home":"elsewhere","n":2,"seat":{"floor":"ground","item":"r1_chair5","spot":"seat_r1_chair5"},"standIn":true,"who":"role:patron#2","work":null}
+      ],
+      "castMade": 5,
+      "doc": "bg_review_tavern",
+      "index": "1286n0l",
+      "seed": 104740,
+      "tries": {
+        "layout": 0,
+        "strategy": "columns"
+      },
+      "v": 1
+    },
+    "notes": "Generated by the Builder from bg_review_tavern. Edit it like any building; a reroll keeps what you change by hand (O48).",
+    "tags": ["generated","bg:review-tavern","tavern"]
+  }
+}

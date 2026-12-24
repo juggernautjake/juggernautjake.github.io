@@ -1,0 +1,144 @@
+{
+  "format": "pip-cutscene",
+  "v": 1,
+  "id": "hm_letter",
+  "name": "The sealed letter and the storm (hand-made)",
+  "about": "Pip reads the letter aloud line by line while the farm darkens; the lightning strikes on “The fate of the whole world…”; the storm; Mom bursts out calling him in; he tries the sword on the dummy until it breaks; Mom walks him in beside her; the bedroom storm; the morning after. Hand-made in letter.js: wrapped here, never rewritten.",
+  "where": {
+    "floor": "yard"
+  },
+  "cast": [
+    {"role":"pip","who":"pip"},
+    {"role":"mom","who":"mom"},
+    {"role":"gp","who":"grandpip"}
+  ],
+  "marks": [],
+  "props": [],
+  "triggers": [
+    {"on":"code","when":"Pip uses the letter in his satchel, or picks it up himself right after the sword moment","mirror":true,"note":"letter.js story.readLetter (the letter's use; sword.js autoLetter)"}
+  ],
+  "rules": {
+    "input": "free",
+    "interruptible": false,
+    "letterbox": false,
+    "music": "keep",
+    "onReload": "skip",
+    "prio": 3,
+    "replay": false,
+    "skip": "toEnd",
+    "world": "keep"
+  },
+  "steps": [
+    {"id":"read","do":"legacy","until":"strike","est":24,"from":"read","note":"his own recorded reading, line by line; the farm darkens with each line, the birds go quiet and leave","scene":"letter","timeout":120},
+    {"id":"strike","do":"legacy","until":"goingIn","est":30,"from":"strike","note":"the lightning on “the fate of the whole world”, the thunder, the wind and the rain; Mom calls him in; he tries the sword on the dummy (you play this part)","scene":"letter","timeout":600},
+    {"id":"walkIn","do":"legacy","until":"bedroom","est":16,"from":"goingIn","note":"“Wow!”, the second strike, a little scared now; Mom comes down to meet him and they walk in side by side","scene":"letter","timeout":90},
+    {"id":"bedroom","do":"legacy","until":"morning","est":36,"from":"bedroom","note":"the bedroom storm, its own hand-made short (cutscene.js)","scene":"letter","timeout":90},
+    {"id":"morning","do":"legacy","est":10,"from":"morning","note":"the morning after (aftermath.js)","scene":"letter","timeout":60}
+  ],
+  "outcomes": {
+    "end": {
+      "flags": {},
+      "give": []
+    }
+  },
+  "needs": [],
+  "ai": [],
+  "versions": [],
+  "handmade": {
+    "critical": true,
+    "facts": [
+      {
+        "label": "Lines",
+        "value": "5 (To whoever finds this chest… · Take the pendant and this sword… · Tell no one. · The fate of the whole world… · Signed… S.)"
+      },
+      {
+        "label": "Voice",
+        "value": "pip.letter_0, _b1, _b2, _b3, _9, _end (sounds/voices.json)"
+      },
+      {
+        "label": "Saved in",
+        "value": "localStorage pip-village-story"
+      }
+    ],
+    "file": "letter.js",
+    "params": [
+      {
+        "label": "The breath after each line",
+        "about": "seconds after lines 1–5 (the long one is after the strike)",
+        "def": [0.35,0.4,0.45,1.1,0.35],
+        "key": "pauses",
+        "max": 5,
+        "min": 0,
+        "type": "numbers"
+      },
+      {
+        "label": "The lightning comes after line",
+        "about": "0–4 (3: “The fate of the whole world…”, the owner's choice)",
+        "def": 3,
+        "key": "strikeLine",
+        "max": 4,
+        "min": 0,
+        "type": "line"
+      },
+      {
+        "label": "How long the storm rages",
+        "about": "seconds with Pip free to roam before Mom fetches him in",
+        "def": 150,
+        "key": "stormLen",
+        "max": 600,
+        "min": 20,
+        "type": "seconds"
+      },
+      {
+        "label": "The plain rain after",
+        "about": "seconds of rain before it clears away",
+        "def": 80,
+        "key": "rainLen",
+        "max": 600,
+        "min": 10,
+        "type": "seconds"
+      },
+      {
+        "label": "Sword hits to break the dummy",
+        "about": "in the storm (the enchanted third hit counts two)",
+        "def": 7,
+        "key": "breakPts",
+        "max": 30,
+        "min": 1,
+        "type": "int"
+      },
+      {
+        "label": "“It's HEAVY” on hit",
+        "about": "the sword hit on which he finds out how heavy (and how awesome) Dawnbringer is",
+        "def": 3,
+        "key": "heavyAt",
+        "max": 30,
+        "min": 1,
+        "type": "int"
+      },
+      {
+        "label": "Mom's calls from the porch",
+        "about": "one at random each time she calls (a recorded clip with the same words plays itself)",
+        "def": ["Pip! Inside, now, sweetie!","Pip! Come in, it's not safe out there!","Pip! Hear that thunder? In you come!","Pip! Pip, come inside! A storm's rolling in!"],
+        "key": "momCalls",
+        "type": "lines"
+      },
+      {
+        "label": "Pip's answers to her",
+        "about": "in turn, each time he answers",
+        "def": ["It's just a little storm, Mom!","I'm not scared of some thunder!","I just wanna try my new sword on the dummy first!","Five more minutes!","Almost done, Mom! Just a few more swings!","A real hero isn't scared of rain!"],
+        "key": "pipTough",
+        "type": "lines"
+      }
+    ],
+    "replay": {
+      "id": "letter",
+      "name": "The sealed letter",
+      "about": "Pip reads the letter aloud and the storm rolls in. You play the storm: try the sword on the dummy, or head inside. It runs on into the night and the morning after.",
+      "order": 2
+    },
+    "rules": ["Story-critical: wrapped only, never written again as data.","Each line is his own pre-recorded reading (a clip per line); the words on the paper are not editable here.","The lightning strikes on “The fate of the whole world… rests on your success.” (the owner).","The storm is shared weather state both styles draw; while it rages the farm's own showpieces are held off.","Mom calls him in (and keeps calling); he walks in beside her on his own (his keys are the story's).","Closing the letter early: the dark gathers quickly and the lightning comes anyway."],
+    "scene": "letter",
+    "tune": {}
+  }
+}
