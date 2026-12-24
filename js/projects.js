@@ -46,9 +46,9 @@ const PROJECTS = [
     blurb: "An offline-first learning platform that runs on your own computer: self-checking lessons, exercises, flashcards, a glossary, and a weighted final that all work with no connection, synced to a free hosted hub so progress follows you between machines. Zero dependencies beyond Node.js (uses the built-in node:sqlite).",
     stack: ["Node.js 22", "node:sqlite", "Supabase (hub)", "HTML/CSS", "14 exercise types"],
     metrics: [{ n: "Offline", l: "first" }, { n: "14", l: "exercise types" }, { n: "0", l: "runtime dependencies" }],
-    links: { repo: GH + "/lantern", download: GH + "/lantern/releases/latest" },
+    links: { repo: GH + "/lantern", download: GH + "/lantern/releases/latest", demo: "lantern-demo/" },
     tryIt: [
-      "A live in-browser demo course is coming soon — no install needed.",
+      "<b>Try the live demo now</b> — a complete in-browser example course, \u201cA Field Guide to the Night Sky,\u201d with self-checking exercises, flashcards, a glossary and a final. No install or account needed.",
       "For the full app (Windows): download <b>Lantern.zip</b> from <code>github.com/juggernautjake/lantern/releases/latest</code>, extract, run <b>Install Lantern.cmd</b>, then open Lantern.",
       "From source: <span class='cmd'>npm run demo</span> seeds and launches a demo instance.",
     ],
