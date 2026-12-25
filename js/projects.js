@@ -553,4 +553,31 @@ const PROJECTS = [
       run: { platforms: ["Node.js (CLI)"], requirements: ["A free Spotify developer app with redirect URI http://127.0.0.1:8888/callback"] },
     },
   },
+  {
+    id: "ctic", title: "Central Texas Insulators", category: "Client site", tier: "Client work",
+    blurb: "A clean, mobile-friendly marketing website I built and delivered for Central Texas Insulation Contractors — a family-owned insulation company in Belton, TX. Home, a quote request, a previous-work gallery, about, and contact, in the company's own branding.",
+    stack: ["HTML/CSS", "JavaScript", "Responsive design", "WordPress"],
+    metrics: [{ n: "Live", l: "texasinsulators.com" }, { n: "Paid", l: "freelance client" }, { n: "2023", l: "delivered" }],
+    links: { demo: "https://texasinsulators.com/" },
+    tryIt: [
+      "<b>Open the live site</b> at <code>texasinsulators.com</code>.",
+      "Designed, built and delivered as paid freelance work in 2023.",
+    ],
+    detail: {
+      purpose: "A family-owned Central Texas insulation contractor needed a professional, mobile-friendly web presence. I designed it, built it, and delivered it live on their own domain.",
+      built: [
+        "Responsive marketing site — Home, Get a Quote, Previous Work, About, and Contact",
+        "Brand-matched red / white / black design built around the company's logo",
+        "A quote-request flow and a previous-work photo gallery",
+        "Delivered live on the client's domain, texasinsulators.com",
+      ],
+      future: [{ when: "On request", items: ["Refresh to a modern framework", "Add online quote intake and analytics"] }],
+      v1: { status: "Live", needs: "Delivered and live for the client since 2023." },
+      timelineBroad: [{ when: "2023", what: "Designed, built and delivered the live site as paid freelance work" }],
+      media: [
+        { type: "image", src: "assets/shots/ctic/home.jpg", caption: "The live Central Texas Insulators site — texasinsulators.com", wide: true },
+      ],
+      run: { platforms: ["Web (live)"], requirements: ["Nothing — open texasinsulators.com"] },
+    },
+  },
 ];

@@ -42,7 +42,7 @@
   }
 
   /* ---- grid + filters ---- */
-  const CATS = ["All", "Business platform", "AI & cloud", "Learning", "Game", "App", "Hardware", "Utility"];
+  const CATS = ["All", "Business platform", "Client site", "AI & cloud", "Learning", "Game", "App", "Hardware", "Utility"];
   let activeCat = "All";
   function renderFilters() {
     const host = $("#filters"); if (!host) return;
