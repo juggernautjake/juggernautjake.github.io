@@ -9,28 +9,28 @@ Status legend: [ ] todo · [~] in progress · [x] done
 
 ---
 
-## Phase 0 — Foundation (site architecture + look)
-- [~] **O1. Professional restyle + theme switcher.** Rebuild `css/site.css` around the
+## Phase 0 — Foundation (site architecture + look)  ✅ DONE (staged on branch portfolio/pages-rebuild)
+- [x] **O1. Professional restyle + theme switcher.** Rebuild `css/site.css` around the
   original `my-portfolio` palette: **professional base** (white/near-white bg, black ink,
   Inter/Arial, subtle `#dee2e6` rules) as default, plus a working **theme switcher**
   (Homestar-Runner-style skin picker that still displays everything cleanly): professional,
   sci-fi/space, high-fantasy, western, cyberpunk, gym. Signature card hover (translateY,
   shadow). Fix spacing/placement issues from the parchment build.
-- [ ] **O2. Dedicated per-project pages.** New `project.html` + `js/project.js`. Clicking a
+- [x] **O2. Dedicated per-project pages.** New `project.html` + `js/project.js`. Clicking a
   project opens `project.html?id=<id>` (replacing the modal) with: overview, what's built,
   media gallery (images/gif/video), **timeline** (broad default + "show detailed" toggle),
   **v1 roadmap** with projected "usable by others" dates, and **download/run instructions +
   requirements** where applicable (judgment per project).
-- [ ] **O3. Extend the project schema.** Grow `js/projects.js` entries to carry:
+- [x] **O3. Extend the project schema.** Grow `js/projects.js` entries to carry:
   `overview`, `built[]`, `roadmap[] {when, items[]}`, `v1 {date, needs[]}`,
   `timelineBroad[]`, `timelineDetailed[]`, `media[] {type, src, poster, caption}`,
   `run {platforms, requirements[], steps[], downloadUrl}`.
 
 ## Phase 1 — Content for every project
-- [ ] **O4. Write full content** for all projects (overview / built / roadmap / v1 date /
+- [x] **O4. Write full content** (first pass done for all 18 — purpose/built/roadmap/v1/timeline/run) (overview / built / roadmap / v1 date /
   timeline / run) — flagships first: Starr, TNT MKR, Dayspring, Lantern, Multiplayer Game,
   4X, prism; then grid: margins, bible, rgb, shire, neon, pip, ttrpg, dndvoice, social, spotify.
-- [ ] **O5. Capture media** for each: web/app projects → screenshots (+ short gif of a flow);
+- [~] **O5. Capture media** — DONE: Lantern (4 shots), Neon, Pip. TODO: Dayspring, Shire preview, games (gifs), client sites, Starr/TNT tours: web/app projects → screenshots (+ short gif of a flow);
   games → gif/short video of gameplay. Use live demos where they exist (Lantern, Neon, Pip);
   attempt local Unity (4X, Pip-Steam) / Godot (Multiplayer) builds for capture. Lantern
   screenshots already captured in `assets/shots/lantern/`.
@@ -45,7 +45,7 @@ Status legend: [ ] todo · [~] in progress · [x] done
 - [ ] **O7. Lantern demo video stutter.** Each "video" is Opus narration + a JSON animation
   timeline rendered in-browser; stutter is playback-side, not encoding. Diagnose the player
   (`lantern-demo`), fix the jank, commit to demo + `astr-901` source.
-- [ ] **O8. Stale cards.** prism card says "repo opening soon" but repo is public — fix.
+- [~] **O8. Stale cards.** prism card fixed (repo now linked). Remaining: sweep all cards' links/claims.
   Sweep every card's links/claims for accuracy.
 
 ## Phase 4 — Repo hygiene (every repo public-ready)
