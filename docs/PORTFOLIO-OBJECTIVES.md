@@ -36,7 +36,7 @@ Status legend: [ ] todo · [~] in progress · [x] done
   screenshots already captured in `assets/shots/lantern/`.
 
 ## Phase 2 — Client websites section
-- [ ] **O6. Client work section.** Central Texas Insulators (texasinsulators.com, LIVE),
+- [~] **O6. Client work section.** DONE: CTIC added (live, screenshot, "Client site" filter). Ash Acres EXCLUDED (it's a marketing pitch target, not Jacob's build). Centex: `centexair.com` live but unconfirmed as his — pending exact URL from Jacob. — Central Texas Insulators (texasinsulators.com, LIVE),
   Ash Acres Dairy, Starr Surveying (starr-surveying.com). **Vista Iowa stays a private card**
   (confidential, no public link). **Centex A/C** — pull URL from email, add if live+public.
   **A to Z Tree Service — excluded (site down).**
@@ -49,7 +49,7 @@ Status legend: [ ] todo · [~] in progress · [x] done
   Sweep every card's links/claims for accuracy.
 
 ## Phase 4 — Repo hygiene (every repo public-ready)
-- [ ] **O9. Licenses + docs.** Add LICENSE to all 18 public repos — **proprietary/all-rights-
+- [~] **O9. Licenses + docs.** DONE: pushed 11 LICENSE files (proprietary on STARR-SURVEYING, multiplayer-game, juggernautjake.github.io; MIT on Shopping-Cart, FETCH_DATA_EXERCISE, BattleWorld, BallExtraCredit, Holy-Grail-Project, Bad-Bank-Application, PacMan, dndProject) + 5 READMEs (the bare bootcamp repos). prism/dayspring/lantern/Tic-Tac-Toe/deploy already licensed — left as-is. 4XSpaceStrategy skipped (GitHub marks it a FORK — flag to Jacob). TODO: pin best repos (profile UI), `.gitignore` where missing. — Original: Add LICENSE to all 18 public repos — **proprietary/all-rights-
   reserved** on flagships (Starr, Dayspring, Lantern, prism, Multiplayer Game, 4X, portfolio);
   **MIT** on bootcamp exercises. READMEs for the 5 bare repos (Shopping-Cart, BattleWorld,
   BallExtraCredit, Holy-Grail-Project, Bad-Bank-Application). `.gitignore` where missing.
