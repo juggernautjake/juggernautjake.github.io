@@ -31,6 +31,9 @@
     if (p.links.privateNote) out.push(`<span class="tag">${esc(p.links.privateNote)}</span>`);
     return out.length ? `<div class="links">${out.join("")}</div>` : "";
   }
+  const quoteBlock = (p) => p.quote
+    ? `<figure class="quote"><blockquote>${esc(p.quote.text)}</blockquote><figcaption>&mdash; ${esc(p.quote.who)}</figcaption></figure>`
+    : "";
 
   /* ---- featured ---- */
   function renderFeatured() {
@@ -43,6 +46,7 @@
           <p class="desc">${esc(p.blurb)}</p>
           ${chips(p.stack)}
           ${linkRow(p)}
+          ${quoteBlock(p)}
         </div>
         <div class="side">
           ${(p.metrics || []).map((m) => `<div class="metric"><b>${esc(m.n)}</b><span>${esc(m.l)}</span></div>`).join("")}
@@ -81,6 +85,7 @@
       <p class="desc">${esc(p.blurb)}</p>
       ${chips(p.stack)}
       ${linkRow(p)}
+      ${quoteBlock(p)}
       ${steps ? `<h4>How to try it</h4><ul class="steps">${steps}</ul>` : ""}
       ${p.note ? `<div class="note">${p.note}</div>` : ""}`;
     const back = $("#modalBack");

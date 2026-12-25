@@ -214,6 +214,9 @@ section.block { padding: 72px 0; }
 .steps code, .cmd { font-family: var(--mono); font-size: 13px; background: var(--surface-2); border: 1px solid var(--rule); border-radius: 6px; padding: 2px 7px; }
 .cmd { display: block; padding: 10px 12px; margin-top: 6px; white-space: pre-wrap; word-break: break-word; }
 .note { background: var(--warm-soft); border-radius: 8px; padding: 12px 14px; font-size: 13.5px; color: var(--ink-2); margin-top: 16px; }
+.quote { border-left: 3px solid var(--accent); background: var(--warm-soft); border-radius: 8px; padding: 12px 16px; margin: 18px 0 0; }
+.quote blockquote { margin: 0; font-style: italic; color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
+.quote figcaption { margin-top: 8px; font: 500 12px/1.2 var(--mono); color: var(--muted); }
 
 /* ---------- resume teaser ---------- */
 .resume { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 40px; box-shadow: var(--shadow); }

@@ -27,6 +27,19 @@ const PROJECTS = [
     ],
   },
   {
+    id: "vista", title: "Vista Help Center", category: "Business platform", tier: "Flagship", featured: true,
+    blurb: "A ground-up rebuild of the help center for Vista Software's Iowa school-district business suite, which I led end to end \u2014 product direction, architecture, and build. Every article lives as a single clean source that renders to a responsive web guide, a popup document viewer, print/PDF, and read-aloud audio, with forgiving search, hover-glossary tooltips, linked walkthrough videos, and a searchable archive of the original documents. Built as a zero-dependency static site with a Node content pipeline and CI content checks, themed to Vista's brand and accessible to WCAG AA.",
+    stack: ["JavaScript", "Node.js", "Markdown pipeline", "Static site", "GitHub Actions", "WCAG AA"],
+    metrics: [{ n: "135", l: "articles, 12 products" }, { n: "1 source", l: "\u2192 web · PDF · audio · search" }, { n: "51", l: "glossary terms" }],
+    links: { privateNote: "Confidential client work \u2014 walkthrough on request" },
+    quote: { text: "Jacob, this looks awesome\u2026 this is getting excellent. I'm super happy about this.", who: "Rich, Vista Software" },
+    tryIt: [
+      "This is confidential client work owned by Vista, so it isn't publicly hosted and there's nothing for a visitor to spin up.",
+      "I'm glad to give a live walkthrough or a short screen-recorded demo on request.",
+    ],
+    note: "Role: project lead \u2014 direction, architecture and build \u2014 working alongside Vista's team.",
+  },
+  {
     id: "dayspring", title: "Dayspring", category: "AI & cloud", tier: "Flagship", featured: true,
     blurb: "A free, local-first voice assistant and day planner for a TV or second screen — schedule, reminders, a weather-reactive \"living sky,\" music, and documents read aloud, all as one local process with no cloud account required. It integrates Google Calendar/Gmail/Drive (Google Cloud) and Microsoft 365 (Graph) with real OAuth, and works with Claude, GPT, Grok, or a local model.",
     stack: ["Node.js 22", "Google APIs", "Microsoft Graph", "OAuth2", "Anthropic SDK", "Web Speech"],
