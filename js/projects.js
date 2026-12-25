@@ -417,6 +417,9 @@ const PROJECTS = [
       ],
       future: [{ when: "2027", items: ["More classes and subclasses", "Spell management", "Shareable sheets"] }],
       v1: { status: "Live", needs: "Complete and live as a demo. Broadening class coverage would make it a general-purpose tool." },
+      media: [
+        { type: "image", src: "assets/shots/neon/sheet.jpg", caption: "The living character sheet — tap any stat, save or attack to roll it, with the 'Dice Core' and synthesized SFX", wide: true },
+      ],
       run: { platforms: ["Any browser"], requirements: ["Nothing — it's live"] },
     },
   },
@@ -444,6 +447,9 @@ const PROJECTS = [
         { when: "2027", items: ["Steam release", "NPCs and quests"] },
       ],
       v1: { date: "2027", needs: "The web slice is playable now; the Unity / Steam build is the path to a full v1." },
+      media: [
+        { type: "image", src: "assets/shots/pip/world.jpg", caption: "Pip's world under a sky that tracks the real sun and moon for your town — switch 2D ↔ 3D any time", wide: true },
+      ],
       run: { platforms: ["Any browser"], requirements: ["Nothing — it's live"] },
     },
   },
