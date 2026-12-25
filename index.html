@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <script>document.documentElement.className += " js";</script>
+  <script>document.documentElement.className += " js"; (function(){var s=localStorage.getItem("jm-skin"); if(s&&s!=="professional") document.documentElement.setAttribute("data-skin", s);})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Jacob Maddux — Full-Stack Developer</title>
@@ -10,7 +10,7 @@
   <meta property="og:description" content="Full-stack developer who ships complete business software solo — business platforms, AI & cloud apps, games, and hardware." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://juggernautjake.github.io" />
-  <meta name="theme-color" content="#1e5a6e" />
+  <meta name="theme-color" content="#2563eb" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,7 +26,17 @@
         <a href="#resume" class="hide-sm">Résumé</a>
         <a href="#contact" class="hide-sm">Contact</a>
         <a href="https://github.com/juggernautjake" target="_blank" rel="noopener">GitHub ↗</a>
-        <button id="theme" class="theme-btn" aria-label="Toggle dark mode" title="Toggle theme">☾</button>
+        <span class="skin-pick">
+          <select id="skin" aria-label="Choose a theme" title="Theme">
+            <option value="professional">Professional</option>
+            <option value="midnight">Midnight</option>
+            <option value="space">Space</option>
+            <option value="fantasy">High Fantasy</option>
+            <option value="western">Western</option>
+            <option value="cyberpunk">Cyberpunk</option>
+            <option value="gym">Gym</option>
+          </select>
+        </span>
       </nav>
     </div>
   </header>
@@ -60,8 +70,8 @@
       <div class="wrap">
         <div class="sec-head reveal">
           <p class="eyebrow">Featured work</p>
-          <h2>Seven things I'm proud of</h2>
-          <p>Production platforms, shipping games, and a library built to show cloud-AI fluency. Click any card for what it is and how to try it.</p>
+          <h2>The work I'm proudest of</h2>
+          <p>Production platforms, shipping games, and a library built to show cloud-AI fluency. Click any card for its full project page — media, what's built, the roadmap, and how to try it.</p>
         </div>
         <div class="featured" id="featured"><!-- rendered by site.js --></div>
       </div>
@@ -73,7 +83,7 @@
         <div class="sec-head reveal">
           <p class="eyebrow">Everything else</p>
           <h2>The full shelf</h2>
-          <p>Apps, utilities, games, and hardware — filter by kind, click for demo steps.</p>
+          <p>Apps, utilities, games, and hardware — filter by kind, click any for its full project page.</p>
         </div>
         <div class="filters" id="filters"></div>
         <div class="grid" id="grid"></div>
@@ -92,7 +102,7 @@
             <div>
               <h4>Experience</h4>
               <div class="tl">
-                <div class="item"><div class="yr">2024 — Now</div><div class="role">Lead Software Developer &amp; Party Chief</div><div class="org">Starr Surveying — built the firm's entire operations platform solo; lead field survey crews.</div></div>
+                <div class="item"><div class="yr">2024 — Now</div><div class="role">Lead Software Developer</div><div class="org">Starr Surveying — designed and built the firm's entire operations platform solo: web, role-based staff portal, AI property-research and automation across 40+ Texas counties.</div></div>
                 <div class="item"><div class="yr">2022 — Now</div><div class="role">Independent Developer &amp; Designer</div><div class="org">Client websites and portals, my own 3D-printed product storefront, AI automation proposals.</div></div>
                 <div class="item"><div class="yr">2022</div><div class="role">IT &amp; Software Intern</div><div class="org">Global Integrity Security — VPNs, security certificates, utility programs.</div></div>
                 <div class="item"><div class="yr">2019 — 2022</div><div class="role">Electrical Engineering coursework</div><div class="org">Texas A&amp;M University — circuits, digital systems, signals, C++.</div></div>
@@ -128,11 +138,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- MODAL -->
-  <div class="modal-back" id="modalBack" aria-hidden="true">
-    <div class="modal" id="modal" role="dialog" aria-modal="true"></div>
-  </div>
 
   <script src="js/projects.js"></script>
   <script src="js/site.js"></script>

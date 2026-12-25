@@ -1,0 +1,70 @@
+# Portfolio & Projects — Actionable Objectives
+
+Goal: every project listed, up to date, each with its own detailed project page; every repo
+fleshed out and public-ready; résumé fully geared to a **full-stack developer** role.
+Working rule: complete one objective, check it off, move to the next. Judgment calls made
+without stopping to ask. Live site goes public in **one final publish** at the end.
+
+Status legend: [ ] todo · [~] in progress · [x] done
+
+---
+
+## Phase 0 — Foundation (site architecture + look)
+- [~] **O1. Professional restyle + theme switcher.** Rebuild `css/site.css` around the
+  original `my-portfolio` palette: **professional base** (white/near-white bg, black ink,
+  Inter/Arial, subtle `#dee2e6` rules) as default, plus a working **theme switcher**
+  (Homestar-Runner-style skin picker that still displays everything cleanly): professional,
+  sci-fi/space, high-fantasy, western, cyberpunk, gym. Signature card hover (translateY,
+  shadow). Fix spacing/placement issues from the parchment build.
+- [ ] **O2. Dedicated per-project pages.** New `project.html` + `js/project.js`. Clicking a
+  project opens `project.html?id=<id>` (replacing the modal) with: overview, what's built,
+  media gallery (images/gif/video), **timeline** (broad default + "show detailed" toggle),
+  **v1 roadmap** with projected "usable by others" dates, and **download/run instructions +
+  requirements** where applicable (judgment per project).
+- [ ] **O3. Extend the project schema.** Grow `js/projects.js` entries to carry:
+  `overview`, `built[]`, `roadmap[] {when, items[]}`, `v1 {date, needs[]}`,
+  `timelineBroad[]`, `timelineDetailed[]`, `media[] {type, src, poster, caption}`,
+  `run {platforms, requirements[], steps[], downloadUrl}`.
+
+## Phase 1 — Content for every project
+- [ ] **O4. Write full content** for all projects (overview / built / roadmap / v1 date /
+  timeline / run) — flagships first: Starr, TNT MKR, Dayspring, Lantern, Multiplayer Game,
+  4X, prism; then grid: margins, bible, rgb, shire, neon, pip, ttrpg, dndvoice, social, spotify.
+- [ ] **O5. Capture media** for each: web/app projects → screenshots (+ short gif of a flow);
+  games → gif/short video of gameplay. Use live demos where they exist (Lantern, Neon, Pip);
+  attempt local Unity (4X, Pip-Steam) / Godot (Multiplayer) builds for capture. Lantern
+  screenshots already captured in `assets/shots/lantern/`.
+
+## Phase 2 — Client websites section
+- [ ] **O6. Client work section.** Central Texas Insulators (texasinsulators.com, LIVE),
+  Ash Acres Dairy, Starr Surveying (starr-surveying.com). **Vista Iowa stays a private card**
+  (confidential, no public link). **Centex A/C** — pull URL from email, add if live+public.
+  **A to Z Tree Service — excluded (site down).**
+
+## Phase 3 — Fixes
+- [ ] **O7. Lantern demo video stutter.** Each "video" is Opus narration + a JSON animation
+  timeline rendered in-browser; stutter is playback-side, not encoding. Diagnose the player
+  (`lantern-demo`), fix the jank, commit to demo + `astr-901` source.
+- [ ] **O8. Stale cards.** prism card says "repo opening soon" but repo is public — fix.
+  Sweep every card's links/claims for accuracy.
+
+## Phase 4 — Repo hygiene (every repo public-ready)
+- [ ] **O9. Licenses + docs.** Add LICENSE to all 18 public repos — **proprietary/all-rights-
+  reserved** on flagships (Starr, Dayspring, Lantern, prism, Multiplayer Game, 4X, portfolio);
+  **MIT** on bootcamp exercises. READMEs for the 5 bare repos (Shopping-Cart, BattleWorld,
+  BallExtraCredit, Holy-Grail-Project, Bad-Bank-Application). `.gitignore` where missing.
+  Clear repo **descriptions + topics**; pin the best 6 on the GitHub profile.
+- [ ] **O10. bible-app token.** `my-data/eco-token.txt` committed in a PRIVATE repo — Jacob
+  rotates it, then strip from history. (Owner action flagged.)
+
+## Phase 5 — Résumé (full-stack focus)
+- [ ] **O11. Résumé rebuild.** Reframe entirely for a full-stack developer: lead with the
+  stack (TS/JS, Node, React, Python, Azure/Cloudflare, SQL), projects as evidence (Starr app,
+  Dayspring, Lantern, prism, client sites). **Add all certs** (Codecademy JS; Azure
+  Fundamentals; IBM AI; Google certs in progress). **Remove what won't help land full-stack:**
+  field-crew/Party-Chief/survey-operations framing, unrelated duties. Keep Starr as the
+  software/automation work it is. Mirror the de-emphasis on Credly work history.
+
+## Phase 6 — Publish
+- [ ] **O12. One go-live.** After review: single publish of the restyled multi-page portfolio
+  to the live site. (Give Rich a heads-up before the named Vista testimonial goes public.)

@@ -1,4 +1,10 @@
-/* Project data for the portfolio. tryIt items may contain HTML; everything else is escaped on render. */
+/* Project data for the portfolio.
+   Card fields: id, title, category, tier, featured, blurb, stack, metrics, links, tryIt, note, quote.
+   Rich project-page content lives in `detail`:
+     purpose (one-line why), overview, built[], future[{when,items[]}], v1{status|date,needs},
+     timelineBroad[{when,what}], timelineDetailed[{when,what}],
+     media[{type:'image'|'video', src, srcWebm?, poster?, caption, wide?}],
+     run{platforms[], requirements[], steps[]}.  tryIt/steps may contain trusted HTML. */
 const GH = "https://github.com/juggernautjake";
 const PROJECTS = [
   {
@@ -13,6 +19,36 @@ const PROJECTS = [
       "Best seen as a screenshot tour or a short walkthrough video — ask me and I'll share one.",
     ],
     note: "A land-surveying business run end to end from one app: leads → quotes → jobs → field capture → deliverables → invoicing → payroll, with AI research and an AI phone receptionist.",
+    detail: {
+      purpose: "A land-surveying firm was run on scattered spreadsheets, email and paper. Starr is the single platform that runs the whole business end to end.",
+      built: [
+        "Public marketing website and a role-based staff portal (jobs, scheduling, time & hours, payroll)",
+        "Built-in LMS for training staff inside the app",
+        "AI property-research system that reads deeds and records across 40+ Texas counties",
+        "AI assistance for plat drawing, plus an AI phone receptionist",
+        "Quoting and invoicing with Stripe, gated until go-live",
+        "React Native field app and a desktop build off the same codebase",
+        "Strict TypeScript, NextAuth v5 auth, Supabase data, ~1,300 automated tests",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Turn on live payments (currently feature-gated)", "Post-payment deliverable-delivery flow", "Harden the AI receptionist for production calls"] },
+        { when: "Q2 2027", items: ["Customer self-service portal — job status, documents, pay online", "Field-app parity with the desktop build", "County coverage beyond the current 40+"] },
+        { when: "H2 2027", items: ["Multi-crew scheduling optimization", "Owner analytics dashboards", "Optional multi-org so other firms can run their business on it"] },
+      ],
+      v1: { status: "Live", needs: "Already running the real business daily. A packaged 'v1 for other firms' needs payments live, guided onboarding, and multi-org polish — targeted late 2027." },
+      timelineBroad: [
+        { when: "2024", what: "Began as the firm's internal operations tool" },
+        { when: "Early 2026", what: "Staff portal, scheduling, payroll and the LMS went live" },
+        { when: "Mid 2026", what: "AI property research across 40+ counties" },
+        { when: "Late 2026", what: "React Native field app, desktop build, ~1,300 tests" },
+      ],
+      timelineDetailed: [
+        { when: "2025", what: "NextAuth v5 role-based access and the Supabase schema" },
+        { when: "2026 Q2", what: "Stripe quoting/invoicing wired (gated off until go-live)" },
+        { when: "2026 Q4", what: "AI phone receptionist and plat-drawing assist" },
+      ],
+      run: { platforms: ["Web", "Windows desktop", "iOS / Android field app"], requirements: ["Supabase, Google OAuth, and Claude / Mailgun / Maps keys (client-provisioned)", "Seeded data"] },
+    },
   },
   {
     id: "tntmkr", title: "TNT MKR", category: "Business platform", tier: "Flagship", featured: true,
@@ -25,6 +61,28 @@ const PROJECTS = [
       "Developer path: backend <span class='cmd'>npm run develop</span> (Strapi) and frontend <span class='cmd'>npm run dev</span> (Next.js).",
       "Happy to give a live walkthrough or a demo video of the storefront, configurator, and printer bridge.",
     ],
+    detail: {
+      purpose: "Made-to-order 3D-printed products need more than a storefront — the order has to actually drive the printers. TNT MKR is the storefront, the back-office, and the bridge to the machines.",
+      built: [
+        "Storefront with cart, checkout, and order management",
+        "Color / part / engraving product options and discount codes",
+        "Stripe checkout and EasyPost shipping labels",
+        "3D product configurator in the browser (three.js) backed by parametric OpenSCAD",
+        "Strapi back-office for catalog and orders on PostgreSQL",
+        "Pipeline that turns a paid order into a print job on physical Bambu printers",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Public launch of the storefront", "Customer accounts and order tracking"] },
+        { when: "Q2 2027", items: ["Automated print-queue dashboard", "More configurable product lines"] },
+        { when: "H2 2027", items: ["A marketplace of community designs", "Wholesale / bulk ordering"] },
+      ],
+      v1: { date: "Q2 2027", needs: "A hosted Strapi + Postgres deployment, production Stripe, and a small catalog of launch products. The storefront, configurator and printer bridge already work." },
+      timelineBroad: [
+        { when: "2025", what: "Storefront and Strapi back-office" },
+        { when: "2026", what: "3D configurator and the order → Bambu printer bridge" },
+      ],
+      run: { platforms: ["Web"], requirements: ["Strapi + PostgreSQL", "Stripe and Cloudinary keys"] },
+    },
   },
   {
     id: "vista", title: "Vista Help Center", category: "Business platform", tier: "Flagship", featured: true,
@@ -38,6 +96,22 @@ const PROJECTS = [
       "I'm glad to give a live walkthrough or a short screen-recorded demo on request.",
     ],
     note: "Role: project lead \u2014 direction, architecture and build \u2014 working alongside Vista's team.",
+    detail: {
+      purpose: "Vista Software's Iowa school-district suite had its documentation scattered and dated. I led a ground-up rebuild: one clean source per article that becomes web, PDF, read-aloud audio, and search.",
+      built: [
+        "Single-source content pipeline: one source renders to a responsive web guide, a popup document viewer, print/PDF, and read-aloud audio",
+        "Forgiving search and hover-glossary tooltips (51 terms)",
+        "Linked walkthrough videos and a searchable archive of the original documents",
+        "Zero-dependency static site with a Node content pipeline and CI content checks",
+        "Themed to Vista's brand, accessible to WCAG AA",
+        "135 articles across 12 products",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Expand coverage to the remaining products", "In-app contextual help links from the suite"] },
+        { when: "2027", items: ["Analytics on what users search for", "Per-article feedback capture"] },
+      ],
+      run: { platforms: ["Web (private)"], requirements: ["Confidential — client-owned content, not publicly hosted"] },
+    },
   },
   {
     id: "dayspring", title: "Dayspring", category: "AI & cloud", tier: "Flagship", featured: true,
@@ -53,6 +127,28 @@ const PROJECTS = [
       "Launch <b>Dayspring</b> from the desktop — the browser opens a guided setup.",
     ],
     note: "Windows 10/11. This is the honest proof of cloud integration: live Google Calendar v3, Gmail v1, Drive, and Microsoft Graph (calendar/mail/To-Do), each with real OAuth.",
+    detail: {
+      purpose: "A calm, local-first assistant for a TV or second screen — your day, weather, music and documents read aloud — with no cloud account required and your choice of AI brain.",
+      built: [
+        "Runs as one local process; no cloud account needed",
+        "Live Google Calendar / Gmail / Drive and Microsoft 365 (Graph) via real OAuth",
+        "Weather-reactive 'living sky', schedule and reminders",
+        "Music and documents read aloud",
+        "Pluggable AI: works with Claude, GPT, Grok, or a local model",
+        "One-click Windows installer",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Debloat pass — separate core from optional features and simplify settings", "Connectors for more calendar platforms"] },
+        { when: "Q2 2027", items: ["Android / iOS companion build", "More voice options and pre-recorded lines"] },
+        { when: "H2 2027", items: ["Organized categories: music/video, social, email, calendar, and tools (timers, assistant)", "Polished mobile release"] },
+      ],
+      v1: { date: "Q2 2027", needs: "A debloat pass plus a mobile build. Today it's already a strong, installable Windows desktop app." },
+      timelineBroad: [
+        { when: "2026", what: "Local-first assistant with Google + Microsoft OAuth" },
+        { when: "Late 2026", what: "Living-sky, multi-AI support, Windows installer" },
+      ],
+      run: { platforms: ["Windows 10 / 11"], requirements: ["Node.js (installed automatically by the installer)", "Your own AI key only if you want cloud AI"] },
+    },
   },
   {
     id: "lantern", title: "Lantern", category: "Learning", tier: "Flagship", featured: true,
@@ -65,6 +161,37 @@ const PROJECTS = [
       "For the full app (Windows): download <b>Lantern.zip</b> from <code>github.com/juggernautjake/lantern/releases/latest</code>, extract, run <b>Install Lantern.cmd</b>, then open Lantern.",
       "From source: <span class='cmd'>npm run demo</span> seeds and launches a demo instance.",
     ],
+    detail: {
+      purpose: "Learning that doesn't need the internet. Lantern runs entirely on your computer — lessons, exercises, flashcards, a glossary and a weighted final — and quietly syncs your progress to a free hub so it follows you between machines.",
+      built: [
+        "Fully offline-first — everything works with no connection",
+        "14 exercise types, self-checking lessons, and read-along content",
+        "Spaced-repetition flashcards, a glossary, and a weighted final exam",
+        "Progress syncs to a free hosted hub across your machines",
+        "Zero dependencies beyond Node.js (built-in node:sqlite)",
+        "One-click Windows installer and a complete live browser demo course",
+        "A 'studio-course' recipe for authoring new self-contained courses",
+        "Animated, step-through figures in the lessons",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Finish the animated, step-through figures across courses", "Assessment-engine upgrade — richer question types and grading"] },
+        { when: "Q2 2027", items: ["Ship the extended course library (construction, anatomy, auto, business, firearms, TX + US history, the Crusades, geography)", "A course-authoring UI"] },
+        { when: "H2 2027", items: ["Public course sharing / marketplace", "A mobile reader"] },
+      ],
+      v1: { date: "Q1 2027", needs: "Polish the demo → install flow and ship the first 2–3 complete courses. The engine, hub sync and installer already work." },
+      timelineBroad: [
+        { when: "2026", what: "Offline-first engine, 14 exercise types, hub sync" },
+        { when: "Late 2026", what: "Live browser demo course and the studio-course recipe" },
+        { when: "Dec 2026", what: "Animated step-through figures in lessons" },
+      ],
+      media: [
+        { type: "image", src: "assets/shots/lantern/home.jpg", caption: "The course landing — pick up where you left off", wide: true },
+        { type: "image", src: "assets/shots/lantern/lesson.jpg", caption: "A self-checking lesson with read-along" },
+        { type: "image", src: "assets/shots/lantern/flashcards.jpg", caption: "Spaced-repetition flashcards" },
+        { type: "image", src: "assets/shots/lantern/quiz.jpg", caption: "A self-check question — 'Check answer' and 'Show me how'" },
+      ],
+      run: { platforms: ["Windows (full app)", "Any browser (live demo)"], requirements: ["Node.js (installed by the Windows installer)", "Nothing for the browser demo"] },
+    },
   },
   {
     id: "mpgame", title: "Multiplayer Game", category: "Game", tier: "Flagship", featured: true,
@@ -79,6 +206,28 @@ const PROJECTS = [
       "Click <b>Play / Host</b>; friends paste the invite code and <b>Join</b>. Easiest cross-internet play: both install free Tailscale.",
     ],
     note: "A short demo video of the boss fight and netcode is the best way to show this off — on the list to record.",
+    detail: {
+      purpose: "Online multiplayer that actually feels right under lag. A server-authoritative 3D action game with real prediction, reconciliation and lag compensation — the netcode is the point.",
+      built: [
+        "Godot 4.7, server-authoritative 60 Hz simulation",
+        "Client-side prediction, reconciliation, and entity interpolation",
+        "Lag-compensated combat — measured zero prediction corrections at 250 ms ping",
+        "Melee, ranged, and magic combat",
+        "A telegraphed storm-bull boss",
+        "Invite-code co-op and self-updating releases (Windows build)",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Record the boss-fight + netcode demo video", "More enemies and a second boss"] },
+        { when: "Q2 2027", items: ["A dedicated-server option", "Matchmaking beyond invite codes"] },
+        { when: "H2 2027", items: ["Progression and loot", "More maps"] },
+      ],
+      v1: { date: "Q2 2027", needs: "More content (enemies, maps) and smoother first-run networking. The core netcode is already solid." },
+      timelineBroad: [
+        { when: "2026", what: "Server-authoritative netcode with prediction + lag compensation" },
+        { when: "Late 2026", what: "Boss fight, invite-code co-op, auto-updating releases" },
+      ],
+      run: { platforms: ["Windows"], requirements: ["A friend to play with", "Free Tailscale for the easiest cross-internet co-op"] },
+    },
   },
   {
     id: "4x", title: "4X Space Strategy", category: "Game", tier: "Flagship", featured: true,
@@ -93,19 +242,61 @@ const PROJECTS = [
       "Open <code>Assets/Scenes/SampleScene.unity</code> and press <b>Play</b>.",
       "Heavy setup for a visitor — a gameplay video is the realistic way to see it (on the list to record).",
     ],
+    detail: {
+      purpose: "A real-time 4X space-strategy game in the spirit of Star Ruler 2 and Stellaris, built so the whole game assembles itself at runtime from one bootstrap — nothing is Inspector-wired.",
+      built: [
+        "Unity 6; ~230 C# scripts; 241 ship and station meshes",
+        "Procedural star systems and tile-based planet surfaces",
+        "Tech tree, diplomacy, and rival AI",
+        "Win conditions and a cities / resource-hierarchy system",
+        "Entire scene built at runtime by one bootstrap class (starts empty)",
+        "Git LFS for the mesh library",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Scale to 100–300 systems with lazy surface generation", "Modular-station shipyards", "A ground-combat designer"] },
+        { when: "Q2 2027", items: ["Art pass and UI streamlining", "Save / load and sandbox polish"] },
+        { when: "H2 2027", items: ["A playable vertical slice for testers", "Performance and balance"] },
+      ],
+      v1: { date: "H2 2027", needs: "A stable playable slice, an art pass, and a packaged build. Today it runs from source in Unity." },
+      timelineBroad: [
+        { when: "2026", what: "Runtime bootstrap, procedural systems, tech tree, mesh library" },
+        { when: "Dec 2026", what: "Win conditions, diplomacy, and the cities / resource tree" },
+      ],
+      run: { platforms: ["Windows (from source, in Unity)"], requirements: ["Unity 6000.2.7f2", "Git LFS installed before cloning (~170 MB of meshes)"] },
+    },
   },
   {
     id: "prism", title: "prism", category: "AI & cloud", tier: "Flagship", featured: true,
     blurb: "A zero-dependency TypeScript library that puts Claude, Google Gemini, and Azure OpenAI behind one unified API, so you can swap models or query all three at once without touching calling code. A clean, readable worked example of the adapter pattern against three real cloud AI platforms.",
     stack: ["TypeScript", "Node 18+", "Claude", "Gemini", "Azure OpenAI", "Vitest", "0 deps"],
     metrics: [{ n: "3", l: "AI providers, 1 API" }, { n: "12", l: "tests, all green" }, { n: "0", l: "runtime deps" }],
-    links: { privateNote: "Repo opening soon" },
+    links: { repo: GH + "/prism" },
     tryIt: [
       "<span class='cmd'>npm install</span>",
       "<span class='cmd'>npm test</span> — the full unit suite is fully mocked and needs no API keys.",
       "<span class='cmd'>npm run example:compare -- \"In one sentence, what is a land survey?\"</span> fans one prompt out to all three providers (needs keys in <code>.env</code>).",
     ],
     note: "Built specifically to demonstrate fluency with Claude, Gemini, and Azure OpenAI at the API level.",
+    detail: {
+      purpose: "One API over Claude, Gemini and Azure OpenAI. Swap models — or ask all three at once — without touching your calling code. It doubles as a readable worked example of the adapter pattern.",
+      built: [
+        "Zero-dependency TypeScript; one adapter per provider (Claude, Gemini, Azure OpenAI)",
+        "Uniform request/response shape, with the untouched vendor payload kept in `raw`",
+        "ask() / complete() / compare() — compare fans out and isolates each provider's failures",
+        "An injectable fetch seam (Node 18+ global fetch) that makes testing trivial",
+        "12 unit tests, fully mocked — no API keys needed to run them",
+        "Documented README + a design walkthrough; MIT licensed",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["Publish to npm as `prism-llm`", "Streaming responses", "A fourth provider (e.g. a local/Ollama adapter)"] },
+        { when: "2027", items: ["Token / cost accounting across providers", "Built-in retry and backoff helpers"] },
+      ],
+      v1: { date: "Q1 2027", needs: "An npm publish and streaming support. The library and its tests are already complete and working." },
+      timelineBroad: [
+        { when: "Dec 2026", what: "Three-provider adapter library, 12 tests, docs + walkthrough, public repo" },
+      ],
+      run: { platforms: ["Node 18+ (library)"], requirements: ["Provider API keys only for live calls — the test suite needs none"] },
+    },
   },
 
   /* ---- grid (non-featured) ---- */
@@ -119,6 +310,20 @@ const PROJECTS = [
       "From source: <span class='cmd'>node server.mjs</span>, then open it as a PWA.",
       "In daily use — happy to show it live or share a short video.",
     ],
+    detail: {
+      purpose: "A reading tracker that actually talks about the book — notes by type, ratings, and AI conversations about specific passages, all offline, with e-book text mapped to the real printed page numbers.",
+      built: [
+        "Books and paged reading sessions",
+        "Typed, spoken, and photographed notes; ratings",
+        "AI conversations about specific passages",
+        "EPUB / PDF text mapped to printed page numbers",
+        "Offline PWA (service worker, IndexedDB)",
+        "AI runs the owner's signed-in Claude CLI locally — no API key",
+      ],
+      future: [{ when: "2027", items: ["Reading stats and goals", "Export notes to Markdown / PDF", "Optional sync"] }],
+      v1: { date: "2027", needs: "A simple hosted option so it isn't Tailscale-only. The app itself is in daily use." },
+      run: { platforms: ["Web (PWA, self-hosted)"], requirements: ["Node.js", "The owner's Claude CLI for the AI features"] },
+    },
   },
   {
     id: "bible", title: "Bible Study Suite", category: "App", tier: "Strong",
@@ -129,6 +334,20 @@ const PROJECTS = [
       "A local Windows app (localhost server on port 8745; iPad access over Wi-Fi via a PIN).",
       "Not publicly reachable — available for a live walkthrough or demo video on request.",
     ],
+    detail: {
+      purpose: "A complete local Bible-study workbench: read, compare, do word studies, and build lessons and slides — all on your own machine.",
+      built: [
+        "Reader with 18 public-domain translations, incl. Hebrew WLC, Greek TR/SBLGNT, Latin Vulgate",
+        "Verse-by-verse comparison",
+        "Strong's word study across all 31,102 KJV verses",
+        "Commentary and catechism cross-references",
+        "Lesson / slide builder exporting handouts (PDF / Word) and decks (.pptx)",
+        "PWA with iPad access over Wi-Fi via a PIN",
+      ],
+      future: [{ when: "2027", items: ["A packaged installer", "More study tools (timelines, maps)", "Cloud-optional sync"] }],
+      v1: { date: "2027", needs: "A packaged installer. It runs today as a local app." },
+      run: { platforms: ["Windows (local app)", "iPad over Wi-Fi"], requirements: ["Node.js (localhost server on port 8745)"] },
+    },
   },
   {
     id: "rgb", title: "RGB Lighting Engine", category: "Utility", tier: "Craft sample",
@@ -140,6 +359,18 @@ const PROJECTS = [
       "Run path: start the OpenRGB server, then <span class='cmd'>python server.py</span> → <code>http://127.0.0.1:8787</code>.",
       "Best shown by a short demo video of the effects.",
     ],
+    detail: {
+      purpose: "An RGB-lighting engine that treats 'off' as the sane default and effects as hot-reloadable plugin files — thoughtful about the hardware it drives.",
+      built: [
+        "Drives 408 addressable LEDs across RAM, motherboard, fans, headset, and mouse",
+        "Effects are hot-reloadable plugin files",
+        "Per-device SMBus rate-limiting",
+        "REST + WebSocket control, with a no-build vanilla-JS web UI",
+      ],
+      future: [{ when: "2027", items: ["Portable config for other rigs", "Effect sharing", "Per-app profiles"] }],
+      v1: { date: "2027", needs: "Decoupling from this specific hardware so others can run it." },
+      run: { platforms: ["Windows (this rig's hardware)"], requirements: ["OpenRGB server", "Python"] },
+    },
   },
   {
     id: "shire", title: "Shire Wallpaper", category: "App", tier: "Pet project",
@@ -151,6 +382,19 @@ const PROJECTS = [
       "Preview a single moment in any browser (no Electron): serve <code>renderer/</code> and open <code>index.html?t=2026-12-18T21:30&events=fireworks,smoke</code>.",
       "A short screen recording shows the day/night + weather best.",
     ],
+    detail: {
+      purpose: "An animated pixel-art Shire living behind your desktop icons — a real sky with the actual sun and moon for Belton, TX, and live weather that brings snow, rain and frost.",
+      built: [
+        "Electron app that paints the live wallpaper behind your icons",
+        "Real-time sky — true sun / moon position and phase for Belton, TX",
+        "Live Open-Meteo weather drives snow, rain, frost, and lying snow on the rooftops",
+        "System-tray control and scheduled vignettes (fireworks, the wizard's cart)",
+        "A browser preview mode for any single moment",
+      ],
+      future: [{ when: "2027", items: ["More locations", "More vignettes and seasons", "A settings UI"] }],
+      v1: { date: "2027", needs: "A packaged installer and a settings UI. It runs from source today." },
+      run: { platforms: ["Windows (from source)", "Any browser (preview)"], requirements: ["Node.js + Electron for the live wallpaper"] },
+    },
   },
   {
     id: "neon", title: "Neon Odyssey Character Sheet", category: "App", tier: "Complete",
@@ -161,6 +405,20 @@ const PROJECTS = [
       "<b>Try the live demo now</b> — the full interactive D&amp;D 2024 character sheet in your browser: click any stat, save, or attack to roll it (with adv/dis, rage and reckless auto-applied), an animated Dice Core, and fully synthesized Web-Audio SFX. Edits persist locally; nothing to install.",
       "From source: <span class='cmd'>npm install</span><span class='cmd'>npm run dev</span> → opens <code>http://localhost:5178/</code>.",
     ],
+    detail: {
+      purpose: "A D&D 2024 character sheet where the math is alive — click any stat, save or attack and it rolls with the 5e rules already applied.",
+      built: [
+        "React + Vite + TypeScript",
+        "Every stat, save, and attack is clickable and auto-applies the 5e math (rage, reckless advantage, adv/dis stacking)",
+        "An animated 'Dice Core' roller",
+        "Fully synthesized Web-Audio SFX — no audio files",
+        "Inline-editable, localStorage-persisted, JSON import / export",
+        "Deployed as a live production build",
+      ],
+      future: [{ when: "2027", items: ["More classes and subclasses", "Spell management", "Shareable sheets"] }],
+      v1: { status: "Live", needs: "Complete and live as a demo. Broadening class coverage would make it a general-purpose tool." },
+      run: { platforms: ["Any browser"], requirements: ["Nothing — it's live"] },
+    },
   },
   {
     id: "pip", title: "Pip's Homestead", category: "Game", tier: "Strong",
@@ -171,6 +429,23 @@ const PROJECTS = [
       "<b>Try the live demo now</b> — a playable pixel-art homestead: move Pip with WASD/arrows, press <b>T</b> to switch the whole world between 2D and 3D mid-step, and watch a live sky that tracks the real sun, moon phase and weather for wherever you say you live. Saves stay on your device.",
       "Runs as a static folder of HTML + canvas + JS \u2014 no build, no server, no account.",
     ],
+    detail: {
+      purpose: "A cozy browser homestead you can flip between 2D and 3D mid-step, under a sky that follows the real sun, moon and weather for wherever you live.",
+      built: [
+        "HTML5 canvas, pure front-end, no build step",
+        "Jacob's 'Pip' character and a walkable homestead",
+        "Switchable 2D / 3D art mid-step (press T)",
+        "Real-time sky that tracks the true sun and moon for your location",
+        "In-game speech bubbles and on-device saves",
+        "Companion authoring tools — a content creator and a map editor",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["A Unity / Steam rebuild that keeps the live 2D↔3D switch", "More of the homestead loop — farming, building"] },
+        { when: "2027", items: ["Steam release", "NPCs and quests"] },
+      ],
+      v1: { date: "2027", needs: "The web slice is playable now; the Unity / Steam build is the path to a full v1." },
+      run: { platforms: ["Any browser"], requirements: ["Nothing — it's live"] },
+    },
   },
   {
     id: "ttrpg", title: "Motorized TTRPG Table", category: "Hardware", tier: "Best hardware",
@@ -182,6 +457,23 @@ const PROJECTS = [
       "The control bench-UI (<code>bench-ui/index.html</code>) opens in Chrome with a <b>Simulate</b> mode.",
       "Best shown with photos/video of the working single-column prototype and the CAD.",
     ],
+    detail: {
+      purpose: "A motorized tabletop where a grid of motor-driven pins rises and falls to build physical terrain from map data — the engineering home for firmware, CAD, BOMs and a go-to-market plan.",
+      built: [
+        "Arduino / stepper firmware",
+        "OpenSCAD parametric CAD and BOMs",
+        "A cost and go-to-market analysis",
+        "A browser bench-UI with a Simulate mode (Web Serial)",
+        "A working single-column prototype",
+        "A 1 → 5 → 10 → 100 column controller-ladder plan",
+      ],
+      future: [
+        { when: "Q1 2027", items: ["A 5-column controller board (RP2350B)", "Photos and video of the prototype"] },
+        { when: "2027", items: ["A 10-column module", "Enclosure and pin-cap design", "A map-import pipeline"] },
+      ],
+      v1: { date: "2027–2028", needs: "Scaling from one column to a usable grid, plus an enclosure. It's an R&D hardware build." },
+      run: { platforms: ["Physical hardware", "Browser bench-UI (Chrome)"], requirements: ["The control bench-UI opens in Chrome with a Simulate mode"] },
+    },
   },
   {
     id: "dndvoice", title: "Tabletop & Voice Studio", category: "Business platform", tier: "Large",
@@ -192,6 +484,19 @@ const PROJECTS = [
       "A private code extraction that needs a Next.js host, Supabase, and ~40 env vars to reassemble.",
       "Best shown as a walkthrough of the live /dnd and voice-studio sections.",
     ],
+    detail: {
+      purpose: "Two large platforms extracted from the Starr codebase: a full D&D tabletop suite, and a voice-over actor's portfolio-plus-business studio.",
+      built: [
+        "D&D suite: multi-system character builder, bestiary, SRD rules, a 2D/3D map studio, and streamer tools (35 pages, 145 API routes)",
+        "Voice-over studio: clients, quotes, contracts with signing, invoices, Stripe, and coaching",
+        "~48 SQL migrations and 600+ tests shared from the Starr platform",
+      ],
+      future: [
+        { when: "2027", items: ["Stand each up as its own deployable app", "A public beta of the tabletop suite", "Onboard the first voice-over client"] },
+      ],
+      v1: { date: "H2 2027", needs: "Reassembly into standalone hosts with their own Supabase + env. Today it's a code extraction." },
+      run: { platforms: ["Web"], requirements: ["A Next.js host, Supabase, and ~40 env vars to reassemble"] },
+    },
   },
   {
     id: "social", title: "social-server", category: "AI & cloud", tier: "Skeleton",
@@ -203,6 +508,20 @@ const PROJECTS = [
       "Run the end-to-end suite: <span class='cmd'>node --test test/*.test.mjs</span> (3 simulated users).",
       "The interesting part is the protocol design and the test suite.",
     ],
+    detail: {
+      purpose: "A security-first server skeleton for a future private photo / memory network — signed requests, a consent engine, and end-to-end-encrypted content, built test-first.",
+      built: [
+        "Ed25519-signed requests with replay protection",
+        "A consent engine for per-user visibility",
+        "Tombstones and an audit log",
+        "A shared protocol with end-to-end-encrypted content",
+        "Deliberately localhost-only and feature-gated off",
+        "An end-to-end test suite with three simulated users",
+      ],
+      future: [{ when: "2027", items: ["Turn on the content / storage layer", "A client app", "Deploy behind the protocol"] }],
+      v1: { date: "2027", needs: "The client app and a hosted deployment. The protocol and tests are the current deliverable." },
+      run: { platforms: ["Node 22 (localhost only)"], requirements: ["Binds 127.0.0.1 only; run the node:test suite"] },
+    },
   },
   {
     id: "spotify", title: "Spotify Playlist Rebuilder", category: "Utility", tier: "Complete",
@@ -214,5 +533,18 @@ const PROJECTS = [
       "<span class='cmd'>node rebuild.mjs --client-id &lt;SPOTIFY_CLIENT_ID&gt;</span> (add <code>--dry-run</code> to preview).",
       "Needs a free Spotify developer app with redirect URI <code>http://127.0.0.1:8888/callback</code>.",
     ],
+    detail: {
+      purpose: "A dependency-free Node CLI that rebuilds your Apple Music / iTunes playlists on Spotify — PKCE OAuth with no client secret, fuzzy track matching, and safe retries.",
+      built: [
+        "Dependency-free Node ESM CLI",
+        "Local callback server for Spotify's PKCE OAuth — no client secret",
+        "Matches and recreates each playlist",
+        "--dry-run, --only, and 429 / 5xx retry handling",
+        "PowerShell iTunes export helper",
+      ],
+      future: [{ when: "2027", items: ["Reverse direction (Spotify → Apple)", "Better fuzzy matching", "Package as a single-file binary"] }],
+      v1: { status: "Live", needs: "It works end to end today. Packaging it as a double-click binary would make it friendlier." },
+      run: { platforms: ["Node.js (CLI)"], requirements: ["A free Spotify developer app with redirect URI http://127.0.0.1:8888/callback"] },
+    },
   },
 ];

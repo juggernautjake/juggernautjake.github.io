@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>document.documentElement.className += " js"; (function(){var s=localStorage.getItem("jm-skin"); if(s&&s!=="professional") document.documentElement.setAttribute("data-skin", s);})();</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project — Jacob Maddux</title>
+  <meta name="description" content="Project detail — Jacob Maddux, full-stack developer." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="index.html#top">Jacob Maddux<span class="dot">.</span></a>
+      <nav class="nav-links">
+        <a href="index.html#work" class="hide-sm">Work</a>
+        <a href="resume.html" class="hide-sm">Résumé</a>
+        <a href="https://github.com/juggernautjake" target="_blank" rel="noopener">GitHub ↗</a>
+        <span class="skin-pick">
+          <select id="skin" aria-label="Choose a theme" title="Theme">
+            <option value="professional">Professional</option>
+            <option value="midnight">Midnight</option>
+            <option value="space">Space</option>
+            <option value="fantasy">High Fantasy</option>
+            <option value="western">Western</option>
+            <option value="cyberpunk">Cyberpunk</option>
+            <option value="gym">Gym</option>
+          </select>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <div class="proj-top">
+    <div class="wrap"><a class="backlink" href="index.html#work">← All projects</a></div>
+  </div>
+
+  <main id="top">
+    <div class="wrap" id="project"><!-- rendered by project.js --></div>
+  </main>
+
+  <footer class="site" id="contact">
+    <div class="wrap">
+      <div>
+        <div style="font-family:var(--display);font-size:20px;color:var(--ink)">Let's talk.</div>
+        <div style="margin-top:6px"><a href="mailto:jacobmaddux96@gmail.com">jacobmaddux96@gmail.com</a> · Belton, Texas</div>
+      </div>
+      <div class="social">
+        <a href="https://github.com/juggernautjake" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jacob-maddux-4bb64bab" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.html">Résumé</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox"><button class="x" aria-label="Close">×</button><img id="lightbox-img" alt="" /></div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>

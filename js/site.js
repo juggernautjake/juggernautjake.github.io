@@ -1,36 +1,23 @@
-/* Portfolio behavior: render projects, filter, detail modal, theme, reveal, counters. */
+/* Portfolio home: render projects (cards link to project.html?id=), filter, skin switcher, reveal, counters. */
 (function () {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const href = (id) => `project.html?id=${encodeURIComponent(id)}`;
 
-  /* ---- theme ---- */
+  /* ---- skin switcher ---- */
   const root = document.documentElement;
-  const saved = localStorage.getItem("jm-theme");
-  if (saved) root.setAttribute("data-theme", saved);
-  else if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) root.setAttribute("data-theme", "dark");
-  function toggleTheme() {
-    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    localStorage.setItem("jm-theme", next);
-    renderThemeIcon();
+  function applySkin(skin) {
+    if (!skin || skin === "professional") root.removeAttribute("data-skin");
+    else root.setAttribute("data-skin", skin);
+    localStorage.setItem("jm-skin", skin || "professional");
+    const sel = $("#skin"); if (sel) sel.value = skin || "professional";
   }
-  function renderThemeIcon() {
-    const b = $("#theme"); if (b) b.textContent = root.getAttribute("data-theme") === "dark" ? "☀" : "☾";
-  }
+  applySkin(localStorage.getItem("jm-skin") || "professional");
 
-  /* ---- chips/links helpers ---- */
-  const chips = (arr) => `<div class="chips">${arr.map((s) => `<span class="chip">${esc(s)}</span>`).join("")}</div>`;
-  function linkRow(p) {
-    const out = [];
-    if (p.links.repo) out.push(`<a href="${esc(p.links.repo)}" target="_blank" rel="noopener">Code ↗</a>`);
-    if (p.links.demo) out.push(`<a href="${esc(p.links.demo)}" target="_blank" rel="noopener">Live demo ↗</a>`);
-    if (p.links.download) out.push(`<a href="${esc(p.links.download)}" target="_blank" rel="noopener">Download ↗</a>`);
-    if (p.links.video) out.push(`<a href="${esc(p.links.video)}" target="_blank" rel="noopener">Watch demo ↗</a>`);
-    if (p.links.privateNote) out.push(`<span class="tag">${esc(p.links.privateNote)}</span>`);
-    return out.length ? `<div class="links">${out.join("")}</div>` : "";
-  }
+  /* ---- helpers ---- */
+  const chips = (arr) => `<div class="chips">${(arr || []).map((s) => `<span class="chip">${esc(s)}</span>`).join("")}</div>`;
   const quoteBlock = (p) => p.quote
     ? `<figure class="quote"><blockquote>${esc(p.quote.text)}</blockquote><figcaption>&mdash; ${esc(p.quote.who)}</figcaption></figure>`
     : "";
@@ -39,20 +26,19 @@
   function renderFeatured() {
     const host = $("#featured"); if (!host) return;
     host.innerHTML = PROJECTS.filter((p) => p.featured).map((p) => `
-      <article class="feat reveal" data-id="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.title)} details">
+      <a class="feat reveal" href="${href(p.id)}" aria-label="${esc(p.title)} — open project">
         <div class="body">
           <div class="cat">${esc(p.category)}</div>
           <h3>${esc(p.title)}</h3>
           <p class="desc">${esc(p.blurb)}</p>
           ${chips(p.stack)}
-          ${linkRow(p)}
           ${quoteBlock(p)}
         </div>
         <div class="side">
           ${(p.metrics || []).map((m) => `<div class="metric"><b>${esc(m.n)}</b><span>${esc(m.l)}</span></div>`).join("")}
-          <div class="links" style="margin-top:6px"><button class="linklike" data-open="${esc(p.id)}">How to try it →</button></div>
+          <div class="more">View project, media &amp; roadmap →</div>
         </div>
-      </article>`).join("");
+      </a>`).join("");
   }
 
   /* ---- grid + filters ---- */
@@ -66,43 +52,18 @@
     const host = $("#grid"); if (!host) return;
     const list = PROJECTS.filter((p) => activeCat === "All" || p.category === activeCat);
     host.innerHTML = list.map((p) => `
-      <article class="card reveal in" data-id="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.title)} details">
+      <a class="card reveal in" href="${href(p.id)}" aria-label="${esc(p.title)} — open project">
         <div class="cat">${esc(p.category)}</div>
         <h3>${esc(p.title)}</h3>
         <p class="desc">${esc(p.blurb)}</p>
-        <div class="tier ${p.tier === "Flagship" ? "flagship" : ""}">${esc(p.tier || "")}</div>
-      </article>`).join("");
-  }
-
-  /* ---- modal ---- */
-  function openModal(id) {
-    const p = PROJECTS.find((x) => x.id === id); if (!p) return;
-    const steps = (p.tryIt || []).map((s) => `<li>${s}</li>`).join("");
-    $("#modal").innerHTML = `
-      <button class="close" aria-label="Close" data-close>×</button>
-      <div class="cat">${esc(p.category)} · ${esc(p.tier || "")}</div>
-      <h3>${esc(p.title)}</h3>
-      <p class="desc">${esc(p.blurb)}</p>
-      ${chips(p.stack)}
-      ${linkRow(p)}
-      ${quoteBlock(p)}
-      ${steps ? `<h4>How to try it</h4><ul class="steps">${steps}</ul>` : ""}
-      ${p.note ? `<div class="note">${p.note}</div>` : ""}`;
-    const back = $("#modalBack");
-    back.classList.add("open"); back.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-  }
-  function closeModal() {
-    const back = $("#modalBack");
-    back.classList.remove("open"); back.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
+        <div class="foot"><span class="tier ${p.tier === "Flagship" ? "flagship" : ""}">${esc(p.tier || "")}</span><span class="go">View →</span></div>
+      </a>`).join("");
   }
 
   /* ---- reveal + counters ---- */
   function observeReveal() {
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.12 });
     $$(".reveal").forEach((el) => io.observe(el));
-    // safety: never leave content hidden if the observer doesn't fire
     setTimeout(() => $$(".reveal:not(.in)").forEach((el) => el.classList.add("in")), 1600);
   }
   function countUp() {
@@ -120,21 +81,16 @@
 
   /* ---- events ---- */
   function wire() {
-    document.addEventListener("click", (e) => {
-      const t = e.target;
-      if (t.closest("#theme")) return toggleTheme();
-      const cat = t.closest("[data-cat]"); if (cat) { activeCat = cat.dataset.cat; renderFilters(); renderGrid(); return; }
-      const open = t.closest("[data-open]"); if (open) { e.stopPropagation(); return openModal(open.dataset.open); }
-      if (t.closest("[data-close]") || t.id === "modalBack") return closeModal();
-      const card = t.closest(".card[data-id], .feat[data-id]"); if (card && !t.closest("a")) return openModal(card.dataset.id);
-    });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeModal();
-      if (e.key === "Enter") { const c = document.activeElement; if (c && c.dataset && c.dataset.id) openModal(c.dataset.id); }
+    const sel = $("#skin");
+    if (sel) { sel.value = localStorage.getItem("jm-skin") || "professional"; sel.addEventListener("change", () => applySkin(sel.value)); }
+    const filters = $("#filters");
+    if (filters) filters.addEventListener("click", (e) => {
+      const cat = e.target.closest("[data-cat]"); if (!cat) return;
+      activeCat = cat.dataset.cat; renderFilters(); renderGrid(); observeReveal();
     });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    renderThemeIcon(); renderFeatured(); renderFilters(); renderGrid(); wire(); observeReveal(); countUp();
+    renderFeatured(); renderFilters(); renderGrid(); wire(); observeReveal(); countUp();
   });
 })();
