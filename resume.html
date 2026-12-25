@@ -13,9 +13,9 @@
     --ink-2: #3c4653;
     --muted: #66717e;
     --rule: #d6dde3;
-    --accent: #1e5a6e;      /* deep survey-transit teal */
+    --accent: #1e5a6e;      /* deep professional teal */
     --accent-soft: #e6f0f3;
-    --warm: #9a5a23;        /* field-book tan, used sparingly */
+    --warm: #9a5a23;        /* warm tan, used sparingly */
     --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
     --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
     --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
@@ -31,7 +31,7 @@
   .role { font: 500 10.5pt/1.3 var(--sans); color: var(--accent); margin-top: 6px; letter-spacing: .01em; }
   .contact { list-style: none; margin: 0; padding: 0; text-align: right; font: 400 8.8pt/1.55 var(--mono); color: var(--ink-2); }
 
-  .summary { margin: 14px 0 4px; font-size: 10.2pt; color: var(--ink-2); max-width: 70ch; }
+  .summary { margin: 14px 0 4px; font-size: 10.2pt; color: var(--ink-2); max-width: 72ch; }
 
   .cols { display: grid; grid-template-columns: minmax(0, 1fr) 2.15in; gap: 26px; margin-top: 14px; }
   main, aside { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
@@ -85,10 +85,10 @@
     body { background: #fff; padding: 0; font-size: 9.6pt; }
     .sheet { box-shadow: none; padding: 0; max-width: none; }
     a:hover { text-decoration: none; }
+    .back-to-site { display: none !important; }
   }
   .back-to-site { position: fixed; top: 16px; left: 16px; z-index: 10; font: 600 13px/1 "IBM Plex Sans", system-ui, sans-serif; color: var(--accent); background: var(--paper); border: 1px solid var(--rule); border-radius: 20px; padding: 8px 14px; text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
   .back-to-site:hover { border-color: var(--accent); }
-  @media print { .back-to-site { display: none !important; } }
 </style>
 
 <a href="index.html" class="back-to-site">← Portfolio</a>
@@ -96,7 +96,7 @@
   <header>
     <div>
       <h1>Jacob Maddux</h1>
-      <div class="role">Full-Stack Software Developer &middot; ColdFusion, TypeScript &amp; SQL</div>
+      <div class="role">Full-Stack Software Engineer &middot; Cloud Platforms &amp; AI</div>
     </div>
     <ul class="contact">
       <li>Belton, Texas</li>
@@ -107,7 +107,7 @@
     </ul>
   </header>
 
-  <p class="summary">I design, build and ship complete business software on my own, from the database and API to the screens people use every day. In 2026 I built my company's entire operations platform and released two open-source desktop apps. I am now focused on ColdFusion (CFML): maintaining and extending legacy applications, writing safe parameterized SQL, and using AI tools to move a small team faster without losing care or quality. I also lead a field survey crew, so I am used to accuracy, deadlines and explaining technical work to clients.</p>
+  <p class="summary">Full-stack software engineer who designs, builds and ships complete web and mobile applications end to end &mdash; database and API through to the screens people use every day. I build on public cloud across <b>Google Cloud and Microsoft</b> with real OAuth2 integrations, work <b>Agile</b> (trunk-based development, CI/CD, code review and automated tests), and use <b>AI tools daily</b> &mdash; Claude, Google Gemini, OpenAI / Azure OpenAI and GitHub Copilot &mdash; to move a small team faster without losing care or quality. In 2026 I designed and built an entire operations platform solo and released open-source apps that integrate both Google Cloud and Microsoft 365.</p>
 
   <div class="cols">
     <main>
@@ -115,30 +115,25 @@
         <h2>Experience</h2>
 
         <div class="job">
-          <div class="jobhead"><h3>Lead Software Developer &amp; Party Chief</h3><span class="when">2024&ndash;Now</span></div>
-          <div class="org">Starr Surveying <em>&middot; Belton, TX &middot; land surveying firm</em></div>
+          <div class="jobhead"><h3>Lead Software Developer</h3><span class="when">2024&ndash;Now</span></div>
+          <div class="org">Starr Surveying <em>&middot; Belton, TX</em></div>
           <ul class="pts">
-            <li>Designed and built the company's full business platform on my own: public website, staff portal, jobs, leads, scheduling, hours, payroll and invoicing, with a training system for survey staff. <b>287 pages, 750+ API routes, about 7,800 commits</b> from January to September 2026.</li>
-            <li>Built <b>Starr Recon</b>, an AI research tool that gathers property and deed records across 40+ Texas counties using the Claude API, and <b>Starr Forge</b>, an in-browser drafting tool for survey plats.</li>
-            <li>Shipped an offline-first field app for crews (React Native, local SQLite with sync) and a desktop build; set up the company domain, Google Workspace and production hosting.</li>
-            <li>Used AI-assisted development (Claude Code) throughout, with typed code, reviews and automated tests to keep quality high.</li>
-            <li>As Party Chief, lead field crews on boundary, topographic and ALTA surveys; wrote the company's point-code standard and plat review checklists.</li>
+            <li>Designed and built the company's full-stack business platform solo: public website, role-based staff portal, jobs, leads, scheduling, time tracking, payroll, invoicing and a staff training system &mdash; <b>229 pages, 613 API routes, ~1,373 automated tests and ~7,800 commits</b> from January to September 2026.</li>
+            <li>Ran it <b>cloud-native</b>: deployed on Vercel with a managed PostgreSQL/Supabase backend and Docker services; administer the company's <b>Google Workspace</b> and integrate <b>Google Maps Platform</b> for mapping and geocoding.</li>
+            <li>Worked <b>Agile</b> and trunk-based: 700+ pull requests, continuous integration on every change, feature flags, release trains and code review, with fully typed code and automated tests to keep quality high.</li>
+            <li>Built <b>Starr Recon</b>, an AI research agent that gathers property and deed records across 40+ Texas counties with the Claude API, and <b>Starr Forge</b>, an in-browser drafting tool &mdash; applied AI and canvas rendering to a real business workflow.</li>
+            <li>Shipped an offline-first mobile field app (React Native / Expo, local SQLite with cloud sync) plus a desktop build; set up the company domain, DNS and production hosting from scratch.</li>
           </ul>
-          <div class="stack">Next.js &middot; TypeScript &middot; React &middot; PostgreSQL/Supabase &middot; Vercel &middot; Expo &middot; Tauri &middot; Docker</div>
-        </div>
-
-        <div class="job">
-          <div class="jobhead"><h3>Survey Field Crew</h3><span class="when">2018&ndash;2020</span></div>
-          <div class="org">Starr Surveying <em>&middot; Belton, TX &middot; part-time, off and on</em></div>
+          <div class="stack">Next.js &middot; TypeScript &middot; React &middot; PostgreSQL/Supabase &middot; Vercel &middot; Docker &middot; Google Cloud &middot; Expo &middot; Tauri</div>
         </div>
 
         <div class="job">
           <div class="jobhead"><h3>Independent Developer &amp; Designer</h3><span class="when">2022&ndash;Now</span></div>
           <div class="org">Freelance <em>&middot; small businesses and clients</em></div>
           <ul class="pts">
-            <li>Built client websites and portals, and the storefront for my own 3D-printed product business (Next.js 15 with a Strapi CMS).</li>
+            <li>Built and shipped client websites and web portals, plus the live e-commerce storefront for my own 3D-printed product business (Next.js 15 with a Strapi CMS, CI and automated tests).</li>
             <li>Evaluated and corrected AI model responses on coding tasks in Python, C++ and React (DataAnnotation, 2024).</li>
-            <li>Created branding and marketing for local service businesses; wrote AI voice-agent and automation proposals for an agency (2025).</li>
+            <li>Produced branding and marketing sites for local service businesses; wrote AI voice-agent and automation proposals for a marketing agency (2025).</li>
           </ul>
         </div>
 
@@ -146,29 +141,28 @@
           <div class="jobhead"><h3>IT &amp; Software Intern</h3><span class="when">May&ndash;Jun 2022</span></div>
           <div class="org">Global Integrity Security</div>
           <ul class="pts">
-            <li>Configured VPNs and security certificates, wrote small utility programs and produced graphics, meeting daily with the lead engineer.</li>
+            <li>Wrote small utility programs, configured VPNs and security certificates, and produced graphics, meeting daily with the lead engineer to plan and review the work.</li>
           </ul>
-        </div>
-
-        <div class="job">
-          <div class="jobhead"><h3>Earlier work</h3><span class="when">2013&ndash;2021</span></div>
-          <div class="org">Supplies transporter, Jackson Hewitt Tax Service (Waco region) &middot; groundskeeper, Camp Mitchell &middot; grounds manager and event coordinator, La Rio Mansion &middot; equipment operator, Ash Acres Dairy</div>
         </div>
       </section>
 
       <section>
         <h2>Selected Projects</h2>
         <div class="proj">
-          <h3>Lantern <a href="https://github.com/juggernautjake/lantern">github.com/juggernautjake/lantern</a></h3>
-          <p>Open-source, offline-first learning platform: a zero-dependency Node 22 server with built-in SQLite, and a Supabase hub with row-level security for accounts, friends and course sharing. Includes <b>CFML Studio</b>, a ColdFusion interpreter, SQL engine and auto-grader that run in the browser, and a 54-lesson ColdFusion course covering queries, components, Application.cfc, cfscript and legacy-code maintenance, backed by 700+ automated tests.</p>
-        </div>
-        <div class="proj">
           <h3>Dayspring <a href="https://github.com/juggernautjake/dayspring">github.com/juggernautjake/dayspring</a></h3>
-          <p>Open-source voice assistant and day planner for a TV or second screen. Works with Claude, ChatGPT, Grok or a local model; ElevenLabs voices; Google and Microsoft calendar sync; self-updating releases with backups and rollback.</p>
+          <p>Open-source voice assistant and day planner that integrates <b>both public clouds</b>: Google Cloud (Calendar, Gmail, Drive and YouTube Data APIs over OAuth2) and <b>Microsoft 365</b> (Microsoft Graph calendar, mail and To-Do with Azure AD OAuth). Pluggable AI layer &mdash; Claude, OpenAI / Azure OpenAI, Gemini or a local model &mdash; with ElevenLabs voices and self-updating releases that back up and roll back.</p>
         </div>
         <div class="proj">
-          <h3>Hardware and making</h3>
-          <p>Arduino motorized game table with a Python control app, RC vehicles and a drone build, and 3D-printed products designed in Fusion 360.</p>
+          <h3>prism <a href="https://github.com/juggernautjake/prism">github.com/juggernautjake/prism</a></h3>
+          <p>A typed, zero-dependency library that unifies <b>Anthropic Claude, Google Gemini and Azure OpenAI</b> behind one streaming, tool-calling interface with automatic fallback between providers. Small, finished and fully tested &mdash; a clean demonstration of working across cloud AI platforms at the API level.</p>
+        </div>
+        <div class="proj">
+          <h3>Lantern <a href="https://github.com/juggernautjake/lantern">github.com/juggernautjake/lantern</a></h3>
+          <p>Open-source, offline-first learning platform: a zero-dependency Node 22 server with built-in SQLite plus a Supabase hub with row-level security for accounts, friends and course sharing. Includes an in-browser language interpreter, SQL engine and auto-grader so lessons run and grade entirely client-side, backed by 700+ automated tests.</p>
+        </div>
+        <div class="proj">
+          <h3>tnt-mkr <a href="https://github.com/juggernautjake/tnt-mkr">github.com/juggernautjake/tnt-mkr</a></h3>
+          <p>Live full-stack e-commerce app (Next.js + Strapi) that turns online orders into jobs for physical 3D printers, with CI, automated tests and documentation.</p>
         </div>
       </section>
     </main>
@@ -176,20 +170,24 @@
     <aside>
       <section class="blk">
         <h2>Skills</h2>
-        <div class="skillgrp"><span class="k">Languages</span><span class="v">ColdFusion (CFML), TypeScript, JavaScript, SQL (PostgreSQL), Python, C/C++, C#, HTML/CSS</span></div>
-        <div class="cf">&lt;cfquery&gt; &middot; &lt;cfqueryparam&gt; &middot; CFCs &middot; Application.cfc &middot; cfscript</div>
-        <div class="skillgrp"><span class="k">Web &amp; platforms</span><span class="v">Node.js, Next.js, React, React Native (Expo), Supabase, Strapi, Tauri, Docker, Vercel, Git/GitHub</span></div>
-        <div class="skillgrp"><span class="k">AI</span><span class="v">Claude and OpenAI APIs, tool-using agents, AI-assisted development, text-to-speech</span></div>
-        <div class="skillgrp"><span class="k">Surveying</span><span class="v">Trimble S5, Traverse PC, HP 35S; boundary, topographic and ALTA surveys</span></div>
-        <div class="skillgrp"><span class="k">Design</span><span class="v">Fusion 360, Blender, GIMP, 3D printing</span></div>
+        <div class="skillgrp"><span class="k">Languages</span><span class="v">TypeScript, JavaScript, SQL (PostgreSQL), Python, C/C++, C#, HTML/CSS, ColdFusion (CFML)</span></div>
+        <div class="skillgrp"><span class="k">Web &amp; app</span><span class="v">Node.js, Next.js, React, React Native (Expo), Strapi, Tauri, REST APIs, Git/GitHub, CI/CD</span></div>
+        <div class="skillgrp"><span class="k">Cloud &amp; data</span><span class="v">Google Cloud (Calendar, Gmail, Drive, Maps, YouTube APIs; Workspace admin; OAuth2), Microsoft (Microsoft Graph / M365, Azure OpenAI), Vercel, Supabase, Docker, PostgreSQL</span></div>
+        <div class="skillgrp"><span class="k">AI</span><span class="v">Claude, Google Gemini, OpenAI / Azure OpenAI, GitHub Copilot; tool-using agents, MCP, AI-assisted development, text-to-speech</span></div>
+        <div class="skillgrp"><span class="k">Practice</span><span class="v">Agile &amp; trunk-based development, CI/CD, code review, automated testing, feature flags</span></div>
+      </section>
+
+      <section class="blk">
+        <h2>Certifications</h2>
+        <div class="exam"><b>In progress (2026):</b> Microsoft Azure Fundamentals &middot; IBM SkillsBuild: Artificial Intelligence &middot; Google Prompt Engineering (Coursera)</div>
       </section>
 
       <section class="blk">
         <h2>Education</h2>
         <div class="edu"><span class="school">Austin Community College</span><span class="what">AAS, Geospatial Engineering (in progress)</span><span class="yr">2025&ndash;Now</span></div>
-        <div class="edu"><span class="school">New Mexico State University</span><span class="what">SUR 292, Legal Principles of Surveying (A-)</span><span class="yr">2026</span></div>
         <div class="edu"><span class="school">Temple College</span><span class="what">Associate of General Studies</span><span class="yr">2024</span></div>
-        <div class="edu"><span class="school">Texas A&amp;M University</span><span class="what">Electrical Engineering coursework: circuits, digital systems, electronics, signals, C++</span><span class="yr">2019&ndash;2022</span></div>      </section>
+        <div class="edu"><span class="school">Texas A&amp;M University</span><span class="what">Electrical Engineering coursework: circuits, digital systems, electronics, signals, C++</span><span class="yr">2019&ndash;2022</span></div>
+      </section>
 
       <section class="blk">
         <h2>Leadership &amp; Honors</h2>
@@ -197,16 +195,7 @@
           <li>Eagle Scout; Senior Patrol Leader; Order of the Arrow</li>
           <li>First Chair Tenor, TMEA All-State Choir (2015)</li>
           <li>Bell County Incredible Kid Award (2015)</li>
-          <li>Volunteer Bible class teacher; volunteer singer at a local nursing home (2023&ndash;Now)</li>
-        </ul>
-      </section>
-
-      <section class="blk">
-        <h2>Interests</h2>
-        <ul class="plain">
-          <li>Volleyball</li>
-          <li>Hymns, singing and songwriting</li>
-          <li>Electronics and 3D printing</li>
+          <li>Volunteer Bible class teacher and nursing-home singer (2023&ndash;Now)</li>
         </ul>
       </section>
     </aside>
