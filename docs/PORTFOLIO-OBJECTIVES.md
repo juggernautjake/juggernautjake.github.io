@@ -69,5 +69,10 @@ Status legend: [ ] todo · [~] in progress · [x] done
   work history still needs Jacob signed in (owner action, deferred).
 
 ## Phase 6 — Publish
-- [ ] **O12. One go-live.** After review: single publish of the restyled multi-page portfolio
-  to the live site. (Give Rich a heads-up before the named Vista testimonial goes public.)
+- [x] **O12. One go-live. DONE 2026-12-25.** Jacob confirmed Rich already knows (named Vista
+  testimonial cleared) and to keep phone+email on the résumé. Merged main's LICENSE into the
+  branch (merge-base ae1f077; only LICENSE differed), then fast-forwarded `main` to the rebuild
+  (`0ade163`) and pushed. GitHub Pages rebuilt and the new multi-page professional site is LIVE
+  at https://juggernautjake.github.io/ (verified: light professional theme serving correctly;
+  the dark look seen first was a browser-cached old site.css, not the server). Branch backed up
+  to origin as `portfolio/pages-rebuild`. Net change to live: +10 files, 5 modified, 0 lost.
