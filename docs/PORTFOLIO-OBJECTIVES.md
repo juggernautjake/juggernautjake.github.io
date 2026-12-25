@@ -58,12 +58,15 @@ Status legend: [ ] todo · [~] in progress · [x] done
   rotates it, then strip from history. (Owner action flagged.)
 
 ## Phase 5 — Résumé (full-stack focus)
-- [ ] **O11. Résumé rebuild.** Reframe entirely for a full-stack developer: lead with the
-  stack (TS/JS, Node, React, Python, Azure/Cloudflare, SQL), projects as evidence (Starr app,
-  Dayspring, Lantern, prism, client sites). **Add all certs** (Codecademy JS; Azure
-  Fundamentals; IBM AI; Google certs in progress). **Remove what won't help land full-stack:**
-  field-crew/Party-Chief/survey-operations framing, unrelated duties. Keep Starr as the
-  software/automation work it is. Mirror the de-emphasis on Credly work history.
+- [x] **O11. Résumé rebuild.** DONE. Reframed `resume.html` (portfolio, committed 3547a83 on
+  branch) + synced the sendable `10-career/resumes/2026-12-jacob-maddux-resume.html` and
+  regenerated its PDF. Title → "Lead Software Developer" (dropped "& Party Chief"); removed the
+  Survey Field Crew job, the 2013–2021 non-technical "earlier work" line, the Trimble/ALTA
+  surveying skills block, and SUR 292 (surveying law). Kept Starr as software/automation work.
+  **Certs:** Jacob confirmed NONE earned yet — added an honest "In progress (2026)" line only
+  (Microsoft Azure Fundamentals · IBM SkillsBuild AI · Google Prompt Engineering — the tracks
+  he's actually studying). Did NOT fabricate earned credentials. Mirror-de-emphasis of Credly
+  work history still needs Jacob signed in (owner action, deferred).
 
 ## Phase 6 — Publish
 - [ ] **O12. One go-live.** After review: single publish of the restyled multi-page portfolio
